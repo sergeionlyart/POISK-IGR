@@ -1,0 +1,67 @@
+{
+  "id": "independent_rereview_people_11_contradictions_01",
+  "reviewer": "codex-independent-rereviewer-people-11-contradictions-01",
+  "reviewed_at": "2026-07-16T03:00:35Z",
+  "claims": [
+    {
+      "claim_id": "anton-pankov-role",
+      "claim_sha256": "f6b336d2905a27e5dedee6b371d029e04f11165a1b69a229ea8e813a2bd8069c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/en/news/general-news/wg-fest-recap",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "The reopened official World of Tanks page names Anton Pankov as Global Publishing Producer, while the live 3DJuegos report identifies him as Wargaming.net publishing director. Both support the recorded historical publishing role."
+    },
+    {
+      "claim_id": "anton-pankov-role-08",
+      "claim_sha256": "1a5c18f04a9678e26420630244a89534d55a27f5e23293e8be80b4736fda6dfe",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/en/news/general-news/wg-fest-recap",
+        "https://www.3djuegos.com/noticias-ver/178997/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por"
+      ],
+      "notes": "The reopened official World of Tanks page names Anton Pankov as Global Publishing Producer. The exact legacy 3DJuegos URL redirects to the live report identifying him as Wargaming.net publishing director, supporting the historical role."
+    },
+    {
+      "claim_id": "anton-pankov-role-11",
+      "claim_sha256": "fbb8d787fa5847d525b5f8e9e3d3e3599fbd91a39fb229cff67f5b131b64298b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://lenta.ru/articles/2014/08/06/wot",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "The reopened Lenta interview identifies Anton Pankov as executive producer for Wargaming's tank direction. The live 3DJuegos report identifies him as Wargaming.net publishing director, supporting both leadership roles in the claim."
+    },
+    {
+      "claim_id": "dmitry-goncharov-role-06",
+      "claim_sha256": "c5eb37306941a1b195402ff152547ccc0f9afb15cdef9d31c04e91586d093e78",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "The reopened Steam developer-news page identifies Dmitry Goncharov as the team's art director, but the exact MobyGames credits URL returned a Cloudflare challenge with HTTP 403 and no credits. Because every cited source must be independently readable, this claim is rejected."
+    },
+    {
+      "claim_id": "dmitry-goncharov-role-07",
+      "claim_sha256": "82e0b16882a72b127d7696066c2bcd4fa514406631e823885e9f9728b06746ec",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "The reopened Steam developer-news page identifies Dmitry Goncharov as the team's art director, but the exact MobyGames credits URL returned a Cloudflare challenge with HTTP 403 and no credits. Because every cited source must be independently readable, this claim is rejected."
+    },
+    {
+      "claim_id": "dmitry-goncharov-role-11",
+      "claim_sha256": "1096e8a27766c9a0fc5d8fb54ccd769dbd3d2ba503e3eade141d0db77e932a0b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?l=english",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "The reopened developer-authored Steam roadmap assigns Legends of Eisenwald game design and scripting to Dmitry Goncharov. The reopened RPG Codex interview identifies him as a former Wargaming lead animator and as a member who joined the game's development team."
+    }
+  ]
+}

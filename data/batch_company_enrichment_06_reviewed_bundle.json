@@ -1,0 +1,714 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "one in Minsk, Belarus (Gameloft LLC), with 99% of its share capital held by Gameloft SE.",
+          "is_primary": true,
+          "published_at": "2016-04-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_734d6af27ab2929b",
+          "source_type": "official_website",
+          "title": "Gameloft 2015 Reference Document",
+          "url": "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Gameloft in Minsk is a production studio that uses iOS and Android for development.",
+          "is_primary": false,
+          "published_at": "2017-01-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_79653ec0b38014cb",
+          "source_type": "other_public",
+          "title": "The IT Industry in Belarus: 2017 and Beyond",
+          "url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+        }
+      ],
+      "id": "claim_234febad7f2a5382",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:57:10Z",
+      "reviewed_by": "independent-evidence-reviewer-06",
+      "statement": "Gameloft established Gameloft LLC in Minsk, Belarus, in 2015 and operated a production studio there.",
+      "status": "verified",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "joined Gameloft Minsk back in 2015 as a game designer before moving to Paris and the Game Lab in 2019",
+          "is_primary": true,
+          "published_at": "2021-10-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_ef7839dfc09af6b5",
+          "source_type": "official_website",
+          "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+          "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Gameloft подтвердил App2Top.ru, что офис был закрыт.",
+          "is_primary": false,
+          "published_at": "2019-02-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2883e2db03f0aa15",
+          "source_type": "industry_media",
+          "title": "Gameloft закрыла свой офис в Минске (подтверждено)",
+          "url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+        }
+      ],
+      "id": "claim_269680d81b65f02d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gameloft Minsk has been inactive since its 2019 office closure, which Gameloft confirmed to App2Top.",
+      "status": "pending",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "We are a small independent game development company, focused on games for Android, iOS, macOS, Linux, and Web.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cafcae2114bc1d2d",
+          "source_type": "official_store",
+          "title": "Android Apps by Wild Spike, LLC on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Wild Spike made this game. Platforms: Web browser, Android, iOS. Last Updated: Oct 09, 2025.",
+          "is_primary": false,
+          "published_at": "2025-10-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dcc3393067072eed",
+          "source_type": "industry_database",
+          "title": "Worm Hunt",
+          "url": "https://www.crazygames.com/game/worm-hunt"
+        }
+      ],
+      "id": "claim_44d272d6cd7dd012",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Wild Spike develops games for mobile and web platforms, including Worm Hunt.",
+      "status": "pending",
+      "subject_id": "company_e92e283b40795801",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "The demo version of Tales of Meadows is now available to everyone.",
+          "is_primary": true,
+          "published_at": "2026-02-19T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4b4003792d4e4ca5",
+          "source_type": "official_website",
+          "title": "The Demo is already on Steam!",
+          "url": "https://store.steampowered.com/news/posts?enddate=1771540472&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "The release took place on February 20th. On the first day, over 300 people played the demo.",
+          "is_primary": false,
+          "published_at": "2026-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8ed6fd8623d7a403",
+          "source_type": "industry_media",
+          "title": "Demo version of the game Tales of Meadows about ancient Turaŭ released on Steam",
+          "url": "https://nashaniva.com/en/388755"
+        }
+      ],
+      "id": "claim_82327ef482c9295a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T23:57:10Z",
+      "reviewed_by": "independent-evidence-reviewer-06",
+      "statement": "Qualestory Games remained operational in February 2026, when it released a public Tales of Meadows demo on Steam.",
+      "status": "verified",
+      "subject_id": "company_b98fe15e6d8e36d8",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "I’ve been working at Gameloft on every design position you can imagine from game designer to studio creative director.",
+          "is_primary": true,
+          "published_at": "2021-10-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_ef7839dfc09af6b5",
+          "source_type": "official_website",
+          "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+          "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Gameloft in Minsk is a production studio that uses iOS and Android for development.",
+          "is_primary": false,
+          "published_at": "2017-01-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_79653ec0b38014cb",
+          "source_type": "other_public",
+          "title": "The IT Industry in Belarus: 2017 and Beyond",
+          "url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+        }
+      ],
+      "id": "claim_b4ec7b33774ccb83",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gameloft Minsk was a mobile game production studio with game-design leadership and iOS and Android development.",
+      "status": "pending",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "CONTACTS. INFO@FLYINGBEARS.BY. MINSK.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Developer information for Flying Bears. Republic of Belarus, Minsk, 220053, 2 per. Schedrina, 46.",
+          "is_primary": false,
+          "published_at": "2021-09-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b3f27b019edac2ac",
+          "source_type": "industry_database",
+          "title": "Idle Graffiti",
+          "url": "https://www.appbrain.com/app/idle-graffiti/com.flyingbears.idlegraffiti"
+        }
+      ],
+      "id": "claim_b87bbb64b4431e01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Bears identifies Minsk as its studio location, corroborated by the Belarus address recorded for its Idle Graffiti release.",
+      "status": "pending",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "We did all kinds of games: video games, PC games. But the last couple of years we switched over to mobile development.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Steel Monkeys, специализирующейся на создании компьютерных игр.",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "claim_c801bf1dfadeb0c4",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-15T23:57:10Z",
+      "reviewed_by": "independent-evidence-reviewer-06",
+      "statement": "Steel Monkeys developed PC, console, and mobile games, including the full-cycle title I, Gladiator.",
+      "status": "verified",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "we didn’t really have any game development in Belarus as such. I started the company and we slowly grew.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "Офис, который мы посетили, располагается по адресу: Минск, улица Корженевского, 18.",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "claim_c9568b2e8a7e13e2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:57:10Z",
+      "reviewed_by": "independent-evidence-reviewer-06",
+      "statement": "Steel Monkeys operated a game-development studio in Minsk, Belarus, after moving its office from the United Kingdom.",
+      "status": "verified",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T23:51:35Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "neoviso. Бешенковичи. Сейсмотехника AR. МАЗ 80. Зенит AR.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_90c090f992055678",
+          "source_type": "official_store",
+          "title": "Android Apps by neoviso on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en&id=neoviso"
+        },
+        {
+          "accessed_at": "2026-07-15T23:51:35Z",
+          "excerpt": "VG AR is an app developed by neoviso. The last update of the app was on March 13, 2026.",
+          "is_primary": false,
+          "published_at": "2026-03-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_02bbd4b1381aa57c",
+          "source_type": "industry_database",
+          "title": "VG AR for iPhone",
+          "url": "https://www.appbrain.com/appstore/vg-ar/ios-6738911898"
+        }
+      ],
+      "id": "claim_cba40a6048b19b35",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T23:57:10Z",
+      "reviewed_by": "independent-evidence-reviewer-06",
+      "statement": "neoviso remained operational as an application developer through at least March 2026, when VG AR reached version 1.0.6.",
+      "status": "verified",
+      "subject_id": "company_dab25fd6052661e5",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Flying Bears Studio"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_b87bbb64b4431e01"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1c95f17db4888427",
+      "name": "Flying Bears",
+      "status": "active",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": "https://flyingbears.studio/"
+    },
+    {
+      "aliases": [
+        "Steel Monkeys Ltd."
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_c9568b2e8a7e13e2",
+        "claim_c801bf1dfadeb0c4"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5720bd185d4bcbb4",
+      "name": "Steel Monkeys",
+      "status": "dissolved",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Gameloft LLC in Belarus",
+        "ООО «Геймлофт»"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_234febad7f2a5382",
+        "claim_b4ec7b33774ccb83",
+        "claim_269680d81b65f02d"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_915654d8b75509d1",
+      "name": "Gameloft Minsk",
+      "status": "inactive",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": "https://www.gameloft.com/"
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_82327ef482c9295a"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_b98fe15e6d8e36d8",
+      "name": "Qualestory Games",
+      "status": "active",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": "https://store.steampowered.com/developer/qualestory"
+    },
+    {
+      "aliases": [
+        "OOO Envision",
+        "ООО Энвижен"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_cba40a6048b19b35"
+      ],
+      "closed_at": null,
+      "company_type": "other",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_dab25fd6052661e5",
+      "name": "neoviso",
+      "status": "active",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": "https://neoviso.com/"
+    },
+    {
+      "aliases": [
+        "Wild Spike, LLC",
+        "ООО Уайлдспайк"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_44d272d6cd7dd012"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T23:51:35Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_e92e283b40795801",
+      "name": "Wild Spike",
+      "status": "active",
+      "updated_at": "2026-07-15T23:51:35Z",
+      "website": "https://www.wildspike.com/"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_02bbd4b1381aa57c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-03-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "VG AR for iPhone",
+      "url": "https://www.appbrain.com/appstore/vg-ar/ios-6738911898"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_2883e2db03f0aa15",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Gameloft закрыла свой офис в Минске (подтверждено)",
+      "url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_3f0ac5b1fec714c6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+      "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_4b4003792d4e4ca5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "The Demo is already on Steam!",
+      "url": "https://store.steampowered.com/news/posts?enddate=1771540472&feed=steam_community_announcements"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_734d6af27ab2929b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-04-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Gameloft 2015 Reference Document",
+      "url": "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_7661e80f9dfbf901",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Bears — Game Dev Studio",
+      "url": "https://flyingbears.studio/"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_79653ec0b38014cb",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-01-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "The IT Industry in Belarus: 2017 and Beyond",
+      "url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_8ed6fd8623d7a403",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Demo version of the game Tales of Meadows about ancient Turaŭ released on Steam",
+      "url": "https://nashaniva.com/en/388755"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_90c090f992055678",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by neoviso on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en&id=neoviso"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_b3f27b019edac2ac",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Idle Graffiti",
+      "url": "https://www.appbrain.com/app/idle-graffiti/com.flyingbears.idlegraffiti"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_cafcae2114bc1d2d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Wild Spike, LLC on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_dcc3393067072eed",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-10-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Worm Hunt",
+      "url": "https://www.crazygames.com/game/worm-hunt"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_ef7839dfc09af6b5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-10-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+      "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_fcddf0ea8d1b8035",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-06-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Steel Monkeys — душевный геймдев",
+      "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+    }
+  ]
+}

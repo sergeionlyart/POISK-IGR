@@ -1,0 +1,196 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T02:05:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:05:00Z",
+          "excerpt": "CONTACTS. INFO@FLYINGBEARS.BY. MINSK.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-16T02:05:00Z",
+          "excerpt": "HiddenLight от Flying Bears — покажем демку; 12–14 сентября 2025 года, Минск, проспект Победителей, 20/2.",
+          "is_primary": false,
+          "published_at": "2025-09-08T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_deb3c45208295e70",
+          "source_type": "conference",
+          "title": "HiddenLight by Flying Bears at GameExpo Minsk 2025",
+          "url": "https://t.me/s/gameexpominsk?before=2546"
+        }
+      ],
+      "id": "claim_8a0bc7c97609ad33",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T02:06:00Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-11",
+      "statement": "Flying Bears has a direct professional connection to Belarus: its own site identifies Minsk, and the independent GameExpo Minsk organizer advertised the studio's HiddenLight demo for its 12–14 September 2025 program in Minsk.",
+      "status": "verified",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-16T02:05:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:05:00Z",
+          "excerpt": "The live studio site presents neltile, Tiny Kingdom, other games, and public support and business channels, without a dated current-operation statement.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d814ccd10a03d850",
+          "source_type": "official_website",
+          "title": "neltile",
+          "url": "https://neltile.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T02:05:00Z",
+          "excerpt": "Developer: neltile. Publisher: neltile. Released: 30 Jan, 2025.",
+          "is_primary": false,
+          "published_at": "2025-01-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e578490e53ed4056",
+          "source_type": "industry_database",
+          "title": "Tiny Kingdom on Steam",
+          "url": "https://store.steampowered.com/app/2438260/Tiny_Kingdom"
+        }
+      ],
+      "id": "claim_c44ba03392977adf",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-16T02:06:00Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-11",
+      "statement": "As of 2026-07-16, neltile's current operating status is unknown: its official studio site remains public, and Steam identifies its dated Tiny Kingdom release on 30 January 2025, but neither checked source asserts current operations in July 2026.",
+      "status": "verified",
+      "subject_id": "company_8e35e7cd4acc97b5",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Flying Bears Studio"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_8a0bc7c97609ad33"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:05:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1c95f17db4888427",
+      "name": "Flying Bears",
+      "status": "active",
+      "updated_at": "2026-07-16T02:05:00Z",
+      "website": "https://flyingbears.studio/"
+    },
+    {
+      "aliases": [
+        "Neltile",
+        "neltile LLC"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_c44ba03392977adf"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:05:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_8e35e7cd4acc97b5",
+      "name": "neltile",
+      "status": "unknown",
+      "updated_at": "2026-07-16T02:05:00Z",
+      "website": "https://neltile.com/"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T02:05:00Z",
+      "archived_url": null,
+      "id": "source_7661e80f9dfbf901",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Bears — Game Dev Studio",
+      "url": "https://flyingbears.studio/"
+    },
+    {
+      "accessed_at": "2026-07-16T02:05:00Z",
+      "archived_url": null,
+      "id": "source_d814ccd10a03d850",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "neltile",
+      "url": "https://neltile.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T02:05:00Z",
+      "archived_url": null,
+      "id": "source_deb3c45208295e70",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-08T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "conference",
+      "title": "HiddenLight by Flying Bears at GameExpo Minsk 2025",
+      "url": "https://t.me/s/gameexpominsk?before=2546"
+    },
+    {
+      "accessed_at": "2026-07-16T02:05:00Z",
+      "archived_url": null,
+      "id": "source_e578490e53ed4056",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-01-30T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Tiny Kingdom on Steam",
+      "url": "https://store.steampowered.com/app/2438260/Tiny_Kingdom"
+    }
+  ]
+}

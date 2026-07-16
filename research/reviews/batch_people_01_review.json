@@ -1,0 +1,456 @@
+{
+  "id": "batch_people_01_review",
+  "source_sha256": "66bd33c78e3dde3c4be1f4390a01f014b90f7048a501a50467fdcea775b1e353",
+  "reviewer": "codex-independent-reviewer-people-01",
+  "reviewed_at": "2026-07-15T22:49:44+02:00",
+  "claims": [
+    {
+      "person": "Victor Kislyi",
+      "claim_id": "victor-kislyi-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://modernarmor.worldoftanks.com/cms/news/wg-25-anniversary-week-1/",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/"
+      ],
+      "notes": "The Wargaming anniversary page directly names Victor Kislyi and the 1998 founding; GamesBeat independently corroborates both identity and founding date. The official-company and reliable-secondary classifications are appropriate, and the domains are independent."
+    },
+    {
+      "person": "Victor Kislyi",
+      "claim_id": "victor-kislyi-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong/",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/"
+      ],
+      "notes": "GamesBeat directly supports Wargaming's early Minsk base and Kislyi's founding role, but the exact World of Tanks URL returned only an anti-bot page. Because every A-level evidence page could not be inspected, this claim is not approved at A."
+    },
+    {
+      "person": "Thaine Lyman",
+      "claim_id": "thaine-lyman-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/employee-spotlight-thaine-lyman/",
+        "https://80.lv/articles/how-wargaming-ported-world-of-tanks-to-nintendo-switch"
+      ],
+      "notes": "Wargaming directly calls Lyman General Manager of Wargaming Mobile Minsk; 80 Level independently identifies him as General Manager at MS-1 Studios/Wargaming Mobile and corroborates the role."
+    },
+    {
+      "person": "Thaine Lyman",
+      "claim_id": "thaine-lyman-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/employee-spotlight-thaine-lyman/",
+        "https://80.lv/articles/how-wargaming-ported-world-of-tanks-to-nintendo-switch"
+      ],
+      "notes": "Both pages directly quote or describe Lyman's full move to Minsk and his management work there; this is person-specific evidence, not an inference from employer location."
+    },
+    {
+      "person": "Alexey Meleshkevich",
+      "claim_id": "alexey-meleshkevich-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The two cited items are secondary pages on the same dev.by domain. No privacy issue or obvious identity collision is present, but independent-domain or primary corroboration is still required for A."
+    },
+    {
+      "person": "Alexey Meleshkevich",
+      "claim_id": "alexey-meleshkevich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The claim remains secondary-only. The batch contains no private contact data, but a person-specific primary source should verify the duration and Belarus activity before promotion."
+    },
+    {
+      "person": "Yura Zhdanovich",
+      "claim_id": "yura-zhdanovich-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2026/04/14/replaced-combat/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "The Xbox article is authored by Zhdanovich and identifies him as Creative and Game Director; the independent Escapist interview identifies him as founder and game director and contains his first-person account of founding the studio."
+    },
+    {
+      "person": "Yura Zhdanovich",
+      "claim_id": "yura-zhdanovich-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "Thunderful directly names Zhdanovich as a founder of Sad Cat Studios in Minsk, and the independent interview identifies the same person, studio, city, and work on REPLACED."
+    },
+    {
+      "person": "Igor Gritsay",
+      "claim_id": "igor-gritsay-role",
+      "decision": "rejected",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2022/12/08/replaced-launches-with-xbox-game-pass-in-2023/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "The Escapist supports co-founder identity, but the opened Xbox page says Gritsay composed the tracks 'Rust' and 'Void'; it does not state that he composed the entire score. The batch excerpt overstates the live page. Split this into narrower founder and named-track credit claims."
+    },
+    {
+      "person": "Igor Gritsay",
+      "claim_id": "igor-gritsay-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "Thunderful directly names Gritsay as a founder of Sad Cat Studios in Minsk; the independent Escapist interview identifies him as co-founder working on REPLACED in Minsk."
+    },
+    {
+      "person": "Yegor Vaikhanski",
+      "claim_id": "yegor-vaikhanski-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/"
+      ],
+      "notes": "SayGames directly names Vaikhanski as a founder; GamesBeat independently names him as co-founder and CEO. Source classes and separate domains satisfy A."
+    },
+    {
+      "person": "Yegor Vaikhanski",
+      "claim_id": "yegor-vaikhanski-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/"
+      ],
+      "notes": "GamesBeat directly says the company was started in Belarus by Vaikhanski and Sokal. The second cited biography was not part of the full A-page audit, so the secondary-only B classification is retained."
+    },
+    {
+      "person": "Andrei Sokal",
+      "claim_id": "andrei-sokal-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/"
+      ],
+      "notes": "SayGames directly names Sokal as a founder; GamesBeat independently identifies him as co-founder and CTO."
+    },
+    {
+      "person": "Andrei Sokal",
+      "claim_id": "andrei-sokal-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/andrei-sokal-322668169",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/"
+      ],
+      "notes": "GamesBeat directly supports professional activity in Belarus, but the exact LinkedIn profile returned an internal error and the education claim could not be inspected. A approval is therefore withheld."
+    },
+    {
+      "person": "Dmitri Lipnitsky",
+      "claim_id": "dmitri-lipnitsky-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html",
+        "https://ain.ua/ru/2020/08/19/blitz-gismart/"
+      ],
+      "notes": "The PR Newswire item is correctly treated as a company press release/primary source, not independent media; it names Lipnitsky CEO and co-founder. AIN independently identifies the same person and roles."
+    },
+    {
+      "person": "Dmitri Lipnitsky",
+      "claim_id": "dmitri-lipnitsky-belarus-origin",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "Nasha Niva directly identifies Lipnitsky and his Belarusian university education. The separate origin biography was not included in the full A-page audit, so B is retained; no private data is involved."
+    },
+    {
+      "person": "Alexander Minets",
+      "claim_id": "alexander-minets-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "Nasha Niva supports Minets as Lipnitsky's partner in creating Gismart. The CTO source was not part of the full A-page audit, so the current B classification remains appropriate."
+    },
+    {
+      "person": "Alexander Minets",
+      "claim_id": "alexander-minets-belarus-origin",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The batch cites two public secondary profiles and explicitly avoids treating a Companies House spelling alias as Belarus evidence. No privacy or obvious false-positive problem was found, but primary corroboration is absent."
+    },
+    {
+      "person": "Peter Skoromnyi",
+      "claim_id": "peter-skoromnyi-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://easybrain.com/news/100-million-downloads",
+        "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+      ],
+      "notes": "Easybrain identifies Skoromnyi as part of the founding management team, while the independent business biography identifies him among the three founders. Together the exact role claim is directly supported."
+    },
+    {
+      "person": "Peter Skoromnyi",
+      "claim_id": "peter-skoromnyi-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://easybrain.com/news/100-million-downloads",
+        "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+      ],
+      "notes": "The biography directly supports birth in Minsk and Belarusian education, but the cited professional-activity evidence mainly links a company office to its founder. Do not promote the exact sustained-professional-activity statement at A without person-specific work-location evidence."
+    },
+    {
+      "person": "Oleg Grushevich",
+      "claim_id": "oleg-grushevich-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://easybrain.com/news/easybrain-sponsored-two-stem-centres-in-primary-schools-in-belarus",
+        "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+      ],
+      "notes": "Easybrain directly identifies Grushevich as co-founder and CEO; the independent biography corroborates his founder identity and Easybrain relationship."
+    },
+    {
+      "person": "Oleg Grushevich",
+      "claim_id": "oleg-grushevich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://easybrain.com/news/100-million-downloads",
+        "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+      ],
+      "notes": "The biography directly supports Belarusian education, but the exact sustained-professional-activity statement is otherwise inferred from Easybrain's Belarus development center. Person-specific location evidence is needed for A."
+    },
+    {
+      "person": "Oleg Rogovenko",
+      "claim_id": "oleg-rogovenko-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://identity-guide.awem.com/identity-guide-secret/",
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/"
+      ],
+      "notes": "The Awem-controlled subdomain gives the company history and founder Oleg; PocketGamer independently supplies the exact full identity and founder/CEO title. The primary classification is acceptable because the history is hosted on Awem's own domain."
+    },
+    {
+      "person": "Oleg Rogovenko",
+      "claim_id": "oleg-rogovenko-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://identity-guide.awem.com/identity-guide-secret/",
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/"
+      ],
+      "notes": "The Awem history directly states the company was founded in Mogilev by Oleg; PocketGamer identifies Rogovenko and directly interviews him as founder/CEO of the Mogilev-based company."
+    },
+    {
+      "person": "Ilya Yanovich",
+      "claim_id": "ilya-yanovich-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "Two public secondary outlets are cited and the identity appears consistent, but no primary source on a separate domain is present. No private contacts or sensitive data were included."
+    },
+    {
+      "person": "Ilya Yanovich",
+      "claim_id": "ilya-yanovich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The current evidence is secondary and largely studio-location based. Retain B and seek person-specific activity evidence before any A promotion."
+    },
+    {
+      "person": "Ivan Leshkevich",
+      "claim_id": "ivan-leshkevich-role",
+      "decision": "rejected",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+        "https://startupjedi.vc/content/acquisition-belarusian-mamboo-games-there-future-hyper-casual-games-and-why-mailru-needs-it"
+      ],
+      "notes": "The opened PocketGamer sponsored interview supports CEO identity, while Startup Jedi does not name Leshkevich in the accessible article. Neither checked page directly says he co-founded Mamboo Games, so the exact compound claim is overbroad. A similarly named developer remains correctly excluded."
+    },
+    {
+      "person": "Ivan Leshkevich",
+      "claim_id": "ivan-leshkevich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+        "https://startupjedi.vc/content/acquisition-belarusian-mamboo-games-there-future-hyper-casual-games-and-why-mailru-needs-it"
+      ],
+      "notes": "The pages establish that Mamboo Games was based in Minsk and that Leshkevich was CEO, but this is an employer-location inference. No direct person-specific Belarus activity is stated, and the PocketGamer item is sponsored."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/",
+        "https://companies.devby.io/openmygame"
+      ],
+      "notes": "Defold directly interviews Timoshkov as CEO and his first-person account says 'we' started the company as three developers; dev.by lists him as director. The claim is plausible at B, but entity-resolution against a first-party identity should precede A."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/",
+        "https://companies.devby.io/openmygame"
+      ],
+      "notes": "The first-person Defold interview directly describes Timoshkov's Belarus game-development activity, and dev.by lists the company's Gomel and Minsk offices. Retain B until the transliteration/identity check is resolved."
+    },
+    {
+      "person": "Dmitriy Shelengovskiy",
+      "claim_id": "dmitriy-shelengovskiy-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "Two public secondary reports support the role, but no first-party page on an independent domain is cited. No privacy issue was found."
+    },
+    {
+      "person": "Dmitriy Shelengovskiy",
+      "claim_id": "dmitriy-shelengovskiy-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The cited evidence is public and claims direct Belarusian education plus a Minsk team. It remains B pending a primary or person-authored source."
+    },
+    {
+      "person": "Aleksei Korneev",
+      "claim_id": "aleksei-korneev-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/"
+      ],
+      "notes": "The dev.by founder interview directly identifies Korneev as co-founder and CEO; PocketGamer independently identifies him as SWAG MASHA Managing Director. The source roles are correctly distinguished as primary testimony and independent media."
+    },
+    {
+      "person": "Aleksei Korneev",
+      "claim_id": "aleksei-korneev-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/"
+      ],
+      "notes": "The pages identify Korneev's executive role and the studio's Belarus/Minsk operations, but neither directly places Korneev himself in Minsk. Avoid promoting a person connection derived only from employer location."
+    },
+    {
+      "person": "Dmitry Nikiforov",
+      "claim_id": "dmitry-nikiforov-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/"
+      ],
+      "notes": "Both pages directly identify Nikiforov as a SWAG MASHA co-founder; dev.by contains primary founder testimony and PocketGamer is an independent industry interview."
+    },
+    {
+      "person": "Dmitry Nikiforov",
+      "claim_id": "dmitry-nikiforov-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://news.zerkalo.io/economics/101434.html"
+      ],
+      "notes": "Nikiforov's first-person dev.by answer directly describes the Minsk decision-making operation, and Zerkalo independently names him as a Belarusian founder and repeats the Minsk operating structure. This is not based only on employer location."
+    },
+    {
+      "person": "Sergey Bruy",
+      "claim_id": "sergey-bruy-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The two cited reports are on the same dev.by domain and are secondary. No privacy or identity-collision issue was found, but independent primary corroboration is needed for A."
+    },
+    {
+      "person": "Sergey Bruy",
+      "claim_id": "sergey-bruy-belarus-origin",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The public biographies claim birth in Minsk and Belarusian education. This is acceptable as B pending direct or primary corroboration; no sensitive data beyond public professional biography is included."
+    },
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "Two public secondary outlets support the founder role. No private data or obvious namesake conflict was observed, but no primary source is cited."
+    },
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-belarus-origin",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "The public biographies state birth in Minsk and Belarusian education. Retain B until independently verified against a primary biography."
+    },
+    {
+      "person": "Yury Mazanik",
+      "claim_id": "yury-mazanik-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/"
+      ],
+      "notes": "The Belka Games-authored LinkedIn post directly names Mazanik as co-founder; the independent interview with Belka's VP says the studio was started by Mazanik and Khusainau."
+    },
+    {
+      "person": "Yury Mazanik",
+      "claim_id": "yury-mazanik-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "Nasha Niva directly supports Mazanik's Belarusian university connection and early work, but the company post only discusses Belarus as an investment region. The primary evidence does not directly establish the exact sustained personal activity claim."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/"
+      ],
+      "notes": "The Belka Games-authored post directly names Khusainau as co-founder; the independent interview with Belka's VP says the studio was started by Khusainau and Mazanik."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "Nasha Niva documents Khusainau's 2005-2010 EPAM work and co-founding activity in a Belarus-focused biography, but the official post does not directly state his personal work location. A person-specific primary source is still needed for A."
+    }
+  ]
+}

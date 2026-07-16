@@ -1,0 +1,51 @@
+{
+  "imported": {
+    "claims": 715,
+    "companies": 54,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 75,
+    "relations": 256,
+    "search_log": 0,
+    "sources": 549
+  },
+  "ingest": {
+    "company_relations": 0,
+    "derived_relation_claims": 0,
+    "game_relations": 0,
+    "new_games": 0,
+    "people": 10,
+    "people_missing_required_claims": 0,
+    "person_claims": 20,
+    "reviewable_level_a_claims": 18,
+    "source_mix_blocked_claims": 2,
+    "sources": 34,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 715,
+    "companies": 54,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 75,
+    "relations": 256,
+    "search_log": 0,
+    "sources": 549
+  },
+  "review": {
+    "approved": 16,
+    "deterministic_blocks": 0,
+    "needs_more_evidence": 4,
+    "promoted_claims": 16,
+    "promoted_people": 6,
+    "rejected": 0,
+    "warnings": []
+  },
+  "review_id": "batch_people_07_review",
+  "reviewer": "independent-evidence-reviewer-people-07"
+}

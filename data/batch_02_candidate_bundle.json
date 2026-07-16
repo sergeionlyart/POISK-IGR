@@ -1,0 +1,3114 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Developer: Halfbus; Based in Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "An economic strategy game by Belarusian studio Halfbus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_72c46d66106fe4b1",
+          "source_type": "industry_media",
+          "title": "Basement - Game Database - gamepressure.com",
+          "url": "https://www.gamepressure.com/games/basement/z14238"
+        }
+      ],
+      "id": "claim_1a096dc88c1289f1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Halfbus была игровой студией из Минска, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_26b9b5fae82f1e9f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_mogilev_team",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Там же работает команда Cyber Cradle.",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_1a6e7b08e8375b92",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "dev.by в 2014 году сообщал, что команда Cyber Cradle работала в Могилёве; первичный источник не найден.",
+      "status": "pending",
+      "subject_id": "company_ccdd213e37b1b191",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_team",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Sampad, an independent (100% self-funded) game development company, was founded in 2003",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bde3bec14926250a",
+          "source_type": "official_website",
+          "title": "Sampad",
+          "url": "https://sampadgames.com/about"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "The Island: Castaway — детище распавшегося и ныне здравствующего по отдельности тандема Awem Games и Sampad",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_26da5d2f1357595c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sampad является разработчиком игр и участвовала в создании серии The Island: Castaway.",
+      "status": "pending",
+      "subject_id": "company_91c993b3f15193b0",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Vaveda Games LLC is a mobile games studio based in Minsk,Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_96e3a9302e39b025",
+          "source_type": "official_website",
+          "title": "Vaveda Games",
+          "url": "https://vaveda.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Vaveda Games (ООО «Ваведа Геймз»): разработка мобильных игр",
+          "is_primary": false,
+          "published_at": "2020-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_432559b8dfdd2704",
+          "source_type": "industry_media",
+          "title": "Fibery и «Информационный центр Минэкономики». Кто попал в новый набор ПВТ",
+          "url": "https://devby.io/news/pvt-nabor-july-2020"
+        }
+      ],
+      "id": "claim_282ed62a4ec4af8f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vaveda Games является студией из Минска и в 2020 году была перечислена среди новых резидентов ПВТ.",
+      "status": "pending",
+      "subject_id": "company_c34ceae03a9a5539",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_origin_and_operation",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Pozirk Games is a Canadian indie game development company founded on Wednesday, August 24, 2005",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d4ad21211a96b5f4",
+          "source_type": "official_website",
+          "title": "About – Pozirk Games",
+          "url": "https://www.pozirk.com/about"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Pozirk Games makes free casual games that are supported by ads, and created by indie developer Igor Lukyanov.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        }
+      ],
+      "id": "claim_38ed8f5720ed77b2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pozirk Games разрабатывает казуальные игры, включая All-in-One Solitaire и All-in-One Mahjong.",
+      "status": "pending",
+      "subject_id": "company_bb3cbc2955dfa176",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Publisher: Saber Interactive; Developer: Saber Interactive",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_0e3167f200fe2fe8",
+          "source_type": "official_website",
+          "title": "Home - Saber Interactive",
+          "url": "https://saber.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "The game's developers, Saber Interactive, announced that they are grateful for such a huge interest.",
+          "is_primary": false,
+          "published_at": "2023-03-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_56bd04c619552452",
+          "source_type": "industry_media",
+          "title": "SnowRunner Played by 10 Million People; Success Lined With Trouble",
+          "url": "https://www.gamepressure.com/newsroom/snowrunner-played-by-10-million-people-success-lined-with-trouble/zb51b3"
+        }
+      ],
+      "id": "claim_3b07ed77d775fd28",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Saber Interactive является разработчиком и издателем видеоигр; конкретный вклад минской студии в перечисленные игры не установлен.",
+      "status": "pending",
+      "subject_id": "company_c04d863e3c437bbd",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connection_unsubstantiated",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Developer: Flying Cafe for Semianimals; Publisher: Flying Cafe for Semianimals",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9dc740a1e1661796",
+          "source_type": "official_store",
+          "title": "Cradle on Steam",
+          "url": "https://store.steampowered.com/app/361550/Cradle"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Flying Cafe For Semianimalsは，2011年に制作を発表していた新作「Cradle」を2015年7月24日にSteamでリリースするとアナウンスした。",
+          "is_primary": false,
+          "published_at": "2015-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9256bac14f44058a",
+          "source_type": "industry_media",
+          "title": "Flying Cafe For Semianimals - 4Gamer",
+          "url": "https://www.4gamer.net/developer/019/D01918"
+        }
+      ],
+      "id": "claim_3b8ff1dce0c80da8",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Cafe for Semianimals разработала и издала игру Cradle.",
+      "status": "pending",
+      "subject_id": "company_97b244b8090083ea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_gomel_team",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "В Гомеле базируются студии neoviso и Hibercon Technologies.",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_4837f64b1e95bd11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "dev.by в 2014 году сообщал, что Hibercon Technologies базировалась в Гомеле; первичный источник не найден.",
+      "status": "pending",
+      "subject_id": "company_86f7e51f40e453c6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_team",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Александр Разумов, лидер минской команды Sampad",
+          "is_primary": false,
+          "published_at": "2014-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5d747f76bdbad611",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. История взлёта",
+          "url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+        }
+      ],
+      "id": "claim_5d511063f74b8327",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "dev.by в 2014 году называл Sampad минской командой; первичное подтверждение местоположения не найдено.",
+      "status": "pending",
+      "subject_id": "company_91c993b3f15193b0",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connection_unsubstantiated",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Flying Cafe For Semianimals is an indie game development studio, located in Kyiv, Ukraine.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_10cf2f59d26b21f8",
+          "source_type": "professional_profile",
+          "title": "Flying Cafe For Semianimals | LinkedIn",
+          "url": "https://www.linkedin.com/company/flying-cafe-for-semianimals"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "ウクライナのデベロッパ，Flying Cafe For Semianimals",
+          "is_primary": false,
+          "published_at": "2015-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9256bac14f44058a",
+          "source_type": "industry_media",
+          "title": "Flying Cafe For Semianimals - 4Gamer",
+          "url": "https://www.4gamer.net/developer/019/D01918"
+        }
+      ],
+      "id": "claim_5d573eeebd51bf2a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Связь Flying Cafe for Semianimals с Беларусью не подтверждена; открытые источники прямо относят студию к Киеву и Украине.",
+      "status": "pending",
+      "subject_id": "company_97b244b8090083ea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_gomel_team",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Разработчик/Издатель: Hibercon Technologies",
+          "is_primary": false,
+          "published_at": "2015-03-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_ff94ab05687347ab",
+          "source_type": "industry_media",
+          "title": "Обзор игры Space Pong HD",
+          "url": "https://www.iphones.ru/iNotes/324413"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Developer: Hibercon Technologies",
+          "is_primary": false,
+          "published_at": "2013-09-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7fd319f006033b01",
+          "source_type": "industry_media",
+          "title": "Space Pong HD — очень играбельный арканоид",
+          "url": "https://uip.me/2013/09/space-pong-hd-ochen-igrabelnyj-arkanoid-obzor"
+        }
+      ],
+      "id": "claim_695627bb58376c62",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Hibercon Technologies выпускала игры, включая Space Pong HD.",
+      "status": "pending",
+      "subject_id": "company_86f7e51f40e453c6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_origin_and_operation",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "while still studying computer science in Belarus and holding down a job, Igor struck out on his own",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "в Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_6c99b9380644d528",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pozirk Games имеет историческую связь с Беларусью: проект создан во время учёбы основателя в Беларуси и документировался в Горках.",
+      "status": "pending",
+      "subject_id": "company_bb3cbc2955dfa176",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio_lead",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Headquarters: Minsk, Minsk",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_faa0604a83bb8d66",
+          "source_type": "professional_profile",
+          "title": "APM2 Studio | LinkedIn",
+          "url": "https://by.linkedin.com/company/apm2-studio"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "HQ location Minsk, Belarus",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_c521ff9f29929924",
+          "source_type": "industry_database",
+          "title": "APM2 Studio company information, funding & investors | Dealroom.co",
+          "url": "https://app.dealroom.co/companies/apm2_studio"
+        }
+      ],
+      "id": "claim_74ac25569aba2e40",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "APM2 публично указывает штаб-квартиру в Минске, но найденные внешние подтверждения являются профилями и каталогами, а не независимой редакционной проверкой.",
+      "status": "pending",
+      "subject_id": "company_467e241fb829caa5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio_lead",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "We are a full-cycle game development company",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_faa0604a83bb8d66",
+          "source_type": "professional_profile",
+          "title": "APM2 Studio | LinkedIn",
+          "url": "https://by.linkedin.com/company/apm2-studio"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Climber! was an arcade app developed by APM2 Studio.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_c5426e65f3f2c7a1",
+          "source_type": "industry_database",
+          "title": "Climber! APK Download",
+          "url": "https://www.appbrain.com/app/climber/com.apm2studio.alpinist"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "We are a full-cycle game development company",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_b35e1a7bc27bde73",
+          "source_type": "industry_database",
+          "title": "APM2 Studio Reviews 2025: Profile Details | GameFirms",
+          "url": "https://gamefirms.com/company/apm2-studio"
+        }
+      ],
+      "id": "claim_7e9ea841709950b4",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "APM2 заявляет услуги полного цикла разработки игр; внешние подтверждения ограничены каталогами и архивом приложения.",
+      "status": "pending",
+      "subject_id": "company_467e241fb829caa5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_mogilev_team",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Cyber Cradle Ltd. was credited on 2 games in 2010 and 2011.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_81cc8cfa6897b1ec",
+          "source_type": "industry_media",
+          "title": "Cyber Cradle Ltd. - MobyGames",
+          "url": "https://www.mobygames.com/company/23060/cyber-cradle-ltd"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Panopticon is also the name of a Hidden Object Adventure game developed by Cyber Cradle.",
+          "is_primary": false,
+          "published_at": "2022-07-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_d1501fd6631b4ab4",
+          "source_type": "industry_media",
+          "title": "Cyber Cradle Panopticon",
+          "url": "https://www.gadgetspeak.com/review/Cyber_Cradle_Panopticon-895458.html"
+        }
+      ],
+      "id": "claim_81f160f5cd0c0fd7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Cyber Cradle разрабатывала игры, включая Panopticon: Path of Reflections.",
+      "status": "pending",
+      "subject_id": "company_ccdd213e37b1b191",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Indiesoft is a game development studio from Belarus, specializing in creating engaging web games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bdf31186ae315284",
+          "source_type": "official_website",
+          "title": "Indiesoft - Web Game Development Studio",
+          "url": "https://www.indiesoft.by/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Fish Eat Fish es creado por Indiesoft, un desarrollador de juegos con sede en Bielorrusia.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e439fa6569686f26",
+          "source_type": "other_public",
+          "title": "Fish Eat Fish - ¡Juega Gratis Online! | Poki",
+          "url": "https://poki.com/es/g/fish-eat-fish"
+        }
+      ],
+      "id": "claim_879916234bf17ab1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Indiesoft является игровой студией из Беларуси.",
+      "status": "pending",
+      "subject_id": "company_2d6d1fe5c4751f00",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Halfbus is an independent game developer founded in 2013 by former Nival employees.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "An economic strategy game by Belarusian studio Halfbus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_72c46d66106fe4b1",
+          "source_type": "industry_media",
+          "title": "Basement - Game Database - gamepressure.com",
+          "url": "https://www.gamepressure.com/games/basement/z14238"
+        }
+      ],
+      "id": "claim_90dff838153aad5c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Halfbus разработала экономическую стратегию Basement.",
+      "status": "pending",
+      "subject_id": "company_26b9b5fae82f1e9f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "We’re a young team with great experience, that helps us to develop successful games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_96e3a9302e39b025",
+          "source_type": "official_website",
+          "title": "Vaveda Games",
+          "url": "https://vaveda.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Vaveda Games (ООО «Ваведа Геймз»): разработка мобильных игр",
+          "is_primary": false,
+          "published_at": "2020-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_432559b8dfdd2704",
+          "source_type": "industry_media",
+          "title": "Fibery и «Информационный центр Минэкономики». Кто попал в новый набор ПВТ",
+          "url": "https://devby.io/news/pvt-nabor-july-2020"
+        }
+      ],
+      "id": "claim_9475da7f2316bb22",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vaveda Games разрабатывает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_c34ceae03a9a5539",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_office_and_legal_presence",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Офис, который мы посетили, располагается по адресу: Минск, улица Корженевского, 18.",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys - душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "the main game development operations were moved to the Belarus office in May 2004",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_41cf0b5ced98e15b",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys - MobyGames",
+          "url": "https://www.mobygames.com/company/2607/steel-monkeys"
+        }
+      ],
+      "id": "claim_9a319f706c2bc204",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Steel Monkeys перенесла основные игровые операции из Великобритании в офис в Минске, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Founded in 2018 in Minsk, the company is a resident of the Belarusian Hi-Tech Park.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d5256c1e73863a76",
+          "source_type": "official_website",
+          "title": "Fabros.by",
+          "url": "https://fabros.by/en"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Minsk",
+          "is_primary": false,
+          "published_at": "2021-12-10T00:00:00Z",
+          "reliability": "supplementary",
+          "source_id": "source_7f3287afc2c2b59a",
+          "source_type": "industry_database",
+          "title": "Vacancy (archive) - Unity Developer Minsk | FABROS 10-12-2021",
+          "url": "https://ingamejob.com/en/job/unity-developer"
+        }
+      ],
+      "id": "claim_9f237032d2f622b6",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Fabros публично указывает основание и офис в Минске, Беларусь; независимое подтверждение ограничено архивной вакансией работодателя.",
+      "status": "pending",
+      "subject_id": "company_7163b3a573fcf060",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_minsk_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "600 internal developers across its studios in St Petersburg, Madrid, Porto, Minsk in Belarus, and Sundsvall",
+          "is_primary": true,
+          "published_at": "2020-02-19T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b28cbeabaed20958",
+          "source_type": "official_website",
+          "title": "Embracer Group acquires Saber Interactive – initial consideration USD 150 million",
+          "url": "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "began opening and acquiring studios around the world, including Minsk, Porto, Sundsvall and Alcobendas",
+          "is_primary": false,
+          "published_at": "2023-05-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_797b34caf3f1b789",
+          "source_type": "industry_media",
+          "title": "Bloody Minute; New Gameplay From Warhammer 40K: Space Marine 2",
+          "url": "https://www.gamepressure.com/newsroom/warhammer-40k-space-marine-2-on-bloody-gameplay/z35716"
+        }
+      ],
+      "id": "claim_a1fde706ca67dd35",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Saber Interactive имела студию разработки в Минске, Беларусь, подтверждённую источниками 2020 и 2023 годов.",
+      "status": "pending",
+      "subject_id": "company_c04d863e3c437bbd",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_studio_lead",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Developer: Boolba Labs",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_d6c025eaaa0fd8ef",
+          "source_type": "industry_media",
+          "title": "Smiley Pops Release Information for Android - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/android/633504-smiley-pops/data"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Developer: Boolba Labs",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_678dc9704da31b3a",
+          "source_type": "industry_media",
+          "title": "Toss It! Details - Metacritic",
+          "url": "https://www.metacritic.com/game/toss-it/details"
+        }
+      ],
+      "id": "claim_ad0bfa6e2b3798ab",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Независимые игровые базы указывают Boolba Labs разработчиком Smiley Pops и Toss It.",
+      "status": "pending",
+      "subject_id": "company_4a68a0b16ccdc40c",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "We develop exciting web games for platforms such as Poki and Yandex.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bdf31186ae315284",
+          "source_type": "official_website",
+          "title": "Indiesoft - Web Game Development Studio",
+          "url": "https://www.indiesoft.by/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Fish Eat Fish es creado por Indiesoft",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e439fa6569686f26",
+          "source_type": "other_public",
+          "title": "Fish Eat Fish - ¡Juega Gratis Online! | Poki",
+          "url": "https://poki.com/es/g/fish-eat-fish"
+        }
+      ],
+      "id": "claim_b16f36a8b21a3559",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Indiesoft разрабатывает веб-игры, включая Fish Eat Fish.",
+      "status": "pending",
+      "subject_id": "company_2d6d1fe5c4751f00",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_studio_lead",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Студия с патриотичным названием Boolba Labs выпустила симпатичные Smiley Pops и Link It",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_b1d21c67f271b61d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Boolba Labs упомянута dev.by в обзоре белорусского сектора казуальных игр, но прямого первичного подтверждения географии нет.",
+      "status": "pending",
+      "subject_id": "company_4a68a0b16ccdc40c",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Fabros is a successful tech company that develops and promotes mobile games for Android and iOS devices.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d5256c1e73863a76",
+          "source_type": "official_website",
+          "title": "Fabros.by",
+          "url": "https://fabros.by/en"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Fabros - успешная продуктовая ИТ-компания в сфере разработки и продвижения мобильных игр.",
+          "is_primary": false,
+          "published_at": "2021-12-10T00:00:00Z",
+          "reliability": "supplementary",
+          "source_id": "source_7f3287afc2c2b59a",
+          "source_type": "industry_database",
+          "title": "Vacancy (archive) - Unity Developer Minsk | FABROS 10-12-2021",
+          "url": "https://ingamejob.com/en/job/unity-developer"
+        }
+      ],
+      "id": "claim_b46f299035b2ea6a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Fabros заявляет разработку мобильных игр; архивная вакансия связывает команду с Happy Color, но источник размещён работодателем.",
+      "status": "pending",
+      "subject_id": "company_7163b3a573fcf060",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_software_company_with_game_services",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "neoviso (OOO Envision) Baumana Street 4., office 15, Gomel, Republic of Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d543fcca01f33757",
+          "source_type": "official_website",
+          "title": "Services – neoviso",
+          "url": "https://neoviso.com/services"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "В Гомеле базируются студии neoviso и Hibercon Technologies.",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_cdcba01ecb7b8bab",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "neoviso, связанная на официальном сайте с OOO Envision, базируется в Гомеле, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_dab25fd6052661e5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_office_and_legal_presence",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "компании Steel Monkeys, специализирующейся на создании компьютерных игр",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys - душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Steel Monkeys is a game development company founded in the UK in 1998.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_41cf0b5ced98e15b",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys - MobyGames",
+          "url": "https://www.mobygames.com/company/2607/steel-monkeys"
+        }
+      ],
+      "id": "claim_dc1e8d2f384fd48e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Steel Monkeys была разработчиком компьютерных игр.",
+      "status": "pending",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_software_company_with_game_services",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Game Development: Crossplatform Games; Unity Games; 3D Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d543fcca01f33757",
+          "source_type": "official_website",
+          "title": "Services – neoviso",
+          "url": "https://neoviso.com/services"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Neoviso neoviso.com 100-199 Belarus: Gomel Game development",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cf9184a37e9a3a46",
+          "source_type": "industry_media",
+          "title": "Software Development in Central and Eastern Europe",
+          "url": "https://www.hexcompany.com/assets/images_eastern_bloc/CEE-SoftwareDev-Report.pdf"
+        }
+      ],
+      "id": "claim_e402ec76eaad739c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "neoviso публично предлагает услуги разработки игр; подтверждённой выпущенной игры в этом проходе не найдено.",
+      "status": "pending",
+      "subject_id": "company_dab25fd6052661e5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connection_unsubstantiated",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Andrey Belousov, co-founder of Door 407, will share a detailed account of the studio's development",
+          "is_primary": false,
+          "published_at": "2025-04-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f8c6ef33f44e0db6",
+          "source_type": "industry_media",
+          "title": "In Minsk, at the “Gaming Industry” conference, the creators of Standoff 2, Diplomacy is Not an Option, and “Smuta” will be speaking",
+          "url": "https://app2top.com/conferences/in-minsk-at-the-gaming-industry-conference-the-creators-of-standoff-2-diplomacy-is-not-an-option-and-smuta-will-be-speaking-279394.html"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "LLC Aul Games Address: office 110, bldg. 77, str. Kievskaya, Bishkek, Kyrgyzstan",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9a0b491d8c2a9fad",
+          "source_type": "official_store",
+          "title": "EULA",
+          "url": "https://store.steampowered.com/eula/1272320_eula_1"
+        }
+      ],
+      "id": "claim_f2e38ff55fcb5de2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Существенная связь Door 407 с Беларусью не подтверждена; найдено лишь участие сооснователя в минской конференции, а EULA указывает Бишкек.",
+      "status": "pending",
+      "subject_id": "company_1bb6152426e21ca7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connection_unsubstantiated",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Door407 RA LLC products: Diplomacy is Not an Option; URBO; Abra-Cooking-Dabra",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2d8ace664ca04714",
+          "source_type": "official_website",
+          "title": "PRODUCTS | Door407",
+          "url": "https://www.door407.com/our-games"
+        },
+        {
+          "accessed_at": "2026-07-15T20:32:04Z",
+          "excerpt": "Door 407は、従来のRTSの仕組みに新しいアイデアを加えた戦略ゲームの開発を目指すインディーゲームスタジオです。",
+          "is_primary": false,
+          "published_at": "2024-10-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b3087de8690c2ff0",
+          "source_type": "industry_media",
+          "title": "リアルタイムストラテジー『Diplomacy is Not an Option』がPCにて配信中",
+          "url": "https://indiegamesjournal.jp/2024/10/2740.html"
+        }
+      ],
+      "id": "claim_ff1466ad1ff91863",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Door 407 разрабатывает стратегические игры, включая Diplomacy is Not an Option и URBO.",
+      "status": "pending",
+      "subject_id": "company_1bb6152426e21ca7",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Door407"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_f2e38ff55fcb5de2",
+        "claim_ff1466ad1ff91863"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1bb6152426e21ca7",
+      "name": "Door 407",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://www.door407.com/"
+    },
+    {
+      "aliases": [
+        "HalfBus Studio"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_1a096dc88c1289f1",
+        "claim_90dff838153aad5c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_26b9b5fae82f1e9f",
+      "name": "Halfbus",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://halfbus.co/presskit"
+    },
+    {
+      "aliases": [
+        "Indiesoft LLC"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_879916234bf17ab1",
+        "claim_b16f36a8b21a3559"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2d6d1fe5c4751f00",
+      "name": "Indiesoft",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://www.indiesoft.by/"
+    },
+    {
+      "aliases": [
+        "APM2"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_74ac25569aba2e40",
+        "claim_7e9ea841709950b4"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_467e241fb829caa5",
+      "name": "APM2 Studio",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://apm2.studio/"
+    },
+    {
+      "aliases": [
+        "Boolba Labs LLC"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_b1d21c67f271b61d",
+        "claim_ad0bfa6e2b3798ab"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_4a68a0b16ccdc40c",
+      "name": "Boolba Labs",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Steel Monkeys Ltd."
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_9a319f706c2bc204",
+        "claim_dc1e8d2f384fd48e"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5720bd185d4bcbb4",
+      "name": "Steel Monkeys",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Fabros.by"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_9f237032d2f622b6",
+        "claim_b46f299035b2ea6a"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_7163b3a573fcf060",
+      "name": "Fabros",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://fabros.by/en"
+    },
+    {
+      "aliases": [
+        "Hibercon"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_4837f64b1e95bd11",
+        "claim_695627bb58376c62"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_86f7e51f40e453c6",
+      "name": "Hibercon Technologies",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Sampad Games",
+        "Sahmon"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_5d511063f74b8327",
+        "claim_26da5d2f1357595c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_91c993b3f15193b0",
+      "name": "Sampad",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://sampadgames.com/"
+    },
+    {
+      "aliases": [
+        "Flying Cafe For Semianimals"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_5d573eeebd51bf2a",
+        "claim_3b8ff1dce0c80da8"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_97b244b8090083ea",
+      "name": "Flying Cafe for Semianimals",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Pozirk Games Inc."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_6c99b9380644d528",
+        "claim_38ed8f5720ed77b2"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_bb3cbc2955dfa176",
+      "name": "Pozirk Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://www.pozirk.com/"
+    },
+    {
+      "aliases": [
+        "Saber Interactive Minsk",
+        "Saber Minsk"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_a1fde706ca67dd35",
+        "claim_3b07ed77d775fd28"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c04d863e3c437bbd",
+      "name": "Saber Interactive Belarus",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://saber.games/"
+    },
+    {
+      "aliases": [
+        "Vaveda Games LLC",
+        "ООО Ваведа Геймз"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_282ed62a4ec4af8f",
+        "claim_9475da7f2316bb22"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c34ceae03a9a5539",
+      "name": "Vaveda Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://vaveda.games/"
+    },
+    {
+      "aliases": [
+        "Cyber Cradle Ltd."
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_1a6e7b08e8375b92",
+        "claim_81f160f5cd0c0fd7"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ccdd213e37b1b191",
+      "name": "Cyber Cradle",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "OOO Envision",
+        "ООО Энвижен"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_cdcba01ecb7b8bab",
+        "claim_e402ec76eaad739c"
+      ],
+      "closed_at": null,
+      "company_type": "other",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:32:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_dab25fd6052661e5",
+      "name": "neoviso",
+      "status": "active",
+      "updated_at": "2026-07-15T20:32:04Z",
+      "website": "https://neoviso.com/"
+    }
+  ],
+  "contacts": [
+    {
+      "business_purpose": "Business enquiries contact form",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_06047b9fb717937a",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_c3ea5308f2b2c208",
+      "source_url": "https://www.pozirk.com/support",
+      "value": "https://www.pozirk.com/support",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Corporate contact form",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_dab25fd6052661e5",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_1ef0d057f023ca7c",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_3456e0c5fd94584c",
+      "source_url": "https://neoviso.com/",
+      "value": "https://neoviso.com/",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "General business contact form",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_7163b3a573fcf060",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_25469768e341dc12",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_d5256c1e73863a76",
+      "source_url": "https://fabros.by/en",
+      "value": "https://fabros.by/en",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Corporate contact and co-development enquiries",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_c04d863e3c437bbd",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_44e90fe72af56913",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_0e3167f200fe2fe8",
+      "source_url": "https://saber.games/",
+      "value": "https://saber.games/",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_467e241fb829caa5",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_5e942c5439d0e408",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_faa0604a83bb8d66",
+      "source_url": "https://by.linkedin.com/company/apm2-studio",
+      "value": "info@apm2.studio",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_c34ceae03a9a5539",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_70a8d94566e4fefa",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_96e3a9302e39b025",
+      "source_url": "https://vaveda.games/",
+      "value": "info@vaveda.games",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_1bb6152426e21ca7",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_a6df1ab6841faba9",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_9a0b491d8c2a9fad",
+      "source_url": "https://store.steampowered.com/eula/1272320_eula_1",
+      "value": "pr@door407.com",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_a8022208befe53b5",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_813917116d2fc6d8",
+      "source_url": "https://halfbus.co/presskit",
+      "value": "dmitry.minsky@halfbus.co",
+      "verified_at": "2026-07-15T20:32:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_2d6d1fe5c4751f00",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_ce67400006dcccb5",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_bdf31186ae315284",
+      "source_url": "https://www.indiesoft.by/",
+      "value": "team@indiesoft.by",
+      "verified_at": "2026-07-15T20:32:04Z"
+    }
+  ],
+  "games": [
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_01090f2f4166660d",
+      "official_url": "https://www.appbrain.com/app/climber/com.apm2studio.alpinist",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Climber!"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_057aa9be2d9d7ca2",
+      "official_url": "https://www.iphones.ru/iNotes/324413",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Space Pong HD"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_08bdc7fa44d2a69a",
+      "official_url": "https://www.door407.com/our-games",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Abra-Cooking-Dabra"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_129f077cc9247433",
+      "official_url": "https://store.steampowered.com/app/361550/Cradle",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Cradle"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_24710749cddfaf64",
+      "official_url": "https://www.mobygames.com/company/23060/cyber-cradle-ltd",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Ghost Ship"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_3c0d67f0f7e42822",
+      "official_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Link It"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_3edb34186c10bb4f",
+      "official_url": "https://www.pozirk.com/all-peaks-solitaire-game",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "All-Peaks Solitaire"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_4d365ae22d4de534",
+      "official_url": "https://saber.games/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "MudRunner"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_54fa374820aa64c5",
+      "official_url": "https://gamefirms.com/company/apm2-studio",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Antique Solitaire - Classic Klondike game"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_5fd57c04b9b7a719",
+      "official_url": "https://ingamejob.com/en/job/unity-developer",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Happy Color"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_655605fcb696d412",
+      "official_url": "https://gamefirms.com/company/apm2-studio",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "SpaceGO - space adventure"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_68c56abce0b3141a",
+      "official_url": "https://poki.com/en/g/fantasy-sandbox",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fantasy Sandbox"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_6d904520c50b212d",
+      "official_url": "https://www.taptap.io/app/47352",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "RPG Audio"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_6fe5e0306e5aaf16",
+      "official_url": "https://www.sampadgames.com/games/the-island-castaway",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "The Island: Castaway"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_76cb6d10d8e1ce1d",
+      "official_url": "https://skich.app/games/hired-gun",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Hired Gun"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_78cba0f7546ca981",
+      "official_url": "https://www.door407.com/our-games",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "URBO"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_7cb33451fb4b85db",
+      "official_url": "https://store.steampowered.com/app/340150/Basement?l=english",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Basement"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_88f0f8619047e1a0",
+      "official_url": "https://poki.com/en/g/puffy-cat",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Puffy Cat"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_9133e99dc0bd9673",
+      "official_url": "https://poki.com/es/g/fish-eat-fish",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fish Eat Fish"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_a2ffccd1ebc51f16",
+      "official_url": "https://www.gadgetspeak.com/review/Cyber_Cradle_Panopticon-895458.html",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Panopticon: Path of Reflections"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_aaf669971bc8e087",
+      "official_url": "https://www.mobygames.com/company/2607/steel-monkeys",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "I, Gladiator"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_ad7d85e85c68ac0e",
+      "official_url": "https://www.mobygames.com/company/2607/steel-monkeys",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Spy Hunter: Nowhere to Run"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_bc5bdd9db49f6350",
+      "official_url": "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Diplomacy is Not an Option"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_bd6a3c89f7b03eed",
+      "official_url": "https://www.appbrain.com/app/overturn/games.vaveda.overturn",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Overturn"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_c4187ec1bb97250d",
+      "official_url": "https://www.pozirk.com/all-in-one-mahjong-game",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "All-in-One Mahjong"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_c93a43401700c4ec",
+      "official_url": "https://saber.games/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "World War Z"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_d94f696f0f0c60d0",
+      "official_url": "https://www.mobygames.com/company/23060/cyber-cradle-ltd",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Gates of Fate"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_dc187e8d341eb9d8",
+      "official_url": "https://www.pozirk.com/all-in-one-solitaire-game",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "All-in-One Solitaire"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_e1c6d8f8e697a65b",
+      "official_url": "https://saber.games/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "SnowRunner"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_e373c8910c078df1",
+      "official_url": "https://sampadgames.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "The Island: Castaway 2"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_e61fe4f8260774be",
+      "official_url": "https://gamefaqs.gamespot.com/android/633504-smiley-pops/data",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Smiley Pops"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_e9572110cac9ac1d",
+      "official_url": "https://www.mobygames.com/company/2607/steel-monkeys",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "PAM: Post Apocalyptic Mayhem"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_e9c2df0583e27e53",
+      "official_url": "https://www.metacritic.com/game/toss-it/details",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Toss It!"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_fef75d2a8eacfc1e",
+      "official_url": "https://sampadgames.com/about",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Astro Avenger II"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [
+    {
+      "claim_ids": [],
+      "company_id": "company_2d6d1fe5c4751f00",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_88f0f8619047e1a0",
+      "id": "relation_055290fa194c37df",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c34ceae03a9a5539",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_76cb6d10d8e1ce1d",
+      "id": "relation_06ad8b50b01e976e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_reported_by_game_catalog",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ad7d85e85c68ac0e",
+      "id": "relation_20e114b4bb2fae25",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_2d6d1fe5c4751f00",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_68c56abce0b3141a",
+      "id": "relation_28093bccd964e3d2",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_91c993b3f15193b0",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_fef75d2a8eacfc1e",
+      "id": "relation_332a7f21322193f8",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ccdd213e37b1b191",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_d94f696f0f0c60d0",
+      "id": "relation_4029abdfa753fdc5",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "credited_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c34ceae03a9a5539",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_bd6a3c89f7b03eed",
+      "id": "relation_4a2a7a8b1888e60f",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ccdd213e37b1b191",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_a2ffccd1ebc51f16",
+      "id": "relation_4fa4d18eaf435536",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_1bb6152426e21ca7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_08bdc7fa44d2a69a",
+      "id": "relation_5276c05a62f0272d",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_1bb6152426e21ca7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_bc5bdd9db49f6350",
+      "id": "relation_548c717eb9d61fcc",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_91c993b3f15193b0",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_6fe5e0306e5aaf16",
+      "id": "relation_572297e98a6e8e67",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "co_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_467e241fb829caa5",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_01090f2f4166660d",
+      "id": "relation_63730970a32dc1a1",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_reported_by_app_archive",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_4a68a0b16ccdc40c",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_3c0d67f0f7e42822",
+      "id": "relation_637ffb06f2912d53",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_reported_by_devby",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c04d863e3c437bbd",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e1c6d8f8e697a65b",
+      "id": "relation_6a218cfa295c6beb",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "group_developer; Minsk-specific contribution unverified",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7cb33451fb4b85db",
+      "id": "relation_6bed8c187dc8d432",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e9572110cac9ac1d",
+      "id": "relation_9608ae904a123ac6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ccdd213e37b1b191",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_24710749cddfaf64",
+      "id": "relation_9b8886abe08fa21a",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "credited_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_467e241fb829caa5",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_655605fcb696d412",
+      "id": "relation_a178eb6881938212",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "portfolio_attribution_in_unclaimed_directory",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_467e241fb829caa5",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_54fa374820aa64c5",
+      "id": "relation_a7e3921a67cd1bae",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "portfolio_attribution_in_unclaimed_directory",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_4a68a0b16ccdc40c",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e61fe4f8260774be",
+      "id": "relation_ba1eacdcb96f578c",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c04d863e3c437bbd",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_c93a43401700c4ec",
+      "id": "relation_bf601b86cc2ccd97",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "group_developer; Minsk-specific contribution unverified",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_86f7e51f40e453c6",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_6d904520c50b212d",
+      "id": "relation_c00108d111254fde",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "provider_reported_by_platform",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_dc187e8d341eb9d8",
+      "id": "relation_c11753999b242471",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_91c993b3f15193b0",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e373c8910c078df1",
+      "id": "relation_c5cc4d9b4130e2f2",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_1bb6152426e21ca7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_78cba0f7546ca981",
+      "id": "relation_c6c16a5626be4f2f",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_2d6d1fe5c4751f00",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_9133e99dc0bd9673",
+      "id": "relation_d5bb1b7960cc2680",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_aaf669971bc8e087",
+      "id": "relation_db47b3ac8c4ee874",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c04d863e3c437bbd",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_4d365ae22d4de534",
+      "id": "relation_dd91310e5ba6b3d1",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "group_developer; Minsk-specific contribution unverified",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_c4187ec1bb97250d",
+      "id": "relation_e623fc09020e4b78",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_97b244b8090083ea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_129f077cc9247433",
+      "id": "relation_ea1142e162aca1b3",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_7163b3a573fcf060",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_5fd57c04b9b7a719",
+      "id": "relation_ec3766f19a1b1e29",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "reported_developer; X-FLOW publishing relationship not independently verified",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_4a68a0b16ccdc40c",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e9c2df0583e27e53",
+      "id": "relation_f14fb2d741e215a5",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_86f7e51f40e453c6",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_057aa9be2d9d7ca2",
+      "id": "relation_f4aefd463bca0e2a",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_3edb34186c10bb4f",
+      "id": "relation_fb2ef263693fea69",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_0e3167f200fe2fe8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Home - Saber Interactive",
+      "url": "https://saber.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_10cf2f59d26b21f8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Flying Cafe For Semianimals | LinkedIn",
+      "url": "https://www.linkedin.com/company/flying-cafe-for-semianimals"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_2d8ace664ca04714",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "PRODUCTS | Door407",
+      "url": "https://www.door407.com/our-games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_3456e0c5fd94584c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "neoviso public contact",
+      "url": "https://neoviso.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_41cf0b5ced98e15b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Steel Monkeys - MobyGames",
+      "url": "https://www.mobygames.com/company/2607/steel-monkeys"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_432559b8dfdd2704",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-07-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Fibery и «Информационный центр Минэкономики». Кто попал в новый набор ПВТ",
+      "url": "https://devby.io/news/pvt-nabor-july-2020"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_4512be5933a3e8da",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_56bd04c619552452",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-03-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SnowRunner Played by 10 Million People; Success Lined With Trouble",
+      "url": "https://www.gamepressure.com/newsroom/snowrunner-played-by-10-million-people-success-lined-with-trouble/zb51b3"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_5d747f76bdbad611",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-10-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. История взлёта",
+      "url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_678dc9704da31b3a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Toss It! Details - Metacritic",
+      "url": "https://www.metacritic.com/game/toss-it/details"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_72c46d66106fe4b1",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Basement - Game Database - gamepressure.com",
+      "url": "https://www.gamepressure.com/games/basement/z14238"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_797b34caf3f1b789",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-05-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Bloody Minute; New Gameplay From Warhammer 40K: Space Marine 2",
+      "url": "https://www.gamepressure.com/newsroom/warhammer-40k-space-marine-2-on-bloody-gameplay/z35716"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_7f3287afc2c2b59a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-12-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Vacancy (archive) - Unity Developer Minsk | FABROS 10-12-2021",
+      "url": "https://ingamejob.com/en/job/unity-developer"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_7fd319f006033b01",
+      "is_public": true,
+      "language": null,
+      "published_at": "2013-09-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Space Pong HD — очень играбельный арканоид",
+      "url": "https://uip.me/2013/09/space-pong-hd-ochen-igrabelnyj-arkanoid-obzor"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_813917116d2fc6d8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Halfbus",
+      "url": "https://halfbus.co/presskit"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_81cc8cfa6897b1ec",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Cyber Cradle Ltd. - MobyGames",
+      "url": "https://www.mobygames.com/company/23060/cyber-cradle-ltd"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_9256bac14f44058a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Flying Cafe For Semianimals - 4Gamer",
+      "url": "https://www.4gamer.net/developer/019/D01918"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_96e3a9302e39b025",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Vaveda Games",
+      "url": "https://vaveda.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_9a0b491d8c2a9fad",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "EULA",
+      "url": "https://store.steampowered.com/eula/1272320_eula_1"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_9dc740a1e1661796",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Cradle on Steam",
+      "url": "https://store.steampowered.com/app/361550/Cradle"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_b28cbeabaed20958",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-02-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Embracer Group acquires Saber Interactive – initial consideration USD 150 million",
+      "url": "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_b3087de8690c2ff0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-10-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "リアルタイムストラテジー『Diplomacy is Not an Option』がPCにて配信中",
+      "url": "https://indiegamesjournal.jp/2024/10/2740.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_b35e1a7bc27bde73",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "APM2 Studio Reviews 2025: Profile Details | GameFirms",
+      "url": "https://gamefirms.com/company/apm2-studio"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_bde3bec14926250a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Sampad",
+      "url": "https://sampadgames.com/about"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_bdf31186ae315284",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Indiesoft - Web Game Development Studio",
+      "url": "https://www.indiesoft.by/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_c3ea5308f2b2c208",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Pozirk Games public contact",
+      "url": "https://www.pozirk.com/support"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_c521ff9f29929924",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "APM2 Studio company information, funding & investors | Dealroom.co",
+      "url": "https://app.dealroom.co/companies/apm2_studio"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_c5426e65f3f2c7a1",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Climber! APK Download",
+      "url": "https://www.appbrain.com/app/climber/com.apm2studio.alpinist"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_cf9184a37e9a3a46",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Software Development in Central and Eastern Europe",
+      "url": "https://www.hexcompany.com/assets/images_eastern_bloc/CEE-SoftwareDev-Report.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_d1501fd6631b4ab4",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-07-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Cyber Cradle Panopticon",
+      "url": "https://www.gadgetspeak.com/review/Cyber_Cradle_Panopticon-895458.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_d4ad21211a96b5f4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About – Pozirk Games",
+      "url": "https://www.pozirk.com/about"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_d5256c1e73863a76",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Fabros.by",
+      "url": "https://fabros.by/en"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_d543fcca01f33757",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Services – neoviso",
+      "url": "https://neoviso.com/services"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_d6c025eaaa0fd8ef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Smiley Pops Release Information for Android - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/android/633504-smiley-pops/data"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_e439fa6569686f26",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Fish Eat Fish - ¡Juega Gratis Online! | Poki",
+      "url": "https://poki.com/es/g/fish-eat-fish"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_f8c6ef33f44e0db6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-04-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "In Minsk, at the “Gaming Industry” conference, the creators of Standoff 2, Diplomacy is Not an Option, and “Smuta” will be speaking",
+      "url": "https://app2top.com/conferences/in-minsk-at-the-gaming-industry-conference-the-creators-of-standoff-2-diplomacy-is-not-an-option-and-smuta-will-be-speaking-279394.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_faa0604a83bb8d66",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "APM2 Studio | LinkedIn",
+      "url": "https://by.linkedin.com/company/apm2-studio"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_fcddf0ea8d1b8035",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-06-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Steel Monkeys - душевный геймдев",
+      "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_ff94ab05687347ab",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-03-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Обзор игры Space Pong HD",
+      "url": "https://www.iphones.ru/iNotes/324413"
+    }
+  ]
+}

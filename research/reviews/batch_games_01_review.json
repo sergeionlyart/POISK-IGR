@@ -1,0 +1,640 @@
+{
+  "id": "review-batch-games-01-independent",
+  "source_sha256": "89d26b7d3d49793b3a6dcd04dbe99fcb534d85132194d639a276fa7e511d43fd",
+  "reviewer": "codex-independent-review-games-01",
+  "reviewed_at": "2026-07-15T21:25:55Z",
+  "claims": [
+    {
+      "claim_id": "game-001-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+        "https://en.wikipedia.org/wiki/World_of_Tanks",
+        "https://www.mobygames.com/game/52092/world-of-tanks/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-001-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+        "https://en.wikipedia.org/wiki/World_of_Tanks",
+        "https://www.mobygames.com/game/52092/world-of-tanks/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-002-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/552990/World_of_Warships/",
+        "https://www.mobygames.com/game/75491/world-of-warships/releases/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-002-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/552990/World_of_Warships/",
+        "https://www.mobygames.com/game/75491/world-of-warships/releases/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-003-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/",
+        "https://www.mobygames.com/game/102135/world-of-tanks-blitz/"
+      ],
+      "notes": "The exact MobyGames evidence URL returned 403/internal error on repeated open; the independent secondary could not be content-verified."
+    },
+    {
+      "claim_id": "game-003-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/",
+        "https://www.mobygames.com/game/102135/world-of-tanks-blitz/"
+      ],
+      "notes": "The exact MobyGames evidence URL returned 403/internal error on repeated open; company-role corroboration is not independently verifiable."
+    },
+    {
+      "claim_id": "game-004-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.MelsoftGames.FamilyIslandFarm",
+        "https://defold.com/2020/08/11/Melsoft-Games-partners-with-the-Defold-Foundation/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-004-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.MelsoftGames.FamilyIslandFarm",
+        "https://defold.com/2020/08/11/Melsoft-Games-partners-with-the-Defold-Foundation/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-005-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://mycafe.games/",
+        "https://apptractor.ru/info/interview/aleksey-meleshkevich-moya-kofeynya-retseptyi-i-istorii-kafeshnyiy-taykun-s-istoriyami-i-syuzhetom-dlya-lyubiteley-serialov.html"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-005-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://mycafe.games/",
+        "https://apptractor.ru/info/interview/aleksey-meleshkevich-moya-kofeynya-retseptyi-i-istorii-kafeshnyiy-taykun-s-istoriyami-i-syuzhetom-dlya-lyubiteley-serialov.html"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-006-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://www.pocketgamer.biz/industry/belka-games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-006-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://www.pocketgamer.biz/industry/belka-games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-007-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://www.pocketgamer.biz/belka-games-launches-solitaire-cruise/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-007-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://www.pocketgamer.biz/belka-games-launches-solitaire-cruise/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-008-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/443810/This_Is_the_Police/",
+        "https://www.mobygames.com/game/85904/this-is-the-police/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an alternate overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-008-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/443810/This_Is_the_Police/",
+        "https://www.mobygames.com/game/85904/this-is-the-police/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an alternate overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-009-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/785740/This_Is_the_Police_2/",
+        "https://www.mobygames.com/game/103999/this-is-the-police-ii/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-009-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/785740/This_Is_the_Police_2/",
+        "https://www.mobygames.com/game/103999/this-is-the-police-ii/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-010-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/970960/Rebel_Cops/",
+        "https://www.mobygames.com/game/134826/rebel-cops/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-010-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/970960/Rebel_Cops/",
+        "https://www.mobygames.com/game/134826/rebel-cops/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-011-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1663850/REPLACED/",
+        "https://www.mobygames.com/game/244669/replaced/"
+      ],
+      "notes": "Steam now reports release on 14 Apr 2026, while the cited MobyGames page still labels the game Upcoming with another date; refresh secondary evidence."
+    },
+    {
+      "claim_id": "game-011-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1663850/REPLACED/",
+        "https://www.mobygames.com/game/244669/replaced/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-012-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/246760/Legends_of_Eisenwald/",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an alternate overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-012-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/246760/Legends_of_Eisenwald/",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an alternate overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-013-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/528820/Eisenwald_Blood_of_November/",
+        "https://www.mobygames.com/game/85164/blood-of-november/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-013-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/528820/Eisenwald_Blood_of_November/",
+        "https://www.mobygames.com/game/85164/blood-of-november/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-014-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/846200/Bastard/",
+        "https://www.mobygames.com/game/109037/bastard-its-not-free-to-be-good/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-014-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/846200/Bastard/",
+        "https://www.mobygames.com/game/109037/bastard-its-not-free-to-be-good/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-015-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/fish-eat-fish"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-015-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/fish-eat-fish"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-016-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/puffy-cat"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-016-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/puffy-cat"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-017-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/fantasy-sandbox"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-017-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/en/g/fantasy-sandbox"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-018-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamepressure.com/games/basement/z14238"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-018-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamepressure.com/games/basement/z14238"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-019-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "The cited MobyGames company URL returned 403/internal error; the exact independent secondary could not be verified."
+    },
+    {
+      "claim_id": "game-019-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "Raw confidence is B and the cited MobyGames company URL is unavailable; the precise development role cannot be promoted."
+    },
+    {
+      "claim_id": "game-020-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "The cited MobyGames company URL returned 403/internal error; the exact independent secondary could not be verified."
+    },
+    {
+      "claim_id": "game-020-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "Raw confidence is B and the cited MobyGames company URL is unavailable; the precise development role cannot be promoted."
+    },
+    {
+      "claim_id": "game-021-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "The cited MobyGames company URL returned 403/internal error; the exact independent secondary could not be verified."
+    },
+    {
+      "claim_id": "game-021-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://www.mobygames.com/company/5738/sampad/"
+      ],
+      "notes": "Raw confidence is B and the cited MobyGames company URL is unavailable; the precise development role cannot be promoted."
+    },
+    {
+      "claim_id": "game-022-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/all-in-one-solitaire-game/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-022-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/all-in-one-solitaire-game/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-023-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/all-in-one-mahjong-game/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-023-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/all-in-one-mahjong-game/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-024-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/298050/Master_of_Orion/",
+        "https://www.mobygames.com/game/84113/master-of-orion/releases/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-024-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/298050/Master_of_Orion/",
+        "https://www.mobygames.com/game/84113/master-of-orion/releases/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-025-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/",
+        "https://www.mobygames.com/game/179803/diplomacy-is-not-an-option/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-025-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/",
+        "https://www.mobygames.com/game/179803/diplomacy-is-not-an-option/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-026-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2141770/URBO/",
+        "https://www.metacritic.com/game/urbo/details/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-026-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2141770/URBO/",
+        "https://www.metacritic.com/game/urbo/details/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-027-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/361550/Cradle/",
+        "https://www.justadventure.com/2015/08/20/cradle-review/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-027-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/361550/Cradle/",
+        "https://www.justadventure.com/2015/08/20/cradle-review/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-028-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/",
+        "https://www.mobygames.com/game/11420/snowy-the-bears-adventures/releases/"
+      ],
+      "notes": "The sources confirm title, release, and developer, but the exact cited pages do not directly establish the claimed platform-game genre."
+    },
+    {
+      "claim_id": "game-028-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/",
+        "https://www.mobygames.com/game/11420/snowy-the-bears-adventures/releases/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-029-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/",
+        "https://www.mobygames.com/game/95272/my-farm-life/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an accessible overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-029-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/",
+        "https://www.mobygames.com/game/95272/my-farm-life/releases/"
+      ],
+      "notes": "The exact MobyGames /releases/ evidence URL returned 403; an accessible overview is not the cited evidence URL."
+    },
+    {
+      "claim_id": "game-030-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.pocketgamer.com/god-of-light/youll-help-shiny-bounce-light-beams-to-save-the-world-in-upcoming-puzzler-god-of/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-030-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.pocketgamer.com/god-of-light/youll-help-shiny-bounce-light-beams-to-save-the-world-in-upcoming-puzzler-god-of/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-031-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.game-connection.com/game-connection-america-2016-development-awards/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-031-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.game-connection.com/game-connection-america-2016-development-awards/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    },
+    {
+      "claim_id": "game-032-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/last_outlander.html",
+        "https://www.appbrain.com/app/last-outlander/com.eon.outlander"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-032-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://eon-games.com/last_outlander.html",
+        "https://www.appbrain.com/app/last-outlander/com.eon.outlander"
+      ],
+      "notes": "Raw confidence is B; the official collaboration claim and XTEN LIMITED store credit leave an unresolved brand/legal-entity scope gap."
+    },
+    {
+      "claim_id": "game-033-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "The sources confirm a released mobile FreePlay title but do not directly establish the claimed crowd-running genre."
+    },
+    {
+      "claim_id": "game-033-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "GamesBeat directly confirms self-publication, but the cited pages do not state the precise Count Masters development role."
+    },
+    {
+      "claim_id": "game-034-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-034-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "Raw confidence is B; the secondary lists the title among FreePlay hits but does not directly state the precise development role."
+    },
+    {
+      "claim_id": "game-035-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://awem.com/en/",
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence directly corroborate the atomic game identity and scope."
+    },
+    {
+      "claim_id": "game-035-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://awem.com/en/",
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/"
+      ],
+      "notes": "All cited URLs opened; primary and independent reliable secondary evidence corroborate the company role and registry entity scope."
+    }
+  ]
+}

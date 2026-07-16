@@ -1,0 +1,162 @@
+{
+  "id": "batch_people_08_review",
+  "source_sha256": "63f1acf54f47b5efce4a028c0984d1fa2ab6fe39868ad34806ff033a52494167",
+  "reviewer": "independent-evidence-reviewer-people-08",
+  "reviewed_at": "2026-07-16T00:54:04Z",
+  "claims": [
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-role-08",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/anton-yarashuk-8b095452",
+        "https://dtf.ru/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+      ],
+      "notes": "DTF прямо называет Антона Ярошука основателем Vizor Interactive и связывает его с Vizor Games. Однако exact LinkedIn URL при прямой анонимной проверке перенаправляет на authwall и не раскрывает заявленную строку Vizor Games; поисковый индекс использован только для discovery. Первичная половина A-аудита недоступна."
+    },
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-belarus-connection-08",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/anton-yarashuk-8b095452",
+        "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+      ],
+      "notes": "Belmarket person-specific указывает образование Ярошука в БГУИР. Exact LinkedIn URL закрыт authwall и не позволяет напрямую проверить период 2002–2007; поисковый сниппет не принят как evidence. Для A нужен доступный первичный источник. Дата рождения и текущая локация не извлекались."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-role-08",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://dtf.ru/amp/2754",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF представляет Винсента Найдена как управляющего партнёра и в подписи называет сооснователем Vizor Games. Belmarket независимо подтверждает только то, что он присоединился к Vizor как совладелец в начале 2010-х; ни managing partner, ни co-founder там не подтверждены. Составной exact claim не имеет независимого полного подтверждения."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-belarus-connection-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/vincent-naiden-a0850852",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "Публичная гостевая версия именного LinkedIn-профиля прямо показывает BSU и период 1997–2002. Belmarket независимо расшифровывает вуз как Белорусский государственный университет для того же Винсента Найдена. Это подтверждает учёбу, но не происхождение; дата рождения и семейные сведения не извлекались."
+    },
+    {
+      "person": "Pavel Khasanau",
+      "claim_id": "pavel-khasanau-role-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavelhasanov",
+        "https://devby.io/news/product-owner-gismart"
+      ],
+      "notes": "Публичная рекомендация в именном LinkedIn-профиле прямо говорит, что Pavel возглавлял Product Team в Gismart. dev.by независимо называет Павла Хасанова Product Owner, а в интервью он описывает позицию Product Manager и ответственность за продукт. Узкая формулировка «led product work» подтверждена; точный текущий титул не утверждается."
+    },
+    {
+      "person": "Pavel Khasanau",
+      "claim_id": "pavel-khasanau-belarus-connection-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavelhasanov",
+        "https://citydog.io/post/gismart/"
+      ],
+      "notes": "Гостевая версия LinkedIn показывает в истории работы Pavel Khasanau локации Minsk и Minsk, Belarus. CityDog независимо описывает визит именно в минский офис Gismart и person-specific цитирует Павла Хасанова как продакт-менеджера, участвовавшего в создании продукта. Связь не выводится только из адреса работодателя."
+    },
+    {
+      "person": "Andrey Mikhlin",
+      "claim_id": "andrey-mikhlin-role-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021/",
+        "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+      ],
+      "notes": "Авторский материал PocketGamer.biz от 28 декабря 2020 года представляет Andrey Mikhlin как head of Gamedev at Gismart. App2Top независимо называет его главой game-dev направления Gismart 26 декабря 2019 года. Формулировка ограничена 2019–2020 годами и не заявляет текущую должность."
+    },
+    {
+      "person": "Andrey Mikhlin",
+      "claim_id": "andrey-mikhlin-belarus-connection-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7",
+        "https://devby.io/news/it-company-relocate"
+      ],
+      "notes": "Exact LinkedIn URL открылся в публичном гостевом режиме; встроенные структурированные данные прямо сопоставляют Gismart с локацией «Минск, Республика Беларусь». dev.by независимо сообщает, что Андрей Михлин переехал в белорусский контекст Gismart и развивал новое GameDev-направление. Это историческая профессиональная связь, не происхождение."
+    },
+    {
+      "person": "Daniil Shek",
+      "claim_id": "daniil-shek-role-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament/",
+        "https://devby.io/news/Techland"
+      ],
+      "notes": "Официальная страница World of Tanks прямо называет Daniil Shek разработчиком, работавшим над Steel Hunter. Независимое интервью dev.by идентифицирует Даниила Шека как бывшего геймдизайнера Wargaming. Имя, компания и историческая работа в game dev согласуются."
+    },
+    {
+      "person": "Daniil Shek",
+      "claim_id": "daniil-shek-belarus-connection-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/shekdaniels/ru",
+        "https://devby.io/news/Techland"
+      ],
+      "notes": "Exact LinkedIn URL открылся публично: структурированные данные указывают БГУИР в 2017–2021 годах и две исторические рабочие записи Minsk, Belarus. dev.by независимо сообщает об окончании БГУИР, работе с 2020 года и отъезде Даниила из Минска в 2021 году. Рабочие контакты и текущий адрес не извлекались."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-role-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/en/news/general-news/wg-fest-recap/",
+        "https://www.3djuegos.com/noticias-ver/178997/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por/"
+      ],
+      "notes": "Официальная страница World of Tanks называет Anton Pankov Global Publishing Producer. 3DJuegos независимо цитирует его как director de publicaciones в Wargaming.net. Роль историческая и подтверждена на разных доменах."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-belarus-connection-08",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/anton-pankov-0a937672",
+        "https://lenta.ru/articles/2014/08/06/wot/"
+      ],
+      "notes": "Публичная LinkedIn-страница подтверждает профиль Pankov и Wargaming, но запись Minsk находится среди скрытых строк опыта и не имеет однозначной employer/role mapping. Lenta сообщает о поездке корреспондента на турнир в Минск и приводит интервью Панкова, однако не доказывает устойчивую работу Панкова там. Для A нужен прямой person-specific источник о работе или учёбе в Беларуси."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-role-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://forum.defold.com/t/developer-case-study-open-my-game/67819",
+        "https://devby.io/news/open-my-game"
+      ],
+      "notes": "Официальная публикация Defold о case study прямо представляет Vladimir Timoshkov как CEO OpenMyGame. dev.by независимо интервьюирует Владимира Тимошкова как сооснователя студии. Обобщённый тезис о руководящей роли подтверждён; текущая должность не заявляется."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-belarus-connection-08",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://forum.defold.com/t/developer-case-study-open-my-game/67819",
+        "https://devby.io/news/open-my-game"
+      ],
+      "notes": "Defold называет OpenMyGame белорусским разработчиком и person-specific связывает с ним CEO Vladimir Timoshkov. dev.by независимо называет Open My Game гомельской командой, Тимошкова сооснователем и приводит его рассказ о создании компании и резидентстве Гомельского технопарка. Связь профессиональная, не вывод о происхождении."
+    }
+  ]
+}

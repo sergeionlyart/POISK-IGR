@@ -1,0 +1,37 @@
+{
+  "id": "independent_rereview_recovery_01",
+  "reviewer": "codex-independent-rereviewer-recovery-01-people09",
+  "reviewed_at": "2026-07-16T02:49:27Z",
+  "claims": [
+    {
+      "claim_id": "claim_303c869154fe640f",
+      "claim_sha256": "7f3f6e7f0b465161acdfdcb0a92a1ad524134cf4a5dd7d5ea06cca2be60855bb",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/about",
+        "https://devby.io/news/what-do-new-htp-residents-do"
+      ],
+      "notes": "The live official About page explicitly identifies StoryMode as a game-development studio, and the independently reopened dev.by resident profile says StoryMode develops games and applications in Unity 3D and Unreal Engine 4. Both sources support the atomic industry-relevance claim."
+    },
+    {
+      "claim_id": "valentin-merzlikin-producer-role-02",
+      "claim_sha256": "b0985d173b4818b2555a455029adac83fde6626351d7b0fceef9782c3dabde52",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.merzlikin.com/",
+        "https://wnhub.io/news/other/item-5176"
+      ],
+      "notes": "Valentin Merzlikin's live professional site identifies him as a producer. The independently reopened WN Hub article names him as producer of the Belarusian game company NeskinSoft and directly associates that role with the studio's game Democracy. Together the sources support the recorded producer role and game association."
+    },
+    {
+      "claim_id": "valentin-merzlikin-role-recovery-01",
+      "claim_sha256": "2c0b3ff90fabeabedc73daa862f29aa6048c9b7f5e53e90de3073bebc2c54695",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://wnhub.io/news/other/item-17547"
+      ],
+      "notes": "The reopened dev.by interview identifies Valentin Merzlikin as one of Neskin Games' two founders and records his role in the studio's 2011 creation; the independent WN Hub report likewise says that Sergey Neskin and Valentin Merzlikin founded the team in 2011."
+    }
+  ]
+}

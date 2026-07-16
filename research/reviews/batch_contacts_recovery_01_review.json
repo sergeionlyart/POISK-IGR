@@ -1,0 +1,45 @@
+{
+  "id": "batch_contacts_recovery_01_review",
+  "source_sha256": "e4f2c8ee537bd906189e1466acd79757b9885121b6e3b65d7c4e12cc5d5acec4",
+  "reviewer": "codex-independent-reviewer-contacts-recovery-01-profile-research",
+  "reviewed_at": "2026-07-16T03:15:58Z",
+  "claims": [
+    {
+      "claim_id": "contact-melsoft-games-professional-website-recovery-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://melsoft-games.com/",
+        "https://www.cbinsights.com/company/melsoft-games"
+      ],
+      "notes": "melsoft-games.com opened as a redirect-only page, but the exact CB Insights evidence URL returned 403. The independent binding to the claimed domain could not be verified."
+    },
+    {
+      "claim_id": "contact-pozirk-games-professional-website-recovery-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/about/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "Pozirk's public About page identifies the company and offers product/support navigation. Google's publisher case study identifies Pozirk Games and links directly to pozirk.com."
+    },
+    {
+      "claim_id": "contact-weappy-professional-website-recovery-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://weappy-studio.com/home/",
+        "https://www.4gamer.net/developer/030/D03059/",
+        "https://weappy-studio.com/"
+      ],
+      "notes": "Weappy's public homepage identifies the studio and games. 4Gamer's Weappy Studio profile links the exact official domain; its canonical root serves the same homepage content as /home/."
+    },
+    {
+      "claim_id": "contact-neltile-professional-website-recovery-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://neltile.com/",
+        "https://store.steampowered.com/publisher/neltile"
+      ],
+      "notes": "neltile.com identifies the Minsk studio, games, and public business route. Steam's Neltile publisher page links neltile.com and lists the matching Tiny Kingdom product."
+    }
+  ]
+}

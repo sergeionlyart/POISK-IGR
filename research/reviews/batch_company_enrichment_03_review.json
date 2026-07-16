@@ -1,0 +1,311 @@
+{
+  "id": "review-batch-company-enrichment-03-independent-root",
+  "source_sha256": "168b258f5d7c15d9effcda83e39ea43221e4bee0a7a801a0e26c8e6091ae2ecf",
+  "reviewer": "codex-independent-reviewer-company-03-root",
+  "reviewed_at": "2026-07-15T22:57:00Z",
+  "claims": [
+    {
+      "claim_id": "claim_04d71031ed7cad6d",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; свежая независимая операционная активность не доказана."
+    },
+    {
+      "claim_id": "claim_06b7def430da04b2",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; тезис не соответствует строгому двухисточниковому уровню A."
+    },
+    {
+      "claim_id": "claim_07b3d19c04b2a18c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; прямого первичного подтверждения географии нет."
+    },
+    {
+      "claim_id": "claim_08a0368433c4ffcb",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "Официальный сайт показывает действующую студию и HiddenLight; MMO13 независимо отмечает Flying Bears разработчиком/издателем и проект в разработке."
+    },
+    {
+      "claim_id": "claim_1a3ef9365fd10a81",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; текущая и историческая география расходятся."
+    },
+    {
+      "claim_id": "claim_1dffd0e7f84d5c01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/es/g/fish-eat-fish"
+      ],
+      "notes": "Официальный сайт прямо называет студию белорусской и указывает Минск; Poki независимо называет Indiesoft разработчиком из Беларуси."
+    },
+    {
+      "claim_id": "claim_1eb1e26f88db381f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; сведения исторические и без свежего первичного подтверждения."
+    },
+    {
+      "claim_id": "claim_2b4af4904b424f67",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; профессиональный профиль не заменяет независимую редакционную проверку."
+    },
+    {
+      "claim_id": "claim_2eb8eee9a026942f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/uz/g/fish-eat-fish"
+      ],
+      "notes": "Официальный сайт © 2026 перечисляет проекты в разработке; Poki независимо показывает обновление Fish Eat Fish в марте 2026 года."
+    },
+    {
+      "claim_id": "claim_2f51debbf6d99578",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "Официальный сайт представляет HiddenLight как игру студии; MMO13 независимо указывает Flying Bears разработчиком и издателем приключенческого платформера."
+    },
+    {
+      "claim_id": "claim_48c93030e7eb2be1",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; одного независимого исторического источника недостаточно."
+    },
+    {
+      "claim_id": "claim_49aa4c2cbf3c0289",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; сведения относятся к 2014 году."
+    },
+    {
+      "claim_id": "claim_4be9941ee34681e4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/gameplay-developer/485",
+        "https://dreamjob.ru/employers/287667/vakansii/124232345"
+      ],
+      "notes": "Официальная действующая вакансия Lesta и независимая вакансия 2026 года подтверждают текущую работу минского центра Game Stream."
+    },
+    {
+      "claim_id": "claim_52ca7a9aa037aa5c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; география опирается на профессиональный профиль и исторический список."
+    },
+    {
+      "claim_id": "claim_54a21b405db6074a",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; независимость и актуальность пары источников недостаточны для A."
+    },
+    {
+      "claim_id": "claim_59f5f3306f43009e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; первичного подтверждения нет."
+    },
+    {
+      "claim_id": "claim_6c8ee4a39406db9d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://swagmasha.org/index_en.html",
+        "https://appagg.com/developer/swag-masha?hl=en"
+      ],
+      "notes": "Официальный сайт называет SWAG MASHA студией мобильной разработки и перечисляет три игры; AppAgg независимо атрибутирует ей шесть выпущенных игр."
+    },
+    {
+      "claim_id": "claim_76fdab8b8c57b18c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; оба источника вторичные."
+    },
+    {
+      "claim_id": "claim_77bf2226f4b1b250",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; свежая активность не найдена."
+    },
+    {
+      "claim_id": "claim_867600b234d6cdb5",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; датированной независимой проверки текущего статуса нет."
+    },
+    {
+      "claim_id": "claim_88f19eda40e4a960",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; после сокращений 2025 года текущий операционный статус неоднозначен."
+    },
+    {
+      "claim_id": "claim_9c5a5c6469231a0b",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; исторический тезис не достигает A."
+    },
+    {
+      "claim_id": "claim_a14ea6cba275da22",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; свежая независимая активность не доказана."
+    },
+    {
+      "claim_id": "claim_a73226f3209899cc",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; найдено только историческое упоминание."
+    },
+    {
+      "claim_id": "claim_abe391d1516a3e49",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; свежая операционная активность не найдена."
+    },
+    {
+      "claim_id": "claim_ad0bfa6e2b3798ab",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; только независимые игровые базы без первичного источника."
+    },
+    {
+      "claim_id": "claim_b0a84cec602c642f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2182610/Thorny_Times",
+        "https://steamdb.info/app/2182610/subs"
+      ],
+      "notes": "Steam и независимая SteamDB совпадают: Aterdux Entertainment указана разработчиком и издателем Thorny Times."
+    },
+    {
+      "claim_id": "claim_b16f36a8b21a3559",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/uz/g/fish-eat-fish"
+      ],
+      "notes": "Официальный сайт прямо говорит о разработке веб-игр и перечисляет Fish Eat Fish; Poki независимо указывает Indiesoft разработчиком этой игры."
+    },
+    {
+      "claim_id": "claim_b23a2f81986feac6",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; свежая датированная игровая активность не доказана."
+    },
+    {
+      "claim_id": "claim_b9e13372c5d25d7f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; историческое закрытие не повышается до A без первичной пары."
+    },
+    {
+      "claim_id": "claim_c288f44e87477691",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; первичный источник отсутствует."
+    },
+    {
+      "claim_id": "claim_c3cf98824dda8e61",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; текущая активность не подтверждена."
+    },
+    {
+      "claim_id": "claim_c4c0080f2f8f524a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://apm2.studio/",
+        "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+      ],
+      "notes": "Официальная страница идентифицирует APM2.Studio как Game Development Studio; dev.by независимо сообщает, что APM2 Studio разрабатывает игры и мобильные приложения."
+    },
+    {
+      "claim_id": "claim_c634285a627eba33",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2182610/Thorny_Times",
+        "https://steamdb.info/app/2182610/subs"
+      ],
+      "notes": "Steam показывает невыпущенный проект Aterdux; SteamDB фиксирует обновление записи 14 июля 2026 года и статус To be announced."
+    },
+    {
+      "claim_id": "claim_d0d4919758efd4f3",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; независимой редакционной проверки Минска нет."
+    },
+    {
+      "claim_id": "claim_d1decae97fa06316",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; прямого первичного источника нет."
+    },
+    {
+      "claim_id": "claim_d3ecbe5ca5683193",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; сведения исторические, офис закрыт."
+    },
+    {
+      "claim_id": "claim_d5a1ca0c70a1a3d8",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://swagmasha.org/eula",
+        "https://udf.name/news/economic/279817-esche-odno-bolshoe-sokraschenie-v-belorusskom-gejmdeve.html"
+      ],
+      "notes": "EULA прямо указывает SWAG MASHA LLC, регистрацию в Беларуси и Минск; UDF независимо подтверждает белорусское юрлицо и минский продуктовый центр."
+    },
+    {
+      "claim_id": "claim_dc1e8d2f384fd48e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; исторический тезис не достигает строгого A."
+    },
+    {
+      "claim_id": "claim_df514a104dd78fc4",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; одного вторичного источника недостаточно."
+    },
+    {
+      "claim_id": "claim_dfaa119bef5bbcf7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/gameplay-developer/485",
+        "https://dreamjob.ru/employers/287667/vakansii/124232345"
+      ],
+      "notes": "Официальная вакансия описывает разработку игровых проектов и «Мир танков»; независимая вакансия подтверждает ту же деятельность Game Stream."
+    },
+    {
+      "claim_id": "claim_eab20512261cce41",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; партнёрский релиз и профессиональный профиль не образуют независимую редакционную пару."
+    },
+    {
+      "claim_id": "claim_f74d22e9e9cfb0ad",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; сведения исторические."
+    },
+    {
+      "claim_id": "claim_fa9731e7548954bc",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/gameplay-developer/485",
+        "https://dreamjob.ru/employers/287667/vakansii/124232345"
+      ],
+      "notes": "Официальная Lesta и независимая DreamJob одинаково называют ООО «Гейм Стрим» минским центром разработки."
+    }
+  ]
+}

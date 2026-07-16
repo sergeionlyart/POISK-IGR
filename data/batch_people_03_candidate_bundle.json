@@ -1,0 +1,1536 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO of Aterdux Entertainment and producer on Legends of Eisenwald",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Aterdux Entertainment, a small indie studio located in Belarus ... Alexander Dergay, CEO",
+          "is_primary": true,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Белорусские разработчики из Aterdux Entertainment ... генеральным директором Aterdux Entertainment — Александром Дергаем",
+          "is_primary": false,
+          "published_at": "2012-05-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9a809711d23d773b",
+          "source_type": "industry_media",
+          "title": "Легенды Эйзенвальда или белорусские рыцари",
+          "url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+        }
+      ],
+      "id": "alexander-dergay-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dergay led Aterdux Entertainment during its Belarus-based development of Legends of Eisenwald.",
+      "status": "pending",
+      "subject_id": "person_c00f6e43458a9891",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO of Aterdux Entertainment and producer on Legends of Eisenwald",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment ... Alexander Dergay, CEO",
+          "is_primary": true,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "генеральным директором Aterdux Entertainment — Александром Дергаем ... в 2010 году начали разработку Легенд Эйзенвальда",
+          "is_primary": false,
+          "published_at": "2012-05-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9a809711d23d773b",
+          "source_type": "industry_media",
+          "title": "Легенды Эйзенвальда или белорусские рыцари",
+          "url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+        }
+      ],
+      "id": "alexander-dergay-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Dergay served as Aterdux Entertainment CEO while the studio developed Legends of Eisenwald.",
+      "status": "pending",
+      "subject_id": "person_c00f6e43458a9891",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CTO of SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Education: Belarusian State University, 2006–2011",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a1776e1798b368d2",
+          "source_type": "professional_profile",
+          "title": "Andrei Sokal — SayGames",
+          "url": "https://by.linkedin.com/in/andrei-sokal-322668169"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9101930ee3ac0606",
+          "source_type": "industry_media",
+          "title": "Андрей Сокол",
+          "url": "https://belmarket.by/businessman/aa366fda-ae16-4146-b0a7-6c7702751a71"
+        }
+      ],
+      "id": "andrei-sokal-belarus-education-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Andrei Sokal studied at Belarusian State University.",
+      "status": "pending",
+      "subject_id": "person_65042d5978f3c864",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Aterdux Entertainment",
+        "origin_claim_id": "alexander-dergay-role",
+        "period": "documented in 2012",
+        "raw_confidence": "A",
+        "role": "CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment ... Alexander Dergay, CEO",
+          "is_primary": true,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "генеральным директором Aterdux Entertainment — Александром Дергаем ... в 2010 году начали разработку Легенд Эйзенвальда",
+          "is_primary": false,
+          "published_at": "2012-05-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9a809711d23d773b",
+          "source_type": "industry_media",
+          "title": "Легенды Эйзенвальда или белорусские рыцари",
+          "url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+        }
+      ],
+      "id": "claim_0b3b340e34a2be28",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Dergay served as Aterdux Entertainment CEO while the studio developed Legends of Eisenwald.",
+      "status": "pending",
+      "subject_id": "relation_3ca14b3d8d6b6a34",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "dmitry-yudo-role",
+        "period": "2010–2015 in the cited sources",
+        "raw_confidence": "A",
+        "role": "producer and lead producer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Yudo, Lead Producer for World of Tanks Blitz",
+          "is_primary": true,
+          "published_at": "2014-12-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_51aea246d5245577",
+          "source_type": "founder_interview",
+          "title": "Dmitry Yudo: Bringing World of Tanks Blitz to Android",
+          "url": "https://wargaming.com/en/news/qa_with_wotb_developers"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "After working on World of Warplanes as producer, Yudo was the perfect candidate to fill the producer role on Blitz.",
+          "is_primary": false,
+          "published_at": "2014-09-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_06adb8b50f4d79bd",
+          "source_type": "industry_media",
+          "title": "Simplified, faster and more intense: The making of World of Tanks Blitz",
+          "url": "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz"
+        }
+      ],
+      "id": "claim_0cf1d4699ca1eae6",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitry Yudo served as lead producer for World of Tanks Blitz at Wargaming.",
+      "status": "pending",
+      "subject_id": "relation_405acf012bd42ee8",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Sad Cat Studios",
+        "origin_claim_id": "igor-gritsay-role-cofounder-02",
+        "period": "since 2018",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Sad Cat Studios was founded in 2018 in Minsk, Belarus, by game developers and entrepreneurs Yura Zhdanovich and Igor Gritsay.",
+          "is_primary": true,
+          "published_at": "2025-08-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8df491ed5d63f395",
+          "source_type": "official_website",
+          "title": "REPLACED Gets New Spring Launch Window",
+          "url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "we caught up with studio co-founder Igor Gritsay",
+          "is_primary": false,
+          "published_at": "2021-07-28T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_cdddd16445c8ddaf",
+          "source_type": "industry_media",
+          "title": "REPLACED Interview with Sad Cat Studios",
+          "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+        }
+      ],
+      "id": "claim_2a974a6925b55271",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Gritsay co-founded Sad Cat Studios.",
+      "status": "pending",
+      "subject_id": "relation_fcb73b51035c0f97",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Co-founder and CEO of Gismart",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitri Lipnitsky, CEO and Co-founder at Gismart ... over 150 employees across two offices in London and Minsk",
+          "is_primary": true,
+          "published_at": "2019-03-07T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_bd7dc8fe29913add",
+          "source_type": "official_website",
+          "title": "Gismart Launches Investment Program Within Its Publishing Division",
+          "url": "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Дмитрий Липницкий, CEO и сооснователь Gismart ... в минском офисе на данный момент работает больше 300 человек",
+          "is_primary": false,
+          "published_at": "2020-08-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3c679d177259c491",
+          "source_type": "industry_media",
+          "title": "Blitz-интервью с CEO Gismart Дмитрием Липницким",
+          "url": "https://ain.ua/ru/2020/08/19/blitz-gismart"
+        }
+      ],
+      "id": "dmitri-lipnitsky-belarus-activity-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "As Gismart CEO and co-founder, Lipnitsky oversaw a team operating in Minsk and decisions affecting Belarus-based employees.",
+      "status": "pending",
+      "subject_id": "person_96942610f9b58504",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming producer and lead producer for World of Tanks Blitz",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Overlord aka Dmitry Yudo. Producer @ Wargaming.net. Location: Minsk, Belarus",
+          "is_primary": true,
+          "published_at": "2012-10-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_79c09a41dd4843cd",
+          "source_type": "professional_profile",
+          "title": "[ALL] Overlord? Yes, please!",
+          "url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "пообщаться с продюсером мобильной игры Дмитрием Юдо в главном офисе компании в Минске",
+          "is_primary": false,
+          "published_at": "2014-06-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b96d938f14ed55f3",
+          "source_type": "industry_media",
+          "title": "Интервью с продюсером World of Tanks Blitz Дмитрием Юдо",
+          "url": "https://www.iphones.ru/iNotes/wot-blitz-interview"
+        }
+      ],
+      "id": "dmitry-yudo-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yudo worked for Wargaming as a producer in Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_ff6f697c6884eba4",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming producer and lead producer for World of Tanks Blitz",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Yudo, Lead Producer for World of Tanks Blitz",
+          "is_primary": true,
+          "published_at": "2014-12-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_51aea246d5245577",
+          "source_type": "founder_interview",
+          "title": "Dmitry Yudo: Bringing World of Tanks Blitz to Android",
+          "url": "https://wargaming.com/en/news/qa_with_wotb_developers"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "After working on World of Warplanes as producer, Yudo was the perfect candidate to fill the producer role on Blitz.",
+          "is_primary": false,
+          "published_at": "2014-09-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_06adb8b50f4d79bd",
+          "source_type": "industry_media",
+          "title": "Simplified, faster and more intense: The making of World of Tanks Blitz",
+          "url": "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz"
+        }
+      ],
+      "id": "dmitry-yudo-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitry Yudo served as lead producer for World of Tanks Blitz at Wargaming.",
+      "status": "pending",
+      "subject_id": "person_ff6f697c6884eba4",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Sad Cat Studios and composer for REPLACED",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Sad Cat Studios was founded in 2018 in Minsk, Belarus, by game developers and entrepreneurs Yura Zhdanovich and Igor Gritsay.",
+          "is_primary": true,
+          "published_at": "2025-08-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8df491ed5d63f395",
+          "source_type": "official_website",
+          "title": "REPLACED Gets New Spring Launch Window",
+          "url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "we caught up with studio co-founder Igor Gritsay",
+          "is_primary": false,
+          "published_at": "2021-07-28T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_cdddd16445c8ddaf",
+          "source_type": "industry_media",
+          "title": "REPLACED Interview with Sad Cat Studios",
+          "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+        }
+      ],
+      "id": "igor-gritsay-role-cofounder-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Gritsay co-founded Sad Cat Studios.",
+      "status": "pending",
+      "subject_id": "person_18326b365284e0a7",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and indie developer of Pozirk Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "while still studying computer science in Belarus and holding down a job, Igor struck out on his own and created Pozirk Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d0a16a59c107dfb6",
+          "source_type": "founder_interview",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games?hl=en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "а в Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "igor-lukyanov-belarus-education-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Lukyanov studied computer science in Belarus and created Pozirk Games while holding a job there.",
+      "status": "pending",
+      "subject_id": "person_14e601f876fcc43c",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Oleg Grushevich har studerat redovisning i utländsk verksamhet vid Belarusian State Economic University",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b1f91cae19b4d8c9",
+          "source_type": "official_website",
+          "title": "Bolagsstyrningsrapport 2023/2024",
+          "url": "https://www.embracer.com/wp-content/uploads/2024/06/bolagsstyrningsrapport-2023-2024.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный экономический университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b14d4903351810f8",
+          "source_type": "industry_media",
+          "title": "Олег Грушевич",
+          "url": "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+        }
+      ],
+      "id": "oleg-grushevich-belarus-education-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Oleg Grushevich studied at Belarusian State Economic University.",
+      "status": "pending",
+      "subject_id": "person_563b228ef12db4db",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Education: Belarusian State Economic University",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c11dd037d210d4cd",
+          "source_type": "professional_profile",
+          "title": "Peter Skoromnyi — professional profile",
+          "url": "https://cy.linkedin.com/in/peterskoromnyi"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный экономический университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_349da698d6b9e3c9",
+          "source_type": "industry_media",
+          "title": "Петр Скоромный",
+          "url": "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+        }
+      ],
+      "id": "peter-skoromnyi-belarus-education-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Peter Skoromnyi studied at Belarusian State Economic University.",
+      "status": "pending",
+      "subject_id": "person_bc2613bcaa0368c2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Valentin Merzlikin. Producer. BizDev. Gamer.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_fd9c1096c916681b",
+          "source_type": "professional_profile",
+          "title": "Valentin Merzlikin",
+          "url": "https://www.merzlikin.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Valentin Merzlikin, producer of NeskinSoft (Belarus), well known for ... Democracy",
+          "is_primary": false,
+          "published_at": "2012-03-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a3c149855869432d",
+          "source_type": "industry_media",
+          "title": "Expectations from the new iPad (author of the game Democracy)",
+          "url": "https://wnhub.io/news/other/item-5176"
+        }
+      ],
+      "id": "valentin-merzlikin-producer-role-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Valentin Merzlikin is a game producer and was identified as producer of NeskinSoft's Democracy.",
+      "status": "pending",
+      "subject_id": "person_fe3d0c4d6bcfd458",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder of Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Victor Kislyi [CEO and Founder of Wargaming] ... We were a producing center for Wargaming in Minsk.",
+          "is_primary": true,
+          "published_at": "2018-11-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6c23456f205d8b83",
+          "source_type": "founder_interview",
+          "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+          "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Victor Kislyi started Wargaming ... its early years ... the company was based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2023-09-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3bc8215dab870360",
+          "source_type": "industry_media",
+          "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+          "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+        }
+      ],
+      "id": "victor-kislyi-belarus-activity-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Victor Kislyi led Wargaming as CEO and founder during its early Minsk-based history.",
+      "status": "pending",
+      "subject_id": "person_3540c9f7511ebf6c",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Education: Belarusian State University",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_256dec4c1ffacb1d",
+          "source_type": "professional_profile",
+          "title": "Yegor Vaikhanski — SayGames",
+          "url": "https://cy.linkedin.com/in/yegor-vaikhanski-9922a526"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_35f7bac5593d20fa",
+          "source_type": "industry_media",
+          "title": "Егор Войханский",
+          "url": "https://belmarket.by/businessman/2d84ae33-1db4-4dfd-bd8e-81d6889e9da1"
+        }
+      ],
+      "id": "yegor-vaikhanski-belarus-education-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yegor Vaikhanski studied at Belarusian State University.",
+      "status": "pending",
+      "subject_id": "person_0c72c0940142f16d",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "yegor-vaikhanski-belarus-education-02"
+      ],
+      "confidence": "C",
+      "display_name": "Yegor Vaikhanski",
+      "id": "person_0c72c0940142f16d",
+      "name_variants": [
+        "Egor Voikhansky",
+        "Егор Войханский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://say.games/about"
+        }
+      ],
+      "public_role": "Co-founder and CEO of SayGames",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "igor-lukyanov-belarus-education-02"
+      ],
+      "confidence": "C",
+      "display_name": "Igor Lukyanov",
+      "id": "person_14e601f876fcc43c",
+      "name_variants": [
+        "Игорь Лукьянов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.pozirk.com/about"
+        }
+      ],
+      "public_role": "Founder and indie developer of Pozirk Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "igor-gritsay-role-cofounder-02"
+      ],
+      "confidence": "C",
+      "display_name": "Igor Gritsay",
+      "id": "person_18326b365284e0a7",
+      "name_variants": [
+        "Игорь Грицай"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+        }
+      ],
+      "public_role": "Co-founder of Sad Cat Studios and composer for REPLACED",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "victor-kislyi-belarus-activity-02"
+      ],
+      "confidence": "C",
+      "display_name": "Victor Kislyi",
+      "id": "person_3540c9f7511ebf6c",
+      "name_variants": [
+        "Viktor Kislyi",
+        "Виктор Кислый"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://belprauda.org/en/profile/victor-kislyi"
+        }
+      ],
+      "public_role": "Founder of Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "oleg-grushevich-belarus-education-02"
+      ],
+      "confidence": "C",
+      "display_name": "Oleg Grushevich",
+      "id": "person_563b228ef12db4db",
+      "name_variants": [
+        "Олег Грушевич"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+        }
+      ],
+      "public_role": "Co-founder and CEO of Easybrain",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrei-sokal-belarus-education-02"
+      ],
+      "confidence": "C",
+      "display_name": "Andrei Sokal",
+      "id": "person_65042d5978f3c864",
+      "name_variants": [
+        "Andrey Sokol",
+        "Андрей Сокол"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/andrei-sokal-322668169"
+        }
+      ],
+      "public_role": "Co-founder and CTO of SayGames",
+      "specializations": []
+    },
+    {
+      "by_connection": "confirmed",
+      "claim_ids": [
+        "dmitri-lipnitsky-belarus-activity-02"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitri Lipnitsky",
+      "id": "person_96942610f9b58504",
+      "name_variants": [
+        "Dmitry Lipnitsky",
+        "Дмитрий Липницкий"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://ain.ua/ru/2020/08/19/blitz-gismart"
+        }
+      ],
+      "public_role": "Co-founder and CEO of Gismart",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "peter-skoromnyi-belarus-education-02"
+      ],
+      "confidence": "C",
+      "display_name": "Peter Skoromnyi",
+      "id": "person_bc2613bcaa0368c2",
+      "name_variants": [
+        "Peter Skoromny",
+        "Пётр Скоромный",
+        "Петр Скоромный"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://www.linkedin.com/posts/peterskoromnyi_after-co-founding-easybrain-in-2016-its-activity-7400109040971907073-NL4b"
+        }
+      ],
+      "public_role": "Co-founder of Easybrain",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-dergay-role",
+        "alexander-dergay-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Alexander Dergay",
+      "id": "person_c00f6e43458a9891",
+      "name_variants": [
+        "Alexander Dergai",
+        "Александр Дергай"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "public_role": "CEO of Aterdux Entertainment and producer on Legends of Eisenwald",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "valentin-merzlikin-producer-role-02"
+      ],
+      "confidence": "C",
+      "display_name": "Valentin Merzlikin",
+      "id": "person_fe3d0c4d6bcfd458",
+      "name_variants": [
+        "Валентин Мерзликин",
+        "woobinda"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://habr.com/ru/users/woobinda"
+        }
+      ],
+      "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitry-yudo-role",
+        "dmitry-yudo-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitry Yudo",
+      "id": "person_ff6f697c6884eba4",
+      "name_variants": [
+        "Dzmitry Yudo",
+        "Dmitry “Overlord” Yudo",
+        "Дмитрий Юдо"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html"
+        }
+      ],
+      "public_role": "Former Wargaming producer and lead producer for World of Tanks Blitz",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_39235ac5ee92be58",
+      "id": "relation_120811626bb7ba11",
+      "person_id": "person_0c72c0940142f16d",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "company executive; no individual development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_39235ac5ee92be58",
+      "id": "relation_172cf86e829583f1",
+      "person_id": "person_65042d5978f3c864",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "company technology executive; no individual development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_296991c60fad765d",
+      "person_id": "person_96942610f9b58504",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_dc187e8d341eb9d8",
+      "id": "relation_35217ce576e27ffe",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "creator and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_391991c021bfc522",
+      "person_id": "person_bc2613bcaa0368c2",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and management-team member",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_0b3b340e34a2be28"
+      ],
+      "company_id": "company_5f0be9e756b0e885",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3ca14b3d8d6b6a34",
+      "person_id": "person_c00f6e43458a9891",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3dd96a9a5a5ff11c",
+      "person_id": "person_fe3d0c4d6bcfd458",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and producer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_0cf1d4699ca1eae6"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_405acf012bd42ee8",
+      "person_id": "person_ff6f697c6884eba4",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "producer and lead producer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_451d2a1f0c0fc406",
+      "person_id": "person_65042d5978f3c864",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CTO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_3b6e5ce0adf2416d",
+      "id": "relation_514ddb60e82fe680",
+      "person_id": "person_ff6f697c6884eba4",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "lead producer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_c4187ec1bb97250d",
+      "id": "relation_5726bb5bcba51d05",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "creator and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ff7bf8b7f803dd92",
+      "id": "relation_5bd8cf0e9374eec9",
+      "person_id": "person_18326b365284e0a7",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "composer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_fc55a57b854a65c2",
+      "id": "relation_7ce735a2a8629ee3",
+      "person_id": "person_c00f6e43458a9891",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "studio CEO; no individual development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a65fee7b617c532a",
+      "person_id": "person_3540c9f7511ebf6c",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_b0710cef61afd365",
+      "person_id": "person_0c72c0940142f16d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_c346a60f65f09558",
+      "person_id": "person_563b228ef12db4db",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_01ad48d269f4952c",
+      "id": "relation_d99334c230be816f",
+      "person_id": "person_fe3d0c4d6bcfd458",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "NeskinSoft producer and co-founder associated with the title",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_f63c2f50b0a4ac7c",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and indie developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_207b13a62e33b798",
+      "id": "relation_fa6be54aaedd58a6",
+      "person_id": "person_3540c9f7511ebf6c",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "founder of the developer/publisher; no individual development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2a974a6925b55271"
+      ],
+      "company_id": "company_627a47e43984b906",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_fcb73b51035c0f97",
+      "person_id": "person_18326b365284e0a7",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_06adb8b50f4d79bd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Simplified, faster and more intense: The making of World of Tanks Blitz",
+      "url": "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_23068ce4b8a2c282",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+      "url": "https://rpgcodex.net/content.php?id=8126"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_256dec4c1ffacb1d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Yegor Vaikhanski — SayGames",
+      "url": "https://cy.linkedin.com/in/yegor-vaikhanski-9922a526"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_349da698d6b9e3c9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Петр Скоромный",
+      "url": "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_35f7bac5593d20fa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Егор Войханский",
+      "url": "https://belmarket.by/businessman/2d84ae33-1db4-4dfd-bd8e-81d6889e9da1"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3bc8215dab870360",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-09-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+      "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3c679d177259c491",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-08-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Blitz-интервью с CEO Gismart Дмитрием Липницким",
+      "url": "https://ain.ua/ru/2020/08/19/blitz-gismart"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_51aea246d5245577",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-12-04T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Dmitry Yudo: Bringing World of Tanks Blitz to Android",
+      "url": "https://wargaming.com/en/news/qa_with_wotb_developers"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6c23456f205d8b83",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-11-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+      "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_79c09a41dd4843cd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-10-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "[ALL] Overlord? Yes, please!",
+      "url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8df491ed5d63f395",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-08-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "REPLACED Gets New Spring Launch Window",
+      "url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9101930ee3ac0606",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Андрей Сокол",
+      "url": "https://belmarket.by/businessman/aa366fda-ae16-4146-b0a7-6c7702751a71"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9a809711d23d773b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-05-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Легенды Эйзенвальда или белорусские рыцари",
+      "url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a1776e1798b368d2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Andrei Sokal — SayGames",
+      "url": "https://by.linkedin.com/in/andrei-sokal-322668169"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a3c149855869432d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-03-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Expectations from the new iPad (author of the game Democracy)",
+      "url": "https://wnhub.io/news/other/item-5176"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b14d4903351810f8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Олег Грушевич",
+      "url": "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b1f91cae19b4d8c9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Bolagsstyrningsrapport 2023/2024",
+      "url": "https://www.embracer.com/wp-content/uploads/2024/06/bolagsstyrningsrapport-2023-2024.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b96d938f14ed55f3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-06-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Интервью с продюсером World of Tanks Blitz Дмитрием Юдо",
+      "url": "https://www.iphones.ru/iNotes/wot-blitz-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bd7dc8fe29913add",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-03-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Gismart Launches Investment Program Within Its Publishing Division",
+      "url": "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c11dd037d210d4cd",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Peter Skoromnyi — professional profile",
+      "url": "https://cy.linkedin.com/in/peterskoromnyi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cdddd16445c8ddaf",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-07-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "REPLACED Interview with Sad Cat Studios",
+      "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d0a16a59c107dfb6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fd9c1096c916681b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Valentin Merzlikin",
+      "url": "https://www.merzlikin.com/"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "batch_people_03_review",
+  "source_sha256": "1c1113f193d80d405b382e54cc26ca98de5f83f8b3277f0ea6d9f14236082981",
+  "reviewer": "codex-independent-reviewer-people-03",
+  "reviewed_at": "2026-07-16T01:11:22+02:00",
+  "claims": [
+    {
+      "person": "Dmitry Yudo",
+      "claim_id": "dmitry-yudo-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/qa_with_wotb_developers/",
+        "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz/"
+      ],
+      "notes": "Wargaming directly identifies Yudo as lead producer for World of Tanks Blitz; PocketGamer.biz independently identifies him as the Wargaming producer selected for Blitz. The identity, company, game, and role are all explicit."
+    },
+    {
+      "person": "Dmitry Yudo",
+      "claim_id": "dmitry-yudo-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html",
+        "https://www.iphones.ru/iNotes/wot-blitz-interview"
+      ],
+      "notes": "Yudo's first-person professional blog identifies him as a Wargaming producer and locates the post in Minsk, Belarus. iPhones.ru independently interviewed the same named producer at Wargaming's Minsk headquarters."
+    },
+    {
+      "person": "Alexander Dergay",
+      "claim_id": "alexander-dergay-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://rpgcodex.net/content.php?id=8126",
+        "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+      ],
+      "notes": "The RPG Codex interview identifies Dergay as Aterdux Entertainment CEO while discussing the studio's development of Legends of Eisenwald. Gamin independently identifies him as the company's general director and dates the game's development to 2010."
+    },
+    {
+      "person": "Alexander Dergay",
+      "claim_id": "alexander-dergay-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://rpgcodex.net/content.php?id=8126",
+        "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+      ],
+      "notes": "RPG Codex explicitly locates Aterdux Entertainment in Belarus and names Dergay as CEO. Gamin independently calls the Aterdux team Belarusian and identifies Dergay as its general director during Legends of Eisenwald development."
+    },
+    {
+      "person": "Andrei Sokal",
+      "claim_id": "andrei-sokal-belarus-education-02",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/andrei-sokal-322668169",
+        "https://belmarket.by/businessman/aa366fda-ae16-4146-b0a7-6c7702751a71"
+      ],
+      "notes": "Belmarket directly lists Belarusian State University as Sokal's education, but the exact LinkedIn URL returned an HTTP 999 authwall and exposed no inspectable education field. The primary-plus-secondary A audit is incomplete."
+    },
+    {
+      "person": "Dmitri Lipnitsky",
+      "claim_id": "dmitri-lipnitsky-belarus-activity-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html",
+        "https://ain.ua/ru/2020/08/19/blitz-gismart/"
+      ],
+      "notes": "The Gismart release identifies Lipnitsky as CEO and co-founder and reports employees in Minsk. AIN independently identifies the same role, reports more than 300 Minsk-office employees, and records management decisions affecting their relocation."
+    },
+    {
+      "person": "Igor Gritsay",
+      "claim_id": "igor-gritsay-role-cofounder-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "Thunderful's official publisher release says Sad Cat Studios was founded by Igor Gritsay and Yura Zhdanovich. The Escapist independently identifies Gritsay as the studio's co-founder in a direct interview."
+    },
+    {
+      "person": "Igor Lukyanov",
+      "claim_id": "igor-lukyanov-belarus-education-02",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.google.com/ads/publisher/stories/pozirk_games/?hl=en",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Google's publisher story explicitly says Lukyanov created Pozirk Games in 2005 while studying computer science in Belarus and holding a job. dev.by independently identifies him with Pozirk Games in Horki, but does not corroborate his education or the claimed founding circumstances, so the compound claim does not meet A."
+    },
+    {
+      "person": "Oleg Grushevich",
+      "claim_id": "oleg-grushevich-belarus-education-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.embracer.com/wp-content/uploads/2024/06/bolagsstyrningsrapport-2023-2024.pdf",
+        "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+      ],
+      "notes": "Embracer Group's official corporate-governance report explicitly states that Grushevich studied at Belarusian State Economic University. Belmarket independently gives the same education for the same person."
+    },
+    {
+      "person": "Peter Skoromnyi",
+      "claim_id": "peter-skoromnyi-belarus-education-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/peterskoromnyi",
+        "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+      ],
+      "notes": "The exact public LinkedIn profile metadata identifies Peter Skoromnyi and lists Belarusian State Economic University under Education. Belmarket independently lists the same university for the same person."
+    },
+    {
+      "person": "Valentin Merzlikin",
+      "claim_id": "valentin-merzlikin-producer-role-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.merzlikin.com/",
+        "https://wnhub.io/news/other/item-5176"
+      ],
+      "notes": "Merzlikin's personal professional site identifies him as a producer. WN Hub independently identifies Valentin Merzlikin as NeskinSoft's producer and connects him with Democracy."
+    },
+    {
+      "person": "Victor Kislyi",
+      "claim_id": "victor-kislyi-belarus-activity-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/"
+      ],
+      "notes": "Wargaming's official interview identifies Kislyi as CEO and founder in the account of its early Minsk operations. GamesBeat independently reports that Kislyi started Wargaming and that the company was based in Minsk during its early years."
+    },
+    {
+      "person": "Yegor Vaikhanski",
+      "claim_id": "yegor-vaikhanski-belarus-education-02",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/yegor-vaikhanski-9922a526",
+        "https://belmarket.by/businessman/2d84ae33-1db4-4dfd-bd8e-81d6889e9da1"
+      ],
+      "notes": "Belmarket directly identifies Vaikhanski as a Belarusian State University graduate. The exact public LinkedIn page was reachable, but its exposed profile metadata did not contain the claimed education, leaving the primary-source half of the A audit unverified."
+    }
+  ]
+}

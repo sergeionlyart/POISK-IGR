@@ -1,0 +1,1481 @@
+[
+  {
+    "aliases": [
+      "Flying Whale Games sp. z o.o."
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_46af97cb1e486ad7",
+      "claim_61d1bce9f0ee06bc",
+      "claim_754f7d8f6d3bfd1f",
+      "claim_a15d1574e8e42d09",
+      "claim_60bfa7b1467b61f4"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_012cac6c8ba46e84",
+    "name": "Flying Whale Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://flyingwhalegames.com/"
+  },
+  {
+    "aliases": [
+      "Door407"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_f2e38ff55fcb5de2",
+      "claim_ff1466ad1ff91863",
+      "claim_52cf002b6d4988d6",
+      "claim_b626b89b07fa50e9"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_1bb6152426e21ca7",
+    "name": "Door 407",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.door407.com/"
+  },
+  {
+    "aliases": [
+      "Flying Bears Studio"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_fcca9d1006ea0f91",
+      "claim_e54843f530b907da",
+      "claim_1ae03de48b4b2465",
+      "claim_d0d4919758efd4f3",
+      "claim_2f51debbf6d99578",
+      "claim_08a0368433c4ffcb",
+      "claim_b87bbb64b4431e01",
+      "claim_7fc76b5ebd329a03",
+      "claim_db5677bdb3b6d2e9",
+      "claim_04a986b2c225a15e",
+      "claim_e4ab4c552b3fa0e0",
+      "claim_7088dfb19c30f45c",
+      "claim_8a0bc7c97609ad33"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-16T02:05:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_1c95f17db4888427",
+    "name": "Flying Bears",
+    "status": "active",
+    "updated_at": "2026-07-16T02:05:00Z",
+    "website": "https://flyingbears.studio/"
+  },
+  {
+    "aliases": [
+      "Vizor Games",
+      "Vizor Interactive",
+      "GameTech",
+      "GameTek"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_e90bb9d6bc290c3c",
+      "claim_b034a852e1bb5cfe",
+      "claim_cb5f31e081c6365b",
+      "claim_ff2e0724bd47d4f9",
+      "claim_e20da72e59f44ee6"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_2260e4a1bf2e9c99",
+    "name": "VIZOR",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://vizor-games.com/"
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_22c94f537124c046"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_25fdd7141038016c",
+    "name": "Payara Games",
+    "status": "unknown",
+    "updated_at": "2026-07-16T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "KHALFBAS, OOO",
+      "ООО ХАЛФБАС"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_1a096dc88c1289f1",
+      "claim_90dff838153aad5c",
+      "claim_5d027a2b2e289789",
+      "claim_4e9bdec903d496d7",
+      "claim_fdd3100c404c3fc5"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:23:39Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_26b9b5fae82f1e9f",
+    "name": "Halfbus",
+    "status": "unknown",
+    "updated_at": "2026-07-16T00:23:39Z",
+    "website": "https://halfbus.co/"
+  },
+  {
+    "aliases": [
+      "Storymode",
+      "Storymode LLC",
+      "ООО «СториМод»",
+      "MINDATEQ sp. z o.o."
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_26039ffe4a1aef20",
+      "claim_49cc2adec73db634",
+      "claim_7dbc5e4703d12d12",
+      "claim_cd97601395d3369e",
+      "claim_9fee5205bb123500",
+      "claim_40d31dbee0ed187f",
+      "claim_600aef5c4c0f1f3a",
+      "claim_59d2506b9ba1fbf3",
+      "claim_66df923115042543",
+      "claim_303c869154fe640f"
+    ],
+    "closed_at": null,
+    "company_type": "co_development",
+    "confidence": "A",
+    "created_at": "2026-07-16T02:37:13Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_2cc7271adc45a174",
+    "name": "StoryMode",
+    "status": "active",
+    "updated_at": "2026-07-16T02:37:13Z",
+    "website": "https://www.storymode.pro/"
+  },
+  {
+    "aliases": [
+      "Indiesoft LLC"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_879916234bf17ab1",
+      "claim_b16f36a8b21a3559",
+      "claim_10474b23e09e915f",
+      "claim_1dffd0e7f84d5c01",
+      "claim_2eb8eee9a026942f"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_2d6d1fe5c4751f00",
+    "name": "Indiesoft",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.indiesoft.by/"
+  },
+  {
+    "aliases": [
+      "Byril",
+      "BYRIL OOO"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_fe2d862c29011467",
+      "claim_c34427edbc615888",
+      "claim_2963047b47304505",
+      "claim_033fe322136b99e1",
+      "claim_6947c2b81d4e7942"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_32dafb7189ef112f",
+    "name": "BYRIL",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://byril.com/"
+  },
+  {
+    "aliases": [
+      "FreePlay LLC",
+      "Freeplay"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_3ac629c8c9cf5058",
+      "claim_6b90af344d3a7d0c",
+      "claim_dc97e8d2b7d3a9d4",
+      "claim_3f61013956debe44"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_38b9851d151946ca",
+    "name": "FreePlay",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://freeplay.io/"
+  },
+  {
+    "aliases": [
+      "Cherry Games Inc.",
+      "CherryGamess",
+      "V Games Studio"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_dddbc52c152fab56",
+      "claim_bf49713dddd090c8",
+      "claim_a6f5ecea9eff117d",
+      "claim_2c27c79f901aef52"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:23:39Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_3fa0cd87255a5bb7",
+    "name": "Cherry Games",
+    "status": "active",
+    "updated_at": "2026-07-16T00:23:39Z",
+    "website": "https://cherrygamess.itch.io/"
+  },
+  {
+    "aliases": [
+      "APM2",
+      "ООО «АПМ2 Студио»"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_74ac25569aba2e40",
+      "claim_7e9ea841709950b4",
+      "claim_2f23763bb3e80c00",
+      "claim_52ca7a9aa037aa5c",
+      "claim_c4c0080f2f8f524a",
+      "claim_867600b234d6cdb5",
+      "claim_ffbb19b7bdabe3f1",
+      "claim_47516cebb237ca9a",
+      "claim_50eba7682dc08a06"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:51:03Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_467e241fb829caa5",
+    "name": "APM2 Studio",
+    "status": "active",
+    "updated_at": "2026-07-16T00:51:03Z",
+    "website": "https://apm2.studio/"
+  },
+  {
+    "aliases": [
+      "Boolba Labs LLC"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_b1d21c67f271b61d",
+      "claim_ad0bfa6e2b3798ab",
+      "claim_e0f89b582cda4e74",
+      "claim_07b3d19c04b2a18c",
+      "claim_a73226f3209899cc"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_4a68a0b16ccdc40c",
+    "name": "Boolba Labs",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "Weappy Studio",
+      "WEAPPY LIMITED"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_736d8d97ac9934d0",
+      "claim_ddcbc975e2f80d69",
+      "claim_7c54834566d3bec9",
+      "claim_b541dfbae761482f",
+      "claim_5c9485576ef9ff3c"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_4fa06bf6f4b83592",
+    "name": "Weappy",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://weappy-studio.com/"
+  },
+  {
+    "aliases": [
+      "Zephyr Mobile",
+      "Zephyr Development"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_5d25d75f99df2b76",
+      "claim_d32f986b3641ff96",
+      "claim_3372005fb9843ac7",
+      "claim_2cb4b38b38c7ee1d"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_4fd59d2d111372c5",
+    "name": "ZephyrMobile",
+    "status": "acquired",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://zephyrmobile.com/"
+  },
+  {
+    "aliases": [
+      "Awem Studio"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_8eca0ea28b225ad2",
+      "claim_d37b48666f43b624",
+      "claim_e572f61b02f3a20d",
+      "claim_d8b874d736ffd1d7"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_50eb4f2039ff7055",
+    "name": "Awem Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://awem.com/en"
+  },
+  {
+    "aliases": [
+      "Steel Monkeys Ltd.",
+      "СООО «Стил Манкиз Компани»"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_9a319f706c2bc204",
+      "claim_dc1e8d2f384fd48e",
+      "claim_9cd41def068a1054",
+      "claim_48c93030e7eb2be1",
+      "claim_06b7def430da04b2",
+      "claim_c9568b2e8a7e13e2",
+      "claim_c801bf1dfadeb0c4",
+      "claim_a0ea52e2307b472b",
+      "claim_d084c40d52beed93"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:51:03Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_5720bd185d4bcbb4",
+    "name": "Steel Monkeys",
+    "status": "dissolved",
+    "updated_at": "2026-07-16T00:51:03Z",
+    "website": null
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_37d11594d5186f0f"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_5d2500d3c9bf06f2",
+    "name": "Eschatology Entertainment",
+    "status": "unknown",
+    "updated_at": "2026-07-16T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "Melsoft",
+      "Melsoft Games Ltd"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_632a7e844595f196",
+      "claim_2c876223278d0428",
+      "claim_393c42242708c03c",
+      "claim_eaa101b6bf301cad"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_5e76350248f56108",
+    "name": "Melsoft Games",
+    "status": "acquired",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://melsoft-games.com/"
+  },
+  {
+    "aliases": [
+      "Aterdux"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_1d056188e0228b9a",
+      "claim_1a3ef9365fd10a81",
+      "claim_b0a84cec602c642f",
+      "claim_c634285a627eba33",
+      "claim_4be8f7714cd7722a"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_5f0be9e756b0e885",
+    "name": "Aterdux Entertainment",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://aterdux.com/"
+  },
+  {
+    "aliases": [
+      "Sad Cat Studio"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_ed199bc5af871570",
+      "claim_0cb0c628f342e695",
+      "claim_084e9877f2180d0e",
+      "claim_f47dcb5c9d195246"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_627a47e43984b906",
+    "name": "Sad Cat Studios",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.sadcat.studio/"
+  },
+  {
+    "aliases": [
+      "Open My Game"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_f4950fbd00560b7f",
+      "claim_554236e389695efd",
+      "claim_f98b3ffe14ea4915",
+      "claim_4f6482c3bce143a8"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_679dfa8f6d7bf095",
+    "name": "OpenMyGame",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.openmygame.com/?lang=en"
+  },
+  {
+    "aliases": [
+      "Guli GAMES",
+      "Guli Games LTD"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_4363df6623ad2717",
+      "claim_5b83f7098c2d8f7b",
+      "claim_cd87ba8698ee84a7",
+      "claim_38dafeddecd69e7a",
+      "claim_1d68b87b274a4a38"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_6b4b3cb684ff51df",
+    "name": "Guli Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.guli-games.com/"
+  },
+  {
+    "aliases": [
+      "Blitz Team",
+      "BlitzTeam",
+      "Press Fire Games Limited"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_06fa8b4481eab672",
+      "claim_90a4ac9e85703a76",
+      "claim_723f622a79667b5c"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_6cfe73874a0c6b5b",
+    "name": "Press Fire Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.pressfire.com/"
+  },
+  {
+    "aliases": [
+      "Mamboo Games",
+      "Mamboo Entertainment ME FZ LLC"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_4fd1179fc57aac81",
+      "claim_cd8607ae0611d8eb",
+      "claim_a79d255586a97379",
+      "claim_204a5f981e8ab35a"
+    ],
+    "closed_at": null,
+    "company_type": "publisher",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_6faa8ce48dba930f",
+    "name": "Mamboo Entertainment",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://ent.mamboo.games/"
+  },
+  {
+    "aliases": [
+      "Fabros.by"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_9f237032d2f622b6",
+      "claim_b46f299035b2ea6a",
+      "claim_a23dd4b52ebc33bc",
+      "claim_96241be9e0f5bb39",
+      "claim_ba806c4e3e7dc7d9",
+      "claim_15147a8d52c7fd05"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_7163b3a573fcf060",
+    "name": "Fabros",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://fabros.by/en"
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_19847165bc0dc781",
+      "claim_154b82bd6cbdcc36",
+      "claim_4f82e1b62e82dcfe"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:26:50Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_74608e6f82dcf927",
+    "name": "Slbzer",
+    "status": "active",
+    "updated_at": "2026-07-16T00:26:50Z",
+    "website": "https://slbzer.com/"
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_6088feb21eb98c54",
+      "claim_6a3a2cf0172b1b81",
+      "claim_430a28fc021d6497",
+      "claim_1eb1e26f88db381f",
+      "claim_49aa4c2cbf3c0289",
+      "claim_77bf2226f4b1b250"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_76c36697bef2f9dc",
+    "name": "Alis Games",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "Hibercon"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_4837f64b1e95bd11",
+      "claim_695627bb58376c62",
+      "claim_b45d6cd0fc8d60db",
+      "claim_d1decae97fa06316",
+      "claim_76fdab8b8c57b18c",
+      "claim_abe391d1516a3e49"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_86f7e51f40e453c6",
+    "name": "Hibercon Technologies",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "Neltile",
+      "neltile LLC"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_152a646c68762bb6",
+      "claim_54499649b8711054",
+      "claim_178dcc2301a08a8f",
+      "claim_e157107738581fde",
+      "claim_c44ba03392977adf"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "A",
+    "created_at": "2026-07-16T02:05:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_8e35e7cd4acc97b5",
+    "name": "neltile",
+    "status": "unknown",
+    "updated_at": "2026-07-16T02:05:00Z",
+    "website": "https://neltile.com/"
+  },
+  {
+    "aliases": [
+      "NeskinSoft",
+      "Neskin Games CY LTD"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_c501293a13680891",
+      "claim_61b270ead9dba990",
+      "claim_0f1f5de79e81d978",
+      "claim_15bfe5d92a5615a2",
+      "claim_9c9d399387350adc"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_8e99d63261b891b3",
+    "name": "Neskin Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.neskin.games/"
+  },
+  {
+    "aliases": [
+      "Gameloft LLC in Belarus",
+      "ООО Геймлофт"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_f72decebe40910dd",
+      "claim_db83006c140a19dc",
+      "claim_65c5b868e0775f05",
+      "claim_c9ef6e388ae322b0",
+      "claim_d3ecbe5ca5683193",
+      "claim_9c5a5c6469231a0b",
+      "claim_b9e13372c5d25d7f",
+      "claim_234febad7f2a5382",
+      "claim_b4ec7b33774ccb83",
+      "claim_269680d81b65f02d",
+      "claim_4e20a12e518b783d",
+      "claim_e85c6b2520f7089b"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:23:39Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_915654d8b75509d1",
+    "name": "Gameloft Minsk",
+    "status": "inactive",
+    "updated_at": "2026-07-16T00:23:39Z",
+    "website": "https://www.gameloft.com/"
+  },
+  {
+    "aliases": [
+      "Sampad Games",
+      "Sahmon"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_5d511063f74b8327",
+      "claim_26da5d2f1357595c",
+      "claim_7cae27fb5ea336d4",
+      "claim_59f5f3306f43009e",
+      "claim_f74d22e9e9cfb0ad",
+      "claim_a14ea6cba275da22"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_91c993b3f15193b0",
+    "name": "Sampad",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://sampadgames.com/"
+  },
+  {
+    "aliases": [
+      "Flying Cafe For Semianimals"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_5d573eeebd51bf2a",
+      "claim_3b8ff1dce0c80da8",
+      "claim_2625b76f2ed5f952",
+      "claim_fd9c34401782e097",
+      "claim_f291962a09c37686"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_97b244b8090083ea",
+    "name": "Flying Cafe for Semianimals",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "SayGames Ltd",
+      "SayGames LLC"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_736f142ff9e03201",
+      "claim_34ef1c4bc58fc4e6",
+      "claim_e51430df560bf7fe",
+      "claim_b9931862c27ceb5d",
+      "claim_a0f8cf0fd451a9c2",
+      "claim_8ac381daf4b8f278"
+    ],
+    "closed_at": null,
+    "company_type": "publisher",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_9d0d1e25328a5c8b",
+    "name": "SayGames",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://say.games/"
+  },
+  {
+    "aliases": [
+      "Game Insight Belarus team",
+      "Game Insight Minsk office"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_232daa1e948cbee2",
+      "claim_b41edc89c6dcdced",
+      "claim_4d8fa22db96946fe",
+      "claim_f4ef60945f24ff4d",
+      "claim_5d6ba92664321924"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_9e4bba37fb44244e",
+    "name": "Game Insight Minsk",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.game-insight.com/"
+  },
+  {
+    "aliases": [
+      "Gismart Limited"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_382b18b7b12e2c60",
+      "claim_39af52ff723c200a",
+      "claim_10503e3f01e5d2cf",
+      "claim_aa886391362d1bba",
+      "claim_c723ff7f25277e5c"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_ab65a29871af7da7",
+    "name": "Gismart",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://gismart.com/"
+  },
+  {
+    "aliases": [
+      "Serpico",
+      "ООО «Серпико»"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_0ae9ed3cdea15129",
+      "claim_2559810eae2cb17a",
+      "claim_d3ad3ac08ac408b0",
+      "claim_2b4af4904b424f67",
+      "claim_54a21b405db6074a",
+      "claim_b23a2f81986feac6"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_ad2b954e0422daa4",
+    "name": "Team Serpico",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://serpi.co/"
+  },
+  {
+    "aliases": [
+      "Belka Technologies"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_ec3a575997b0af18",
+      "claim_715670afc28da946",
+      "claim_b82454204f666d14",
+      "claim_46cf29ac29dd00ba"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_b98bdd00ef176eea",
+    "name": "Belka Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.belka-games.com/"
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_7e90eb6e1ea6a634",
+      "claim_8cde3e9aab4b7b63",
+      "claim_6fe72a691cb0af7e",
+      "claim_82327ef482c9295a"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "A",
+    "created_at": "2026-07-15T23:51:35Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_b98fe15e6d8e36d8",
+    "name": "Qualestory Games",
+    "status": "active",
+    "updated_at": "2026-07-15T23:51:35Z",
+    "website": "https://store.steampowered.com/developer/qualestory"
+  },
+  {
+    "aliases": [
+      "Pozirk Games Inc."
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_6c99b9380644d528",
+      "claim_38ed8f5720ed77b2",
+      "claim_56b842e1a8fcf797",
+      "claim_d11f7a2772342acf"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_bb3cbc2955dfa176",
+    "name": "Pozirk Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.pozirk.com/"
+  },
+  {
+    "aliases": [
+      "Saber Interactive Minsk",
+      "Saber Minsk"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_a1fde706ca67dd35",
+      "claim_3b07ed77d775fd28",
+      "claim_a3412e4c3ca50d7c",
+      "claim_f7d0f5826520007a",
+      "claim_dd37c611a06434cf"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_c04d863e3c437bbd",
+    "name": "Saber Interactive Belarus",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://saber.games/"
+  },
+  {
+    "aliases": [
+      "Playrix Holding Ltd"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_7307be137daac3a0",
+      "claim_b7cc06e74b54da77",
+      "claim_1bb1ffd72671de7d"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_c063d1d684ec2705",
+    "name": "Playrix",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://playrix.com/"
+  },
+  {
+    "aliases": [
+      "Vaveda Games LLC",
+      "ООО Ваведа Геймс"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_282ed62a4ec4af8f",
+      "claim_9475da7f2316bb22",
+      "claim_b30c95f81725f790",
+      "claim_0def6d22159218f2"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_c34ceae03a9a5539",
+    "name": "Vaveda Games",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://vaveda.games/"
+  },
+  {
+    "aliases": [
+      "Game Stream LLC",
+      "ООО «Гейм Стрим»"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_fa9731e7548954bc",
+      "claim_a14f8692dbbf4c9c",
+      "claim_905fb2e52bbe57bb",
+      "claim_dfaa119bef5bbcf7",
+      "claim_4be9941ee34681e4"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_c515dc85d697cfa3",
+    "name": "Game Stream",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://join.lesta.team/"
+  },
+  {
+    "aliases": [
+      "Playgendary Development",
+      "Queen Games"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_34ba8b296f73226d",
+      "claim_a0518e1e6f9ff6b2",
+      "claim_3446c11c1d9d9110",
+      "claim_27169bf9955dc83b",
+      "claim_4dfd6e21005eae40"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_c734009d4f0a4692",
+    "name": "Playgendary",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://playgendary.com/"
+  },
+  {
+    "aliases": [
+      "Sector13",
+      "Sector13Studio",
+      "SECTOR 13"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_ff3ebb96f59d8e73",
+      "claim_d7a98109175bf2c2",
+      "claim_705fd06dff2da0cb",
+      "claim_aaa02fbd2a1f5284",
+      "claim_01a80ecc28930e30"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:51:03Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_ca421aeb2f891950",
+    "name": "Sector 13 Studio",
+    "status": "active",
+    "updated_at": "2026-07-16T00:51:03Z",
+    "website": "https://sector13studio.com/en"
+  },
+  {
+    "aliases": [
+      "Playtika's Minsk office"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_423406c91ce77e1b"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_cb0e8414ff0a0197",
+    "name": "Playtika Minsk",
+    "status": "unknown",
+    "updated_at": "2026-07-16T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "Cyber Cradle Ltd."
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_1a6e7b08e8375b92",
+      "claim_81f160f5cd0c0fd7",
+      "claim_9acbafdf1a776fa4",
+      "claim_c288f44e87477691",
+      "claim_df514a104dd78fc4",
+      "claim_c3cf98824dda8e61"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_ccdd213e37b1b191",
+    "name": "Cyber Cradle",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [
+      "EON games"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_953273bb00ae7eda",
+      "claim_3bdb7994d3c44275",
+      "claim_a984cece027ed315",
+      "claim_decf61a1505da33d",
+      "claim_a1bb59439ec33c84",
+      "claim_d1abc02af986f402"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_cd0abeb430a4bcf4",
+    "name": "Eon Games",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://eon-games.com/"
+  },
+  {
+    "aliases": [
+      "AliasWorlds",
+      "Aliasworlds Entertainment",
+      "Deltamedia"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_1fe4c9a82e7ff7fe",
+      "claim_0ac43a949e8885be",
+      "claim_d675d6692a252005",
+      "claim_54c673d49dbe37fd",
+      "claim_cc042c1998762524"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_d0006518c2df50a9",
+    "name": "Aliasworlds",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://www.aliasworlds.com/"
+  },
+  {
+    "aliases": [
+      "Wargaming.net"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_d810327faeaec586",
+      "claim_9075e840280acafa",
+      "claim_577a9c4921b11fd1",
+      "claim_0a34fc97a1ba8376"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_d0a154b039b4a5f9",
+    "name": "Wargaming",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://wargaming.com/"
+  },
+  {
+    "aliases": [
+      "OOO Envision",
+      "ООО Энвижен"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_cdcba01ecb7b8bab",
+      "claim_e402ec76eaad739c",
+      "claim_8eb3e856acb0afbb",
+      "claim_2f712ef2143650a5",
+      "claim_cba40a6048b19b35"
+    ],
+    "closed_at": null,
+    "company_type": "other",
+    "confidence": "A",
+    "created_at": "2026-07-15T23:51:35Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_dab25fd6052661e5",
+    "name": "neoviso",
+    "status": "active",
+    "updated_at": "2026-07-15T23:51:35Z",
+    "website": "https://neoviso.com/"
+  },
+  {
+    "aliases": [
+      "Swag Masha",
+      "SWAG MASHA LLC"
+    ],
+    "by_connection": "BY-origin",
+    "claim_ids": [
+      "claim_b9264aa91a1ebbf0",
+      "claim_d5a1ca0c70a1a3d8",
+      "claim_6c8ee4a39406db9d",
+      "claim_88f19eda40e4a960",
+      "claim_4f910668e8cbaa92"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_e313a591a726d08b",
+    "name": "SWAG MASHA",
+    "status": "acquired",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://swagmasha.org/index_en.html"
+  },
+  {
+    "aliases": [
+      "Wild Spike, LLC",
+      "ООО Уайлдспайк"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_3def259f24fc3860",
+      "claim_7897155135d0a48e",
+      "claim_f43396d595311b98",
+      "claim_44d272d6cd7dd012",
+      "claim_3d30324876713a0f"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-16T00:23:39Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_e92e283b40795801",
+    "name": "Wild Spike",
+    "status": "active",
+    "updated_at": "2026-07-16T00:23:39Z",
+    "website": "https://www.wildspike.com/"
+  },
+  {
+    "aliases": [
+      "Easybrain Ltd",
+      "Easybrain LLC"
+    ],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_5486cf65ade3d9b5",
+      "claim_2d90357f8814b7ff",
+      "claim_7e90ddef255c1ec1",
+      "claim_a3115b311fc213ff"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "A",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_e95793b7a8beeffc",
+    "name": "Easybrain",
+    "status": "active",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": "https://easybrain.com/"
+  },
+  {
+    "aliases": [
+      "AltWolf",
+      "Altwolf Software LLC"
+    ],
+    "by_connection": "BY-based",
+    "claim_ids": [
+      "claim_979432605cf11e9c",
+      "claim_15da710607becff0",
+      "claim_ac1829d8114e6f95",
+      "claim_9551609c69210752",
+      "claim_c2fbbedabf47e750",
+      "claim_eab20512261cce41",
+      "claim_04d71031ed7cad6d"
+    ],
+    "closed_at": null,
+    "company_type": "game_developer",
+    "confidence": "C",
+    "created_at": "2026-07-15T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_ea8b127c08c94af6",
+    "name": "Altwolf",
+    "status": "unknown",
+    "updated_at": "2026-07-15T00:00:00Z",
+    "website": null
+  },
+  {
+    "aliases": [],
+    "by_connection": "BY-connected",
+    "claim_ids": [
+      "claim_bd6f9d4f31ae3108"
+    ],
+    "closed_at": null,
+    "company_type": "indie_team",
+    "confidence": "C",
+    "created_at": "2026-07-16T00:00:00Z",
+    "current_geographies": [],
+    "founded_at": null,
+    "historical_geographies": [],
+    "id": "company_f5ba5a8b686d1c2d",
+    "name": "MintFrogs",
+    "status": "unknown",
+    "updated_at": "2026-07-16T00:00:00Z",
+    "website": null
+  }
+]

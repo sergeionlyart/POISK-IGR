@@ -1,0 +1,116 @@
+{
+  "id": "batch-people-11-relations-review",
+  "source_sha256": "4cfae082309c7a278083b694f9cb8dea9500884c6d1ed26b9cb47f9b01c4a321",
+  "reviewer": "codex-independent-reviewer-people-relations-11c",
+  "reviewed_at": "2026-07-16T02:50:56Z",
+  "claims": [
+    {
+      "claim_id": "claim_14a7c9b01931f53a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://render.ru/ru/articles/post/16321",
+        "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+      ],
+      "notes": "Danilov directly identifies his Playgendary art-director role, and App2Top independently confirms the same person, company, and role."
+    },
+    {
+      "claim_id": "claim_3110f8280cecc4aa",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+        "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha/"
+      ],
+      "notes": "PocketGamer identifies Nadezhdin as SWAG MASHA co-founder; MCV independently identifies him as the founding team's lead developer."
+    },
+    {
+      "claim_id": "claim_211d51006c040c10",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://lenta.ru/articles/2014/08/06/wot/",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "Lenta identifies Pankov as Wargaming tank-line executive producer; 3DJuegos independently identifies his Wargaming publishing-director role."
+    },
+    {
+      "claim_id": "claim_20a14abc0c15a07a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?l=english",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "The Aterdux-authored Steam roadmap assigns Goncharov game design and scripting; RPG Codex independently identifies him as a Legends of Eisenwald team member."
+    },
+    {
+      "claim_id": "claim_591ee04ba80fb613",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "Dedovec directly gives his Qualestory game-design, concept, and level-design duties; Zerkalo independently ties him and the project to Qualestory Games."
+    },
+    {
+      "claim_id": "claim_1fae334a87da131c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber records Vlad's programming and Belarusian-localization work for Qualestory; Zerkalo independently supplies his full name in the same four-person project team."
+    },
+    {
+      "claim_id": "claim_bebd6d5a76d601f3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber assigns product management and promotion to Slava; Zerkalo independently supplies Vyacheslav Sukhovalo's full identity in the Qualestory team."
+    },
+    {
+      "claim_id": "claim_1518ef41fa14bb60",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber assigns creative production and 2D art to Bogdan; Zerkalo independently supplies Bogdan Ipatov's full identity in the Qualestory team."
+    },
+    {
+      "claim_id": "claim_71cbaebb80b75741",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337/"
+      ],
+      "notes": "The GDC presentation and independent PC Games Hardware interview identify Ishmukhametov's World of Tanks rendering-engine role at Wargaming."
+    },
+    {
+      "claim_id": "claim_4b8e2eb621a6d7c3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337/"
+      ],
+      "notes": "The GDC presentation and independent PC Games Hardware interview both identify Sviglo as Wargaming's World of Tanks rendering team lead."
+    },
+    {
+      "claim_id": "claim_435ed53399d8602b",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police",
+        "https://stopgame.ru/blogs/topic/112867/this_is_the_police_zatyagivayuschaya_no_zatyanutaya"
+      ],
+      "notes": "DTF directly supports Jeddi's Weappy programmer relation, but the only corroborating URL is a user-authored StopGame blog, not reliable independent editorial evidence for level A."
+    },
+    {
+      "claim_id": "claim_cddb8b5cd4c73eb7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways/",
+        "https://www.metacritic.com/game/this-is-the-police/details/"
+      ],
+      "notes": "CBN identifies Simonov as Weappy co-founder; Metacritic independently credits him as producer and game designer on This Is the Police."
+    }
+  ]
+}

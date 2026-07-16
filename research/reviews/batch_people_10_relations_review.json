@@ -1,0 +1,80 @@
+{
+  "id": "batch_people_10_relations_review",
+  "source_sha256": "95c3b6836043c69f4cc88729a25ab90cdea91eaa4d9157f60db82ac6ef4eef8f",
+  "reviewer": "codex-independent-reviewer-people-relations-10",
+  "reviewed_at": "2026-07-16T01:50:02Z",
+  "claims": [
+    {
+      "claim_id": "claim_2757af0eff6ba870",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer/",
+        "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy/"
+      ],
+      "notes": "Gameranx directly confirms Burkatovskiy's Wargaming VP of Game Design role, but the exact Wargaming URL now resolves to an anti-bot shell and exposes no lead-game-designer text. The full composite role cannot be independently reverified."
+    },
+    {
+      "claim_id": "claim_2c4e260340f3da0e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "The DTF founder interview identifies Yaroshuk as the company founder and uses Vizor Interactive/Vizor Games naming; Nasha Niva independently says he created Vizor Games with Sergey Bruy. Registry aliases map those names to VIZOR."
+    },
+    {
+      "claim_id": "claim_ae02794c672d2f77",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/history/wargaming-veterans/",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows/"
+      ],
+      "notes": "Wargaming directly identifies Makarov as lead producer, while the exact MobyGames credits list him as Vice President of Product Vision, not product director. The derived composite title is therefore not confirmed exactly."
+    },
+    {
+      "claim_id": "claim_b41895354a11d3a8",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://app2top.com/industry/interview-with-alis-games-37249.html",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "The App2Top interview identifies Voykhansky as head of the Minsk company Alis Games; dev.by independently names him head of the Minsk Alis Games studio. Both exact pages confirm the role and company."
+    },
+    {
+      "claim_id": "claim_b54d1e501331b712",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+        "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games/"
+      ],
+      "notes": "PocketGamer's interview and MCV both identify Leshkevich as Mamboo Games CEO. The registry's Mamboo Games alias maps the studio name to canonical Mamboo Entertainment."
+    },
+    {
+      "claim_id": "claim_bb3c730b0e68b342",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF directly calls Naiden Vizor Games co-founder and managing partner, but Belmarket says he joined in the early 2010s as a co-owner and confirms neither exact title. Independent support for the full composite role is incomplete."
+    },
+    {
+      "claim_id": "claim_f6805f180da1c4b3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://about.me/mazanik",
+        "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+      ],
+      "notes": "Mazanik's first-person profile says he helped start Belka Games; the independent Belmarket biography identifies him and Dmitry Khusainov as its founders. Both exact pages confirm the co-founder relation."
+    },
+    {
+      "claim_id": "claim_fac5b1c5c32cb315",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://wnhub.io/news/other/item-15865"
+      ],
+      "notes": "Korneev's dev.by founder interview identifies him as SWAG MASHA CEO; WN Hub independently identifies him as the studio's managing director. Together they confirm the exact composite role and company."
+    }
+  ]
+}

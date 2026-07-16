@@ -1,0 +1,26 @@
+{
+  "id": "review-company-enrichment-10",
+  "source_sha256": "cbbc9309abaeb2ffb2d63065c5c71a200371cc4c29a79d56d0a1ecf3418286bd",
+  "reviewer": "codex-independent-evidence-reviewer-company-10",
+  "reviewed_at": "2026-07-16T01:17:04Z",
+  "claims": [
+    {
+      "claim_id": "claim_e157107738581fde",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://neltile.com/",
+        "https://t.me/gameexpominsk/2460"
+      ],
+      "notes": "The neltile site presents the studio but makes no dated status claim. The dated GameExpo post features Tiny Kingdom, links neltile.com and Steam, and uses event hashtags; it does not document neltile's attendance or prove this was the latest independent activity. More evidence is required."
+    },
+    {
+      "claim_id": "claim_7088dfb19c30f45c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://www.appbrain.com/app/idle-graffiti/com.flyingbears.idlegraffiti"
+      ],
+      "notes": "Flying Bears' site directly states MINSK. AppBrain identifies the Idle Graffiti developer, but its live Developer information section has an empty Address field; the claimed Belarus, Minsk excerpt is not reproducible. An independent source stating the studio's location is required."
+    }
+  ]
+}

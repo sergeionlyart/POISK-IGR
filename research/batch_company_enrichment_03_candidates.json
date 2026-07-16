@@ -1,0 +1,1228 @@
+[
+  {
+    "canonical_name": "Alis Games",
+    "aliases": [],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "В 2014 году Alis Games описывалась как минская игровая команда; более свежего первичного подтверждения BY-связи не найдено.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://app2top.com/industry/interview-with-alis-games-37249.html",
+            "title": "Interview with Alis Games",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-02-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Need A Hero game from the Minsk company Alis Games received an award."
+          },
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Молодая команда Alis Games отлично стартовала с Need A Hero."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Alis Games разработала мобильную игру Need A Hero; прямые найденные сведения относятся к 2014 году.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://app2top.com/industry/interview-with-alis-games-37249.html",
+            "title": "Interview with Alis Games",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-02-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Need A Hero game from the Minsk company Alis Games received an award."
+          },
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Молодая команда Alis Games отлично стартовала с Need A Hero."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Alis Games на 2026-07-15 неизвестен: свежая независимо датированная операционная активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://app2top.com/industry/interview-with-alis-games-37249.html",
+            "title": "Interview with Alis Games",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-02-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Need A Hero game from the Minsk company Alis Games received an award."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "APM2 Studio",
+    "aliases": ["APM2"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://apm2.studio/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "APM2 Studio указывает штаб-квартиру в Минске и в 2019 году входила в список новых резидентов белорусского ПВТ; проверка остаётся неполной.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://by.linkedin.com/company/apm2-studio",
+            "title": "APM2 Studio | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Headquarters: Minsk, Minsk."
+          },
+          {
+            "exact_url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok",
+            "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-04-30",
+            "accessed_at": "2026-07-15",
+            "excerpt": "APM2 Studio (ООО «АПМ2 Студио»): занимается разработкой игр и мобильных приложений."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "APM2 Studio является студией разработки игр.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://apm2.studio/",
+            "title": "APM2.Studio - Game Development Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "APM2.Studio - Game Development Studio."
+          },
+          {
+            "exact_url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok",
+            "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-04-30",
+            "accessed_at": "2026-07-15",
+            "excerpt": "APM2 Studio (ООО «АПМ2 Студио»): занимается разработкой игр и мобильных приложений."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус APM2 Studio на 2026-07-15 не подтверждён независимо: официальный сайт и профессиональный профиль доступны, но датированной операционной проверки нет.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://apm2.studio/",
+            "title": "APM2.Studio - Game Development Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "APM2.Studio - Game Development Studio."
+          },
+          {
+            "exact_url": "https://by.linkedin.com/company/apm2-studio",
+            "title": "APM2 Studio | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "We are a full-cycle game development company."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Aterdux Entertainment",
+    "aliases": ["Aterdux"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://aterdux.com/",
+    "geography_current": ["Gdansk, Poland"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Aterdux Entertainment исторически была белорусской минской студией, а текущий профессиональный профиль относит компанию к Гданьску, Польша.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.gry-online.pl/firmy/aterdux-entertainment/zc172b",
+            "title": "Aterdux Entertainment | Producent gier | Wydawca gier",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Aterdux Entertainment to niezależne białoruskie studio deweloperskie, założone w 2002 roku."
+          },
+          {
+            "exact_url": "https://www.linkedin.com/company/aterdux",
+            "title": "Aterdux Entertainment | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Aterdux Entertainment is a small game development company based in Poland. Headquarters: Gdansk."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Aterdux Entertainment разрабатывает и издаёт игру Thorny Times.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/2182610/Thorny_Times/",
+            "title": "Thorny Times on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Aterdux Entertainment; Publisher: Aterdux Entertainment."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/2182610/subs/",
+            "title": "Thorny Times Packages - SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-07-14",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer Aterdux Entertainment; Publisher Aterdux Entertainment; Release Date To be announced."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Aterdux Entertainment активна: Thorny Times остаётся в разработке, а запись игры обновлена 2026-07-14.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/2182610/Thorny_Times/",
+            "title": "Thorny Times on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "This game is not yet available on Steam. Planned Release Date: To be announced."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/2182610/subs/",
+            "title": "Thorny Times Packages - SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-07-14",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Last Record Update 14 July 2026; Store Asset Modification Time 7 July 2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Boolba Labs",
+    "aliases": ["Boolba Labs LLC"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Boolba Labs упоминалась в обзоре белорусской индустрии казуальных игр, но прямое первичное подтверждение географии не найдено.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Студия с патриотичным названием Boolba Labs выпустила симпатичные Smiley Pops и Link It."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Независимые игровые базы указывают Boolba Labs разработчиком Smiley Pops и Toss It.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://gamefaqs.gamespot.com/android/633504-smiley-pops/data",
+            "title": "Smiley Pops Release Information - GameFAQs",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Boolba Labs."
+          },
+          {
+            "exact_url": "https://www.metacritic.com/game/toss-it/details/",
+            "title": "Toss It! Details - Metacritic",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Boolba Labs."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Boolba Labs на 2026-07-15 неизвестен: найденное прямое упоминание деятельности датировано 2014 годом.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Студия с патриотичным названием Boolba Labs выпустила симпатичные Smiley Pops и Link It."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Cyber Cradle",
+    "aliases": ["Cyber Cradle Ltd."],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Mogilev, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "В 2014 году dev.by сообщал, что команда Cyber Cradle работала в Могилёве; первичный источник не найден.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Там же работает команда Cyber Cradle."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Cyber Cradle разрабатывала игру Panopticon: Path of Reflections.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.gadgetspeak.com/review/Cyber_Cradle_Panopticon-895458.html",
+            "title": "Cyber Cradle Panopticon",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2022-07-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Panopticon is also the name of a Hidden Object Adventure game developed by Cyber Cradle."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Cyber Cradle на 2026-07-15 неизвестен: свежая операционная активность студии не подтверждена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://www.gadgetspeak.com/review/Cyber_Cradle_Panopticon-895458.html",
+            "title": "Cyber Cradle Panopticon",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2022-07-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Panopticon is also the name of a Hidden Object Adventure game developed by Cyber Cradle."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Flying Bears",
+    "aliases": ["Flying Bears Studio"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://flyingbears.studio/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Flying Bears публично указывает Минск как местонахождение студии, но независимая редакционная проверка географии не найдена.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://flyingbears.studio/",
+            "title": "Flying Bears - Game Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "MINSK."
+          },
+          {
+            "exact_url": "https://by.linkedin.com/company/flying-bears",
+            "title": "Flying Bears | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Game Development Studio; Headquarters Minsk."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Flying Bears разрабатывает и издаёт приключенческий платформер HiddenLight.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://flyingbears.studio/",
+            "title": "Flying Bears - Game Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "HiddenLight is an adventure platformer."
+          },
+          {
+            "exact_url": "https://mmo13.ru/games/114986_hiddenlight",
+            "title": "HiddenLight - обзор игры",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Разработчик: Flying Bears. Издатель: Flying Bears."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Flying Bears активна: официальный сайт представляет HiddenLight, а независимая игровая страница отмечает проект как находящийся в разработке.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://flyingbears.studio/",
+            "title": "Flying Bears - Game Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "HiddenLight is an adventure platformer."
+          },
+          {
+            "exact_url": "https://mmo13.ru/games/114986_hiddenlight",
+            "title": "HiddenLight - обзор игры",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Стадия: В разработке. Разработчик: Flying Bears."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Game Stream",
+    "aliases": ["Game Stream LLC", "ООО «Гейм Стрим»"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://join.lesta.team/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "ООО «Гейм Стрим» является минским центром разработки группы «Леста Игры».",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://join.lesta.team/vacancy/gameplay-developer/485",
+            "title": "Gameplay Developer | Леста Игры",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "ООО «Гейм Стрим» - Минский центр разработки."
+          },
+          {
+            "exact_url": "https://dreamjob.ru/employers/287667/vakansii/124232345",
+            "title": "Game Designer (Meta System Stream) - Dream Job",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-01-10",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Леста Игры (ООО «Гейм Стрим» - Минский центр разработки) разрабатывает игровые проекты."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Game Stream разрабатывает игровые проекты, включая «Мир танков».",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://join.lesta.team/vacancy/gameplay-developer/485",
+            "title": "Gameplay Developer | Леста Игры",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "ООО «Гейм Стрим» - Минский центр разработки - разрабатывает игровые проекты в различных жанрах."
+          },
+          {
+            "exact_url": "https://dreamjob.ru/employers/287667/vakansii/124232345",
+            "title": "Game Designer (Meta System Stream) - Dream Job",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-01-10",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Леста Игры (ООО «Гейм Стрим» - Минский центр разработки) разрабатывает игровые проекты."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Game Stream активна: официальный сайт принимает отклики на игровую вакансию в Минске, подтверждённую независимой вакансией 2026 года.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://join.lesta.team/vacancy/gameplay-developer/485",
+            "title": "Gameplay Developer | Леста Игры",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Сейчас мы активно ищем коллегу; Gameplay Developer; Минск; Откликнуться."
+          },
+          {
+            "exact_url": "https://dreamjob.ru/employers/287667/vakansii/124232345",
+            "title": "Game Designer (Meta System Stream) - Dream Job",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-01-10",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Вакансия опубликована: 10 января 2026, Минск."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Gameloft Minsk",
+    "aliases": ["Gameloft LLC in Belarus", "ООО «Геймлофт»"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "inactive",
+    "official_url": "https://www.gameloft.com/",
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Gameloft Minsk была производственной студией в Минске; сведения исторические, а офис закрыт в 2019 году.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf",
+            "title": "Gameloft Reference Document 2015",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Gameloft LLC in Belarus."
+          },
+          {
+            "exact_url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf",
+            "title": "The IT Industry in Belarus: 2017 and Beyond",
+            "source_type": "industry_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Gameloft in Minsk is a production studio that uses iOS and Android for development."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Gameloft Minsk была производственной студией мобильной разработки для iOS и Android.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf",
+            "title": "The IT Industry in Belarus: 2017 and Beyond",
+            "source_type": "industry_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Gameloft in Minsk is a production studio that uses iOS and Android for development."
+          },
+          {
+            "exact_url": "https://wnhub.io/news/other/item-15339",
+            "title": "Gameloft has closed its office in Minsk",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-02-22",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The Minsk office of Gameloft was opened in 2015."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Gameloft Minsk неактивна: минский офис был закрыт в феврале 2019 года.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/gameloft-minsk",
+            "title": "Gameloft закрывает офис в Минске",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-02-13",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Компания Gameloft закрывает офис в Минске."
+          },
+          {
+            "exact_url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html",
+            "title": "Gameloft закрыла свой офис в Минске",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-02-22",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Gameloft подтвердил App2Top.ru, что офис был закрыт."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Hibercon Technologies",
+    "aliases": ["Hibercon"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Gomel, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "В 2014 году dev.by сообщал, что Hibercon Technologies базировалась в Гомеле; первичный источник не найден.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "В Гомеле базируются студии neoviso и Hibercon Technologies."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Hibercon Technologies выпускала игру Space Pong HD.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.iphones.ru/iNotes/324413",
+            "title": "Обзор игры Space Pong HD",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2015-03-17",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Разработчик/Издатель: Hibercon Technologies."
+          },
+          {
+            "exact_url": "https://uip.me/2013/09/space-pong-hd-ochen-igrabelnyj-arkanoid-obzor/",
+            "title": "Space Pong HD - очень играбельный арканоид",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2013-09-20",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Hibercon Technologies."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Hibercon Technologies на 2026-07-15 неизвестен: свежая операционная активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "В Гомеле базируются студии neoviso и Hibercon Technologies."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Indiesoft",
+    "aliases": ["Indiesoft LLC"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.indiesoft.by/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Indiesoft является игровой студией из Беларуси с адресом в Минске.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.indiesoft.by/",
+            "title": "Indiesoft - Web Game Development Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Indiesoft is a game development studio from Belarus. Address: Republic of Belarus, Minsk."
+          },
+          {
+            "exact_url": "https://poki.com/es/g/fish-eat-fish",
+            "title": "Fish Eat Fish - Poki",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Fish Eat Fish es creado por Indiesoft, un desarrollador de juegos con sede en Bielorrusia."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Indiesoft разрабатывает веб-игры, включая Fish Eat Fish.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.indiesoft.by/",
+            "title": "Indiesoft - Web Game Development Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Indiesoft develops fun and addictive web games for Poki.com and Yandex.Games."
+          },
+          {
+            "exact_url": "https://poki.com/uz/g/fish-eat-fish",
+            "title": "Fish Eat Fish - Poki",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Fish Eat Fish. Ijodkor: Indiesoft."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Indiesoft активна: официальный сайт датирован 2026 годом и показывает проекты в разработке, а Poki обновил игру в марте 2026 года.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.indiesoft.by/",
+            "title": "Indiesoft - Web Game Development Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Dream House and Shining Sword: In Development. © 2026 Indiesoft LLC."
+          },
+          {
+            "exact_url": "https://poki.com/uz/g/fish-eat-fish",
+            "title": "Fish Eat Fish - Poki",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "So'nggi yangilanish: mart, 2026. Ishlab chiquvchi: Indiesoft."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Sampad",
+    "aliases": ["Sampad Games", "Sahmon"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://sampadgames.com/",
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "В 2014 году dev.by называл Sampad минской командой; первичное подтверждение местоположения не найдено.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota",
+            "title": "«Казуалки» по-белорусски. История взлёта",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-10-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Александр Разумов, лидер минской команды Sampad."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Sampad исторически являлась разработчиком игр и участвовала в создании The Island: Castaway.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://sampadgames.com/about",
+            "title": "About | Sampad",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Sampad, an independent game development company, was founded in 2003."
+          },
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The Island: Castaway - детище тандема Awem Games и Sampad."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Sampad на 2026-07-15 неизвестен: официальный сайт содержит историческое описание, но свежая независимая операционная активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://sampadgames.com/about",
+            "title": "About | Sampad",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Sampad, an independent game development company, was founded in 2003."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Steel Monkeys",
+    "aliases": ["Steel Monkeys Ltd."],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "dissolved",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus", "United Kingdom"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Steel Monkeys исторически вела игровые операции из офиса в Минске.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev",
+            "title": "Steel Monkeys - душевный геймдев",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2012-06-29",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Офис располагается по адресу: Минск, улица Корженевского, 18."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Steel Monkeys была разработчиком компьютерных игр.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev",
+            "title": "Steel Monkeys - душевный геймдев",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2012-06-29",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Компания Steel Monkeys специализируется на создании компьютерных игр."
+          },
+          {
+            "exact_url": "https://gamefaqs.gamespot.com/pc/999598-pam-post-apocalyptic-mayhem/data",
+            "title": "PAM: Post Apocalyptic Mayhem Release Information - GameFAQs",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Steel Monkeys."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Белорусское юридическое лицо Steel Monkeys было ликвидировано летом 2024 года.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/it-uhodyt-v-24",
+            "title": "Бизнесы, которые закрыли офисы в Беларуси в 2024",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2024-06-20",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Steel Monkeys - разработчик видеоигр. С марта 2024 в ликвидации."
+          },
+          {
+            "exact_url": "https://belmarket.by/news/a97aeb36-2764-4f7d-a035-b77dabea8eff",
+            "title": "Game over! В Беларуси не стало ветерана игровой индустрии",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-01-09",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Юрлицо Steel Monkeys было ликвидировано летом 2024 года."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "SWAG MASHA",
+    "aliases": ["Swag Masha", "SWAG MASHA LLC"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "acquired",
+    "official_url": "https://swagmasha.org/index_en.html",
+    "geography_current": ["Minsk, Belarus", "Amsterdam, Netherlands", "Los Angeles, United States"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "SWAG MASHA LLC зарегистрирована в Беларуси по адресу в Минске; независимое сообщение 2025 года подтверждает белорусское юрлицо студии.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://swagmasha.org/eula",
+            "title": "SWAG MASHA End User License Agreement",
+            "source_type": "official_legal",
+            "reliability": "primary",
+            "publication_date": "2024-08-26",
+            "accessed_at": "2026-07-15",
+            "excerpt": "SWAG MASHA LLC is registered in Belarus; registered address: Minsk, Internatsionalnaya Str. 25a, Office 503."
+          },
+          {
+            "exact_url": "https://udf.name/news/economic/279817-esche-odno-bolshoe-sokraschenie-v-belorusskom-gejmdeve.html",
+            "title": "Еще одно большое сокращение в белорусском геймдеве",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-06-11",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Белорусское юридическое лицо студии - «СВЭГ МАША» - резидент ПВТ."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "SWAG MASHA является студией мобильной разработки и выпускает Love Sick, Dream Zone и Love Sparks.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://swagmasha.org/index_en.html",
+            "title": "SWAG MASHA",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "International mobile game development studio. Developing lifestyle games: Love Sick, Dream Zone, Love Sparks."
+          },
+          {
+            "exact_url": "https://appagg.com/developer/swag-masha/?hl=en",
+            "title": "SWAG MASHA | Developer - AppAgg",
+            "source_type": "store_archive",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-12-19",
+            "accessed_at": "2026-07-15",
+            "excerpt": "SWAG MASHA; Android Games 3; iOS Games 3; Love Sparks, Dream Zone, Love Sick."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус SWAG MASHA на 2026-07-15 требует проверки: сайт и игры доступны, но после сокращений 2025 года свежая независимая операционная проверка не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://swagmasha.org/index_en.html",
+            "title": "SWAG MASHA",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Job openings. Part of MY.GAMES company group."
+          },
+          {
+            "exact_url": "https://udf.name/news/economic/279817-esche-odno-bolshoe-sokraschenie-v-belorusskom-gejmdeve.html",
+            "title": "Еще одно большое сокращение в белорусском геймдеве",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-06-11",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Студия уволила примерно половину коллектива; три игры только технически поддерживаются."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Team Serpico",
+    "aliases": ["Serpico", "ООО «Серпико»"],
+    "connection_category": "BY-connected",
+    "company_type": "indie_team",
+    "status": "unknown",
+    "official_url": "https://serpi.co/",
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Team Serpico описывает себя как минскую студию; dev.by связывает домен serpi.co с белорусским резидентом ПВТ ООО «Серпико».",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://by.linkedin.com/company/team-serpico",
+            "title": "Team Serpico | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Team Serpico is an independent game development studio based in Minsk, Belarus."
+          },
+          {
+            "exact_url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok",
+            "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-04-30",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Serpico (ООО «Серпико»): разработка игр."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Team Serpico является игровой студией и указана разработчиком и издателем демоверсии Offside Legends.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://by.linkedin.com/company/team-serpico",
+            "title": "Team Serpico | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Independent video game development studio."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/1429770/info/",
+            "title": "Offside Legends Demo - SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": "2020-09-28",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Team Serpico; Publisher: Team Serpico."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Team Serpico на 2026-07-15 неизвестен: официальный домен отвечает, но свежая независимо датированная игровая активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://serpi.co/",
+            "title": "Team Serpico",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Team Serpico."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/1429770/info/",
+            "title": "Offside Legends Demo - SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": "2020-09-28",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Team Serpico; Publisher: Team Serpico."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Altwolf",
+    "aliases": ["AltWolf", "Altwolf Software LLC"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Партнёрский релиз называет AltWolf Software белорусской компанией, а профессиональный профиль указывает штаб-квартиру в Минске; независимая редакционная проверка отсутствует.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+            "title": "Wemade onboards Global Game Developers",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2023-08-24",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Wind of Chaos is an action RPG developed by Belarus-based AltWolf Software."
+          },
+          {
+            "exact_url": "https://by.linkedin.com/company/altwolf",
+            "title": "Altwolf software LLC | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Headquarters: Leninsky District, Minsk."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Altwolf на 2026-07-15 неизвестен: профиль существует, но свежая независимо датированная операционная активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://by.linkedin.com/company/altwolf",
+            "title": "Altwolf software LLC | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Full-service game development studio; Headquarters: Leninsky District, Minsk."
+          },
+          {
+            "exact_url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+            "title": "Wemade onboards Global Game Developers",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2023-08-24",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Wemade signed an onboarding contract with AltWolf Software."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

@@ -1,0 +1,369 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Так мы и создали нашу небольшую геймдев-студию, где я стала соучредителем и геймдизайнером.",
+          "is_primary": false,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fb61f6635e1f621d",
+          "source_type": "industry_media",
+          "title": "Interview with the developers of 1917: The Prologue",
+          "url": "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает автор проекта Екатерина Пашкель",
+          "is_primary": false,
+          "published_at": "2018-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_84076e6aadfd295d",
+          "source_type": "industry_media",
+          "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+          "url": "https://devby.io/news/igra-1917"
+        }
+      ],
+      "id": "claim_22c94f537124c046",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Payara Games was the indie studio behind 1917: The Prologue.",
+      "status": "pending",
+      "subject_id": "company_25fdd7141038016c",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Currently, I hold the position of Chief Production Officer (CPO) at Eschatology Entertainment.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_813f08db5048e673",
+          "source_type": "professional_profile",
+          "title": "About me – The Notes of Glitch the Hamster",
+          "url": "https://knari.by/en/about-me"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Other team members of Eschatology Entertainment include CPO Alexey Gerasimovich.",
+          "is_primary": false,
+          "published_at": "2022-11-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dddbb5651a48f474",
+          "source_type": "industry_media",
+          "title": "Wargaming veterans form Eschatology Entertainment",
+          "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+        }
+      ],
+      "id": "claim_37d11594d5186f0f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eschatology Entertainment is a game-development studio represented by chief production officer Alexey Gerasimovich in the cited evidence.",
+      "status": "pending",
+      "subject_id": "company_5d2500d3c9bf06f2",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "глава минского офиса компании Сергей Протасовский",
+          "is_primary": false,
+          "published_at": "2016-09-22T00:00:00Z",
+          "reliability": "supplementary",
+          "source_id": "source_680588a9905b8154",
+          "source_type": "other_public",
+          "title": "Как растёт минский офис Playtika",
+          "url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Крупный офис компании расположен в Минске. Его глава Сергей Протасовский подтвердил.",
+          "is_primary": false,
+          "published_at": "2020-06-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_97f42ebf86eec0d2",
+          "source_type": "industry_media",
+          "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников",
+          "url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+        }
+      ],
+      "id": "claim_423406c91ce77e1b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playtika historically operated a Minsk office led by Sergey Protasovsky.",
+      "status": "pending",
+      "subject_id": "company_cb0e8414ff0a0197",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Matvey Fedorenchik, CEO and founder of the studio.",
+          "is_primary": false,
+          "published_at": "2016-11-15T00:00:00Z",
+          "reliability": "supplementary",
+          "source_id": "source_6e9fe8931eacbe0e",
+          "source_type": "other_public",
+          "title": "MintFrogs CEO on League of Arosaurs",
+          "url": "https://wnhub.io/news/analytics/item-2140"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сооснователь и CEO компании Матвей Федоренчик.",
+          "is_primary": false,
+          "published_at": "2017-01-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2c3392acd09d7db3",
+          "source_type": "industry_media",
+          "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+          "url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+        }
+      ],
+      "id": "claim_bd6f9d4f31ae3108",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "MintFrogs was a game-development startup led by co-founder and CEO Matvey Fedorenchik.",
+      "status": "pending",
+      "subject_id": "company_f5ba5a8b686d1c2d",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_22c94f537124c046"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_25fdd7141038016c",
+      "name": "Payara Games",
+      "status": "unknown",
+      "updated_at": "2026-07-16T00:00:00Z",
+      "website": null
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_37d11594d5186f0f"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5d2500d3c9bf06f2",
+      "name": "Eschatology Entertainment",
+      "status": "unknown",
+      "updated_at": "2026-07-16T00:00:00Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Playtika's Minsk office"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_423406c91ce77e1b"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_cb0e8414ff0a0197",
+      "name": "Playtika Minsk",
+      "status": "unknown",
+      "updated_at": "2026-07-16T00:00:00Z",
+      "website": null
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_bd6f9d4f31ae3108"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_f5ba5a8b686d1c2d",
+      "name": "MintFrogs",
+      "status": "unknown",
+      "updated_at": "2026-07-16T00:00:00Z",
+      "website": null
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2c3392acd09d7db3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-01-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+      "url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_680588a9905b8154",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-09-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "other_public",
+      "title": "Как растёт минский офис Playtika",
+      "url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6e9fe8931eacbe0e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-11-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "other_public",
+      "title": "MintFrogs CEO on League of Arosaurs",
+      "url": "https://wnhub.io/news/analytics/item-2140"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_813f08db5048e673",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "About me – The Notes of Glitch the Hamster",
+      "url": "https://knari.by/en/about-me"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_84076e6aadfd295d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-02-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+      "url": "https://devby.io/news/igra-1917"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97f42ebf86eec0d2",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-06-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников",
+      "url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dddbb5651a48f474",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-11-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Wargaming veterans form Eschatology Entertainment",
+      "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fb61f6635e1f621d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Interview with the developers of 1917: The Prologue",
+      "url": "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V"
+    }
+  ]
+}

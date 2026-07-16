@@ -1,0 +1,1098 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart head of game development",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Experience ... Gismart ... Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ef14422d897a8117",
+          "source_type": "professional_profile",
+          "title": "Andrey Mikhlin - Gismart | LinkedIn",
+          "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "К нам переехал Андрей Михлин ... В Gismart Андрей развивает новое GameDev направление",
+          "is_primary": false,
+          "published_at": "2019-07-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_ee8fdb66e37de56c",
+          "source_type": "industry_media",
+          "title": "«Не хватает людей с уникальной экспертизой». Сколько человек и зачем релоцируют IT-компании",
+          "url": "https://devby.io/news/it-company-relocate"
+        }
+      ],
+      "id": "andrey-mikhlin-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Mikhlin moved to Belarus and developed Gismart's game-development direction in Minsk.",
+      "status": "verified",
+      "subject_id": "person_2a86bd4e89279229",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart head of game development",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Andrey Mikhlin is head of Gamedev at Gismart",
+          "is_primary": true,
+          "published_at": "2020-12-28T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a59e37940c2a448",
+          "source_type": "official_credits",
+          "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+          "url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Andrey Mikhlin, the head of the game dev direction at Gismart",
+          "is_primary": false,
+          "published_at": "2019-12-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f6e23a2bab76ef7e",
+          "source_type": "industry_media",
+          "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+          "url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+        }
+      ],
+      "id": "andrey-mikhlin-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Andrey Mikhlin led Gismart's game-development direction in 2019-2020.",
+      "status": "verified",
+      "subject_id": "person_2a86bd4e89279229",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming global publishing producer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Experience ... Wargaming ... Minsk",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c74e110f2dbd2eee",
+          "source_type": "professional_profile",
+          "title": "Anton Pankov - Wargaming | LinkedIn",
+          "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "съездил на танковую битву в Минск ... рассказывал исполнительный продюсер ... Антон Панков",
+          "is_primary": false,
+          "published_at": "2014-08-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_d3ff93e7a0621c27",
+          "source_type": "industry_media",
+          "title": "К танкам 10 уровня стремятся все игроки",
+          "url": "https://lenta.ru/articles/2014/08/06/wot"
+        }
+      ],
+      "id": "anton-pankov-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Pankov's public work history includes Minsk, and independent reporting places his professional World of Tanks interview activity there.",
+      "status": "pending",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming global publishing producer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Anton Pankov (Global Publishing Producer)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2aa465598754b6ac",
+          "source_type": "official_website",
+          "title": "WG Fest Recap Video",
+          "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_1e01ec29c72ccdee",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: Es uno de los mayores cambios dados por un F2P",
+          "url": "https://www.3djuegos.com/noticias-ver/178997/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por"
+        }
+      ],
+      "id": "anton-pankov-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Anton Pankov served as Wargaming's global publishing producer.",
+      "status": "verified",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of VIZOR",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University of Informatics and Radioelectronics ... 2002 - 2007",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_eaee2df9b63fc08f",
+          "source_type": "professional_profile",
+          "title": "Anton Yarashuk - Vizor Games | LinkedIn",
+          "url": "https://by.linkedin.com/in/anton-yarashuk-8b095452"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный университет информатики и радиоэлектроники",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a600ffafb73bbe",
+          "source_type": "industry_media",
+          "title": "Антон Ярошук",
+          "url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+        }
+      ],
+      "id": "anton-yaroshuk-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Yaroshuk studied at BSUIR in Belarus, as recorded by his public professional profile and an independent biography.",
+      "status": "pending",
+      "subject_id": "person_51056402dd399814",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of VIZOR",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Anton Yarashuk ... Vizor Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_eaee2df9b63fc08f",
+          "source_type": "professional_profile",
+          "title": "Anton Yarashuk - Vizor Games | LinkedIn",
+          "url": "https://by.linkedin.com/in/anton-yarashuk-8b095452"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "сообщил DTF основатель компании Антон Ярошук",
+          "is_primary": false,
+          "published_at": "2016-12-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c8b50c00e678a51",
+          "source_type": "industry_media",
+          "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+          "url": "https://dtf.ru/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+        }
+      ],
+      "id": "anton-yaroshuk-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Anton Yaroshuk was professionally affiliated with Vizor Games.",
+      "status": "pending",
+      "subject_id": "person_51056402dd399814",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming game designer and Steel Hunter developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Experience ... Minsk, Belarus ... Belarusian State University of Informatics and Radioelectronics",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_92bbc8965b8c9985",
+          "source_type": "professional_profile",
+          "title": "Daniil Shek | LinkedIn",
+          "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "В 2021-м Даниил решил уехать из Минска",
+          "is_primary": false,
+          "published_at": "2025-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_10840c074919b59f",
+          "source_type": "industry_media",
+          "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+          "url": "https://devby.io/news/Techland"
+        }
+      ],
+      "id": "daniil-shek-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Shek studied and worked in Minsk, Belarus before leaving the city in 2021.",
+      "status": "verified",
+      "subject_id": "person_fb748f8d5f23bb11",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming game designer and Steel Hunter developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Daniil Shek, a game developer who worked on Steel Hunter",
+          "is_primary": true,
+          "published_at": "2022-06-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c515660cf744bc86",
+          "source_type": "official_website",
+          "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+          "url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Даниил Шек ... успел поработать геймдизайнером в Wargaming",
+          "is_primary": false,
+          "published_at": "2025-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_10840c074919b59f",
+          "source_type": "industry_media",
+          "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+          "url": "https://devby.io/news/Techland"
+        }
+      ],
+      "id": "daniil-shek-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Daniil Shek worked as a Wargaming game designer and contributed to Steel Hunter.",
+      "status": "verified",
+      "subject_id": "person_fb748f8d5f23bb11",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart product owner and product manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Experience ... Minsk ... Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b8625f5054c65f93",
+          "source_type": "professional_profile",
+          "title": "Pavel Khasanau – nove8 | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "минский офис компании Gismart ... Павел Хасанов, продакт-менеджер компании",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "pavel-khasanau-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Khasanau's public work history and an independent office profile place his Gismart product work in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_b0c8e0c1e812a89d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart product owner and product manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Pavel has been heading Product Team ... turning Gismart from startup into multi-million company",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b8625f5054c65f93",
+          "source_type": "professional_profile",
+          "title": "Pavel Khasanau – nove8 | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Павел Хасанов, Product Owner компании Gismart",
+          "is_primary": false,
+          "published_at": "2017-12-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fd67be4137c016b0",
+          "source_type": "industry_media",
+          "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+          "url": "https://devby.io/news/product-owner-gismart"
+        }
+      ],
+      "id": "pavel-khasanau-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Pavel Khasanau led product work at Gismart.",
+      "status": "verified",
+      "subject_id": "person_b0c8e0c1e812a89d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and managing partner of Vizor Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Education ... BSU ... 1997 - 2002",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ebb5395b60257db2",
+          "source_type": "professional_profile",
+          "title": "Vincent Naiden - Vizor Interactive | LinkedIn",
+          "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Naiden studied at Belarusian State University, as recorded by his public professional profile and an independent biography.",
+      "status": "verified",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and managing partner of Vizor Games",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "управляющим партнером студии Винсентом Найденом ... сооснователь Vizor Games",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c287225f6e4c36f6",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/amp/2754"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "в качестве совладельца присоединился к компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Vincent Naiden was a co-founder and managing partner of Vizor Games.",
+      "status": "pending",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and former CEO of OpenMyGame",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian game developer OpenMyGame ... Vladimir Timoshkov, CEO at OpenMyGame",
+          "is_primary": true,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_535487a644367faa",
+          "source_type": "founder_interview",
+          "title": "Developer case study - Open My Game",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "у гомельской команды Open My Game ... сооснователь студии Владимир Тимошков",
+          "is_primary": false,
+          "published_at": "2018-05-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_55f3294de306a154",
+          "source_type": "industry_media",
+          "title": "Как разработчики из Гомеля подсадили миллион игроков на «Крокодила»",
+          "url": "https://devby.io/news/open-my-game"
+        }
+      ],
+      "id": "vladimir-timoshkov-belarus-connection-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Timoshkov led Belarusian game developer OpenMyGame while its team operated in Gomel.",
+      "status": "verified",
+      "subject_id": "person_386bb5d22d73f1b2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and former CEO of OpenMyGame",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "OpenMyGame CEO Vladimir Timoshkov",
+          "is_primary": true,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_535487a644367faa",
+          "source_type": "founder_interview",
+          "title": "Developer case study - Open My Game",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "dev.by рассказал сооснователь студии Владимир Тимошков",
+          "is_primary": false,
+          "published_at": "2018-05-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_55f3294de306a154",
+          "source_type": "industry_media",
+          "title": "Как разработчики из Гомеля подсадили миллион игроков на «Крокодила»",
+          "url": "https://devby.io/news/open-my-game"
+        }
+      ],
+      "id": "vladimir-timoshkov-role-08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:54:04Z",
+      "reviewed_by": "independent-evidence-reviewer-people-08",
+      "statement": "Vladimir Timoshkov held a leadership role at OpenMyGame.",
+      "status": "verified",
+      "subject_id": "person_386bb5d22d73f1b2",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vincent-naiden-role-08",
+        "vincent-naiden-belarus-connection-08"
+      ],
+      "confidence": "C",
+      "display_name": "Vincent Naiden",
+      "id": "person_13484a3ae749e8aa",
+      "name_variants": [
+        "Винсент Найден"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+        }
+      ],
+      "public_role": "Co-founder and managing partner of Vizor Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrey-mikhlin-role-08",
+        "andrey-mikhlin-belarus-connection-08"
+      ],
+      "confidence": "A",
+      "display_name": "Andrey Mikhlin",
+      "id": "person_2a86bd4e89279229",
+      "name_variants": [
+        "Andrei Mikhlin",
+        "Андрей Михлин"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+        }
+      ],
+      "public_role": "Former Gismart head of game development",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vladimir-timoshkov-role-08",
+        "vladimir-timoshkov-belarus-connection-08"
+      ],
+      "confidence": "A",
+      "display_name": "Vladimir Timoshkov",
+      "id": "person_386bb5d22d73f1b2",
+      "name_variants": [
+        "Uladzimir Tsimashkou",
+        "Владимир Тимошков"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        }
+      ],
+      "public_role": "Co-founder and former CEO of OpenMyGame",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "anton-yaroshuk-role-08",
+        "anton-yaroshuk-belarus-connection-08"
+      ],
+      "confidence": "C",
+      "display_name": "Anton Yaroshuk",
+      "id": "person_51056402dd399814",
+      "name_variants": [
+        "Anton Yarashuk",
+        "Антон Ярошук"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/anton-yarashuk-8b095452"
+        }
+      ],
+      "public_role": "Co-founder of VIZOR",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "anton-pankov-role-08",
+        "anton-pankov-belarus-connection-08"
+      ],
+      "confidence": "C",
+      "display_name": "Anton Pankov",
+      "id": "person_9e2ff63b8b3e132a",
+      "name_variants": [
+        "Антон Панков"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+        }
+      ],
+      "public_role": "Former Wargaming global publishing producer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "pavel-khasanau-role-08",
+        "pavel-khasanau-belarus-connection-08"
+      ],
+      "confidence": "A",
+      "display_name": "Pavel Khasanau",
+      "id": "person_b0c8e0c1e812a89d",
+      "name_variants": [
+        "Pavel Khasanov",
+        "Pavel Hasanov",
+        "Павел Хасанов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        }
+      ],
+      "public_role": "Former Gismart product owner and product manager",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "daniil-shek-role-08",
+        "daniil-shek-belarus-connection-08"
+      ],
+      "confidence": "A",
+      "display_name": "Daniil Shek",
+      "id": "person_fb748f8d5f23bb11",
+      "name_variants": [
+        "Daniel Shek",
+        "Даниил Шек"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+        }
+      ],
+      "public_role": "Former Wargaming game designer and Steel Hunter developer",
+      "specializations": []
+    }
+  ],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_10840c074919b59f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+      "url": "https://devby.io/news/Techland"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1e01ec29c72ccdee",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-03-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "World of Tanks 1.0: Es uno de los mayores cambios dados por un F2P",
+      "url": "https://www.3djuegos.com/noticias-ver/178997/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2aa465598754b6ac",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "WG Fest Recap Video",
+      "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3557b83a6d2a2d5f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-08-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Минские корпорации: офис разработчиков Gismart",
+      "url": "https://citydog.io/post/gismart"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_535487a644367faa",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-03-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Developer case study - Open My Game",
+      "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_55f3294de306a154",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-05-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как разработчики из Гомеля подсадили миллион игроков на «Крокодила»",
+      "url": "https://devby.io/news/open-my-game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5c8b50c00e678a51",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+      "url": "https://dtf.ru/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6a59e37940c2a448",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+      "url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_82a600ffafb73bbe",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Антон Ярошук",
+      "url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_92bbc8965b8c9985",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Daniil Shek | LinkedIn",
+      "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9abfeb9fd898fda8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Винсент Найден",
+      "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b8625f5054c65f93",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Pavel Khasanau – nove8 | LinkedIn",
+      "url": "https://pl.linkedin.com/in/pavelhasanov"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c287225f6e4c36f6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+      "url": "https://dtf.ru/amp/2754"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c515660cf744bc86",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-06-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+      "url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c74e110f2dbd2eee",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Anton Pankov - Wargaming | LinkedIn",
+      "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d3ff93e7a0621c27",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-08-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "К танкам 10 уровня стремятся все игроки",
+      "url": "https://lenta.ru/articles/2014/08/06/wot"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_eaee2df9b63fc08f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Anton Yarashuk - Vizor Games | LinkedIn",
+      "url": "https://by.linkedin.com/in/anton-yarashuk-8b095452"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ebb5395b60257db2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Vincent Naiden - Vizor Interactive | LinkedIn",
+      "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ee8fdb66e37de56c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-07-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Не хватает людей с уникальной экспертизой». Сколько человек и зачем релоцируют IT-компании",
+      "url": "https://devby.io/news/it-company-relocate"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ef14422d897a8117",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Andrey Mikhlin - Gismart | LinkedIn",
+      "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f6e23a2bab76ef7e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-12-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+      "url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fd67be4137c016b0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-12-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+      "url": "https://devby.io/news/product-owner-gismart"
+    }
+  ]
+}

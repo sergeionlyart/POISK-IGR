@@ -1,0 +1,17 @@
+{
+  "id": "batch_people_recovery_01_relations_review",
+  "source_sha256": "be26e8f911b6411c759871e8bda903f797dccc42db168ef885eea68c916a752b",
+  "reviewer": "codex-independent-reviewer-people-relations-recovery-01c",
+  "reviewed_at": "2026-07-16T02:43:52Z",
+  "claims": [
+    {
+      "claim_id": "claim_c582a83652f8e78c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://wnhub.io/news/other/item-17547"
+      ],
+      "notes": "The dev.by founder interview directly identifies Valentin Merzlikin as a Neskin Games founder and participant in its 2011 creation; WN Hub independently states that Sergey Neskin and Valentin Merzlikin founded the studio in 2011."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "independent_rereview_companies_01",
+  "reviewer": "codex-independent-rereviewer-companies-01",
+  "reviewed_at": "2026-07-16T02:02:47Z",
+  "claims": [
+    {
+      "claim_id": "claim_04a986b2c225a15e",
+      "claim_sha256": "078cd478eb35b8395896c4c13fb9f3d9aea4b75bbe018889be684766686970c0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "The studio page identifies HiddenLight as its adventure platformer, while MMO13 independently lists Flying Bears as both developer and publisher. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_084e9877f2180d0e",
+      "claim_sha256": "cea6a8bf1f439c7592249c95e76394e22d6943b32b99f333fd452907a3c44e50",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/games/replaced",
+        "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+      ],
+      "notes": "Thunderful's game page and the independent Windows Central preview both name Sad Cat Studios as the developer of REPLACED. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_0ac43a949e8885be",
+      "claim_sha256": "fb9186672985e2a2c723b6bd0e853cbc07652c468471857d889fad437ebfdfc7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about",
+        "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+      ],
+      "notes": "Aliasworlds' live about page states that it has made games since 2001, and the accessible 2007 market report identifies it with the Snowy franchise. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_2c876223278d0428",
+      "claim_sha256": "e301c7edb8d2c8a0d1073cef02716a4ccaf78991742b7986591aeff9d032dddb",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.lw.com/en/news/latham-watkins-advises-sale-melsoft-games-moon-active",
+        "https://www.pocketgamer.biz/moon-active-snaps-up-mobile-games-dev-melsoft"
+      ],
+      "notes": "The acquisition adviser and PocketGamer.biz independently report that most of Melsoft's staff were based in Belarus at the 2020 acquisition. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_2cb4b38b38c7ee1d",
+      "claim_sha256": "36caaf1e6fc4e1cde473510b21c777119cc46c0ba567dde986a33ed5628650a9",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://zephyrmobile.com/",
+        "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+      ],
+      "notes": "ZephyrMobile's site presents its mobile-game portfolio and full development cycle; PocketGamer.biz independently describes it as a casual mobile-games company. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_3d30324876713a0f",
+      "claim_sha256": "d409b25d3e48e508a64988bc6dbe5d20417325809d6bc2d8892a7314a6f61802",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945",
+        "https://infiniteartsolutions.com/case/wild-spike"
+      ],
+      "notes": "Wild Spike's Google Play profile identifies a multi-platform game company; the vendor's accessible case page documents 2021 UI/UX work on Worm Hunt. Both live URLs were reopened."
+    },
+    {
+      "claim_id": "claim_715670afc28da946",
+      "claim_sha256": "4dadc46fe2b86e1889a971f2b115f0d673f352de6572e49ae9fbc52aebb16fef",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000011.000019867.html",
+        "https://devby.io/news/applovin-invest-in-belka-games"
+      ],
+      "notes": "AppLovin's release and dev.by independently describe Belka Games as a Minsk-based game-development studio founded in 2010. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_754f7d8f6d3bfd1f",
+      "claim_sha256": "2d580bc0fbc858774136bc4b7bf666c94ccef6b91a830d50afc575b0e05fd7ce",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingwhalegames.com/",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+      ],
+      "notes": "The studio page lists Car Out and GarbAge Inc, while dev.by independently reports that Flying Whale Games develops those casual games. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_7e90ddef255c1ec1",
+      "claim_sha256": "490b66af08e9addc02b19be88e36474f18c841c88e15c7ba9b2f5f4d3156ce7b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads",
+        "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+      ],
+      "notes": "Easybrain's portfolio announcement and the independent CBN profile both establish its free-to-play puzzle and logic mobile-game development. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_8ac381daf4b8f278",
+      "claim_sha256": "c0985b1a85c8977f4f092ce82ad809b6b78cfa354a9d30842348229e8b2b7b87",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://say.games/about",
+        "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+      ],
+      "notes": "SayGames describes its developer-partner publishing and launches; PocketGamer.biz documents a specific partnered mobile launch. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_c723ff7f25277e5c",
+      "claim_sha256": "4e5523a7bc7a779db04e586c0d7b4520949861598163c26863b0786e1cc4f6f7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+        "https://citydog.io/post/gismart"
+      ],
+      "notes": "The founder interview describes Gismart's Minsk and London staff in 2016, and CityDog's 2017 office report independently documents the Minsk operation. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_aaa02fbd2a1f5284",
+      "claim_sha256": "b087f32b22189e0022ae488db0e92116f174e65efcd57babbb3be25dd4e63d97",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+        "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+      ],
+      "notes": "Sector 13's team post identifies an indie team from Belarus; dev.by independently calls Sector13 a Belarusian game-development studio. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_dfaa119bef5bbcf7",
+      "claim_sha256": "fe302041763e9d10348a2ddd29def0b0df21770e3bd8a4015a485a4262b9dd77",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/gameplay-developer/485",
+        "https://dreamjob.ru/employers/287667/vakansii/124232345"
+      ],
+      "notes": "Lesta's vacancy and the independent DreamJob employer page both state that Game Stream develops game projects, including Мир танков. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_90dff838153aad5c",
+      "claim_sha256": "892467aa87f631c49bd7534dd2050f17f60f8e313cd18c18e4277352cd2bdf5f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamepressure.com/games/basement/z14238"
+      ],
+      "notes": "Halfbus's press kit names it as the developer of the strategy/simulation game Basement; Gamepressure independently attributes the economic strategy to Halfbus. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_b16f36a8b21a3559",
+      "claim_sha256": "5abf917497050ed6c9acd3dbf6017dcf34fe787b7c37ba8539989f3201372e8e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/uz/g/fish-eat-fish"
+      ],
+      "notes": "Indiesoft's site presents its web games and Fish Eat Fish; Poki independently names Indiesoft as the game's creator. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_a79d255586a97379",
+      "claim_sha256": "57768ec8d6ac551170f7a3b55553999e267ca187a97eefb2e546c1d1262419f2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://about.my.games/news/144",
+        "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+      ],
+      "notes": "MY.GAMES says Mamboo publishes partners' titles and develops its own games; Game Developer independently describes its mobile studio and releases. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_9c9d399387350adc",
+      "claim_sha256": "dba9b1eb23a5301c7f2b5950974c2481daca492b0e754d5cc1e06997287d4d01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.neskin.games/privacy-policy",
+        "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+      ],
+      "notes": "Neskin's live policy identifies mobile-game development and app-store publishing; Sorainen independently describes its iOS and Android free-to-play development. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_f98b3ffe14ea4915",
+      "claim_sha256": "48a3cac9ea70b1e2871f60747cf40fe6bd2ed1292c1a8e1691f6e33b7dd80803",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.openmygame.com/?lang=en",
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+      ],
+      "notes": "OpenMyGame's site presents its mobile and social-game work; Defold independently describes its mobile development and web-game delivery. Both live pages were reopened."
+    },
+    {
+      "claim_id": "claim_8cde3e9aab4b7b63",
+      "claim_sha256": "d42c07f06ea1617003f43bc0e1a6774639e63513afbd49cc9f012481b6582b34",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2145170/Tales_of_Meadows?l=ukrainian",
+        "https://nashaniva.com/en/388755"
+      ],
+      "notes": "The live Steam page lists Qualestory Games as both developer and publisher of Tales of Meadows; Nasha Niva independently reports its development. Both URLs were reopened."
+    },
+    {
+      "claim_id": "claim_a0ea52e2307b472b",
+      "claim_sha256": "ff0f69ec105d1261715d448882ed4a9c5ec822bf629d08539ffd3505a72f9ef0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Steel Monkeys' founder describes PC and mobile work and I, Gladiator's full development cycle; KV independently documents PC and console development. Both live pages were reopened."
+    }
+  ]
+}

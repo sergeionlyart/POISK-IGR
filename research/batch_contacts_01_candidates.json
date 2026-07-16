@@ -1,0 +1,374 @@
+{
+  "batch_id": "batch_contacts_01",
+  "accessed_at": "2026-07-16",
+  "contacts": [
+    {
+      "company": "Aliasworlds",
+      "channel_type": "professional_website",
+      "value": "https://www.aliasworlds.com/about",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-aliasworlds-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Aliasworlds publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.aliasworlds.com/about", "title": "Aliasworlds", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Aliasworlds is making games since 2001."},
+          {"exact_url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars", "title": "Cooking Stars: Restaurant Game — AppBrain", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Cooking Stars version 2026.2.6326 is listed under DELTAMEDIA; the page was last updated July 6, 2026."}
+        ]
+      }]
+    },
+    {
+      "company": "Awem Games",
+      "channel_type": "professional_website",
+      "value": "https://awem.com/en",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-awem-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Awem Games publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://awem.com/en", "title": "Awem Games", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "We are independent mobile game developers, the creators of Cradle of Empires and 30 more successful games in various genres."},
+          {"exact_url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr", "title": "Cradle of Empires: 3 in a Row — AppBrain", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Cradle of Empires: 3 in a Row is a puzzle app developed by Awem Games Limited."}
+        ]
+      }]
+    },
+    {
+      "company": "Belka Games",
+      "channel_type": "professional_website",
+      "value": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-belka-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Belka Games publishes an official developer page for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES", "title": "Android Apps by BELKA GAMES on Google Play", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "BELKA GAMES: Brilliant Sort, Clockmaker, Color Cube Match, Train of Hope, Roger That!, Solitaire Cruise and Bermuda Adventures."},
+          {"exact_url": "https://appagg.com/developer/belka-games?hl=en", "title": "BELKA GAMES | Developer — AppAgg", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "BELKA GAMES is a developer of games available on Google Play. Their portfolio currently includes 7 published titles."}
+        ]
+      }]
+    },
+    {
+      "company": "Easybrain",
+      "channel_type": "professional_website",
+      "value": "https://easybrain.com/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-easybrain-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Easybrain publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://easybrain.com/", "title": "Easybrain — Simple Mobile Experiences", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Minsk — Easybrain LLC, 27A Prytyckaha Street, Floor 15th, Minsk, Belarus 220092."},
+          {"exact_url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement", "title": "Oleg Grushevich on Easybrain's growth", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Easybrain has grown into one of the world's leading developers of free-to-play puzzle and logic games."}
+        ]
+      }]
+    },
+    {
+      "company": "Flying Whale Games",
+      "channel_type": "professional_website",
+      "value": "https://flyingwhalegames.com/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-flying-whale-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Flying Whale Games publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://flyingwhalegames.com/", "title": "Flying Whale Games", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "At Flying Whale Games, we create mobile experiences that players love."},
+          {"exact_url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw", "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wroclaw", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Flying Whale Games develops so-called casual games."}
+        ]
+      }]
+    },
+    {
+      "company": "FreePlay",
+      "channel_type": "professional_website",
+      "value": "https://freeplay.io/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-freeplay-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "FreePlay publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://freeplay.io/", "title": "Mobile Game Publisher — FreePlay", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Freeplay is one of the top mobile game publishers with 2B+ downloads."},
+          {"exact_url": "https://www.pocketgamer.biz/freeplay-talks-2bn-downloads-and-hybridcasuals-rapid-growth", "title": "FreePlay talks 2bn downloads and hybridcasual's rapid growth", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "FreePlay dedicates much of its time to maintaining games, a number of which continue to attract substantial new downloads."}
+        ]
+      }]
+    },
+    {
+      "company": "Gismart",
+      "channel_type": "professional_website",
+      "value": "https://play.google.com/store/apps/dev?id=6462287121578018300",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-gismart-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Gismart publishes an official developer page for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://play.google.com/store/apps/dev?id=6462287121578018300", "title": "Android Apps by Gismart on Google Play", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Gismart — Mobile entertainment apps and games."},
+          {"exact_url": "https://www.appbrain.com/dev/Gismart", "title": "Gismart — Android developer info on AppBrain", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Gismart is an Android developer that has been active since 2013. The current app portfolio contains 21 apps."}
+        ]
+      }]
+    },
+    {
+      "company": "Guli Games",
+      "channel_type": "professional_website",
+      "value": "https://www.guli-games.com/home",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-guli-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Guli Games publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.guli-games.com/home", "title": "Guli Games Studio", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Мы — независимая студия, которая разрабатывает игры нового поколения."},
+          {"exact_url": "https://www.cbinsights.com/company/guli-games", "title": "Guli Games — CB Insights", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Guli Games was founded in 2020 and is based in Minsk, Belarus."}
+        ]
+      }]
+    },
+    {
+      "company": "Halfbus",
+      "channel_type": "professional_website",
+      "value": "https://halfbus.co/presskit",
+      "business_purpose": "Public company and press information.",
+      "claims": [{
+        "claim_id": "contact-halfbus-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Halfbus publishes an official professional press page for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://halfbus.co/presskit", "title": "Halfbus Presskit", "source_type": "official_presskit", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Developer: Halfbus; Based in Minsk, Belarus"},
+          {"exact_url": "https://steamdb.info/app/340150", "title": "Basement — SteamDB", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Developer Halfbus; Last Record Update 10 July 2026; Store Asset Modification Time 2 November 2019."}
+        ]
+      }]
+    },
+    {
+      "company": "Indiesoft",
+      "channel_type": "professional_website",
+      "value": "https://www.indiesoft.by/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-indiesoft-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Indiesoft publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.indiesoft.by/", "title": "Indiesoft — Web Game Development Studio", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Indiesoft is a game development studio from Belarus, specializing in creating engaging web games."},
+          {"exact_url": "https://poki.com/es/g/fish-eat-fish", "title": "Fish Eat Fish — Poki", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Fish Eat Fish es creado por Indiesoft, un desarrollador de juegos con sede en Bielorrusia."}
+        ]
+      }]
+    },
+    {
+      "company": "Neskin Games",
+      "channel_type": "professional_website",
+      "value": "https://www.neskin.games/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-neskin-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Neskin Games publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.neskin.games/", "title": "Neskin Games | Game Studio", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "NESKIN GAMES — WE CREATE GAMES."},
+          {"exact_url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games", "title": "Aristocrat Digital invests in Neskin Games", "source_type": "industry_case_study", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Neskin Games is developing mobile free-to-play games for iOS and Android platforms."}
+        ]
+      }]
+    },
+    {
+      "company": "OpenMyGame",
+      "channel_type": "professional_website",
+      "value": "https://www.openmygame.com/?lang=en",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-openmygame-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "OpenMyGame publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.openmygame.com/?lang=en", "title": "OpenMyGame — We make games", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "A game development studio from Belarus founded by programmers in 2015."},
+          {"exact_url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game", "title": "Developer case study — Open My Game", "source_type": "independent_platform_case_study", "reliability": "reliable_secondary", "publication_date": "2021-03-15", "accessed_at": "2026-07-16", "excerpt": "Belarusian game developer OpenMyGame are using the cross-platform and source available Defold game engine to create web games on Yandex.Games."}
+        ]
+      }]
+    },
+    {
+      "company": "Playgendary",
+      "channel_type": "professional_website",
+      "value": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-playgendary-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Playgendary publishes an official developer page for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited", "title": "Android Apps by Playgendary Limited on Google Play", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Playgendary Limited publishes Tomb of the Mask, Bowmasters, Kick the Buddy and other games on Google Play."},
+          {"exact_url": "https://appagg.com/developer/playgendary-limited?hl=en", "title": "Playgendary Limited | Developer — AppAgg", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Playgendary Limited is a developer of games available on Google Play and App Store, with 31 published titles."}
+        ]
+      }]
+    },
+    {
+      "company": "Playrix",
+      "channel_type": "professional_website",
+      "value": "https://play.google.com/store/apps/dev?id=6598096594674427568",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-playrix-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Playrix publishes an official developer page for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://play.google.com/store/apps/dev?id=6598096594674427568", "title": "Android Apps by Playrix on Google Play", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Playrix is the team behind Gardenscapes, Homescapes, Township and Fishdom among other games."},
+          {"exact_url": "https://www.appbrain.com/dev/Playrix", "title": "Playrix — Android developer info on AppBrain", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "AppBrain identifies Playrix as an Android game developer with a current portfolio of 12 games."}
+        ]
+      }]
+    },
+    {
+      "company": "Saber Interactive Belarus",
+      "channel_type": "professional_website",
+      "value": "https://saber.games/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-saber-interactive-belarus-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Saber Interactive Belarus is represented by Saber's official professional website.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://saber.games/", "title": "Saber Interactive", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Publisher: Saber Interactive; Developer: Saber Interactive"},
+          {"exact_url": "https://www.mobygames.com/company/3918/saber-interactive-inc", "title": "Saber Interactive, Inc. — MobyGames", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Known current subsidiaries: Saber Interactive Belarus."}
+        ]
+      }]
+    },
+    {
+      "company": "Sad Cat Studios",
+      "channel_type": "professional_website",
+      "value": "https://thunderfulgames.com/games/replaced",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-sad-cat-studios-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Sad Cat Studios has an official publisher-hosted professional page for developer and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://thunderfulgames.com/games/replaced", "title": "REPLACED | Thunderful Games", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Developer: Sad Cat Studios. Release date: 14.4.2026."},
+          {"exact_url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview", "title": "REPLACED Xbox and PC preview", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Title: REPLACED. Released: April 14, 2026. Developer: Sad Cat Studios."}
+        ]
+      }]
+    },
+    {
+      "company": "Sector 13 Studio",
+      "channel_type": "professional_website",
+      "value": "https://store.steampowered.com/app/3999100/PsyPro",
+      "business_purpose": "Public developer and product information.",
+      "claims": [{
+        "claim_id": "contact-sector-13-studio-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Sector 13 Studio publishes an official store page for developer and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://store.steampowered.com/app/3999100/PsyPro", "title": "PsyPro on Steam", "source_type": "official_game", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "PsyPro. Developer: Sector13Studio. Publisher: Sector13Studio. Download PSYPRO Demo."},
+          {"exact_url": "https://steamdb.info/app/3999100/info", "title": "PsyPro — SteamDB", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Developer Sector13Studio; Last Record Update 3 April 2026."}
+        ]
+      }]
+    },
+    {
+      "company": "StoryMode",
+      "channel_type": "professional_website",
+      "value": "https://www.storymode.pro/",
+      "business_purpose": "Public company and service information.",
+      "claims": [{
+        "claim_id": "contact-storymode-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "StoryMode publishes an official professional website for company and service information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.storymode.pro/", "title": "StoryMode — Game Development and Co-Dev Studio", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Game Development & Co-Dev Studio, specializing in Engineering, Tech Art pipelines, and Porting for UE5 and Unity."},
+          {"exact_url": "https://www.mobygames.com/company/53772/storymode-llc", "title": "Storymode LLC — MobyGames", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Storymode LLC is credited on Crime Boss: Rockay City."}
+        ]
+      }]
+    },
+    {
+      "company": "VIZOR",
+      "channel_type": "professional_website",
+      "value": "https://vizor-games.com/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-vizor-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "VIZOR publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://vizor-games.com/", "title": "VIZOR", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "People play games. We make them. © 2026, Vizor Apps Ltd. All Rights Reserved."},
+          {"exact_url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd", "title": "VIZOR APPS LTD iOS Footprint", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "VIZOR APPS LTD currently shows 6 tracked iOS apps in Appalize."}
+        ]
+      }]
+    },
+    {
+      "company": "Vaveda Games",
+      "channel_type": "professional_website",
+      "value": "https://vaveda.games/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-vaveda-games-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Vaveda Games publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://vaveda.games/", "title": "Vaveda Games", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Vaveda Games LLC is a mobile games studio based in Minsk,Belarus"},
+          {"exact_url": "https://www.taptap.io/id/app/217319/review", "title": "Vaveda Games app page — TapTap", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Penyedia Vaveda Games LLC; Versi Saat Ini 1.13.16; Waktu Pembaruan 07/05/2026."}
+        ]
+      }]
+    },
+    {
+      "company": "Wargaming",
+      "channel_type": "professional_website",
+      "value": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong",
+      "business_purpose": "Public company history and product information.",
+      "claims": [{
+        "claim_id": "contact-wargaming-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Wargaming publishes an official professional page for company history and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong", "title": "Wargaming: 20 Years Strong!", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Founded two decades ago in Minsk, Belarus as a small game studio"},
+          {"exact_url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview", "title": "How Wargaming survived 25 years", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "For much of its existence, including its early years in the 1990s, the company was based in Minsk, Belarus."}
+        ]
+      }]
+    },
+    {
+      "company": "Wild Spike",
+      "channel_type": "professional_website",
+      "value": "https://www.wildspike.com/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-wild-spike-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "Wild Spike publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://www.wildspike.com/", "title": "Wild Spike — Small Independent Game Company", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Bringing great games to all platforms. Copyright Wild Spike, LLC 2017-2026."},
+          {"exact_url": "https://www.crazygames.com/game/worm-hunt", "title": "Worm Hunt — CrazyGames", "source_type": "game_database", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "Wild Spike made this game. Platforms: Web browser, Android, iOS. Last Updated: Oct 09, 2025."}
+        ]
+      }]
+    },
+    {
+      "company": "ZephyrMobile",
+      "channel_type": "professional_website",
+      "value": "https://zephyrmobile.com/",
+      "business_purpose": "Public company and product information.",
+      "claims": [{
+        "claim_id": "contact-zephyrmobile-professional-website-01",
+        "predicate": "contact_publication",
+        "statement": "ZephyrMobile publishes an official professional website for company and product information.",
+        "confidence": "A",
+        "evidence": [
+          {"exact_url": "https://zephyrmobile.com/", "title": "ZephyrMobile — Our Games", "source_type": "official_company", "reliability": "primary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "ZephyrMobile lists its games and says it works through the full development cycle, including game development."},
+          {"exact_url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile", "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile", "source_type": "independent_industry_media", "reliability": "reliable_secondary", "publication_date": null, "accessed_at": "2026-07-16", "excerpt": "PocketGamer.biz identifies Zephyr Mobile as Get Color's developer and links it to Hey Colour and Math Crossword."}
+        ]
+      }]
+    }
+  ]
+}

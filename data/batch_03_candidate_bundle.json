@@ -1,0 +1,3054 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Aliasworlds is making games since 2001.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bea27faae79ebeaa",
+          "source_type": "official_website",
+          "title": "Aliasworlds",
+          "url": "https://www.aliasworlds.com/about"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "AliasWorlds — well known for its Snowy franchise. Minsk & Brest, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_0cfc8190b0f9872a",
+          "source_type": "industry_media",
+          "title": "Casual Games Market Report",
+          "url": "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+        }
+      ],
+      "id": "claim_0ac43a949e8885be",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aliasworlds разрабатывает игры с 2001 года и известна франшизой Snowy.",
+      "status": "pending",
+      "subject_id": "company_d0006518c2df50a9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connected_indie_team",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Team Serpico is an independent game development studio based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_f3ca50669ec4ca8b",
+          "source_type": "professional_profile",
+          "title": "Team Serpico | LinkedIn",
+          "url": "https://by.linkedin.com/company/team-serpico"
+        }
+      ],
+      "id": "claim_0ae9ed3cdea15129",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Team Serpico самостоятельно описывала себя как независимую студию из Минска.",
+      "status": "pending",
+      "subject_id": "company_ad2b954e0422daa4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "AltWolf Software (Belarus) was among the game developers onboarded by Wemade.",
+          "is_primary": true,
+          "published_at": "2023-08-24T09:34:00Z",
+          "reliability": "primary",
+          "source_id": "source_3526d5a24c86acb3",
+          "source_type": "official_website",
+          "title": "Wemade onboards Global Game Developers from Poland, Belarus, Hong Kong & South Korea",
+          "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Defence Effect для iOS и Android — жирный пункт в портфолио многоопытной AltWolf.",
+          "is_primary": false,
+          "published_at": "2014-09-18T08:45:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_15da710607becff0",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Altwolf является игровой студией и имеет Defence Effect в своём портфолио.",
+      "status": "pending",
+      "subject_id": "company_ea8b127c08c94af6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Deltamedia, based in 71-77 Rokossovskogo Avenue, Minsk 220094, Belarus.",
+          "is_primary": true,
+          "published_at": "2018-06-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_d095a296f1f00133",
+          "source_type": "official_website",
+          "title": "Terms of Use",
+          "url": "https://www.aliasworlds.com/about/terms.html"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "AliasWorlds — well known for its Snowy franchise. Minsk & Brest, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_0cfc8190b0f9872a",
+          "source_type": "industry_media",
+          "title": "Casual Games Market Report",
+          "url": "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+        }
+      ],
+      "id": "claim_1fe4c9a82e7ff7fe",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aliasworlds работает через Deltamedia с адресом в Минске; отраслевой отчёт также относит студию к Минску и Бресту.",
+      "status": "pending",
+      "subject_id": "company_d0006518c2df50a9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_regional_team",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Belarus | Minsk",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_c4725800fde1ea40",
+          "source_type": "industry_database",
+          "title": "Game Insight Corporate Headquarters, Office Locations and Addresses",
+          "url": "https://craft.co/game-insight/locations"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Полтора года экс-сотрудники Reaxion прожили в Game Insight и сделали проект для соцсетей.",
+          "is_primary": false,
+          "published_at": "2014-10-02T10:40:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5d747f76bdbad611",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. История взлёта",
+          "url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+        }
+      ],
+      "id": "claim_232daa1e948cbee2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Публичные источники связывают Game Insight с минским офисом и командой бывших сотрудников Reaxion.",
+      "status": "pending",
+      "subject_id": "company_9e4bba37fb44244e",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_connected_indie_team",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Team Serpico is an independent game development studio based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_f3ca50669ec4ca8b",
+          "source_type": "professional_profile",
+          "title": "Team Serpico | LinkedIn",
+          "url": "https://by.linkedin.com/company/team-serpico"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Developer | Team Serpico; Publisher | Team Serpico.",
+          "is_primary": false,
+          "published_at": "2020-09-28T16:21:03Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0aecce188dd866e8",
+          "source_type": "industry_database",
+          "title": "Offside Legends Demo",
+          "url": "https://steamdb.info/app/1429770/info"
+        }
+      ],
+      "id": "claim_2559810eae2cb17a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Team Serpico указана разработчиком и издателем демоверсии Offside Legends.",
+      "status": "pending",
+      "subject_id": "company_ad2b954e0422daa4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Storymode.pro is a game development studio based in Belarus, Minsk.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_605f016965043237",
+          "source_type": "industry_database",
+          "title": "StoryMode Reviews and Clients",
+          "url": "https://www.designrush.com/agency/profile/storymode"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Storymode — game development studio, with headquarters in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_4f68294aa91a9d44",
+          "source_type": "industry_database",
+          "title": "Storymode",
+          "url": "https://www.skillshot.pl/users/6837"
+        }
+      ],
+      "id": "claim_26039ffe4a1aef20",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Два профессиональных каталога исторически указывают штаб-квартиру StoryMode в Минске.",
+      "status": "pending",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "FreePlay, a Minsk, Belarus-based game studio.",
+          "is_primary": false,
+          "published_at": "2021-09-11T00:00:42Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads with 3 big hits",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "FreePlay — разработчик и паблишер гиперказуальных игр, объединяет офисы в Минске и Москве.",
+          "is_primary": false,
+          "published_at": "2021-12-07T11:24:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_6c4f0e5ebe978292",
+          "source_type": "industry_media",
+          "title": "У FreePlay — 0,5 млрд загрузок",
+          "url": "https://devby.io/be/news/u-freeplay-05-mlrd-zagruzok"
+        }
+      ],
+      "id": "claim_3ac629c8c9cf5058",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "FreePlay была основана как минская игровая студия и ранее объединяла офис в Минске.",
+      "status": "pending",
+      "subject_id": "company_38b9851d151946ca",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "We developed three popular games: God of Light, Fold the World, and Last Outlander.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_39884a2daf5bed88",
+          "source_type": "official_website",
+          "title": "EON games",
+          "url": "https://eon-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Developed by: Eon Games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e668ffebe5a596eb",
+          "source_type": "industry_database",
+          "title": "God of Light Releases",
+          "url": "https://www.mobygames.com/game/65144/god-of-light/releases"
+        }
+      ],
+      "id": "claim_3bdb7994d3c44275",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eon Games разработала God of Light, Fold the World и Last Outlander.",
+      "status": "pending",
+      "subject_id": "company_cd0abeb430a4bcf4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Guli Games is based in Minsk (Belarus), and was founded in 2020.",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "It was founded in 2020 and is based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_ede4779182731f28",
+          "source_type": "industry_database",
+          "title": "Guli Games",
+          "url": "https://www.cbinsights.com/company/guli-games"
+        }
+      ],
+      "id": "claim_4363df6623ad2717",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Независимые бизнес-источники описывают Guli Games как основанную в 2020 году студию из Минска.",
+      "status": "pending",
+      "subject_id": "company_6b4b3cb684ff51df",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "They founded the studio in Belarus but were forced to relocate to Poland.",
+          "is_primary": false,
+          "published_at": "2025-11-16T05:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5827a298f4cea337",
+          "source_type": "industry_media",
+          "title": "\"Calls — in Polish.\" Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+        }
+      ],
+      "id": "claim_46af97cb1e486ad7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Whale Games была основана в Беларуси и позднее переместилась в Польшу.",
+      "status": "pending",
+      "subject_id": "company_012cac6c8ba46e84",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Storymode is a game development studio in Warsaw specializing in co-development for AA and AAA projects.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b75907d64d59a3ce",
+          "source_type": "official_website",
+          "title": "About | Storymode",
+          "url": "https://www.storymode.pro/about"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Storymode provides gameplay programming, game systems design, prototyping, and technical support for PC and mobile games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5b6bbe36de832af7",
+          "source_type": "government_registry",
+          "title": "MINDATEQ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "url": "https://www.trade.gov.pl/en/polish-companies/mindateq-spolka-z-ograniczona-odpowiedzialnoscia"
+        }
+      ],
+      "id": "claim_49cc2adec73db634",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "StoryMode сейчас действует как варшавская co-development студия через польскую компанию MINDATEQ.",
+      "status": "pending",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Мы — независимая студия, которая разрабатывает игры нового поколения.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ca3c3f6a06edbb42",
+          "source_type": "official_website",
+          "title": "Guli Games Studio",
+          "url": "https://www.guli-games.com/home"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Its flagship game is Legendale.",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "claim_5b83f7098c2d8f7b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Guli Games является независимой игровой студией; её публичные материалы упоминают Fablewood и Legendale.",
+      "status": "pending",
+      "subject_id": "company_6b4b3cb684ff51df",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Need A Hero game from the Minsk company Alis Games received an award.",
+          "is_primary": false,
+          "published_at": "2014-02-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f8f74e9609f35484",
+          "source_type": "industry_media",
+          "title": "Interview with Alis Games",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Молодая команда Alis Games отлично стартовала с Need A Hero.",
+          "is_primary": false,
+          "published_at": "2014-09-18T08:45:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_6088feb21eb98c54",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alis Games публично описывалась как минская компания и молодая беларусская команда.",
+      "status": "pending",
+      "subject_id": "company_76c36697bef2f9dc",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "NESKIN GAMES — WE CREATE GAMES.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9fb4bdf29f9858b0",
+          "source_type": "official_website",
+          "title": "Neskin Games | Game Studio",
+          "url": "https://www.neskin.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Neskin Games, a game development studio based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2020-10-12T08:14:15Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2450b2ac475d40f0",
+          "source_type": "industry_media",
+          "title": "Aristocrat Digital invests in Neskin Games",
+          "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+        }
+      ],
+      "id": "claim_61b270ead9dba990",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Neskin Games разрабатывает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_8e99d63261b891b3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Flying Whale Games sp. z o.o., Żmigrodzka 93b, 51-130 Wrocław, Poland.",
+          "is_primary": true,
+          "published_at": "2025-08-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_5fce5edf09d55831",
+          "source_type": "official_website",
+          "title": "Terms of Use",
+          "url": "https://flyingwhalegames.com/terms-of-use"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "They founded the studio in Belarus but were forced to relocate to Poland.",
+          "is_primary": false,
+          "published_at": "2025-11-16T05:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5827a298f4cea337",
+          "source_type": "industry_media",
+          "title": "\"Calls — in Polish.\" Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+        }
+      ],
+      "id": "claim_61d1bce9f0ee06bc",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Whale Games сейчас действует через польское юридическое лицо во Вроцлаве.",
+      "status": "pending",
+      "subject_id": "company_012cac6c8ba46e84",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_office",
+        "raw_confidence": "B"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Компания Gameloft закрывает офис в Минске.",
+          "is_primary": false,
+          "published_at": "2019-02-13T16:19:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ef1f030a29f54fc",
+          "source_type": "industry_media",
+          "title": "Сообщают: французский игровой гигант Gameloft закрывает офис в Минске",
+          "url": "https://devby.io/news/gameloft-minsk"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Gameloft подтвердил App2Top.ru, что офис был закрыт.",
+          "is_primary": false,
+          "published_at": "2019-02-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2883e2db03f0aa15",
+          "source_type": "industry_media",
+          "title": "Gameloft закрыла свой офис в Минске (подтверждено)",
+          "url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+        }
+      ],
+      "id": "claim_65c5b868e0775f05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Офис Gameloft в Минске был закрыт в 2019 году.",
+      "status": "pending",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Need A Hero game from the Minsk company Alis Games received an award.",
+          "is_primary": false,
+          "published_at": "2014-02-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f8f74e9609f35484",
+          "source_type": "industry_media",
+          "title": "Interview with Alis Games",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Молодая команда Alis Games отлично стартовала с Need A Hero.",
+          "is_primary": false,
+          "published_at": "2014-09-18T08:45:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_6a3a2cf0172b1b81",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alis Games разработала мобильную игру Need A Hero.",
+      "status": "pending",
+      "subject_id": "company_76c36697bef2f9dc",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Freeplay is one of the top mobile game publishers with 2B+ downloads.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6d8db41ff3f6d1a4",
+          "source_type": "official_website",
+          "title": "Mobile Game Publisher - FreePlay",
+          "url": "https://freeplay.io/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "FreePlay, a Minsk, Belarus-based game studio.",
+          "is_primary": false,
+          "published_at": "2021-09-11T00:00:42Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads with 3 big hits",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        }
+      ],
+      "id": "claim_6b90af344d3a7d0c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "FreePlay активно разрабатывает и издаёт мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_38b9851d151946ca",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "At Flying Whale Games, we create mobile experiences that players love.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_0ac68250403dfc6d",
+          "source_type": "official_website",
+          "title": "Flying Whale Games",
+          "url": "https://flyingwhalegames.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Flying Whale Games develops so-called casual games.",
+          "is_primary": false,
+          "published_at": "2025-11-16T05:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5827a298f4cea337",
+          "source_type": "industry_media",
+          "title": "\"Calls — in Polish.\" Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+        }
+      ],
+      "id": "claim_754f7d8f6d3bfd1f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Whale Games разрабатывает казуальные мобильные игры, включая Car Out и GarbAge Inc.",
+      "status": "pending",
+      "subject_id": "company_012cac6c8ba46e84",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "For 4 years we have delivered more than 30 projects.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f25a3809e68df357",
+          "source_type": "official_website",
+          "title": "Our Works | Storymode",
+          "url": "https://www.storymode.pro/games"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Storymode provides gameplay programming, game systems design, prototyping, and technical support for PC and mobile games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5b6bbe36de832af7",
+          "source_type": "government_registry",
+          "title": "MINDATEQ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+          "url": "https://www.trade.gov.pl/en/polish-companies/mindateq-spolka-z-ograniczona-odpowiedzialnoscia"
+        }
+      ],
+      "id": "claim_7dbc5e4703d12d12",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "StoryMode предоставляет услуги разработки игр и заявляет участие более чем в 30 проектах.",
+      "status": "pending",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Студия Eon Games основана в Минске в конце 2012 года.",
+          "is_primary": false,
+          "published_at": "2016-02-20T09:01:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0690bdb7fcc005dd",
+          "source_type": "industry_media",
+          "title": "Игра белорусской Eon Games победила в конкурсе инди-разработчиков в Амстердаме",
+          "url": "https://devby.io/news/igra-belorusskoy-eon-games-pobedila-na-konkurse-nezavisimyh-razrabotchikov-v-amsterdame"
+        }
+      ],
+      "id": "claim_953273bb00ae7eda",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eon Games была основана в Минске в конце 2012 года.",
+      "status": "pending",
+      "subject_id": "company_cd0abeb430a4bcf4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Headquarters Leninsky District, Minsk",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_4f38ab231aa17da2",
+          "source_type": "professional_profile",
+          "title": "Altwolf software LLC | LinkedIn",
+          "url": "https://by.linkedin.com/company/altwolf"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "AltWolf Software (Belarus) was among the game developers onboarded by Wemade.",
+          "is_primary": true,
+          "published_at": "2023-08-24T09:34:00Z",
+          "reliability": "primary",
+          "source_id": "source_3526d5a24c86acb3",
+          "source_type": "official_website",
+          "title": "Wemade onboards Global Game Developers from Poland, Belarus, Hong Kong & South Korea",
+          "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+        }
+      ],
+      "id": "claim_979432605cf11e9c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Профиль Altwolf указывает штаб-квартиру в Минске, а партнёрский релиз Wemade называет компанию беларусской.",
+      "status": "pending",
+      "subject_id": "company_ea8b127c08c94af6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Леста Игры разрабатывает игровые проекты в различных жанрах.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7d5569f93a426f16",
+          "source_type": "official_website",
+          "title": "Game Designer (Meta System Stream) | Присоединяйся к команде Леста Игры",
+          "url": "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Непосредственно всей разработкой World of Tanks занимается именно «Гейм Стрим».",
+          "is_primary": false,
+          "published_at": "2011-11-08T11:55:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_17602010952eb818",
+          "source_type": "industry_media",
+          "title": "Белорусские танки по всему миру. Как создаются игровые хиты и как попадают в гейм девелопмент",
+          "url": "https://devby.io/news/belorusskie-tanki-po-vsemu-miru-kak-sozdayutsya-igrovye-hity-i-kak-popadayut-v-geym-development"
+        }
+      ],
+      "id": "claim_a14f8692dbbf4c9c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Game Stream исторически разрабатывала World of Tanks и продолжает работать как игровой центр разработки.",
+      "status": "pending",
+      "subject_id": "company_c515dc85d697cfa3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_regional_team",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Game Insight is the world’s leading innovator of mobile and social games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cca6eb2cb1834a8e",
+          "source_type": "official_website",
+          "title": "Game Insight",
+          "url": "https://www.game-insight.com/en/about"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Так, например, она создала Diamonds Blaze.",
+          "is_primary": false,
+          "published_at": "2014-10-02T10:40:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5d747f76bdbad611",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. История взлёта",
+          "url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+        }
+      ],
+      "id": "claim_b41edc89c6dcdced",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Game Insight является разработчиком и издателем игр; связанная с Минском команда сделала Diamonds Blaze.",
+      "status": "pending",
+      "subject_id": "company_9e4bba37fb44244e",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Headquarters Minsk; Founded 2011",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_0834d2eaf83f2656",
+          "source_type": "professional_profile",
+          "title": "Neskin Games | LinkedIn",
+          "url": "https://by.linkedin.com/company/neskin-games"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Neskin Games, a game development studio based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2020-10-12T08:14:15Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2450b2ac475d40f0",
+          "source_type": "industry_media",
+          "title": "Aristocrat Digital invests in Neskin Games",
+          "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+        }
+      ],
+      "id": "claim_c501293a13680891",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Neskin Games исторически была минской студией разработки игр.",
+      "status": "pending",
+      "subject_id": "company_8e99d63261b891b3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_office",
+        "raw_confidence": "B"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Credited on 2 Games from 2017 to 2018: Rival Wheels and N.O.V.A. Legacy.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_bfa49619c1c3315f",
+          "source_type": "industry_database",
+          "title": "Gameloft Minsk",
+          "url": "https://www.mobygames.com/company/36223/gameloft-minsk"
+        }
+      ],
+      "id": "claim_db83006c140a19dc",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Минская студия указана в титрах Rival Wheels и N.O.V.A. Legacy.",
+      "status": "pending",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "HiddenLight is an adventure platformer.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "HiddenLight Demo; HiddenLight",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_6339eef1b33d2fee",
+          "source_type": "industry_database",
+          "title": "Games by Flying Bears on Steam",
+          "url": "https://steamdb.info/developer/Flying%2BBears"
+        }
+      ],
+      "id": "claim_e54843f530b907da",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Bears разрабатывает HiddenLight; игра и демоверсия также индексируются в Steam.",
+      "status": "pending",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_belarus_office",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Gameloft LLC in Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_734d6af27ab2929b",
+          "source_type": "official_website",
+          "title": "Gameloft Reference Document 2015",
+          "url": "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Компания-разработчик видеоигр Gameloft объявила об открытии студии в Минске.",
+          "is_primary": false,
+          "published_at": "2015-11-23T06:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9e8a198a4639b1b1",
+          "source_type": "industry_media",
+          "title": "Компания-разработчик видеоигр Gameloft объявила об открытии студии в Минске",
+          "url": "https://devby.io/news/razrabotchik-videoigr-gameloft-ob-yavila-ob-otkrytii-studii-v-minske"
+        }
+      ],
+      "id": "claim_f72decebe40910dd",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gameloft создала беларусское юридическое присутствие и открыла студию в Минске в 2015 году.",
+      "status": "pending",
+      "subject_id": "company_915654d8b75509d1",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "ООО «Гейм Стрим» — Минский центр разработки.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7d5569f93a426f16",
+          "source_type": "official_website",
+          "title": "Game Designer (Meta System Stream) | Присоединяйся к команде Леста Игры",
+          "url": "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "«Гейм Стрим» — это центр разработки в Минске.",
+          "is_primary": false,
+          "published_at": "2025-06-03T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7228ae889e8a5ff8",
+          "source_type": "industry_media",
+          "title": "«У людей шок от донатов на войну». Поговорили с сотрудником беларусского юрлица «Лесты»",
+          "url": "https://news.zerkalo.io/amp/economics/100849.html"
+        }
+      ],
+      "id": "claim_fa9731e7548954bc",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "ООО «Гейм Стрим» является минским центром разработки группы «Леста Игры».",
+      "status": "pending",
+      "subject_id": "company_c515dc85d697cfa3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "MINSK",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-15T20:42:04Z",
+          "excerpt": "Game Development Studio | Headquarters Minsk",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_b947280c9e3cecf8",
+          "source_type": "professional_profile",
+          "title": "Flying Bears | LinkedIn",
+          "url": "https://by.linkedin.com/company/flying-bears"
+        }
+      ],
+      "id": "claim_fcca9d1006ea0f91",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Bears публично указывает Минск как местонахождение студии.",
+      "status": "pending",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Flying Whale Games sp. z o.o."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_46af97cb1e486ad7",
+        "claim_61d1bce9f0ee06bc",
+        "claim_754f7d8f6d3bfd1f"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_012cac6c8ba46e84",
+      "name": "Flying Whale Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://flyingwhalegames.com/"
+    },
+    {
+      "aliases": [
+        "Flying Bears Studio"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_fcca9d1006ea0f91",
+        "claim_e54843f530b907da"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1c95f17db4888427",
+      "name": "Flying Bears",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://flyingbears.studio/"
+    },
+    {
+      "aliases": [
+        "Storymode",
+        "Storymode LLC",
+        "MINDATEQ sp. z o.o."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_26039ffe4a1aef20",
+        "claim_49cc2adec73db634",
+        "claim_7dbc5e4703d12d12"
+      ],
+      "closed_at": null,
+      "company_type": "co_development",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2cc7271adc45a174",
+      "name": "StoryMode",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.storymode.pro/"
+    },
+    {
+      "aliases": [
+        "FreePlay LLC",
+        "Freeplay"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_3ac629c8c9cf5058",
+        "claim_6b90af344d3a7d0c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_38b9851d151946ca",
+      "name": "FreePlay",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://freeplay.io/"
+    },
+    {
+      "aliases": [
+        "Guli Games Ltd"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_4363df6623ad2717",
+        "claim_5b83f7098c2d8f7b"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_6b4b3cb684ff51df",
+      "name": "Guli Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.guli-games.com/"
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_6088feb21eb98c54",
+        "claim_6a3a2cf0172b1b81"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_76c36697bef2f9dc",
+      "name": "Alis Games",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "NeskinSoft",
+        "Neskin Games CY LTD"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_c501293a13680891",
+        "claim_61b270ead9dba990"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_8e99d63261b891b3",
+      "name": "Neskin Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.neskin.games/"
+    },
+    {
+      "aliases": [
+        "Gameloft LLC in Belarus",
+        "ООО «Геймлофт»"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_f72decebe40910dd",
+        "claim_db83006c140a19dc",
+        "claim_65c5b868e0775f05"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_915654d8b75509d1",
+      "name": "Gameloft Minsk",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.gameloft.com/"
+    },
+    {
+      "aliases": [
+        "Game Insight Belarus team",
+        "Game Insight Minsk office"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_232daa1e948cbee2",
+        "claim_b41edc89c6dcdced"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_9e4bba37fb44244e",
+      "name": "Game Insight Minsk",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.game-insight.com/"
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_0ae9ed3cdea15129",
+        "claim_2559810eae2cb17a"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ad2b954e0422daa4",
+      "name": "Team Serpico",
+      "status": "unknown",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Game Stream LLC",
+        "ООО «Гейм Стрим»"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_fa9731e7548954bc",
+        "claim_a14f8692dbbf4c9c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c515dc85d697cfa3",
+      "name": "Game Stream",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://join.lesta.team/"
+    },
+    {
+      "aliases": [
+        "EON games"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_953273bb00ae7eda",
+        "claim_3bdb7994d3c44275"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_cd0abeb430a4bcf4",
+      "name": "Eon Games",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://eon-games.com/"
+    },
+    {
+      "aliases": [
+        "AliasWorlds",
+        "Aliasworlds Entertainment",
+        "Deltamedia"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_1fe4c9a82e7ff7fe",
+        "claim_0ac43a949e8885be"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_d0006518c2df50a9",
+      "name": "Aliasworlds",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": "https://www.aliasworlds.com/"
+    },
+    {
+      "aliases": [
+        "AltWolf",
+        "Altwolf Software LLC"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_979432605cf11e9c",
+        "claim_15da710607becff0"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T20:42:04Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ea8b127c08c94af6",
+      "name": "Altwolf",
+      "status": "active",
+      "updated_at": "2026-07-15T20:42:04Z",
+      "website": null
+    }
+  ],
+  "contacts": [
+    {
+      "business_purpose": "Submit your game",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_1f34c056f6847686",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6d8db41ff3f6d1a4",
+      "source_url": "https://freeplay.io/",
+      "value": "https://freeplay.io/",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "General inquiries contact form",
+      "channel_type": "contact_form",
+      "claim_ids": [],
+      "company_id": "company_9e4bba37fb44244e",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_20f3ca77077a6f3d",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_cca6eb2cb1834a8e",
+      "source_url": "https://www.game-insight.com/en/about",
+      "value": "https://www.game-insight.com/en/about",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_21a5c6e78e2a3edb",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_b75907d64d59a3ce",
+      "source_url": "https://www.storymode.pro/about",
+      "value": "info@storymode.pro",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_5485872a79554e85",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_9fb4bdf29f9858b0",
+      "source_url": "https://www.neskin.games/",
+      "value": "info@neskin.games",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_d0006518c2df50a9",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_74d7a3feebca24ea",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_9e4d1f12bfcb50ba",
+      "source_url": "https://aliasworlds.net/contact",
+      "value": "contact@aliasworlds.com",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_cd0abeb430a4bcf4",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_89d98d9f5b57d3bb",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_a0d6fb95e9feb5e1",
+      "source_url": "https://eon-games.com/careers.html",
+      "value": "info@eon-games.com",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_1c95f17db4888427",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_9667634def95a8a0",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_7661e80f9dfbf901",
+      "source_url": "https://flyingbears.studio/",
+      "value": "info@flyingbears.by",
+      "verified_at": "2026-07-15T20:42:04Z"
+    },
+    {
+      "business_purpose": "Public business enquiries",
+      "channel_type": "corporate_email",
+      "claim_ids": [],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_c6e8e678e9175a61",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_0ac68250403dfc6d",
+      "source_url": "https://flyingwhalegames.com/",
+      "value": "info@flyingwhalegames.com",
+      "verified_at": "2026-07-15T20:42:04Z"
+    }
+  ],
+  "games": [
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_0257976b10b84988",
+      "official_url": "https://www.storymode.pro/games",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Warhammer Age of Sigmar: Storm Ground"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_0b4c46c65723b73d",
+      "official_url": "https://flyingwhalegames.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "GarbAge Inc"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_0e54a2381eb21935",
+      "official_url": "https://freeplay.io/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fidget Toys Trading"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_1a1b050a825fc213",
+      "official_url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Diamonds Blaze"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_207b13a62e33b798",
+      "official_url": "https://devby.io/news/belorusskie-tanki-po-vsemu-miru-kak-sozdayutsya-igrovye-hity-i-kak-popadayut-v-geym-development",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "World of Tanks"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_22d26cf966f77107",
+      "official_url": "https://freeplay.io/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Count Masters"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_247ec9f0d2ff381b",
+      "official_url": "https://flyingbears.studio/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "HiddenLight"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_2bba8bad57890761",
+      "official_url": "https://eon-games.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fold the World"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_2eea1074fc954da9",
+      "official_url": "https://www.aliasworlds.com/about",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Kingdom Chronicles"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_5ee409a07591846e",
+      "official_url": "https://www.aliasworlds.com/about",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Snowy: The Bear's Adventures"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_612203fdf6de5f81",
+      "official_url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Cow Lifters"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_6645da1fdf0e45d1",
+      "official_url": "https://www.aliasworlds.com/about",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Solitaire Perfect Match"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_782d745584396c06",
+      "official_url": "https://www.storymode.pro/games",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Crime Boss: Rockay City"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_8475fbc5f2884a18",
+      "official_url": "https://eon-games.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Last Outlander"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_92833c9d18821411",
+      "official_url": "https://www.mobygames.com/company/36223/gameloft-minsk",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "N.O.V.A. Legacy"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_9ad4c09eef8fe5f0",
+      "official_url": "https://app2top.com/industry/interview-with-alis-games-37249.html",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Need A Hero"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_a3f538191e5b7769",
+      "official_url": "https://flyingwhalegames.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Car Out"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_a931296ada374dcf",
+      "official_url": "https://freeplay.io/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Twerk Race 3D"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_abce640f98b022dd",
+      "official_url": "https://www.mobygames.com/company/36223/gameloft-minsk",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Rival Wheels"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_be632cf5ab5ff21f",
+      "official_url": "https://devby.io/news/neskin-interview",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "EverMerge"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_bff42f653a1d3169",
+      "official_url": "https://www.storymode.pro/games",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "King's Bounty II"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_cd590dba15fdbb27",
+      "official_url": "https://www.neskin.games/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Gemcrafter"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_ce8fc65bb1977be9",
+      "official_url": "https://flyingbears.studio/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Idle Graffiti"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_d2e0fdebea04c1e7",
+      "official_url": "https://www.neskin.games/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Robin Hood Legends"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_ea802eaada004813",
+      "official_url": "https://www.guli-games.com/home",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fablewood: Adventure Lands"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_ea95a8ec9d91f9f8",
+      "official_url": "https://eon-games.com/",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "God of Light"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_efe97f5fb9892d54",
+      "official_url": "https://steamdb.info/app/1429770/info",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Offside Legends Demo"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_fd79bafd425ed44f",
+      "official_url": "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Мир танков"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_fff20670011aff35",
+      "official_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Defence Effect"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [
+    {
+      "claim_ids": [],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_a3f538191e5b7769",
+      "id": "relation_0eb61765915caf2f",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_9e4bba37fb44244e",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_1a1b050a825fc213",
+      "id": "relation_100497df627d18f3",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developed_by_minsk_origin_team_within_game_insight_reported",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_cd0abeb430a4bcf4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_8475fbc5f2884a18",
+      "id": "relation_10092db4eb51945d",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_0e54a2381eb21935",
+      "id": "relation_1ef9844280f2b3b1",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_22d26cf966f77107",
+      "id": "relation_2fe0045e481b77ad",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_1c95f17db4888427",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_247ec9f0d2ff381b",
+      "id": "relation_3e907b85c38b1902",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_76c36697bef2f9dc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_9ad4c09eef8fe5f0",
+      "id": "relation_3f0dbc6ac89fa612",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_782d745584396c06",
+      "id": "relation_4fa3cc844ffabbb5",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "co_development_contribution_company_claimed",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_cd0abeb430a4bcf4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_2bba8bad57890761",
+      "id": "relation_54cc1c082ffb6308",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ea8b127c08c94af6",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_fff20670011aff35",
+      "id": "relation_55b2cc6d1f40ce51",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_reported",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_cd0abeb430a4bcf4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ea95a8ec9d91f9f8",
+      "id": "relation_56992641bfd37c37",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_612203fdf6de5f81",
+      "id": "relation_57b0c2c658d60d28",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_a931296ada374dcf",
+      "id": "relation_6285801a0dba8582",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_1c95f17db4888427",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ce8fc65bb1977be9",
+      "id": "relation_67ad93b4fd3420cc",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_0b4c46c65723b73d",
+      "id": "relation_7dc5ca2d3dc0d2be",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_cd590dba15fdbb27",
+      "id": "relation_84bfcf90459c9a49",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ea802eaada004813",
+      "id": "relation_84d63ce1a9ad6b71",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_d2e0fdebea04c1e7",
+      "id": "relation_919826ddf148a2ce",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_bff42f653a1d3169",
+      "id": "relation_987930721fc0708e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "co_development_contribution_company_claimed",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c515dc85d697cfa3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_207b13a62e33b798",
+      "id": "relation_a690780ede0cc141",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "historical_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_0257976b10b84988",
+      "id": "relation_bd11de4cfd2871ec",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "co_development_contribution_company_claimed",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_915654d8b75509d1",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_92833c9d18821411",
+      "id": "relation_bece5d82d56d4a1c",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "studio_credited_as_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_915654d8b75509d1",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_abce640f98b022dd",
+      "id": "relation_c5b2f6d1aa23f349",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "studio_credited_as_developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_d0006518c2df50a9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_6645da1fdf0e45d1",
+      "id": "relation_cbd56b4a9180cff2",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_d0006518c2df50a9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_2eea1074fc954da9",
+      "id": "relation_d54bb28099fb1146",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_d0006518c2df50a9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_5ee409a07591846e",
+      "id": "relation_da9ad4ebae01a274",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_ad2b954e0422daa4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_efe97f5fb9892d54",
+      "id": "relation_e92948891c18d777",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer_and_publisher",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_c515dc85d697cfa3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_fd79bafd425ed44f",
+      "id": "relation_ed92ff4801d5c6f7",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "current_development_center_participation",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_be632cf5ab5ff21f",
+      "id": "relation_fa4143f7d2a29947",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0690bdb7fcc005dd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-02-20T09:01:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Игра белорусской Eon Games победила в конкурсе инди-разработчиков в Амстердаме",
+      "url": "https://devby.io/news/igra-belorusskoy-eon-games-pobedila-na-konkurse-nezavisimyh-razrabotchikov-v-amsterdame"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0834d2eaf83f2656",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Neskin Games | LinkedIn",
+      "url": "https://by.linkedin.com/company/neskin-games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0ac68250403dfc6d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Whale Games",
+      "url": "https://flyingwhalegames.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0aecce188dd866e8",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-09-28T16:21:03Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Offside Legends Demo",
+      "url": "https://steamdb.info/app/1429770/info"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0cfc8190b0f9872a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Casual Games Market Report",
+      "url": "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_17602010952eb818",
+      "is_public": true,
+      "language": null,
+      "published_at": "2011-11-08T11:55:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Белорусские танки по всему миру. Как создаются игровые хиты и как попадают в гейм девелопмент",
+      "url": "https://devby.io/news/belorusskie-tanki-po-vsemu-miru-kak-sozdayutsya-igrovye-hity-i-kak-popadayut-v-geym-development"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_2450b2ac475d40f0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-12T08:14:15Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Aristocrat Digital invests in Neskin Games",
+      "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_2883e2db03f0aa15",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Gameloft закрыла свой офис в Минске (подтверждено)",
+      "url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_3526d5a24c86acb3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-08-24T09:34:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wemade onboards Global Game Developers from Poland, Belarus, Hong Kong & South Korea",
+      "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_39884a2daf5bed88",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "EON games",
+      "url": "https://eon-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T08:45:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_4f38ab231aa17da2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Altwolf software LLC | LinkedIn",
+      "url": "https://by.linkedin.com/company/altwolf"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_4f68294aa91a9d44",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Storymode",
+      "url": "https://www.skillshot.pl/users/6837"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_5827a298f4cea337",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-16T05:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "\"Calls — in Polish.\" Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+      "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_5b6bbe36de832af7",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "MINDATEQ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
+      "url": "https://www.trade.gov.pl/en/polish-companies/mindateq-spolka-z-ograniczona-odpowiedzialnoscia"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_5d747f76bdbad611",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-10-02T10:40:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. История взлёта",
+      "url": "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_5fce5edf09d55831",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-08-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Terms of Use",
+      "url": "https://flyingwhalegames.com/terms-of-use"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_605f016965043237",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "StoryMode Reviews and Clients",
+      "url": "https://www.designrush.com/agency/profile/storymode"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_6339eef1b33d2fee",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Games by Flying Bears on Steam",
+      "url": "https://steamdb.info/developer/Flying%2BBears"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_6c4f0e5ebe978292",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-12-07T11:24:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "У FreePlay — 0,5 млрд загрузок",
+      "url": "https://devby.io/be/news/u-freeplay-05-mlrd-zagruzok"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_6d8db41ff3f6d1a4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Mobile Game Publisher - FreePlay",
+      "url": "https://freeplay.io/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7171e1843df5df97",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-12-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mobile Games Growing Companies — December 2025",
+      "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7228ae889e8a5ff8",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-06-03T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«У людей шок от донатов на войну». Поговорили с сотрудником беларусского юрлица «Лесты»",
+      "url": "https://news.zerkalo.io/amp/economics/100849.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_734d6af27ab2929b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Gameloft Reference Document 2015",
+      "url": "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7661e80f9dfbf901",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Bears — Game Dev Studio",
+      "url": "https://flyingbears.studio/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7d5569f93a426f16",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Game Designer (Meta System Stream) | Присоединяйся к команде Леста Игры",
+      "url": "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7ef1f030a29f54fc",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-13T16:19:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Сообщают: французский игровой гигант Gameloft закрывает офис в Минске",
+      "url": "https://devby.io/news/gameloft-minsk"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_897c68915c286468",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-11T00:00:42Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Hypercasual game studio FreePlay amasses more than 400M downloads with 3 big hits",
+      "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_9e4d1f12bfcb50ba",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Aliasworlds public contact",
+      "url": "https://aliasworlds.net/contact"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_9e8a198a4639b1b1",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-11-23T06:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Компания-разработчик видеоигр Gameloft объявила об открытии студии в Минске",
+      "url": "https://devby.io/news/razrabotchik-videoigr-gameloft-ob-yavila-ob-otkrytii-studii-v-minske"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_9fb4bdf29f9858b0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Neskin Games | Game Studio",
+      "url": "https://www.neskin.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_a0d6fb95e9feb5e1",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Eon Games public contact",
+      "url": "https://eon-games.com/careers.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_b75907d64d59a3ce",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About | Storymode",
+      "url": "https://www.storymode.pro/about"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_b947280c9e3cecf8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Flying Bears | LinkedIn",
+      "url": "https://by.linkedin.com/company/flying-bears"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_bea27faae79ebeaa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Aliasworlds",
+      "url": "https://www.aliasworlds.com/about"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_bfa49619c1c3315f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Gameloft Minsk",
+      "url": "https://www.mobygames.com/company/36223/gameloft-minsk"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_c4725800fde1ea40",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Game Insight Corporate Headquarters, Office Locations and Addresses",
+      "url": "https://craft.co/game-insight/locations"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_ca3c3f6a06edbb42",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Guli Games Studio",
+      "url": "https://www.guli-games.com/home"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_cca6eb2cb1834a8e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Game Insight",
+      "url": "https://www.game-insight.com/en/about"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_d095a296f1f00133",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-06-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Terms of Use",
+      "url": "https://www.aliasworlds.com/about/terms.html"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_e668ffebe5a596eb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "God of Light Releases",
+      "url": "https://www.mobygames.com/game/65144/god-of-light/releases"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_ede4779182731f28",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Guli Games",
+      "url": "https://www.cbinsights.com/company/guli-games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_f25a3809e68df357",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Our Works | Storymode",
+      "url": "https://www.storymode.pro/games"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_f3ca50669ec4ca8b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Team Serpico | LinkedIn",
+      "url": "https://by.linkedin.com/company/team-serpico"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_f8f74e9609f35484",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-02-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Interview with Alis Games",
+      "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+    }
+  ]
+}

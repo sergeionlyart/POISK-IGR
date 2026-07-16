@@ -1,0 +1,427 @@
+[
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-openmygame-professional-website-01"
+    ],
+    "company_id": "company_679dfa8f6d7bf095",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_0c16d1dacc4949bd",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_4b7bc6207710a0af",
+    "source_url": "https://www.openmygame.com/?lang=en",
+    "value": "https://www.openmygame.com/?lang=en",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public studio, team, product, and contact information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-halfbus-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_26b9b5fae82f1e9f",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_119245078062382f",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_7dca3b469efe7b32",
+    "source_url": "https://halfbus.co/",
+    "value": "https://halfbus.co/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public developer and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-sector-13-studio-professional-website-01"
+    ],
+    "company_id": "company_ca421aeb2f891950",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_231baa93f6a9c065",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_de379fe976ff8d10",
+    "source_url": "https://store.steampowered.com/app/3999100/PsyPro",
+    "value": "https://store.steampowered.com/app/3999100/PsyPro",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public product and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-press-fire-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_6cfe73874a0c6b5b",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_23339952a15947f5",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_18e8ec53134843de",
+    "source_url": "https://battleprime.com/",
+    "value": "https://battleprime.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-wild-spike-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_e92e283b40795801",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_34e2be4d744b98bc",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_cf5d48faea59c2c3",
+    "source_url": "https://www.wildspike.com/",
+    "value": "https://www.wildspike.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-neskin-games-professional-website-01"
+    ],
+    "company_id": "company_8e99d63261b891b3",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_38447805ac4e77a4",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_9fb4bdf29f9858b0",
+    "source_url": "https://www.neskin.games/",
+    "value": "https://www.neskin.games/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, careers, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-vizor-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_3a41a1ddf1800e1a",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_6bfaf1a17ad4d409",
+    "source_url": "https://vizor-games.com/",
+    "value": "https://vizor-games.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-flying-whale-games-professional-website-01"
+    ],
+    "company_id": "company_012cac6c8ba46e84",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_52896cc30632fd59",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_0ac68250403dfc6d",
+    "source_url": "https://flyingwhalegames.com/",
+    "value": "https://flyingwhalegames.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, careers, and contact information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-byril-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_32dafb7189ef112f",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_5a3f749b22bfec07",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_c745383b424389fa",
+    "source_url": "https://byril.com/",
+    "value": "https://byril.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-aliasworlds-professional-website-01"
+    ],
+    "company_id": "company_d0006518c2df50a9",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_6680b71f2567cd23",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_bea27faae79ebeaa",
+    "source_url": "https://www.aliasworlds.com/about",
+    "value": "https://www.aliasworlds.com/about",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public studio, product, and business information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-neltile-professional-website-recovery-01"
+    ],
+    "company_id": "company_8e35e7cd4acc97b5",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_6a473be431d0de7b",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_d814ccd10a03d850",
+    "source_url": "https://neltile.com/",
+    "value": "https://neltile.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, careers, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-playrix-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_c063d1d684ec2705",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_784a2ed447288911",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_08d73fa0b8d03e67",
+    "source_url": "https://playrix.com/",
+    "value": "https://playrix.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, partnership, and careers information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-gismart-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_ab65a29871af7da7",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_7a6bceb66cae3cf0",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_e5880e410c85de2b",
+    "source_url": "https://gismart.com/",
+    "value": "https://gismart.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public product and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-wargaming-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_7ac51b7a22411153",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_6f2d10ab03dcc708",
+    "source_url": "https://wotblitz.com/",
+    "value": "https://wotblitz.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-zephyrmobile-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_4fd59d2d111372c5",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_817b9d632699fbe0",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_3a1a7bd08dfe5eef",
+    "source_url": "https://zephyrmobile.com/",
+    "value": "https://zephyrmobile.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-weappy-professional-website-recovery-01"
+    ],
+    "company_id": "company_4fa06bf6f4b83592",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_88b9505dddfe6652",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_e4531a6eb702295f",
+    "source_url": "https://weappy-studio.com/home",
+    "value": "https://weappy-studio.com/home",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public studio, publishing, careers, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-freeplay-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_38b9851d151946ca",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_94337642ee42a548",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_6d8db41ff3f6d1a4",
+    "source_url": "https://freeplay.io/",
+    "value": "https://freeplay.io/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-awem-games-professional-website-01"
+    ],
+    "company_id": "company_50eb4f2039ff7055",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_a3a71e525d22c3b0",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_fc761fc0159c3c59",
+    "source_url": "https://awem.com/en",
+    "value": "https://awem.com/en",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company and product information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-indiesoft-professional-website-01"
+    ],
+    "company_id": "company_2d6d1fe5c4751f00",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_b5509ba6e7b19d5b",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_bdf31186ae315284",
+    "source_url": "https://www.indiesoft.by/",
+    "value": "https://www.indiesoft.by/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public product and studio information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-sad-cat-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_627a47e43984b906",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_bef76a9b27f58367",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_b423afb7075cc703",
+    "source_url": "https://playreplaced.com/",
+    "value": "https://playreplaced.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-easybrain-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_c65e786297919079",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_33070e31910434de",
+    "source_url": "https://easybrain.com/",
+    "value": "https://easybrain.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public studio, product, careers, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-guli-games-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_6b4b3cb684ff51df",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_ca7bf0a107f9a92f",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_86182b8e8f150a0c",
+    "source_url": "https://www.guli-games.com/",
+    "value": "https://www.guli-games.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, and support information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-pozirk-games-professional-website-recovery-01"
+    ],
+    "company_id": "company_bb3cbc2955dfa176",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_d24b47aece5a3b1f",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_d4ad21211a96b5f4",
+    "source_url": "https://www.pozirk.com/about",
+    "value": "https://www.pozirk.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, careers, and contact information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-swag-masha-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_e313a591a726d08b",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_d57a91826f943ba8",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_19e3bddd5f68ad76",
+    "source_url": "https://swagmasha.org/",
+    "value": "https://swagmasha.org/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  },
+  {
+    "business_purpose": "Public company, product, and careers information.",
+    "channel_type": "professional_website",
+    "claim_ids": [
+      "contact-belka-games-professional-website-recovery-02-platform"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "do_not_contact": false,
+    "id": "contact_fac62ce70711f2b7",
+    "is_public": true,
+    "person_id": null,
+    "source_id": "source_ad22e9b0d17d625e",
+    "source_url": "https://www.belka-games.com/",
+    "value": "https://www.belka-games.com/",
+    "verified_at": "2026-07-16T00:00:00Z"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "batch_people_recovery_01_review",
+  "source_sha256": "be26e8f911b6411c759871e8bda903f797dccc42db168ef885eea68c916a752b",
+  "reviewer": "codex-independent-reviewer-people-recovery-01b",
+  "reviewed_at": "2026-07-16T02:43:51Z",
+  "claims": [
+    {
+      "person": "Valentin Merzlikin",
+      "claim_id": "valentin-merzlikin-role-recovery-01",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://wnhub.io/news/other/item-17547"
+      ],
+      "notes": "The direct dev.by founder interview names Valentin Merzlikin as one of Neskin Games' two founders and says he was an original shareholder; WN Hub independently says he co-founded the studio in 2011."
+    },
+    {
+      "person": "Valentin Merzlikin",
+      "claim_id": "valentin-merzlikin-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://habr.com/ru/users/woobinda/",
+        "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+      ],
+      "notes": "Merzlikin's public Habr profile lists Minsk, Belarus; the independent AFP report republished by Phys.org identifies him by name, says he was originally from Moscow, and reports that he moved to Belarus."
+    }
+  ]
+}

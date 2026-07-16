@@ -1,0 +1,80 @@
+{
+  "id": "batch_people_09_relations_review",
+  "source_sha256": "77a78e4e2ee8f4ae1c19d27b6d78427353bd2d25b611f510c911139fa111a99d",
+  "reviewer": "codex-independent-reviewer-people-relations-09b",
+  "reviewed_at": "2026-07-16T02:15:51Z",
+  "claims": [
+    {
+      "claim_id": "claim_2699988267974305",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e",
+        "https://nashaniva.com/ru/articles/192018?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+      ],
+      "notes": "Belmarket identifies Ivan Mikhnevich as a Wargaming Group co-founder and former partner; Nasha Niva independently calls him a Wargaming co-founder. Both exact pages and the company match."
+    },
+    {
+      "claim_id": "claim_2ae112e36f2adf28",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/dmitri-molchanov/en",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+      ],
+      "notes": "dev.by exactly identifies Molchanov as Flying Whale Games CEO and co-founder, but the exact LinkedIn profile returns HTTP 999 and exposes no role text. The primary half of the evidence pair could not be reverified."
+    },
+    {
+      "claim_id": "claim_2ce0d9050c21031e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Dvoskin directly says he started Steel Monkeys and headed its European studio. KV independently calls him company head, but does not confirm founder status, so the full composite relation is not independently verified."
+    },
+    {
+      "claim_id": "claim_45470e5a39ac7165",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/amp/2754",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF identifies Vincent Naiden as Vizor Games managing partner and co-founder; Belmarket independently says he joined Vizor Games as co-owner. Together the exact company and normalized owner-partner role are confirmed."
+    },
+    {
+      "claim_id": "claim_65e44c8559d647d7",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://cyprus-mail.com/2021/04/25/wargaming-gaming-analytics-online",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+      ],
+      "notes": "Cyprus Mail exactly identifies Eugene Kislyi as Wargaming Chief of Data and Analytics. The exact MobyGames credits URL returns HTTP 403, so its Chief Data Officer entry could not be independently reverified."
+    },
+    {
+      "claim_id": "claim_684a75d47f9c0c08",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf",
+        "https://www.pcgamer.com/belarusian-kgb-adds-world-of-tanks-studio-boss-to-terrorist-list"
+      ],
+      "notes": "The visually checked Eurotorg filing names Nick Katselapov Wargaming Group Chief Business Development Officer; PC Gamer independently gives Nikolai Katselapov the same role at Wargaming."
+    },
+    {
+      "claim_id": "claim_cd63d258ee24d48c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Belka Games' public post names Dzmitry Khusainau as its co-founder; the Gaming.net interview independently says he and Yury Mazanik started Belka Games. Person, role, and company match exactly."
+    },
+    {
+      "claim_id": "claim_d2d63414286a0eed",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "App2Top identifies Alexander Minets/Mints as Gismart co-founder and CTO; Nasha Niva independently reports that Alexander Mints created Gismart with Dmitry Lipnitsky in 2013. The role and company match."
+    }
+  ]
+}

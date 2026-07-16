@@ -1,0 +1,51 @@
+{
+  "imported": {
+    "claims": 853,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 599
+  },
+  "ingest": {
+    "company_relations": 12,
+    "derived_relation_claims": 12,
+    "game_relations": 0,
+    "new_games": 0,
+    "people": 12,
+    "people_missing_required_claims": 0,
+    "person_claims": 24,
+    "reviewable_level_a_claims": 24,
+    "source_mix_blocked_claims": 0,
+    "sources": 21,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 853,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 599
+  },
+  "review": {
+    "approved": 22,
+    "deterministic_blocks": 0,
+    "needs_more_evidence": 0,
+    "promoted_claims": 22,
+    "promoted_people": 10,
+    "rejected": 2,
+    "warnings": []
+  },
+  "review_id": "review-people-11-frozen",
+  "reviewer": "codex-independent-reviewer-people-11c"
+}

@@ -1,0 +1,39 @@
+{
+  "imported": {
+    "claims": 512,
+    "companies": 44,
+    "contacts": 29,
+    "games": 155,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 44,
+    "relations": 243,
+    "search_log": 0,
+    "sources": 406
+  },
+  "ingest": {
+    "game_claims": 7,
+    "games": 7,
+    "games_missing_identity_claim": 0,
+    "relation_claims": 7,
+    "relations": 7,
+    "relations_missing_role_claim": 0,
+    "reviewable_level_a_claims": 14,
+    "source_mix_blocked_claims": 0,
+    "sources": 14,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 512,
+    "companies": 44,
+    "contacts": 29,
+    "games": 155,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 44,
+    "relations": 243,
+    "search_log": 0,
+    "sources": 406
+  }
+}

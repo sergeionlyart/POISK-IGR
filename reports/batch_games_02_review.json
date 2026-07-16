@@ -1,0 +1,44 @@
+{
+  "imported": {
+    "claims": 452,
+    "companies": 44,
+    "contacts": 29,
+    "games": 135,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 42,
+    "relations": 217,
+    "search_log": 0,
+    "sources": 362
+  },
+  "ingest": {
+    "game_claims": 40,
+    "games": 40,
+    "games_missing_identity_claim": 0,
+    "relation_claims": 40,
+    "relations": 40,
+    "relations_missing_role_claim": 0,
+    "reviewable_level_a_claims": 80,
+    "source_mix_blocked_claims": 0,
+    "sources": 54,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 452,
+    "companies": 44,
+    "contacts": 29,
+    "games": 135,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 42,
+    "relations": 217,
+    "search_log": 0,
+    "sources": 362
+  },
+  "promoted_claims": 76,
+  "review_id": "review-batch-games-02-independent",
+  "reviewer": "codex-independent-review-games-02",
+  "total_level_a_company_game_relations": 62,
+  "total_level_a_games": 64
+}

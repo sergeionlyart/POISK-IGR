@@ -1,0 +1,2016 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.aliasworlds.com/about"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Aliasworlds is making games since 2001.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bea27faae79ebeaa",
+          "source_type": "official_website",
+          "title": "Aliasworlds",
+          "url": "https://www.aliasworlds.com/about"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Cooking Stars version 2026.2.6326 is listed under DELTAMEDIA; the page was last updated July 6, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f4a685e1d39aae3d",
+          "source_type": "industry_database",
+          "title": "Cooking Stars: Restaurant Game on AppBrain",
+          "url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+        }
+      ],
+      "id": "contact-aliasworlds-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Aliasworlds publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_6680b71f2567cd23",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://awem.com/en"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are independent mobile game developers, the creators of Cradle of Empires and 30 more successful games in various genres.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_fc761fc0159c3c59",
+          "source_type": "official_website",
+          "title": "Awem Games",
+          "url": "https://awem.com/en"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Cradle of Empires: 3 in a Row is a puzzle app developed by Awem Games Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_97071c18bdc0e39c",
+          "source_type": "industry_database",
+          "title": "Cradle of Empires: 3 in a Row",
+          "url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+        }
+      ],
+      "id": "contact-awem-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Awem Games publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_a3a71e525d22c3b0",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "BELKA GAMES: Brilliant Sort, Clockmaker, Color Cube Match, Train of Hope, Roger That!, Solitaire Cruise and Bermuda Adventures.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2bb6adcaf1970d83",
+          "source_type": "official_website",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "BELKA GAMES is a developer of games available on Google Play. Their portfolio currently includes 7 published titles.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5ca2f75ec056af69",
+          "source_type": "industry_database",
+          "title": "BELKA GAMES | Developer — AppAgg",
+          "url": "https://appagg.com/developer/belka-games?hl=en"
+        }
+      ],
+      "id": "contact-belka-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Belka Games publishes an official developer page for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_db5b36810d3d8335",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://easybrain.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk — Easybrain LLC, 27A Prytyckaha Street, Floor 15th, Minsk, Belarus 220092.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_33070e31910434de",
+          "source_type": "official_website",
+          "title": "Easybrain - Simple Mobile Experiences",
+          "url": "https://easybrain.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Easybrain has grown into one of the world's leading developers of free-to-play puzzle and logic games.",
+          "is_primary": false,
+          "published_at": "2026-07-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b6e0ca6f610550e",
+          "source_type": "industry_media",
+          "title": "Oleg Grushevich: Sustainable growth increasingly depends on operational excellence",
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+        }
+      ],
+      "id": "contact-easybrain-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Easybrain publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_c65e786297919079",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://flyingwhalegames.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "At Flying Whale Games, we create mobile experiences that players love.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_0ac68250403dfc6d",
+          "source_type": "official_website",
+          "title": "Flying Whale Games",
+          "url": "https://flyingwhalegames.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Flying Whale Games develops so-called casual games.",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5827a298f4cea337",
+          "source_type": "industry_media",
+          "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+        }
+      ],
+      "id": "contact-flying-whale-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Flying Whale Games publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_52896cc30632fd59",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://freeplay.io/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Freeplay is one of the top mobile game publishers with 2B+ downloads.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6d8db41ff3f6d1a4",
+          "source_type": "official_website",
+          "title": "Mobile Game Publisher - FreePlay",
+          "url": "https://freeplay.io/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "FreePlay dedicates much of its time to maintaining games, a number of which continue to attract substantial new downloads.",
+          "is_primary": false,
+          "published_at": "2025-09-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f0ce623302adafef",
+          "source_type": "industry_media",
+          "title": "FreePlay talks 2bn downloads and hybridcasual's rapid growth",
+          "url": "https://www.pocketgamer.biz/freeplay-talks-2bn-downloads-and-hybridcasuals-rapid-growth"
+        }
+      ],
+      "id": "contact-freeplay-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "FreePlay publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_94337642ee42a548",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Gismart — Mobile entertainment apps and games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_affaf7a3d27311d0",
+          "source_type": "official_website",
+          "title": "Android Apps by Gismart on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Gismart is an Android developer that has been active since 2013. The current app portfolio contains 21 apps.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9f22529710448969",
+          "source_type": "industry_database",
+          "title": "Gismart - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Gismart"
+        }
+      ],
+      "id": "contact-gismart-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Gismart publishes an official developer page for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_f38e0f73b85dcf6e",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.guli-games.com/home"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Мы — независимая студия, которая разрабатывает игры нового поколения.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ca3c3f6a06edbb42",
+          "source_type": "official_website",
+          "title": "Guli Games",
+          "url": "https://www.guli-games.com/home"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Guli Games was founded in 2020 and is based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ede4779182731f28",
+          "source_type": "industry_database",
+          "title": "Guli Games - CB Insights",
+          "url": "https://www.cbinsights.com/company/guli-games"
+        }
+      ],
+      "id": "contact-guli-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Guli Games publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_371ee1681bfed9d4",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://halfbus.co/presskit"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Developer: Halfbus; Based in Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Developer Halfbus; Last Record Update 10 July 2026; Store Asset Modification Time 2 November 2019.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7cc72e8282116101",
+          "source_type": "industry_database",
+          "title": "Basement - SteamDB",
+          "url": "https://steamdb.info/app/340150"
+        }
+      ],
+      "id": "contact-halfbus-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Halfbus publishes an official professional press page for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_24a1f99612977f0b",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.indiesoft.by/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Indiesoft is a game development studio from Belarus, specializing in creating engaging web games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bdf31186ae315284",
+          "source_type": "official_website",
+          "title": "Indiesoft - Web Game Development Studio",
+          "url": "https://www.indiesoft.by/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Fish Eat Fish es creado por Indiesoft, un desarrollador de juegos con sede en Bielorrusia.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e439fa6569686f26",
+          "source_type": "industry_database",
+          "title": "Fish Eat Fish - Poki",
+          "url": "https://poki.com/es/g/fish-eat-fish"
+        }
+      ],
+      "id": "contact-indiesoft-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Indiesoft publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_b5509ba6e7b19d5b",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.neskin.games/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "NESKIN GAMES — WE CREATE GAMES.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9fb4bdf29f9858b0",
+          "source_type": "official_website",
+          "title": "Neskin Games | Game Studio",
+          "url": "https://www.neskin.games/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Neskin Games is developing mobile free-to-play games for iOS and Android platforms.",
+          "is_primary": false,
+          "published_at": "2020-10-12T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2450b2ac475d40f0",
+          "source_type": "other_public",
+          "title": "Aristocrat Digital invests in Neskin Games",
+          "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+        }
+      ],
+      "id": "contact-neskin-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Neskin Games publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_38447805ac4e77a4",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.openmygame.com/?lang=en"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "A game development studio from Belarus founded by programmers in 2015.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4b7bc6207710a0af",
+          "source_type": "official_website",
+          "title": "OpenMyGame - We make games",
+          "url": "https://www.openmygame.com/?lang=en"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belarusian game developer OpenMyGame are using the cross-platform and source available Defold game engine to create web games on Yandex.Games.",
+          "is_primary": false,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5ba636e83d1f8d9",
+          "source_type": "other_public",
+          "title": "Developer case study - Open My Game",
+          "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+        }
+      ],
+      "id": "contact-openmygame-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "OpenMyGame publishes an official professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_0c16d1dacc4949bd",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Playgendary Limited publishes Tomb of the Mask, Bowmasters, Kick the Buddy and other games on Google Play.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_693fed91d9e36bdf",
+          "source_type": "official_website",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Playgendary Limited is a developer of games available on Google Play and App Store, with 31 published titles.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f70fcfd901c0524b",
+          "source_type": "industry_database",
+          "title": "Playgendary Limited | Developer — AppAgg",
+          "url": "https://appagg.com/developer/playgendary-limited?hl=en"
+        }
+      ],
+      "id": "contact-playgendary-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Playgendary publishes an official developer page for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_b372b0728535b523",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://play.google.com/store/apps/dev?id=6598096594674427568"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Playrix is the team behind Gardenscapes, Homescapes, Township and Fishdom among other games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5108c6aa208a80df",
+          "source_type": "official_website",
+          "title": "Android Apps by Playrix on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6598096594674427568"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "AppBrain identifies Playrix as an Android game developer with a current portfolio of 12 games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2432b9c249238e0",
+          "source_type": "industry_database",
+          "title": "Playrix - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Playrix"
+        }
+      ],
+      "id": "contact-playrix-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Playrix publishes an official developer page for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_94e74a1d6ff99053",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://saber.games/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Publisher: Saber Interactive; Developer: Saber Interactive",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_0e3167f200fe2fe8",
+          "source_type": "official_website",
+          "title": "Home - Saber Interactive",
+          "url": "https://saber.games/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Known current subsidiaries: Saber Interactive Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_70e9c3e830580448",
+          "source_type": "industry_database",
+          "title": "Saber Interactive, Inc. - MobyGames",
+          "url": "https://www.mobygames.com/company/3918/saber-interactive-inc"
+        }
+      ],
+      "id": "contact-saber-interactive-belarus-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Saber Interactive Belarus is represented by Saber's official professional website.",
+      "status": "rejected",
+      "subject_id": "contact_027606a2030bb9fb",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://thunderfulgames.com/games/replaced"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Developer: Sad Cat Studios. Release date: 14.4.2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_341688682f2dd6e6",
+          "source_type": "official_website",
+          "title": "REPLACED | Thunderful Games",
+          "url": "https://thunderfulgames.com/games/replaced"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Title: REPLACED. Released: April 14, 2026. Developer: Sad Cat Studios.",
+          "is_primary": false,
+          "published_at": "2026-05-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b55b57dcdc897210",
+          "source_type": "industry_media",
+          "title": "The time to replace your current Xbox / PC game with REPLACED is now",
+          "url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+        }
+      ],
+      "id": "contact-sad-cat-studios-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Sad Cat Studios has an official publisher-hosted professional page for developer and product information.",
+      "status": "rejected",
+      "subject_id": "contact_7cc44fe92fe74839",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://store.steampowered.com/app/3999100/PsyPro"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "PsyPro. Developer: Sector13Studio. Publisher: Sector13Studio. Download PSYPRO Demo.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de379fe976ff8d10",
+          "source_type": "official_website",
+          "title": "PsyPro on Steam",
+          "url": "https://store.steampowered.com/app/3999100/PsyPro"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Developer Sector13Studio; Last Record Update 3 April 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_59381b64a4a4736d",
+          "source_type": "industry_database",
+          "title": "PsyPro — SteamDB",
+          "url": "https://steamdb.info/app/3999100/info"
+        }
+      ],
+      "id": "contact-sector-13-studio-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Sector 13 Studio publishes an official store page for developer and product information.",
+      "status": "verified",
+      "subject_id": "contact_231baa93f6a9c065",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.storymode.pro/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Game Development & Co-Dev Studio, specializing in Engineering, Tech Art pipelines, and Porting for UE5 and Unity.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cfbe3d1af0181f1d",
+          "source_type": "official_website",
+          "title": "StoryMode — Game Development and Co-Dev Studio",
+          "url": "https://www.storymode.pro/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Storymode LLC is credited on Crime Boss: Rockay City.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7a5a7ab4ebfaea73",
+          "source_type": "industry_database",
+          "title": "Storymode LLC — MobyGames",
+          "url": "https://www.mobygames.com/company/53772/storymode-llc"
+        }
+      ],
+      "id": "contact-storymode-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "StoryMode publishes an official professional website for company and service information.",
+      "status": "rejected",
+      "subject_id": "contact_bf592b2edf14f9b3",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://vaveda.games/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vaveda Games LLC is a mobile games studio based in Minsk,Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_96e3a9302e39b025",
+          "source_type": "official_website",
+          "title": "Vaveda Games",
+          "url": "https://vaveda.games/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Penyedia Vaveda Games LLC; Versi Saat Ini 1.13.16; Waktu Pembaruan 07/05/2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9180f5127d63bb64",
+          "source_type": "industry_database",
+          "title": "Pinball - Smash Arcade - TapTap",
+          "url": "https://www.taptap.io/id/app/217319/review"
+        }
+      ],
+      "id": "contact-vaveda-games-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Vaveda Games publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_a5009dacb68de358",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://vizor-games.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "People play games. We make them. © 2026, Vizor Apps Ltd. All Rights Reserved.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6bfaf1a17ad4d409",
+          "source_type": "official_website",
+          "title": "VIZOR",
+          "url": "https://vizor-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VIZOR APPS LTD currently shows 6 tracked iOS apps in Appalize.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e53067b86668fe2",
+          "source_type": "industry_database",
+          "title": "VIZOR APPS LTD iOS Footprint & ASO Explore",
+          "url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+        }
+      ],
+      "id": "contact-vizor-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "VIZOR publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_3a41a1ddf1800e1a",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Founded two decades ago in Minsk, Belarus as a small game studio",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a886cad865451b04",
+          "source_type": "official_website",
+          "title": "Wargaming: 20 Years Strong!",
+          "url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "For much of its existence, including its early years in the 1990s, the company was based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2023-09-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3bc8215dab870360",
+          "source_type": "industry_media",
+          "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+          "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+        }
+      ],
+      "id": "contact-wargaming-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Wargaming publishes an official professional page for company history and product information.",
+      "status": "rejected",
+      "subject_id": "contact_f019a439e258bb93",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.wildspike.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Bringing great games to all platforms. Copyright Wild Spike, LLC 2017-2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cf5d48faea59c2c3",
+          "source_type": "official_website",
+          "title": "Wild Spike — small independent game company",
+          "url": "https://www.wildspike.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike made this game. Platforms: Web browser, Android, iOS. Last Updated: Oct 09, 2025.",
+          "is_primary": false,
+          "published_at": "2025-10-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dcc3393067072eed",
+          "source_type": "industry_database",
+          "title": "Worm Hunt",
+          "url": "https://www.crazygames.com/game/worm-hunt"
+        }
+      ],
+      "id": "contact-wild-spike-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "Wild Spike publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_34e2be4d744b98bc",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://zephyrmobile.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "ZephyrMobile lists its games and says it works through the full development cycle, including game development.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3a1a7bd08dfe5eef",
+          "source_type": "official_website",
+          "title": "ZephyrMobile - Tap Your Way to De-stress",
+          "url": "https://zephyrmobile.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "PocketGamer.biz identifies Zephyr Mobile as Get Color's developer and links it to Hey Colour and Math Crossword.",
+          "is_primary": false,
+          "published_at": "2024-06-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0db1aa95e06debed",
+          "source_type": "industry_media",
+          "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+          "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+        }
+      ],
+      "id": "contact-zephyrmobile-professional-website-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:09:16Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-01-people11",
+      "statement": "ZephyrMobile publishes an official professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_817b9d632699fbe0",
+      "subject_type": "contact"
+    }
+  ],
+  "companies": [],
+  "contacts": [
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-saber-interactive-belarus-professional-website-01"
+      ],
+      "company_id": "company_c04d863e3c437bbd",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_027606a2030bb9fb",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_0e3167f200fe2fe8",
+      "source_url": "https://saber.games/",
+      "value": "https://saber.games/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-openmygame-professional-website-01"
+      ],
+      "company_id": "company_679dfa8f6d7bf095",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_0c16d1dacc4949bd",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_4b7bc6207710a0af",
+      "source_url": "https://www.openmygame.com/?lang=en",
+      "value": "https://www.openmygame.com/?lang=en",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-sector-13-studio-professional-website-01"
+      ],
+      "company_id": "company_ca421aeb2f891950",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_231baa93f6a9c065",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_de379fe976ff8d10",
+      "source_url": "https://store.steampowered.com/app/3999100/PsyPro",
+      "value": "https://store.steampowered.com/app/3999100/PsyPro",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and press information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-halfbus-professional-website-01"
+      ],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_24a1f99612977f0b",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_813917116d2fc6d8",
+      "source_url": "https://halfbus.co/presskit",
+      "value": "https://halfbus.co/presskit",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-wild-spike-professional-website-01"
+      ],
+      "company_id": "company_e92e283b40795801",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_34e2be4d744b98bc",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_cf5d48faea59c2c3",
+      "source_url": "https://www.wildspike.com/",
+      "value": "https://www.wildspike.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-guli-games-professional-website-01"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_371ee1681bfed9d4",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_ca3c3f6a06edbb42",
+      "source_url": "https://www.guli-games.com/home",
+      "value": "https://www.guli-games.com/home",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-neskin-games-professional-website-01"
+      ],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_38447805ac4e77a4",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_9fb4bdf29f9858b0",
+      "source_url": "https://www.neskin.games/",
+      "value": "https://www.neskin.games/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-vizor-professional-website-01"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_3a41a1ddf1800e1a",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6bfaf1a17ad4d409",
+      "source_url": "https://vizor-games.com/",
+      "value": "https://vizor-games.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-flying-whale-games-professional-website-01"
+      ],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_52896cc30632fd59",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_0ac68250403dfc6d",
+      "source_url": "https://flyingwhalegames.com/",
+      "value": "https://flyingwhalegames.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-aliasworlds-professional-website-01"
+      ],
+      "company_id": "company_d0006518c2df50a9",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_6680b71f2567cd23",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_bea27faae79ebeaa",
+      "source_url": "https://www.aliasworlds.com/about",
+      "value": "https://www.aliasworlds.com/about",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-sad-cat-studios-professional-website-01"
+      ],
+      "company_id": "company_627a47e43984b906",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_7cc44fe92fe74839",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_341688682f2dd6e6",
+      "source_url": "https://thunderfulgames.com/games/replaced",
+      "value": "https://thunderfulgames.com/games/replaced",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-zephyrmobile-professional-website-01"
+      ],
+      "company_id": "company_4fd59d2d111372c5",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_817b9d632699fbe0",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_3a1a7bd08dfe5eef",
+      "source_url": "https://zephyrmobile.com/",
+      "value": "https://zephyrmobile.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-freeplay-professional-website-01"
+      ],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_94337642ee42a548",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6d8db41ff3f6d1a4",
+      "source_url": "https://freeplay.io/",
+      "value": "https://freeplay.io/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-playrix-professional-website-01"
+      ],
+      "company_id": "company_c063d1d684ec2705",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_94e74a1d6ff99053",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_5108c6aa208a80df",
+      "source_url": "https://play.google.com/store/apps/dev?id=6598096594674427568",
+      "value": "https://play.google.com/store/apps/dev?id=6598096594674427568",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-awem-games-professional-website-01"
+      ],
+      "company_id": "company_50eb4f2039ff7055",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_a3a71e525d22c3b0",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_fc761fc0159c3c59",
+      "source_url": "https://awem.com/en",
+      "value": "https://awem.com/en",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-vaveda-games-professional-website-01"
+      ],
+      "company_id": "company_c34ceae03a9a5539",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_a5009dacb68de358",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_96e3a9302e39b025",
+      "source_url": "https://vaveda.games/",
+      "value": "https://vaveda.games/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-playgendary-professional-website-01"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_b372b0728535b523",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_693fed91d9e36bdf",
+      "source_url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+      "value": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-indiesoft-professional-website-01"
+      ],
+      "company_id": "company_2d6d1fe5c4751f00",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_b5509ba6e7b19d5b",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_bdf31186ae315284",
+      "source_url": "https://www.indiesoft.by/",
+      "value": "https://www.indiesoft.by/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and service information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-storymode-professional-website-01"
+      ],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_bf592b2edf14f9b3",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_cfbe3d1af0181f1d",
+      "source_url": "https://www.storymode.pro/",
+      "value": "https://www.storymode.pro/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-easybrain-professional-website-01"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_c65e786297919079",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_33070e31910434de",
+      "source_url": "https://easybrain.com/",
+      "value": "https://easybrain.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-belka-games-professional-website-01"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_db5b36810d3d8335",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_2bb6adcaf1970d83",
+      "source_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+      "value": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company history and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-wargaming-professional-website-01"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_f019a439e258bb93",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_a886cad865451b04",
+      "source_url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong",
+      "value": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public developer and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-gismart-professional-website-01"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_f38e0f73b85dcf6e",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_affaf7a3d27311d0",
+      "source_url": "https://play.google.com/store/apps/dev?id=6462287121578018300",
+      "value": "https://play.google.com/store/apps/dev?id=6462287121578018300",
+      "verified_at": "2026-07-16T00:00:00Z"
+    }
+  ],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_0ac68250403dfc6d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Whale Games",
+      "url": "https://flyingwhalegames.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0db1aa95e06debed",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-06-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+      "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+    },
+    {
+      "accessed_at": "2026-07-15T20:32:04Z",
+      "archived_url": null,
+      "id": "source_0e3167f200fe2fe8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Home - Saber Interactive",
+      "url": "https://saber.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2450b2ac475d40f0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Aristocrat Digital invests in Neskin Games",
+      "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2bb6adcaf1970d83",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by BELKA GAMES on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_33070e31910434de",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Easybrain - Simple Mobile Experiences",
+      "url": "https://easybrain.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_341688682f2dd6e6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "REPLACED | Thunderful Games",
+      "url": "https://thunderfulgames.com/games/replaced"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3a1a7bd08dfe5eef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "ZephyrMobile - Tap Your Way to De-stress",
+      "url": "https://zephyrmobile.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3bc8215dab870360",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-09-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+      "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4b7bc6207710a0af",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "OpenMyGame - We make games",
+      "url": "https://www.openmygame.com/?lang=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5108c6aa208a80df",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Playrix on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6598096594674427568"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5827a298f4cea337",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+      "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_59381b64a4a4736d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "PsyPro — SteamDB",
+      "url": "https://steamdb.info/app/3999100/info"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5ca2f75ec056af69",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "BELKA GAMES | Developer — AppAgg",
+      "url": "https://appagg.com/developer/belka-games?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5e53067b86668fe2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "VIZOR APPS LTD iOS Footprint & ASO Explore",
+      "url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_693fed91d9e36bdf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Playgendary Limited on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6bfaf1a17ad4d409",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "VIZOR",
+      "url": "https://vizor-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_6d8db41ff3f6d1a4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Mobile Game Publisher - FreePlay",
+      "url": "https://freeplay.io/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_70e9c3e830580448",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Saber Interactive, Inc. - MobyGames",
+      "url": "https://www.mobygames.com/company/3918/saber-interactive-inc"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_7a5a7ab4ebfaea73",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Storymode LLC — MobyGames",
+      "url": "https://www.mobygames.com/company/53772/storymode-llc"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7cc72e8282116101",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Basement - SteamDB",
+      "url": "https://steamdb.info/app/340150"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_813917116d2fc6d8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Halfbus",
+      "url": "https://halfbus.co/presskit"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8b6e0ca6f610550e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-07-14T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Oleg Grushevich: Sustainable growth increasingly depends on operational excellence",
+      "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9180f5127d63bb64",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Pinball - Smash Arcade - TapTap",
+      "url": "https://www.taptap.io/id/app/217319/review"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_96e3a9302e39b025",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Vaveda Games",
+      "url": "https://vaveda.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97071c18bdc0e39c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Cradle of Empires: 3 in a Row",
+      "url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9f22529710448969",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Gismart - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Gismart"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_9fb4bdf29f9858b0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Neskin Games | Game Studio",
+      "url": "https://www.neskin.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a886cad865451b04",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wargaming: 20 Years Strong!",
+      "url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_affaf7a3d27311d0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Gismart on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b2432b9c249238e0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Playrix - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Playrix"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b55b57dcdc897210",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-05-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The time to replace your current Xbox / PC game with REPLACED is now",
+      "url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bdf31186ae315284",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Indiesoft - Web Game Development Studio",
+      "url": "https://www.indiesoft.by/"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_bea27faae79ebeaa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Aliasworlds",
+      "url": "https://www.aliasworlds.com/about"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_ca3c3f6a06edbb42",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Guli Games",
+      "url": "https://www.guli-games.com/home"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cf5d48faea59c2c3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wild Spike — small independent game company",
+      "url": "https://www.wildspike.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_cfbe3d1af0181f1d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "StoryMode — Game Development and Co-Dev Studio",
+      "url": "https://www.storymode.pro/"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_dcc3393067072eed",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-10-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Worm Hunt",
+      "url": "https://www.crazygames.com/game/worm-hunt"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_de379fe976ff8d10",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "PsyPro on Steam",
+      "url": "https://store.steampowered.com/app/3999100/PsyPro"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e439fa6569686f26",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Fish Eat Fish - Poki",
+      "url": "https://poki.com/es/g/fish-eat-fish"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ede4779182731f28",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Guli Games - CB Insights",
+      "url": "https://www.cbinsights.com/company/guli-games"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_f0ce623302adafef",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "FreePlay talks 2bn downloads and hybridcasual's rapid growth",
+      "url": "https://www.pocketgamer.biz/freeplay-talks-2bn-downloads-and-hybridcasuals-rapid-growth"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f4a685e1d39aae3d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Cooking Stars: Restaurant Game on AppBrain",
+      "url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f5ba636e83d1f8d9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-03-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Developer case study - Open My Game",
+      "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f70fcfd901c0524b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Playgendary Limited | Developer — AppAgg",
+      "url": "https://appagg.com/developer/playgendary-limited?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fc761fc0159c3c59",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Awem Games",
+      "url": "https://awem.com/en"
+    }
+  ]
+}

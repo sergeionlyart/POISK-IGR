@@ -1,0 +1,728 @@
+{
+  "id": "review-batch-games-02-independent",
+  "source_sha256": "8984934663c44b6230678f17c0ad13324dd45079645d7156c70d36295bfb105b",
+  "reviewer": "codex-independent-review-games-02",
+  "reviewed_at": "2026-07-15T22:20:28Z",
+  "claims": [
+    {
+      "claim_id": "game-b02-001-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/bowmasters-archery-shooting/com.playgendary.bowmasters"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-001-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/bowmasters-archery-shooting/com.playgendary.bowmasters"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-002-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy%EF%BC%8Dfun-action-game/com.playgendary.kickthebuddy"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-002-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy%EF%BC%8Dfun-action-game/com.playgendary.kickthebuddy"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-003-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy%3A-second-kick/com.playgendary.ktbremaster"
+      ],
+      "notes": "The exact AppBrain URL repeatedly returned 429/internal error; the independent secondary content could not be verified, so the identity cannot be promoted to A."
+    },
+    {
+      "claim_id": "game-b02-003-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy%3A-second-kick/com.playgendary.ktbremaster"
+      ],
+      "notes": "The exact AppBrain URL repeatedly returned 429/internal error; independent corroboration of the Playgendary developer role could not be verified."
+    },
+    {
+      "claim_id": "game-b02-004-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/tomb-of-the-mask-old-maze/com.playgendary.tom"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-004-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/tomb-of-the-mask-old-maze/com.playgendary.tom"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-005-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy-forever/com.playgendary.ktb2"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-005-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/kick-the-buddy-forever/com.playgendary.ktb2"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-006-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/tomb-of-the-mask-color-maze/com.playgendary.tombpaint"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-006-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/tomb-of-the-mask-color-maze/com.playgendary.tombpaint"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-007-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/ultimate-bowmasters/com.playgendary.bowmastersremastered"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-007-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=4614678246860437532",
+        "https://www.appbrain.com/app/ultimate-bowmasters/com.playgendary.bowmastersremastered"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-008-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/my-little-universe/com.savetheworld.game"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-008-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/my-little-universe/com.savetheworld.game"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-009-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/appstore/my-perfect-hotel/ios-1635760774"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-009-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/appstore/my-perfect-hotel/ios-1635760774"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-010-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/vehicle-masters/com.pd.vehiclemasters"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-010-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/vehicle-masters/com.pd.vehiclemasters"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-011-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/stealth-master-assassin-ninja/com.stealthgame.master"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-011-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/stealth-master-assassin-ninja/com.stealthgame.master"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-012-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/appstore/dop-2-delete-one-part/ios-1543160727"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-012-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/appstore/dop-2-delete-one-part/ios-1543160727"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-013-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/decor-life-home-design-game/com.decor.life"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-013-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/decor-life-home-design-game/com.decor.life"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-014-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/tds-tower-destiny-survive/com.playstrom.hero.tower"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-014-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6392896734092635573",
+        "https://www.appbrain.com/app/tds-tower-destiny-survive/com.playstrom.hero.tower"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-015-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.dream.dale",
+        "https://www.appbrain.com/app/dreamdale-fairy-adventure/com.dream.dale"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-015-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.dream.dale",
+        "https://www.appbrain.com/app/dreamdale-fairy-adventure/com.dream.dale"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-016-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.parking.game",
+        "https://www.appbrain.com/app/drive-and-park/com.parking.game"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-016-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.parking.game",
+        "https://www.appbrain.com/app/drive-and-park/com.parking.game"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-017-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.twist.hit",
+        "https://www.appbrain.com/app/twist-hit/com.twist.hit"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-017-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.twist.hit",
+        "https://www.appbrain.com/app/twist-hit/com.twist.hit"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-018-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.train.taxi",
+        "https://www.appbrain.com/app/train-taxi/com.train.taxi"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-018-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.train.taxi",
+        "https://www.appbrain.com/app/train-taxi/com.train.taxi"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-019-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.perfect.slices",
+        "https://www.appbrain.com/app/perfect-slices/com.perfect.slices"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-019-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.perfect.slices",
+        "https://www.appbrain.com/app/perfect-slices/com.perfect.slices"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-020-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.time.trigger",
+        "https://www.appbrain.com/app/johnny-trigger-action-shooter/com.time.trigger"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-020-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.time.trigger",
+        "https://www.appbrain.com/app/johnny-trigger-action-shooter/com.time.trigger"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-021-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/pixel-art-color-by-number/com.europosit.pixelcoloring"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-021-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/pixel-art-color-by-number/com.europosit.pixelcoloring"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-022-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/arrow-puzzle-tap-puzzle-games/com.easybrain.arrow.puzzle.game"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-022-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/arrow-puzzle-tap-puzzle-games/com.easybrain.arrow.puzzle.game"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-023-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/crossword-master-word-puzzle/com.easybrain.crossword.puzzles"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-023-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/crossword-master-word-puzzle/com.easybrain.crossword.puzzles"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-024-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/brick-blast-ball-breaker/com.easybrain.brick.balls.blast"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-024-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/brick-blast-ball-breaker/com.easybrain.brick.balls.blast"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-025-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/number-match-number-games/com.easybrain.number.puzzle.game"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-025-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/number-match-number-games/com.easybrain.number.puzzle.game"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-026-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/sudoku-com-classic-sudoku/com.easybrain.sudoku.android"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-026-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/sudoku-com-classic-sudoku/com.easybrain.sudoku.android"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-027-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/blockudoku%C2%AE-block-puzzle-game/com.easybrain.block.puzzle.games"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-027-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/blockudoku%C2%AE-block-puzzle-game/com.easybrain.block.puzzle.games"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-028-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/jigsaw-puzzles-puzzle-games/com.easybrain.jigsaw.puzzles"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-028-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/jigsaw-puzzles-puzzle-games/com.easybrain.jigsaw.puzzles"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-029-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/drum-pad-machine-beat-maker/com.agminstruments.drumpadmachine"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-029-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/drum-pad-machine-beat-maker/com.agminstruments.drumpadmachine"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-030-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/nonogram-com-puzzle-games/com.easybrain.nonogram"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-030-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=7473634688510685864",
+        "https://www.appbrain.com/app/nonogram-com-puzzle-games/com.easybrain.nonogram"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-031-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-031-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-032-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-032-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-033-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://rawg.io/games/atlantis-odyssey"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-033-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://rawg.io/games/atlantis-odyssey"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-034-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/iphone/190419-mahjong-treasure-quest"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-034-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/iphone/190419-mahjong-treasure-quest"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-035-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/339700/I_Gladiator/",
+        "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-035-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/339700/I_Gladiator/",
+        "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-036-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem/",
+        "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-036-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem/",
+        "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-037-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-037-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-038-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://gamefaqs.gamespot.com/news?id=120095"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-038-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://gamefaqs.gamespot.com/news?id=120095"
+      ],
+      "notes": "The secondary describes Roger That! only as a game from Belka Games, not explicitly as developed by it; direct independent developer-role evidence is required."
+    },
+    {
+      "claim_id": "game-b02-039-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.samfinaco.tos",
+        "https://vgtimes.com/games/train-of-hope/"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-039-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?id=com.samfinaco.tos",
+        "https://vgtimes.com/games/train-of-hope/"
+      ],
+      "notes": "Both exact URLs opened; the primary source and independent reliable secondary directly corroborate the normalized company, game scope, and developer role."
+    },
+    {
+      "claim_id": "game-b02-040-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://www.bluestacks.com/apps/puzzle/color-cube-match-on-pc.html"
+      ],
+      "notes": "Both exact URLs opened; the primary store and independent reliable secondary directly corroborate the released game identity, title or documented alias, and entity scope."
+    },
+    {
+      "claim_id": "game-b02-040-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://www.bluestacks.com/apps/puzzle/color-cube-match-on-pc.html"
+      ],
+      "notes": "The secondary describes Color Cube Match as a game from BELKA GAMES, not explicitly as developed by it; direct independent developer-role evidence is required."
+    }
+  ]
+}

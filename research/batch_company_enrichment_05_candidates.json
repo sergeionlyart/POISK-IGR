@@ -1,0 +1,577 @@
+[
+  {
+    "canonical_name": "Aliasworlds",
+    "aliases": ["AliasWorlds", "Aliasworlds Entertainment", "Deltamedia"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.aliasworlds.com/",
+    "geography_current": ["Belarus"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "Aliasworlds remains operational through DELTAMEDIA, whose Cooking Stars game had a maintained 2026 release.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://aliasworlds.com/about/privacy.php",
+            "title": "Aliasworlds Privacy Policy",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2025-05-09",
+            "accessed_at": "2026-07-15",
+            "excerpt": "DELTAMEDIA does business as Aliasworlds and provides the Cooking Stars mobile application; the notice was updated May 9, 2025."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars",
+            "title": "Cooking Stars: Restaurant Game on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Cooking Stars version 2026.2.6326 is listed under DELTAMEDIA; the page was last updated July 6, 2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Aterdux Entertainment",
+    "aliases": ["Aterdux"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://aterdux.com/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Aterdux Entertainment is a Belarusian game-development studio founded in 2002 and based in Minsk.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://rpgcodex.net/content.php?id=8126",
+            "title": "RPG Codex Interview: Legends of Eisenwald",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": "2012-04-25",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Aterdux Entertainment is described as a small indie studio located in Belarus; CEO Alexander Dergay answered the interview."
+          },
+          {
+            "exact_url": "https://www.gry-online.pl/firmy/aterdux-entertainment/zc172b",
+            "title": "Aterdux Entertainment | Producent gier | Wydawca gier",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Aterdux is an independent Belarusian development studio founded in 2002, with headquarters in Minsk."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "VIZOR",
+    "aliases": ["Vizor Games", "Vizor Interactive", "GameTech", "GameTek"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://vizor-games.com/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "VIZOR has a documented Minsk development operation that has operated under the GameTech or GameTek name.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://companies.devby.io/gametech",
+            "title": "GameTech в Минске",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "GameTech is categorized as Games and lists approximately 650 employees, including approximately 600 technical specialists in Belarus."
+          },
+          {
+            "exact_url": "https://nashaniva.com/en/382616",
+            "title": "Minsk-based company Vizor continues to lay off employees",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-12-01",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The Minsk office of Vizor Games has operated under the name GameTek since April 2024."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "SWAG MASHA",
+    "aliases": ["Swag Masha", "SWAG MASHA LLC"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "acquired",
+    "official_url": "https://swagmasha.org/index_en.html",
+    "geography_current": ["Minsk, Belarus", "Amsterdam, Netherlands", "Los Angeles, United States"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "The SWAG MASHA mobile-game catalog remained maintained through December 2025.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://swagmasha.org/index_en.html",
+            "title": "SWAG MASHA",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "SWAG MASHA lists Love Sick, Dream Zone and Love Sparks and identifies itself as part of the MY.GAMES company group."
+          },
+          {
+            "exact_url": "https://appagg.com/developer/swag-masha/?hl=en",
+            "title": "SWAG MASHA | Developer on AppAgg",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppAgg lists six SWAG MASHA games, including Love Sparks updated December 19, 2025."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "SayGames",
+    "aliases": ["SayGames Ltd", "SayGames LLC"],
+    "connection_category": "BY-connected",
+    "company_type": "publisher",
+    "status": "active",
+    "official_url": "https://say.games/",
+    "geography_current": ["Limassol, Cyprus", "Paphos, Cyprus", "Warsaw, Poland"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "SayGames publishes and launches mobile games with developer partners.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://say.games/about/",
+            "title": "About SayGames",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "SayGames works with developer partners, shapes game strategy, and helps developers release games."
+          },
+          {
+            "exact_url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai/",
+            "title": "SayGames expands into Vietnam with BagMaster Isekai",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-04-20",
+            "accessed_at": "2026-07-15",
+            "excerpt": "SayGames and Doors Studio partnered to launch BagMaster Isekai globally on iOS and Android."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "BYRIL",
+    "aliases": ["Byril", "BYRIL OOO"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://byril.com/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "BYRIL develops and publishes mobile games.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://byril.com/en/",
+            "title": "BYRIL",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "BYRIL describes itself as an independent company that develops and publishes mobile games for various platforms."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/dev/Byril/",
+            "title": "Byril - Android developer info on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain identifies Byril as an Android game developer whose current portfolio contains 12 games."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "BYRIL remained active in July 2026 with maintained mobile games.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://byril.com/en/",
+            "title": "BYRIL",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "BYRIL's official site presents its active mobile-game catalog and links games to current stores."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/dev/Byril/",
+            "title": "Byril - Android developer info on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain records July 2026 updates for Archers Online and Sea Battle 2."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "ZephyrMobile",
+    "aliases": ["Zephyr Mobile", "Zephyr Development"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "acquired",
+    "official_url": "https://zephyrmobile.com/",
+    "geography_current": ["Warsaw, Poland"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "ZephyrMobile develops casual mobile games.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://zephyrmobile.com/",
+            "title": "ZephyrMobile - Tap Your Way to De-stress",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "ZephyrMobile lists its games and says it works through the full development cycle, including game development."
+          },
+          {
+            "exact_url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile/",
+            "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2024-06-19",
+            "accessed_at": "2026-07-15",
+            "excerpt": "PocketGamer.biz identifies Zephyr Mobile as Get Color's developer and links it to Hey Colour and Math Crossword."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Qualestory Games",
+    "aliases": [],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "active",
+    "official_url": "https://store.steampowered.com/developer/qualestory/",
+    "geography_current": ["Belarus"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Qualestory Games is a Belarusian indie game-development team.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/2145170/Tales_of_Meadows/?l=ukrainian",
+            "title": "Tales of Meadows on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Steam describes Tales of Meadows as created from historical data by the small Belarusian team Qualestory Games."
+          },
+          {
+            "exact_url": "https://nashaniva.com/en/388755",
+            "title": "Demo version of Tales of Meadows released on Steam",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-02-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The game is being developed by Belarusian students who formed the Qualestory Games studio."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Qualestory Games develops and publishes Tales of Meadows.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/2145170/Tales_of_Meadows/?l=ukrainian",
+            "title": "Tales of Meadows on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Steam lists Qualestory Games as both developer and publisher of Tales of Meadows."
+          },
+          {
+            "exact_url": "https://nashaniva.com/en/388755",
+            "title": "Demo version of Tales of Meadows released on Steam",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-02-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Nasha Niva reports that Qualestory Games is developing Tales of Meadows."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Qualestory Games actively released the Tales of Meadows demo in February 2026.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/developer/qualestory/",
+            "title": "Steam Developer: Qualestory Games",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "The official Steam developer page lists the Tales of Meadows demo with a February 19, 2026 release date."
+          },
+          {
+            "exact_url": "https://nashaniva.com/en/388755",
+            "title": "Demo version of Tales of Meadows released on Steam",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-02-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The Tales of Meadows demo released February 20, 2026; developers promised updates and gameplay improvements."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Playrix",
+    "aliases": ["Playrix Holding Ltd"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://playrix.com/",
+    "geography_current": ["Dublin, Ireland"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Playrix historically operated company offices and game studios in Belarus before closing them in 2022.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.prnewswire.co.uk/news-releases/playrix-to-end-operations-in-russia-and-belarus-301645588.html",
+            "title": "Playrix to End Operations in Russia and Belarus",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2022-10-11",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Playrix announced closing all company offices and shutting down all studio operations in Belarus."
+          },
+          {
+            "exact_url": "https://www.gamedeveloper.com/game-platforms/mobile-studio-playrix-shutting-down-operations-in-russia-and-belarus",
+            "title": "Mobile studio Playrix shutting down operations in Russia and Belarus",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2022-10-11",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Game Developer reported Playrix would close all offices and shut down all operations in Belarus."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Playrix develops and publishes mobile games including Gardenscapes, Homescapes, Township and Fishdom.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/dev?id=6598096594674427568",
+            "title": "Android Apps by Playrix on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Playrix is the team behind Gardenscapes, Homescapes, Township and Fishdom among other games."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/dev/Playrix/",
+            "title": "Playrix - Android developer info on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain identifies Playrix as an Android game developer with a current portfolio of 12 games."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Playrix remained active in July 2026 with maintained mobile games.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en&id=com.playrix.homescapes",
+            "title": "Homescapes on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Google Play lists Homescapes by Playrix as updated July 10, 2026."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/dev/Playrix/",
+            "title": "Playrix - Android developer info on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain records July 2026 updates for Homescapes, Gardenscapes and Aqua Match."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Press Fire Games",
+    "aliases": ["Blitz Team", "BlitzTeam", "Press Fire Games Limited"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.pressfire.com/",
+    "geography_current": ["Limassol, Cyprus"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Press Fire Games is the renamed Belarus-based BlitzTeam game studio.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/wargaming-vs-blitzteam-july2020",
+            "title": "BlitzTeam changed its name to Press Fire Games",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": "2020-07-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Managing director Kirill Polyakov said that BlitzTeam changed its name to Press Fire Games."
+          },
+          {
+            "exact_url": "https://www.mmobomb.com/news/u-s-court-dismisses-wargamings-claims-former-world-tanks-blitz-developers",
+            "title": "U.S. Court Dismisses Wargaming's Claims Against Former World of Tanks: Blitz Developers",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2021-01-27",
+            "accessed_at": "2026-07-15",
+            "excerpt": "MMOBomb reports that BlitzTeam changed its name to Press Fire Games and that both companies were based in Belarus."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Press Fire Games develops the mobile multiplayer shooter Battle Prime.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.pressfire.com/",
+            "title": "Press Fire Games",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Press Fire Games describes itself as a game-development studio and says Battle Prime is its first project."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149",
+            "title": "Battle Prime: Modern War Game on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain identifies Battle Prime as a multiplayer shooter developed by Press Fire Games Limited."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Press Fire Games remained active in July 2026 with maintained Battle Prime releases.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime",
+            "title": "Battle Prime on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Google Play lists Battle Prime by Press Fire Games Limited as updated July 3, 2026."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149",
+            "title": "Battle Prime: Modern War Game on AppBrain",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AppBrain lists Battle Prime version 14.1.6 by Press Fire Games Limited, updated July 8, 2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

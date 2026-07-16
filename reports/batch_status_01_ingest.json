@@ -1,0 +1,41 @@
+{
+  "imported": {
+    "claims": 174,
+    "companies": 44,
+    "contacts": 29,
+    "games": 93,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 22,
+    "relations": 125,
+    "search_log": 0,
+    "sources": 177
+  },
+  "ingest": {
+    "claims": 29,
+    "companies": 29,
+    "companies_missing_required_claims": 29,
+    "contacts": 0,
+    "downgraded_claims": 29,
+    "games": 0,
+    "ignored_people": 0,
+    "relations": 0,
+    "reviewable_level_a_claims": 8,
+    "source_mix_blocked_claims": 0,
+    "sources": 40,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 174,
+    "companies": 44,
+    "contacts": 29,
+    "games": 93,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 22,
+    "relations": 125,
+    "search_log": 0,
+    "sources": 177
+  }
+}

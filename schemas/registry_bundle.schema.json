@@ -1,0 +1,1470 @@
+{
+  "$defs": {
+    "Claim": {
+      "additionalProperties": false,
+      "properties": {
+        "asserted_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/JsonValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "claim_type": {
+          "$ref": "#/$defs/ClaimType"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/Evidence"
+          },
+          "minItems": 1,
+          "title": "Evidence",
+          "type": "array"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "independent_reviewed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Independent Reviewed At"
+        },
+        "independent_reviewed_by": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Independent Reviewed By"
+        },
+        "predicate": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Predicate",
+          "type": "string"
+        },
+        "reviewed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewed At"
+        },
+        "reviewed_by": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reviewed By"
+        },
+        "statement": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Statement",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/ClaimStatus"
+        },
+        "subject_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Subject Id",
+          "type": "string"
+        },
+        "subject_type": {
+          "$ref": "#/$defs/EntityType"
+        }
+      },
+      "required": [
+        "id",
+        "subject_type",
+        "subject_id",
+        "claim_type",
+        "predicate",
+        "statement",
+        "confidence",
+        "status",
+        "evidence",
+        "created_at"
+      ],
+      "title": "Claim",
+      "type": "object"
+    },
+    "ClaimStatus": {
+      "enum": [
+        "pending",
+        "verified",
+        "rejected",
+        "conflicted"
+      ],
+      "title": "ClaimStatus",
+      "type": "string"
+    },
+    "ClaimType": {
+      "enum": [
+        "by_connection",
+        "industry_relevance",
+        "identity",
+        "authorship",
+        "legal_identity",
+        "employment",
+        "contact_publication",
+        "status",
+        "other"
+      ],
+      "title": "ClaimType",
+      "type": "string"
+    },
+    "Company": {
+      "additionalProperties": false,
+      "properties": {
+        "aliases": {
+          "items": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "by_connection": {
+          "$ref": "#/$defs/CompanyConnectionType"
+        },
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "closed_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Closed At"
+        },
+        "company_type": {
+          "$ref": "#/$defs/CompanyType"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "created_at": {
+          "format": "date-time",
+          "title": "Created At",
+          "type": "string"
+        },
+        "current_geographies": {
+          "items": {
+            "$ref": "#/$defs/GeoLocation"
+          },
+          "title": "Current Geographies",
+          "type": "array"
+        },
+        "founded_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Founded At"
+        },
+        "historical_geographies": {
+          "items": {
+            "$ref": "#/$defs/GeoLocation"
+          },
+          "title": "Historical Geographies",
+          "type": "array"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Name",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/CompanyStatus"
+        },
+        "updated_at": {
+          "format": "date-time",
+          "title": "Updated At",
+          "type": "string"
+        },
+        "website": {
+          "anyOf": [
+            {
+              "maxLength": 2048,
+              "minLength": 8,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Website"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "company_type",
+        "status",
+        "by_connection",
+        "confidence",
+        "created_at",
+        "updated_at"
+      ],
+      "title": "Company",
+      "type": "object"
+    },
+    "CompanyConnectionType": {
+      "enum": [
+        "BY-based",
+        "BY-origin",
+        "BY-founded-abroad",
+        "BY-connected"
+      ],
+      "title": "CompanyConnectionType",
+      "type": "string"
+    },
+    "CompanyStatus": {
+      "enum": [
+        "active",
+        "inactive",
+        "acquired",
+        "dissolved",
+        "unknown"
+      ],
+      "title": "CompanyStatus",
+      "type": "string"
+    },
+    "CompanyType": {
+      "enum": [
+        "game_developer",
+        "indie_team",
+        "co_development",
+        "game_art",
+        "game_audio",
+        "game_qa",
+        "game_technology",
+        "publisher",
+        "esports",
+        "gambling",
+        "games_media",
+        "other"
+      ],
+      "title": "CompanyType",
+      "type": "string"
+    },
+    "ConfidenceLevel": {
+      "description": "Registry confidence levels from the research specification.",
+      "enum": [
+        "A",
+        "B",
+        "C",
+        "A",
+        "B",
+        "C"
+      ],
+      "title": "ConfidenceLevel",
+      "type": "string"
+    },
+    "Contact": {
+      "additionalProperties": false,
+      "properties": {
+        "business_purpose": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Business Purpose",
+          "type": "string"
+        },
+        "channel_type": {
+          "$ref": "#/$defs/ContactType"
+        },
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "company_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Company Id"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "do_not_contact": {
+          "default": false,
+          "title": "Do Not Contact",
+          "type": "boolean"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "is_public": {
+          "const": true,
+          "default": true,
+          "title": "Is Public",
+          "type": "boolean"
+        },
+        "person_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Person Id"
+        },
+        "source_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_url": {
+          "maxLength": 2048,
+          "minLength": 8,
+          "title": "Source Url",
+          "type": "string"
+        },
+        "value": {
+          "maxLength": 2048,
+          "minLength": 3,
+          "title": "Value",
+          "type": "string"
+        },
+        "verified_at": {
+          "format": "date-time",
+          "title": "Verified At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "channel_type",
+        "value",
+        "business_purpose",
+        "verified_at",
+        "source_id",
+        "source_url",
+        "confidence"
+      ],
+      "title": "Contact",
+      "type": "object"
+    },
+    "ContactType": {
+      "description": "Allowlisted public professional contact channels.",
+      "enum": [
+        "corporate_email",
+        "contact_form",
+        "work_email",
+        "linkedin",
+        "professional_website",
+        "github",
+        "artstation",
+        "itch_io"
+      ],
+      "title": "ContactType",
+      "type": "string"
+    },
+    "EntityType": {
+      "enum": [
+        "company",
+        "legal_entity",
+        "game",
+        "person",
+        "relation",
+        "contact"
+      ],
+      "title": "EntityType",
+      "type": "string"
+    },
+    "Evidence": {
+      "additionalProperties": false,
+      "description": "A source snapshot embedded into a claim at extraction time.",
+      "properties": {
+        "accessed_at": {
+          "format": "date-time",
+          "title": "Accessed At",
+          "type": "string"
+        },
+        "excerpt": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Excerpt",
+          "type": "string"
+        },
+        "is_primary": {
+          "default": false,
+          "title": "Is Primary",
+          "type": "boolean"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Published At"
+        },
+        "reliability": {
+          "$ref": "#/$defs/SourceReliability"
+        },
+        "source_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Source Id",
+          "type": "string"
+        },
+        "source_type": {
+          "$ref": "#/$defs/SourceType"
+        },
+        "title": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "url": {
+          "maxLength": 2048,
+          "minLength": 8,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "source_id",
+        "url",
+        "title",
+        "source_type",
+        "reliability",
+        "accessed_at",
+        "excerpt"
+      ],
+      "title": "Evidence",
+      "type": "object"
+    },
+    "Game": {
+      "additionalProperties": false,
+      "properties": {
+        "aliases": {
+          "items": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Aliases",
+          "type": "array"
+        },
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "official_url": {
+          "anyOf": [
+            {
+              "maxLength": 2048,
+              "minLength": 8,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Official Url"
+        },
+        "platforms": {
+          "items": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Platforms",
+          "type": "array"
+        },
+        "release_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Release At"
+        },
+        "release_status": {
+          "$ref": "#/$defs/GameReleaseStatus"
+        },
+        "store_ids": {
+          "additionalProperties": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "propertyNames": {
+            "maxLength": 300,
+            "minLength": 1
+          },
+          "title": "Store Ids",
+          "type": "object"
+        },
+        "title": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "release_status",
+        "confidence"
+      ],
+      "title": "Game",
+      "type": "object"
+    },
+    "GameReleaseStatus": {
+      "enum": [
+        "announced",
+        "early_access",
+        "released",
+        "cancelled",
+        "unknown"
+      ],
+      "title": "GameReleaseStatus",
+      "type": "string"
+    },
+    "GeoLocation": {
+      "additionalProperties": false,
+      "properties": {
+        "city": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "City"
+        },
+        "country_code": {
+          "title": "Country Code",
+          "type": "string"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        }
+      },
+      "required": [
+        "country_code"
+      ],
+      "title": "GeoLocation",
+      "type": "object"
+    },
+    "JsonValue": {},
+    "LegalEntity": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "company_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Company Id",
+          "type": "string"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "country_code": {
+          "title": "Country Code",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "legal_name": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Legal Name",
+          "type": "string"
+        },
+        "registration_number": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Registration Number"
+        },
+        "status": {
+          "$ref": "#/$defs/LegalEntityStatus"
+        },
+        "valid_from": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid From"
+        },
+        "valid_to": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valid To"
+        }
+      },
+      "required": [
+        "id",
+        "company_id",
+        "legal_name",
+        "country_code",
+        "status",
+        "confidence"
+      ],
+      "title": "LegalEntity",
+      "type": "object"
+    },
+    "LegalEntityStatus": {
+      "enum": [
+        "active",
+        "inactive",
+        "dissolved",
+        "unknown"
+      ],
+      "title": "LegalEntityStatus",
+      "type": "string"
+    },
+    "MergeDecision": {
+      "enum": [
+        "proposed",
+        "approved",
+        "rejected"
+      ],
+      "title": "MergeDecision",
+      "type": "string"
+    },
+    "MergeLog": {
+      "additionalProperties": false,
+      "properties": {
+        "canonical_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Canonical Id",
+          "type": "string"
+        },
+        "decided_at": {
+          "format": "date-time",
+          "title": "Decided At",
+          "type": "string"
+        },
+        "decided_by": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Decided By"
+        },
+        "decision": {
+          "$ref": "#/$defs/MergeDecision"
+        },
+        "duplicate_id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Duplicate Id",
+          "type": "string"
+        },
+        "entity_type": {
+          "$ref": "#/$defs/EntityType"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "manual_review": {
+          "default": false,
+          "title": "Manual Review",
+          "type": "boolean"
+        },
+        "reason": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "entity_type",
+        "duplicate_id",
+        "canonical_id",
+        "decision",
+        "reason",
+        "decided_at"
+      ],
+      "title": "MergeLog",
+      "type": "object"
+    },
+    "Person": {
+      "additionalProperties": false,
+      "properties": {
+        "by_connection": {
+          "$ref": "#/$defs/PersonConnectionLevel"
+        },
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "display_name": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Display Name",
+          "type": "string"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "name_variants": {
+          "items": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Name Variants",
+          "type": "array"
+        },
+        "professional_profiles": {
+          "items": {
+            "$ref": "#/$defs/ProfessionalProfile"
+          },
+          "title": "Professional Profiles",
+          "type": "array"
+        },
+        "public_role": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Public Role"
+        },
+        "specializations": {
+          "items": {
+            "maxLength": 300,
+            "minLength": 1,
+            "type": "string"
+          },
+          "title": "Specializations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "display_name",
+        "by_connection",
+        "confidence"
+      ],
+      "title": "Person",
+      "type": "object"
+    },
+    "PersonConnectionLevel": {
+      "enum": [
+        "confirmed",
+        "strong_connection",
+        "candidate"
+      ],
+      "title": "PersonConnectionLevel",
+      "type": "string"
+    },
+    "ProfessionalProfile": {
+      "additionalProperties": false,
+      "properties": {
+        "profile_type": {
+          "$ref": "#/$defs/ProfileType"
+        },
+        "url": {
+          "maxLength": 2048,
+          "minLength": 8,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "profile_type",
+        "url"
+      ],
+      "title": "ProfessionalProfile",
+      "type": "object"
+    },
+    "ProfileType": {
+      "enum": [
+        "linkedin",
+        "professional_website",
+        "github",
+        "artstation",
+        "itch_io"
+      ],
+      "title": "ProfileType",
+      "type": "string"
+    },
+    "Relation": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_ids": {
+          "items": {
+            "maxLength": 160,
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "company_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Company Id"
+        },
+        "confidence": {
+          "$ref": "#/$defs/ConfidenceLevel"
+        },
+        "ended_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Ended At"
+        },
+        "game_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Game Id"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "person_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Person Id"
+        },
+        "related_company_id": {
+          "anyOf": [
+            {
+              "maxLength": 160,
+              "minLength": 1,
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Related Company Id"
+        },
+        "relation_type": {
+          "$ref": "#/$defs/RelationType"
+        },
+        "role": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Role",
+          "type": "string"
+        },
+        "started_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Started At"
+        }
+      },
+      "required": [
+        "id",
+        "relation_type",
+        "role",
+        "confidence"
+      ],
+      "title": "Relation",
+      "type": "object"
+    },
+    "RelationType": {
+      "enum": [
+        "company_game",
+        "person_company",
+        "person_game",
+        "company_company"
+      ],
+      "title": "RelationType",
+      "type": "string"
+    },
+    "SearchLog": {
+      "additionalProperties": false,
+      "properties": {
+        "agent_name": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Agent Name",
+          "type": "string"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "maxLength": 2000,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        },
+        "finished_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finished At"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "language": {
+          "maxLength": 16,
+          "minLength": 2,
+          "title": "Language",
+          "type": "string"
+        },
+        "query": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Query",
+          "type": "string"
+        },
+        "result_urls": {
+          "items": {
+            "maxLength": 2048,
+            "minLength": 8,
+            "type": "string"
+          },
+          "title": "Result Urls",
+          "type": "array"
+        },
+        "source_family": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Source Family",
+          "type": "string"
+        },
+        "started_at": {
+          "format": "date-time",
+          "title": "Started At",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/SearchStatus"
+        }
+      },
+      "required": [
+        "id",
+        "query",
+        "language",
+        "source_family",
+        "status",
+        "started_at",
+        "agent_name"
+      ],
+      "title": "SearchLog",
+      "type": "object"
+    },
+    "SearchStatus": {
+      "enum": [
+        "completed",
+        "failed",
+        "blocked"
+      ],
+      "title": "SearchStatus",
+      "type": "string"
+    },
+    "Source": {
+      "additionalProperties": false,
+      "properties": {
+        "accessed_at": {
+          "format": "date-time",
+          "title": "Accessed At",
+          "type": "string"
+        },
+        "archived_url": {
+          "anyOf": [
+            {
+              "maxLength": 2048,
+              "minLength": 8,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Archived Url"
+        },
+        "id": {
+          "maxLength": 160,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "is_public": {
+          "const": true,
+          "default": true,
+          "title": "Is Public",
+          "type": "boolean"
+        },
+        "language": {
+          "anyOf": [
+            {
+              "maxLength": 16,
+              "minLength": 2,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Language"
+        },
+        "published_at": {
+          "anyOf": [
+            {
+              "format": "date-time",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Published At"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "maxLength": 300,
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "reliability": {
+          "$ref": "#/$defs/SourceReliability"
+        },
+        "source_type": {
+          "$ref": "#/$defs/SourceType"
+        },
+        "title": {
+          "maxLength": 300,
+          "minLength": 1,
+          "title": "Title",
+          "type": "string"
+        },
+        "url": {
+          "maxLength": 2048,
+          "minLength": 8,
+          "title": "Url",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "url",
+        "title",
+        "source_type",
+        "reliability",
+        "accessed_at"
+      ],
+      "title": "Source",
+      "type": "object"
+    },
+    "SourceReliability": {
+      "enum": [
+        "primary",
+        "reliable_secondary",
+        "supplementary"
+      ],
+      "title": "SourceReliability",
+      "type": "string"
+    },
+    "SourceType": {
+      "enum": [
+        "official_website",
+        "government_registry",
+        "official_store",
+        "official_credits",
+        "founder_interview",
+        "industry_database",
+        "industry_media",
+        "professional_profile",
+        "conference",
+        "web_archive",
+        "other_public"
+      ],
+      "title": "SourceType",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "One validated, importable unit of registry data.",
+  "properties": {
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "companies": {
+      "items": {
+        "$ref": "#/$defs/Company"
+      },
+      "title": "Companies",
+      "type": "array"
+    },
+    "contacts": {
+      "items": {
+        "$ref": "#/$defs/Contact"
+      },
+      "title": "Contacts",
+      "type": "array"
+    },
+    "games": {
+      "items": {
+        "$ref": "#/$defs/Game"
+      },
+      "title": "Games",
+      "type": "array"
+    },
+    "legal_entities": {
+      "items": {
+        "$ref": "#/$defs/LegalEntity"
+      },
+      "title": "Legal Entities",
+      "type": "array"
+    },
+    "merge_log": {
+      "items": {
+        "$ref": "#/$defs/MergeLog"
+      },
+      "title": "Merge Log",
+      "type": "array"
+    },
+    "people": {
+      "items": {
+        "$ref": "#/$defs/Person"
+      },
+      "title": "People",
+      "type": "array"
+    },
+    "relations": {
+      "items": {
+        "$ref": "#/$defs/Relation"
+      },
+      "title": "Relations",
+      "type": "array"
+    },
+    "search_log": {
+      "items": {
+        "$ref": "#/$defs/SearchLog"
+      },
+      "title": "Search Log",
+      "type": "array"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/Source"
+      },
+      "title": "Sources",
+      "type": "array"
+    }
+  },
+  "title": "RegistryBundle",
+  "type": "object"
+}

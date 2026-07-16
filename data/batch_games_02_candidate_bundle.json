@@ -1,0 +1,5514 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Bowmasters: Archery Shooting.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Bowmasters: Archery Shooting as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_47c0c443ced1c79d",
+          "source_type": "industry_database",
+          "title": "Bowmasters: Archery Shooting APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/bowmasters-archery-shooting/com.playgendary.bowmasters"
+        }
+      ],
+      "id": "game-b02-001-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Bowmasters.",
+      "status": "pending",
+      "subject_id": "relation_bd3018d42aa84223",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Bowmasters: Archery Shooting.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Bowmasters: Archery Shooting as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_47c0c443ced1c79d",
+          "source_type": "industry_database",
+          "title": "Bowmasters: Archery Shooting APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/bowmasters-archery-shooting/com.playgendary.bowmasters"
+        }
+      ],
+      "id": "game-b02-001-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Bowmasters is a released game.",
+      "status": "pending",
+      "subject_id": "game_ba50f950cd236602",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy－Fun Action Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy－Fun Action Game as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c1f5a6c9dac7028a",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy－Fun Action Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy%EF%BC%8Dfun-action-game/com.playgendary.kickthebuddy"
+        }
+      ],
+      "id": "game-b02-002-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Kick the Buddy.",
+      "status": "pending",
+      "subject_id": "relation_b3c6b1a2f4b74660",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy－Fun Action Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy－Fun Action Game as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c1f5a6c9dac7028a",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy－Fun Action Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy%EF%BC%8Dfun-action-game/com.playgendary.kickthebuddy"
+        }
+      ],
+      "id": "game-b02-002-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kick the Buddy is a released game.",
+      "status": "pending",
+      "subject_id": "game_cf5eba8d7c970979",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy: Second Kick.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy: Second Kick as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c730290145089f2d",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy: Second Kick APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy%3A-second-kick/com.playgendary.ktbremaster"
+        }
+      ],
+      "id": "game-b02-003-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Kick the Buddy: Second Kick.",
+      "status": "pending",
+      "subject_id": "relation_01e4c62dc28ea874",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy: Second Kick.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy: Second Kick as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c730290145089f2d",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy: Second Kick APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy%3A-second-kick/com.playgendary.ktbremaster"
+        }
+      ],
+      "id": "game-b02-003-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kick the Buddy: Second Kick is a released game.",
+      "status": "pending",
+      "subject_id": "game_f3c7f44ac23dde81",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Tomb of the Mask: Old Maze.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Tomb of the Mask: Old Maze as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42cbd0b438cb05a8",
+          "source_type": "industry_database",
+          "title": "Tomb of the Mask: Old Maze APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tomb-of-the-mask-old-maze/com.playgendary.tom"
+        }
+      ],
+      "id": "game-b02-004-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Tomb of the Mask.",
+      "status": "pending",
+      "subject_id": "relation_2414be094c596570",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Tomb of the Mask: Old Maze.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Tomb of the Mask: Old Maze as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42cbd0b438cb05a8",
+          "source_type": "industry_database",
+          "title": "Tomb of the Mask: Old Maze APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tomb-of-the-mask-old-maze/com.playgendary.tom"
+        }
+      ],
+      "id": "game-b02-004-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Tomb of the Mask is a released game.",
+      "status": "pending",
+      "subject_id": "game_868de90451b1f481",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy: Forever.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy: Forever as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c57a9bd74040b6bf",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy: Forever APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy-forever/com.playgendary.ktb2"
+        }
+      ],
+      "id": "game-b02-005-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Kick the Buddy: Forever.",
+      "status": "pending",
+      "subject_id": "relation_85c7d9e97d25c989",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Kick the Buddy: Forever.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Kick the Buddy: Forever as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c57a9bd74040b6bf",
+          "source_type": "industry_database",
+          "title": "Kick the Buddy: Forever APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/kick-the-buddy-forever/com.playgendary.ktb2"
+        }
+      ],
+      "id": "game-b02-005-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kick the Buddy: Forever is a released game.",
+      "status": "pending",
+      "subject_id": "game_e15eef7d8349aa2b",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Tomb of the Mask: Color Maze.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Tomb of the Mask: Color Maze as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9706820ad91e4ec9",
+          "source_type": "industry_database",
+          "title": "Tomb of the Mask: Color Maze APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tomb-of-the-mask-color-maze/com.playgendary.tombpaint"
+        }
+      ],
+      "id": "game-b02-006-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Tomb of the Mask: Color.",
+      "status": "pending",
+      "subject_id": "relation_194850c4bebb9074",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Tomb of the Mask: Color Maze.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Tomb of the Mask: Color Maze as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9706820ad91e4ec9",
+          "source_type": "industry_database",
+          "title": "Tomb of the Mask: Color Maze APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tomb-of-the-mask-color-maze/com.playgendary.tombpaint"
+        }
+      ],
+      "id": "game-b02-006-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Tomb of the Mask: Color is a released game.",
+      "status": "pending",
+      "subject_id": "game_833b98cb9d40224f",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Ultimate Bowmasters.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Ultimate Bowmasters as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_40ffd64c76665f45",
+          "source_type": "industry_database",
+          "title": "Ultimate Bowmasters APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/ultimate-bowmasters/com.playgendary.bowmastersremastered"
+        }
+      ],
+      "id": "game-b02-007-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary developed Ultimate Bowmasters.",
+      "status": "pending",
+      "subject_id": "relation_12b56d9eb468e7e7",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Playgendary Limited developer page lists Ultimate Bowmasters.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1e84dc937b012ff0",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Ultimate Bowmasters as developed by Playgendary Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_40ffd64c76665f45",
+          "source_type": "industry_database",
+          "title": "Ultimate Bowmasters APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/ultimate-bowmasters/com.playgendary.bowmastersremastered"
+        }
+      ],
+      "id": "game-b02-007-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ultimate Bowmasters is a released game.",
+      "status": "pending",
+      "subject_id": "game_c7e3fc2c075c3bf6",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists My Little Universe.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies My Little Universe as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_81fe530961a63003",
+          "source_type": "industry_database",
+          "title": "My Little Universe APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/my-little-universe/com.savetheworld.game"
+        }
+      ],
+      "id": "game-b02-008-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed My Little Universe.",
+      "status": "pending",
+      "subject_id": "relation_34d796a5f8823ba6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists My Little Universe.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies My Little Universe as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_81fe530961a63003",
+          "source_type": "industry_database",
+          "title": "My Little Universe APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/my-little-universe/com.savetheworld.game"
+        }
+      ],
+      "id": "game-b02-008-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "My Little Universe is a released game.",
+      "status": "pending",
+      "subject_id": "game_58af33e642b7000f",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists My Perfect Hotel.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies My Perfect Hotel as developed by SayGames LTD.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_18c12f2d26aa5f24",
+          "source_type": "industry_database",
+          "title": "My Perfect Hotel for iPhone - AppBrain",
+          "url": "https://www.appbrain.com/appstore/my-perfect-hotel/ios-1635760774"
+        }
+      ],
+      "id": "game-b02-009-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed My Perfect Hotel.",
+      "status": "pending",
+      "subject_id": "relation_321b0f8e7206e6d5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists My Perfect Hotel.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies My Perfect Hotel as developed by SayGames LTD.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_18c12f2d26aa5f24",
+          "source_type": "industry_database",
+          "title": "My Perfect Hotel for iPhone - AppBrain",
+          "url": "https://www.appbrain.com/appstore/my-perfect-hotel/ios-1635760774"
+        }
+      ],
+      "id": "game-b02-009-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "My Perfect Hotel is a released game.",
+      "status": "pending",
+      "subject_id": "game_39235ac5ee92be58",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Vehicle Masters.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Vehicle Masters as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b7ae25044d6cba1b",
+          "source_type": "industry_database",
+          "title": "Vehicle Masters APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/vehicle-masters/com.pd.vehiclemasters"
+        }
+      ],
+      "id": "game-b02-010-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Vehicle Masters.",
+      "status": "pending",
+      "subject_id": "relation_68d80339ac7541b6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Vehicle Masters.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Vehicle Masters as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b7ae25044d6cba1b",
+          "source_type": "industry_database",
+          "title": "Vehicle Masters APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/vehicle-masters/com.pd.vehiclemasters"
+        }
+      ],
+      "id": "game-b02-010-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vehicle Masters is a released game.",
+      "status": "pending",
+      "subject_id": "game_e0dfaa1966f4b656",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Stealth Master: Assassin Ninja.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Stealth Master: Assassin Ninja as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9b46114ea9bd05e9",
+          "source_type": "industry_database",
+          "title": "Stealth Master: Assassin Ninja APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/stealth-master-assassin-ninja/com.stealthgame.master"
+        }
+      ],
+      "id": "game-b02-011-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Stealth Master.",
+      "status": "pending",
+      "subject_id": "relation_93a5cb0f19b5a28e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Stealth Master: Assassin Ninja.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Stealth Master: Assassin Ninja as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9b46114ea9bd05e9",
+          "source_type": "industry_database",
+          "title": "Stealth Master: Assassin Ninja APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/stealth-master-assassin-ninja/com.stealthgame.master"
+        }
+      ],
+      "id": "game-b02-011-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Stealth Master is a released game.",
+      "status": "pending",
+      "subject_id": "game_a7accfa88ea4df07",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists DOP 2: Delete One Part.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies DOP 2: Delete One Part as developed by SayGames LTD.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ff5c32646b5828aa",
+          "source_type": "industry_database",
+          "title": "DOP 2: Delete One Part for iPhone - AppBrain",
+          "url": "https://www.appbrain.com/appstore/dop-2-delete-one-part/ios-1543160727"
+        }
+      ],
+      "id": "game-b02-012-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed DOP 2: Delete One Part.",
+      "status": "pending",
+      "subject_id": "relation_121d557e7334f237",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists DOP 2: Delete One Part.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies DOP 2: Delete One Part as developed by SayGames LTD.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ff5c32646b5828aa",
+          "source_type": "industry_database",
+          "title": "DOP 2: Delete One Part for iPhone - AppBrain",
+          "url": "https://www.appbrain.com/appstore/dop-2-delete-one-part/ios-1543160727"
+        }
+      ],
+      "id": "game-b02-012-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "DOP 2: Delete One Part is a released game.",
+      "status": "pending",
+      "subject_id": "game_d8f28c753045a82f",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Decor Life - Home Design Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Decor Life - Home Design Game as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cfdbafbf1ff99218",
+          "source_type": "industry_database",
+          "title": "Decor Life - Home Design Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/decor-life-home-design-game/com.decor.life"
+        }
+      ],
+      "id": "game-b02-013-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Decor Life.",
+      "status": "pending",
+      "subject_id": "relation_962d151ab58f02c4",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists Decor Life - Home Design Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Decor Life - Home Design Game as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cfdbafbf1ff99218",
+          "source_type": "industry_database",
+          "title": "Decor Life - Home Design Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/decor-life-home-design-game/com.decor.life"
+        }
+      ],
+      "id": "game-b02-013-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Decor Life is a released game.",
+      "status": "pending",
+      "subject_id": "game_b4d410a02247f9fc",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists TDS - Tower Destiny Survive.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies TDS - Tower Destiny Survive as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_52cf7294d39607fa",
+          "source_type": "industry_database",
+          "title": "TDS - Tower Destiny Survive APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tds-tower-destiny-survive/com.playstrom.hero.tower"
+        }
+      ],
+      "id": "game-b02-014-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed TDS - Tower Destiny Survive.",
+      "status": "pending",
+      "subject_id": "relation_68b67e2a9ca36523",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's SayGames Ltd developer page lists TDS - Tower Destiny Survive.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e1d6236350ec9eda",
+          "source_type": "official_store",
+          "title": "Android Apps by SayGames Ltd on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies TDS - Tower Destiny Survive as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_52cf7294d39607fa",
+          "source_type": "industry_database",
+          "title": "TDS - Tower Destiny Survive APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/tds-tower-destiny-survive/com.playstrom.hero.tower"
+        }
+      ],
+      "id": "game-b02-014-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "TDS - Tower Destiny Survive is a released game.",
+      "status": "pending",
+      "subject_id": "game_66566ab1f8691e49",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Dreamdale - Fairy Adventure by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_548e42a24f0d87b0",
+          "source_type": "official_store",
+          "title": "Dreamdale - Fairy Adventure - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.dream.dale"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Dreamdale - Fairy Adventure as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7ced1095f78f86",
+          "source_type": "industry_database",
+          "title": "Dreamdale - Fairy Adventure APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/dreamdale-fairy-adventure/com.dream.dale"
+        }
+      ],
+      "id": "game-b02-015-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Dreamdale.",
+      "status": "pending",
+      "subject_id": "relation_29fd4d7d6d0a89df",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Dreamdale - Fairy Adventure by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_548e42a24f0d87b0",
+          "source_type": "official_store",
+          "title": "Dreamdale - Fairy Adventure - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.dream.dale"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Dreamdale - Fairy Adventure as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7ced1095f78f86",
+          "source_type": "industry_database",
+          "title": "Dreamdale - Fairy Adventure APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/dreamdale-fairy-adventure/com.dream.dale"
+        }
+      ],
+      "id": "game-b02-015-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dreamdale is a released game.",
+      "status": "pending",
+      "subject_id": "game_98e0ea5b9f2a7968",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Drive and Park by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_dbbe1bcdc1fcbe84",
+          "source_type": "official_store",
+          "title": "Drive and Park - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.parking.game"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Drive and Park as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e63994b6022355e",
+          "source_type": "industry_database",
+          "title": "Drive and Park APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/drive-and-park/com.parking.game"
+        }
+      ],
+      "id": "game-b02-016-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Drive and Park.",
+      "status": "pending",
+      "subject_id": "relation_7cdcd6f6b9531748",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Drive and Park by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_dbbe1bcdc1fcbe84",
+          "source_type": "official_store",
+          "title": "Drive and Park - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.parking.game"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Drive and Park as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e63994b6022355e",
+          "source_type": "industry_database",
+          "title": "Drive and Park APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/drive-and-park/com.parking.game"
+        }
+      ],
+      "id": "game-b02-016-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Drive and Park is a released game.",
+      "status": "pending",
+      "subject_id": "game_4b93ad057109f74d",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Twist Hit! by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_52348708f53d90f4",
+          "source_type": "official_store",
+          "title": "Twist Hit! - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.twist.hit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Twist Hit! as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_aee95ab561e14c4c",
+          "source_type": "industry_database",
+          "title": "Twist Hit! APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/twist-hit/com.twist.hit"
+        }
+      ],
+      "id": "game-b02-017-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Twist Hit!.",
+      "status": "pending",
+      "subject_id": "relation_0d1cd23cc98223d7",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Twist Hit! by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_52348708f53d90f4",
+          "source_type": "official_store",
+          "title": "Twist Hit! - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.twist.hit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Twist Hit! as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_aee95ab561e14c4c",
+          "source_type": "industry_database",
+          "title": "Twist Hit! APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/twist-hit/com.twist.hit"
+        }
+      ],
+      "id": "game-b02-017-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Twist Hit! is a released game.",
+      "status": "pending",
+      "subject_id": "game_d7e00446cb38e419",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Train Taxi by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_527b66509d1607c2",
+          "source_type": "official_store",
+          "title": "Train Taxi - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.train.taxi"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Train Taxi as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ee4a64b15ef2b83",
+          "source_type": "industry_database",
+          "title": "Train Taxi APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/train-taxi/com.train.taxi"
+        }
+      ],
+      "id": "game-b02-018-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Train Taxi.",
+      "status": "pending",
+      "subject_id": "relation_5e713a9aa5ef6f2e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Train Taxi by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_527b66509d1607c2",
+          "source_type": "official_store",
+          "title": "Train Taxi - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.train.taxi"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Train Taxi as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ee4a64b15ef2b83",
+          "source_type": "industry_database",
+          "title": "Train Taxi APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/train-taxi/com.train.taxi"
+        }
+      ],
+      "id": "game-b02-018-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Train Taxi is a released game.",
+      "status": "pending",
+      "subject_id": "game_279a345cd549fc6b",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Perfect Slices by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9acb17dc81afbc52",
+          "source_type": "official_store",
+          "title": "Perfect Slices - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.perfect.slices"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Perfect Slices as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f2742d296d523038",
+          "source_type": "industry_database",
+          "title": "Perfect Slices APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/perfect-slices/com.perfect.slices"
+        }
+      ],
+      "id": "game-b02-019-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Perfect Slices.",
+      "status": "pending",
+      "subject_id": "relation_370415aff75dc756",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Perfect Slices by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9acb17dc81afbc52",
+          "source_type": "official_store",
+          "title": "Perfect Slices - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.perfect.slices"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Perfect Slices as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f2742d296d523038",
+          "source_type": "industry_database",
+          "title": "Perfect Slices APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/perfect-slices/com.perfect.slices"
+        }
+      ],
+      "id": "game-b02-019-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Perfect Slices is a released game.",
+      "status": "pending",
+      "subject_id": "game_727187a273375b5e",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Johnny Trigger: Action Shooter by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_90803b85c06b77c3",
+          "source_type": "official_store",
+          "title": "Johnny Trigger: Action Shooter - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.time.trigger"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Johnny Trigger: Action Shooter as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1198035e6f757bc7",
+          "source_type": "industry_database",
+          "title": "Johnny Trigger: Action Shooter APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/johnny-trigger-action-shooter/com.time.trigger"
+        }
+      ],
+      "id": "game-b02-020-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames developed Johnny Trigger.",
+      "status": "pending",
+      "subject_id": "relation_18f03177493bb975",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Johnny Trigger: Action Shooter by developer SayGames Ltd.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_90803b85c06b77c3",
+          "source_type": "official_store",
+          "title": "Johnny Trigger: Action Shooter - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.time.trigger"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Johnny Trigger: Action Shooter as developed by SayGames Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1198035e6f757bc7",
+          "source_type": "industry_database",
+          "title": "Johnny Trigger: Action Shooter APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/johnny-trigger-action-shooter/com.time.trigger"
+        }
+      ],
+      "id": "game-b02-020-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Johnny Trigger is a released game.",
+      "status": "pending",
+      "subject_id": "game_2f678d55e2c439d6",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Pixel Art - Color by Number.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Pixel Art - Color by Number as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9d2b03a9abe9e80a",
+          "source_type": "industry_database",
+          "title": "Pixel Art - Color by Number APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/pixel-art-color-by-number/com.europosit.pixelcoloring"
+        }
+      ],
+      "id": "game-b02-021-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Pixel Art - Color by Number.",
+      "status": "pending",
+      "subject_id": "relation_ab4e40a46fa94143",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Pixel Art - Color by Number.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Pixel Art - Color by Number as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9d2b03a9abe9e80a",
+          "source_type": "industry_database",
+          "title": "Pixel Art - Color by Number APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/pixel-art-color-by-number/com.europosit.pixelcoloring"
+        }
+      ],
+      "id": "game-b02-021-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pixel Art - Color by Number is a released game.",
+      "status": "pending",
+      "subject_id": "game_b98a83eb9e9e1d49",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Arrow Puzzle: Tap Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Arrow Puzzle: Tap Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_845d428de05a5984",
+          "source_type": "industry_database",
+          "title": "Arrow Puzzle: Tap Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/arrow-puzzle-tap-puzzle-games/com.easybrain.arrow.puzzle.game"
+        }
+      ],
+      "id": "game-b02-022-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Arrow Puzzle: Tap Puzzle Games.",
+      "status": "pending",
+      "subject_id": "relation_3bab24b9775c7c84",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Arrow Puzzle: Tap Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Arrow Puzzle: Tap Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_845d428de05a5984",
+          "source_type": "industry_database",
+          "title": "Arrow Puzzle: Tap Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/arrow-puzzle-tap-puzzle-games/com.easybrain.arrow.puzzle.game"
+        }
+      ],
+      "id": "game-b02-022-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Arrow Puzzle: Tap Puzzle Games is a released game.",
+      "status": "pending",
+      "subject_id": "game_2e389c4f2b2bdddb",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Crossword Master - Word Puzzle.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Crossword Master - Word Puzzle as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e4a71d0a6b3fc119",
+          "source_type": "industry_database",
+          "title": "Crossword Master - Word Puzzle APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/crossword-master-word-puzzle/com.easybrain.crossword.puzzles"
+        }
+      ],
+      "id": "game-b02-023-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Crossword Master - Word Puzzle.",
+      "status": "pending",
+      "subject_id": "relation_9acdf76113a9e47e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Crossword Master - Word Puzzle.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Crossword Master - Word Puzzle as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e4a71d0a6b3fc119",
+          "source_type": "industry_database",
+          "title": "Crossword Master - Word Puzzle APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/crossword-master-word-puzzle/com.easybrain.crossword.puzzles"
+        }
+      ],
+      "id": "game-b02-023-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Crossword Master - Word Puzzle is a released game.",
+      "status": "pending",
+      "subject_id": "game_8f256463f8f766a9",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Brick Blast - Ball Breaker.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Brick Blast - Ball Breaker as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e04067c735154551",
+          "source_type": "industry_database",
+          "title": "Brick Blast - Ball Breaker APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/brick-blast-ball-breaker/com.easybrain.brick.balls.blast"
+        }
+      ],
+      "id": "game-b02-024-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Brick Blast - Ball Breaker.",
+      "status": "pending",
+      "subject_id": "relation_ba22d0bd5970b7c9",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Brick Blast - Ball Breaker.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Brick Blast - Ball Breaker as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e04067c735154551",
+          "source_type": "industry_database",
+          "title": "Brick Blast - Ball Breaker APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/brick-blast-ball-breaker/com.easybrain.brick.balls.blast"
+        }
+      ],
+      "id": "game-b02-024-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Brick Blast - Ball Breaker is a released game.",
+      "status": "pending",
+      "subject_id": "game_0b8877131e0b8002",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Number Match - Number Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Number Match - Number Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_64a5ef09e13008dd",
+          "source_type": "industry_database",
+          "title": "Number Match - Number Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/number-match-number-games/com.easybrain.number.puzzle.game"
+        }
+      ],
+      "id": "game-b02-025-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Number Match - Number Games.",
+      "status": "pending",
+      "subject_id": "relation_457ab18578b7a4df",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Number Match - Number Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Number Match - Number Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_64a5ef09e13008dd",
+          "source_type": "industry_database",
+          "title": "Number Match - Number Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/number-match-number-games/com.easybrain.number.puzzle.game"
+        }
+      ],
+      "id": "game-b02-025-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Number Match - Number Games is a released game.",
+      "status": "pending",
+      "subject_id": "game_52096b0ddaa6f6e7",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Sudoku.com - Classic Sudoku.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Sudoku.com - Classic Sudoku as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_302ababd1f3e4851",
+          "source_type": "industry_database",
+          "title": "Sudoku.com - Classic Sudoku APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/sudoku-com-classic-sudoku/com.easybrain.sudoku.android"
+        }
+      ],
+      "id": "game-b02-026-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Sudoku.com.",
+      "status": "pending",
+      "subject_id": "relation_d8462fb2b7b936c3",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Sudoku.com - Classic Sudoku.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Sudoku.com - Classic Sudoku as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_302ababd1f3e4851",
+          "source_type": "industry_database",
+          "title": "Sudoku.com - Classic Sudoku APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/sudoku-com-classic-sudoku/com.easybrain.sudoku.android"
+        }
+      ],
+      "id": "game-b02-026-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sudoku.com is a released game.",
+      "status": "pending",
+      "subject_id": "game_e81c0f5949cb8360",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Blockudoku®: Block Puzzle Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Blockudoku®: Block Puzzle Game as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ef8c7fa64bd931f",
+          "source_type": "industry_database",
+          "title": "Blockudoku®: Block Puzzle Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/blockudoku%C2%AE-block-puzzle-game/com.easybrain.block.puzzle.games"
+        }
+      ],
+      "id": "game-b02-027-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Blockudoku.",
+      "status": "pending",
+      "subject_id": "relation_1641858cfd5264c9",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Blockudoku®: Block Puzzle Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Blockudoku®: Block Puzzle Game as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ef8c7fa64bd931f",
+          "source_type": "industry_database",
+          "title": "Blockudoku®: Block Puzzle Game APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/blockudoku%C2%AE-block-puzzle-game/com.easybrain.block.puzzle.games"
+        }
+      ],
+      "id": "game-b02-027-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Blockudoku is a released game.",
+      "status": "pending",
+      "subject_id": "game_e152ee32777828fe",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Jigsaw Puzzles - Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Jigsaw Puzzles - Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2020a3d34babbec7",
+          "source_type": "industry_database",
+          "title": "Jigsaw Puzzles - Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/jigsaw-puzzles-puzzle-games/com.easybrain.jigsaw.puzzles"
+        }
+      ],
+      "id": "game-b02-028-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Jigsaw Puzzles - Puzzle Games.",
+      "status": "pending",
+      "subject_id": "relation_50eba3ea6f898af6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Jigsaw Puzzles - Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Jigsaw Puzzles - Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2020a3d34babbec7",
+          "source_type": "industry_database",
+          "title": "Jigsaw Puzzles - Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/jigsaw-puzzles-puzzle-games/com.easybrain.jigsaw.puzzles"
+        }
+      ],
+      "id": "game-b02-028-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Jigsaw Puzzles - Puzzle Games is a released game.",
+      "status": "pending",
+      "subject_id": "game_9435969a1abee937",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Drum Pad Machine - beat maker.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Drum Pad Machine - beat maker as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_53e9fe11040cfdef",
+          "source_type": "industry_database",
+          "title": "Drum Pad Machine - beat maker APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/drum-pad-machine-beat-maker/com.agminstruments.drumpadmachine"
+        }
+      ],
+      "id": "game-b02-029-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Drum Pad Machine - beat maker.",
+      "status": "pending",
+      "subject_id": "relation_a4d0be3ad08e37f4",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Drum Pad Machine - beat maker.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Drum Pad Machine - beat maker as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_53e9fe11040cfdef",
+          "source_type": "industry_database",
+          "title": "Drum Pad Machine - beat maker APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/drum-pad-machine-beat-maker/com.agminstruments.drumpadmachine"
+        }
+      ],
+      "id": "game-b02-029-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Drum Pad Machine - beat maker is a released game.",
+      "status": "pending",
+      "subject_id": "game_538af9391de89e6d",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Nonogram.com - Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Nonogram.com - Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_84552a8acbb3ab44",
+          "source_type": "industry_database",
+          "title": "Nonogram.com - Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/nonogram-com-puzzle-games/com.easybrain.nonogram"
+        }
+      ],
+      "id": "game-b02-030-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Nonogram.com.",
+      "status": "pending",
+      "subject_id": "relation_4a3c16afeeaf8d95",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's Easybrain developer page lists Nonogram.com - Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6825165e1c5268cf",
+          "source_type": "official_store",
+          "title": "Android Apps by Easybrain on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Nonogram.com - Puzzle Games as developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_84552a8acbb3ab44",
+          "source_type": "industry_database",
+          "title": "Nonogram.com - Puzzle Games APK Download - AppBrain",
+          "url": "https://www.appbrain.com/app/nonogram-com-puzzle-games/com.easybrain.nonogram"
+        }
+      ],
+      "id": "game-b02-030-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Nonogram.com is a released game.",
+      "status": "pending",
+      "subject_id": "game_ec6c9f9cb6e39486",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Klondike Adventures: Farm Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Klondike Adventures.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_839e7d2cd71a5e01",
+          "source_type": "industry_database",
+          "title": "Klondike Adventures Release Information for Android - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+        }
+      ],
+      "id": "game-b02-031-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR developed Klondike Adventures.",
+      "status": "pending",
+      "subject_id": "relation_a356d200c0add86c",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Klondike Adventures: Farm Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Klondike Adventures.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_839e7d2cd71a5e01",
+          "source_type": "industry_database",
+          "title": "Klondike Adventures Release Information for Android - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+        }
+      ],
+      "id": "game-b02-031-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Klondike Adventures is a released game.",
+      "status": "pending",
+      "subject_id": "game_7c6806d2d32d3cca",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Zombie Castaways.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Zombie Castaways.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e5285df256563052",
+          "source_type": "industry_database",
+          "title": "Zombie Castaways for iPhone/iPad - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+        }
+      ],
+      "id": "game-b02-032-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR developed Zombie Castaways.",
+      "status": "pending",
+      "subject_id": "relation_1b47c47c5582bbd8",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Zombie Castaways.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Zombie Castaways.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e5285df256563052",
+          "source_type": "industry_database",
+          "title": "Zombie Castaways for iPhone/iPad - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+        }
+      ],
+      "id": "game-b02-032-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Zombie Castaways is a released game.",
+      "status": "pending",
+      "subject_id": "game_e9edffd51f4fb5c4",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Atlantis Odyssey: Adventure.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "RAWG identifies VIZOR APPS as developer of Atlantis Odyssey.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_86cdfc62550bfa47",
+          "source_type": "industry_database",
+          "title": "Atlantis Odyssey on RAWG",
+          "url": "https://rawg.io/games/atlantis-odyssey"
+        }
+      ],
+      "id": "game-b02-033-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR developed Atlantis Odyssey.",
+      "status": "pending",
+      "subject_id": "relation_cd03c98f4144b5ce",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Atlantis Odyssey: Adventure.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "RAWG identifies VIZOR APPS as developer of Atlantis Odyssey.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_86cdfc62550bfa47",
+          "source_type": "industry_database",
+          "title": "Atlantis Odyssey on RAWG",
+          "url": "https://rawg.io/games/atlantis-odyssey"
+        }
+      ],
+      "id": "game-b02-033-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Atlantis Odyssey is a released game.",
+      "status": "pending",
+      "subject_id": "game_05bf32639fae082c",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Mahjong Treasure Quest: Club.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Mahjong Treasure Quest.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_db9d3af46a9f9e04",
+          "source_type": "industry_database",
+          "title": "Mahjong Treasure Quest for iPhone/iPad - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/iphone/190419-mahjong-treasure-quest"
+        }
+      ],
+      "id": "game-b02-034-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR developed Mahjong Treasure Quest.",
+      "status": "pending",
+      "subject_id": "relation_5a516ad6a6965e1a",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's VIZOR APPS LTD. developer page lists Mahjong Treasure Quest: Club.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c6ccce4ae6b9e1b8",
+          "source_type": "official_store",
+          "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies VIZOR APPS as developer of Mahjong Treasure Quest.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_db9d3af46a9f9e04",
+          "source_type": "industry_database",
+          "title": "Mahjong Treasure Quest for iPhone/iPad - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/iphone/190419-mahjong-treasure-quest"
+        }
+      ],
+      "id": "game-b02-034-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mahjong Treasure Quest is a released game.",
+      "status": "pending",
+      "subject_id": "game_f65c65c96ff543be",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Steel Monkeys",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam lists Steel Monkeys as developer of I, Gladiator.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4964393ae1b32887",
+          "source_type": "official_store",
+          "title": "I, Gladiator on Steam",
+          "url": "https://store.steampowered.com/app/339700/I_Gladiator"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies Steel Monkeys as developer of I, Gladiator.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_04acdd7a3e455871",
+          "source_type": "industry_database",
+          "title": "I, Gladiator Release Information for PC - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+        }
+      ],
+      "id": "game-b02-035-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Steel Monkeys developed I, Gladiator.",
+      "status": "pending",
+      "subject_id": "relation_db47b3ac8c4ee874",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam lists Steel Monkeys as developer of I, Gladiator.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4964393ae1b32887",
+          "source_type": "official_store",
+          "title": "I, Gladiator on Steam",
+          "url": "https://store.steampowered.com/app/339700/I_Gladiator"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies Steel Monkeys as developer of I, Gladiator.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_04acdd7a3e455871",
+          "source_type": "industry_database",
+          "title": "I, Gladiator Release Information for PC - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+        }
+      ],
+      "id": "game-b02-035-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "I, Gladiator is a released game.",
+      "status": "pending",
+      "subject_id": "game_aaf669971bc8e087",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Steel Monkeys",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam lists Steel Monkeys as developer of Post Apocalyptic Mayhem.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_94d133245edc06f7",
+          "source_type": "official_store",
+          "title": "Post Apocalyptic Mayhem on Steam",
+          "url": "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies Steel Monkeys as developer of PAM: Post Apocalyptic Mayhem.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b1d4d4a1f1ca31e6",
+          "source_type": "industry_database",
+          "title": "PAM: Post Apocalyptic Mayhem Release Information for PC - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+        }
+      ],
+      "id": "game-b02-036-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Steel Monkeys developed PAM: Post Apocalyptic Mayhem.",
+      "status": "pending",
+      "subject_id": "relation_9608ae904a123ac6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam lists Steel Monkeys as developer of Post Apocalyptic Mayhem.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_94d133245edc06f7",
+          "source_type": "official_store",
+          "title": "Post Apocalyptic Mayhem on Steam",
+          "url": "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies Steel Monkeys as developer of PAM: Post Apocalyptic Mayhem.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b1d4d4a1f1ca31e6",
+          "source_type": "industry_database",
+          "title": "PAM: Post Apocalyptic Mayhem Release Information for PC - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+        }
+      ],
+      "id": "game-b02-036-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "PAM: Post Apocalyptic Mayhem is a released game.",
+      "status": "pending",
+      "subject_id": "game_e9572110cac9ac1d",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Bermuda Adventures Farm Island.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies BELKA GAMES as developer of Bermuda Adventures Farm Island.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_36ee7cb7c939b7ab",
+          "source_type": "industry_database",
+          "title": "Bermuda Adventures Farm Island Release Information for Android - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+        }
+      ],
+      "id": "game-b02-037-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games developed Bermuda Adventures Farm Island.",
+      "status": "pending",
+      "subject_id": "relation_3ea60b2fd58376b6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Bermuda Adventures Farm Island.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameFAQs identifies BELKA GAMES as developer of Bermuda Adventures Farm Island.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_36ee7cb7c939b7ab",
+          "source_type": "industry_database",
+          "title": "Bermuda Adventures Farm Island Release Information for Android - GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+        }
+      ],
+      "id": "game-b02-037-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Bermuda Adventures Farm Island is a released game.",
+      "status": "pending",
+      "subject_id": "game_4300952aa245e453",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Roger That: Merge Adventure!",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GamingonPhone identifies Roger That! as a game from Belka Games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_d79c21828613bd4f",
+          "source_type": "industry_media",
+          "title": "Belka Games announces Roger That! - GamingonPhone via GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/news?id=120095"
+        }
+      ],
+      "id": "game-b02-038-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games developed Roger That: Merge Adventure!.",
+      "status": "pending",
+      "subject_id": "relation_a1606598810cdc04",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Roger That: Merge Adventure!",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GamingonPhone identifies Roger That! as a game from Belka Games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_d79c21828613bd4f",
+          "source_type": "industry_media",
+          "title": "Belka Games announces Roger That! - GamingonPhone via GameFAQs",
+          "url": "https://gamefaqs.gamespot.com/news?id=120095"
+        }
+      ],
+      "id": "game-b02-038-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Roger That: Merge Adventure! is a released game.",
+      "status": "pending",
+      "subject_id": "game_5573790ab8e55543",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Train of Hope: Survival Game by developer BELKA GAMES.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_08c3af86fe94743d",
+          "source_type": "official_store",
+          "title": "Train of Hope: Survival Game - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "VGTimes identifies Belka Games as developer of Train of Hope.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_616b8f60314f487a",
+          "source_type": "industry_database",
+          "title": "Train of Hope - VGTimes",
+          "url": "https://vgtimes.com/games/train-of-hope"
+        }
+      ],
+      "id": "game-b02-039-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games developed Train of Hope: Survival Game.",
+      "status": "pending",
+      "subject_id": "relation_5d6e326e468e1e2e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Train of Hope: Survival Game by developer BELKA GAMES.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_08c3af86fe94743d",
+          "source_type": "official_store",
+          "title": "Train of Hope: Survival Game - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "VGTimes identifies Belka Games as developer of Train of Hope.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_616b8f60314f487a",
+          "source_type": "industry_database",
+          "title": "Train of Hope - VGTimes",
+          "url": "https://vgtimes.com/games/train-of-hope"
+        }
+      ],
+      "id": "game-b02-039-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Train of Hope: Survival Game is a released game.",
+      "status": "pending",
+      "subject_id": "game_601df2de9270b5a9",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Color Cube Match: Sort Puzzle.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BlueStacks identifies Color Cube Match: Sort Puzzle as a game from BELKA GAMES.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_63bf0fa376eafeb4",
+          "source_type": "industry_database",
+          "title": "Color Cube Match: Sort Puzzle on PC with BlueStacks",
+          "url": "https://www.bluestacks.com/apps/puzzle/color-cube-match-on-pc.html"
+        }
+      ],
+      "id": "game-b02-040-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games developed Color Cube Match: Sort Puzzle.",
+      "status": "pending",
+      "subject_id": "relation_2c2b4cb06f9da4ac",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play's BELKA GAMES developer page lists Color Cube Match: Sort Puzzle.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e74c1e8daa3d29ab",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BlueStacks identifies Color Cube Match: Sort Puzzle as a game from BELKA GAMES.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_63bf0fa376eafeb4",
+          "source_type": "industry_database",
+          "title": "Color Cube Match: Sort Puzzle on PC with BlueStacks",
+          "url": "https://www.bluestacks.com/apps/puzzle/color-cube-match-on-pc.html"
+        }
+      ],
+      "id": "game-b02-040-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Color Cube Match: Sort Puzzle is a released game.",
+      "status": "pending",
+      "subject_id": "game_7715d1b457e31816",
+      "subject_type": "game"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [
+    {
+      "aliases": [
+        "Atlantis Odyssey: Adventure"
+      ],
+      "claim_ids": [
+        "game-b02-033-identity"
+      ],
+      "confidence": "C",
+      "id": "game_05bf32639fae082c",
+      "official_url": "https://play.google.com/store/apps/dev?id=8530020481101400394",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.vizorapps.atlantis"
+      },
+      "title": "Atlantis Odyssey"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-024-identity"
+      ],
+      "confidence": "C",
+      "id": "game_0b8877131e0b8002",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.brick.balls.blast"
+      },
+      "title": "Brick Blast - Ball Breaker"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-018-identity"
+      ],
+      "confidence": "C",
+      "id": "game_279a345cd549fc6b",
+      "official_url": "https://play.google.com/store/apps/details?id=com.train.taxi",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.train.taxi"
+      },
+      "title": "Train Taxi"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-022-identity"
+      ],
+      "confidence": "C",
+      "id": "game_2e389c4f2b2bdddb",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.arrow.puzzle.game"
+      },
+      "title": "Arrow Puzzle: Tap Puzzle Games"
+    },
+    {
+      "aliases": [
+        "Johnny Trigger: Action Shooter"
+      ],
+      "claim_ids": [
+        "game-b02-020-identity"
+      ],
+      "confidence": "C",
+      "id": "game_2f678d55e2c439d6",
+      "official_url": "https://play.google.com/store/apps/details?id=com.time.trigger",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.time.trigger"
+      },
+      "title": "Johnny Trigger"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-009-identity"
+      ],
+      "confidence": "C",
+      "id": "game_39235ac5ee92be58",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "app_store": "1635760774",
+        "google_play": "com.master.hotelgame"
+      },
+      "title": "My Perfect Hotel"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-037-identity"
+      ],
+      "confidence": "C",
+      "id": "game_4300952aa245e453",
+      "official_url": "https://play.google.com/store/apps/dev?id=6293068219283584514",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.samfinaco.paradise"
+      },
+      "title": "Bermuda Adventures Farm Island"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-016-identity"
+      ],
+      "confidence": "C",
+      "id": "game_4b93ad057109f74d",
+      "official_url": "https://play.google.com/store/apps/details?id=com.parking.game",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.parking.game"
+      },
+      "title": "Drive and Park"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-025-identity"
+      ],
+      "confidence": "C",
+      "id": "game_52096b0ddaa6f6e7",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.number.puzzle.game"
+      },
+      "title": "Number Match - Number Games"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-029-identity"
+      ],
+      "confidence": "C",
+      "id": "game_538af9391de89e6d",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.agminstruments.drumpadmachine"
+      },
+      "title": "Drum Pad Machine - beat maker"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-038-identity"
+      ],
+      "confidence": "C",
+      "id": "game_5573790ab8e55543",
+      "official_url": "https://play.google.com/store/apps/dev?id=6293068219283584514",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.belkagames.mwe"
+      },
+      "title": "Roger That: Merge Adventure!"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-008-identity"
+      ],
+      "confidence": "C",
+      "id": "game_58af33e642b7000f",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.savetheworld.game"
+      },
+      "title": "My Little Universe"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-039-identity"
+      ],
+      "confidence": "C",
+      "id": "game_601df2de9270b5a9",
+      "official_url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.samfinaco.tos"
+      },
+      "title": "Train of Hope: Survival Game"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-014-identity"
+      ],
+      "confidence": "C",
+      "id": "game_66566ab1f8691e49",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playstrom.hero.tower"
+      },
+      "title": "TDS - Tower Destiny Survive"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-019-identity"
+      ],
+      "confidence": "C",
+      "id": "game_727187a273375b5e",
+      "official_url": "https://play.google.com/store/apps/details?id=com.perfect.slices",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.perfect.slices"
+      },
+      "title": "Perfect Slices"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-040-identity"
+      ],
+      "confidence": "C",
+      "id": "game_7715d1b457e31816",
+      "official_url": "https://play.google.com/store/apps/dev?id=6293068219283584514",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.belkagames.mc"
+      },
+      "title": "Color Cube Match: Sort Puzzle"
+    },
+    {
+      "aliases": [
+        "Klondike Adventures: Farm Game"
+      ],
+      "claim_ids": [
+        "game-b02-031-identity"
+      ],
+      "confidence": "C",
+      "id": "game_7c6806d2d32d3cca",
+      "official_url": "https://play.google.com/store/apps/dev?id=8530020481101400394",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.vizorapps.klondike"
+      },
+      "title": "Klondike Adventures"
+    },
+    {
+      "aliases": [
+        "Tomb of the Mask: Color Maze"
+      ],
+      "claim_ids": [
+        "game-b02-006-identity"
+      ],
+      "confidence": "C",
+      "id": "game_833b98cb9d40224f",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.tombpaint"
+      },
+      "title": "Tomb of the Mask: Color"
+    },
+    {
+      "aliases": [
+        "Tomb of the Mask: Old Maze"
+      ],
+      "claim_ids": [
+        "game-b02-004-identity"
+      ],
+      "confidence": "C",
+      "id": "game_868de90451b1f481",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.tom"
+      },
+      "title": "Tomb of the Mask"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-023-identity"
+      ],
+      "confidence": "C",
+      "id": "game_8f256463f8f766a9",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.crossword.puzzles"
+      },
+      "title": "Crossword Master - Word Puzzle"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-028-identity"
+      ],
+      "confidence": "C",
+      "id": "game_9435969a1abee937",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.jigsaw.puzzles"
+      },
+      "title": "Jigsaw Puzzles - Puzzle Games"
+    },
+    {
+      "aliases": [
+        "Dreamdale - Fairy Adventure"
+      ],
+      "claim_ids": [
+        "game-b02-015-identity"
+      ],
+      "confidence": "C",
+      "id": "game_98e0ea5b9f2a7968",
+      "official_url": "https://play.google.com/store/apps/details?id=com.dream.dale",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.dream.dale"
+      },
+      "title": "Dreamdale"
+    },
+    {
+      "aliases": [
+        "Stealth Master: Assassin Ninja"
+      ],
+      "claim_ids": [
+        "game-b02-011-identity"
+      ],
+      "confidence": "C",
+      "id": "game_a7accfa88ea4df07",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.stealthgame.master"
+      },
+      "title": "Stealth Master"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-035-identity"
+      ],
+      "confidence": "C",
+      "id": "game_aaf669971bc8e087",
+      "official_url": "https://store.steampowered.com/app/339700/I_Gladiator",
+      "platforms": [
+        "PC"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "steam": "339700"
+      },
+      "title": "I, Gladiator"
+    },
+    {
+      "aliases": [
+        "Decor Life - Home Design Game"
+      ],
+      "claim_ids": [
+        "game-b02-013-identity"
+      ],
+      "confidence": "C",
+      "id": "game_b4d410a02247f9fc",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.decor.life"
+      },
+      "title": "Decor Life"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-021-identity"
+      ],
+      "confidence": "C",
+      "id": "game_b98a83eb9e9e1d49",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.europosit.pixelcoloring"
+      },
+      "title": "Pixel Art - Color by Number"
+    },
+    {
+      "aliases": [
+        "Bowmasters: Archery Shooting"
+      ],
+      "claim_ids": [
+        "game-b02-001-identity"
+      ],
+      "confidence": "C",
+      "id": "game_ba50f950cd236602",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.bowmasters"
+      },
+      "title": "Bowmasters"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-007-identity"
+      ],
+      "confidence": "C",
+      "id": "game_c7e3fc2c075c3bf6",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.bowmastersremastered"
+      },
+      "title": "Ultimate Bowmasters"
+    },
+    {
+      "aliases": [
+        "Kick the Buddy－Fun Action Game"
+      ],
+      "claim_ids": [
+        "game-b02-002-identity"
+      ],
+      "confidence": "C",
+      "id": "game_cf5eba8d7c970979",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.kickthebuddy"
+      },
+      "title": "Kick the Buddy"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-017-identity"
+      ],
+      "confidence": "C",
+      "id": "game_d7e00446cb38e419",
+      "official_url": "https://play.google.com/store/apps/details?id=com.twist.hit",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.twist.hit"
+      },
+      "title": "Twist Hit!"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-012-identity"
+      ],
+      "confidence": "C",
+      "id": "game_d8f28c753045a82f",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "app_store": "1543160727",
+        "google_play": "com.dop2.delete.one.part"
+      },
+      "title": "DOP 2: Delete One Part"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-010-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e0dfaa1966f4b656",
+      "official_url": "https://play.google.com/store/apps/dev?id=6392896734092635573",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.pd.vehiclemasters"
+      },
+      "title": "Vehicle Masters"
+    },
+    {
+      "aliases": [
+        "Blockudoku®: Block Puzzle Game"
+      ],
+      "claim_ids": [
+        "game-b02-027-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e152ee32777828fe",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.block.puzzle.games"
+      },
+      "title": "Blockudoku"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-005-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e15eef7d8349aa2b",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.ktb2"
+      },
+      "title": "Kick the Buddy: Forever"
+    },
+    {
+      "aliases": [
+        "Sudoku.com - Classic Sudoku"
+      ],
+      "claim_ids": [
+        "game-b02-026-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e81c0f5949cb8360",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.sudoku.android"
+      },
+      "title": "Sudoku.com"
+    },
+    {
+      "aliases": [
+        "Post Apocalyptic Mayhem"
+      ],
+      "claim_ids": [
+        "game-b02-036-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e9572110cac9ac1d",
+      "official_url": "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem",
+      "platforms": [
+        "PC"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "steam": "91900"
+      },
+      "title": "PAM: Post Apocalyptic Mayhem"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-032-identity"
+      ],
+      "confidence": "C",
+      "id": "game_e9edffd51f4fb5c4",
+      "official_url": "https://play.google.com/store/apps/dev?id=8530020481101400394",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.vizorinteractive.zombiesettlersv2"
+      },
+      "title": "Zombie Castaways"
+    },
+    {
+      "aliases": [
+        "Nonogram.com - Puzzle Games"
+      ],
+      "claim_ids": [
+        "game-b02-030-identity"
+      ],
+      "confidence": "C",
+      "id": "game_ec6c9f9cb6e39486",
+      "official_url": "https://play.google.com/store/apps/dev?id=7473634688510685864",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.nonogram"
+      },
+      "title": "Nonogram.com"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [
+        "game-b02-003-identity"
+      ],
+      "confidence": "C",
+      "id": "game_f3c7f44ac23dde81",
+      "official_url": "https://play.google.com/store/apps/dev?id=4614678246860437532",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.playgendary.ktbremaster"
+      },
+      "title": "Kick the Buddy: Second Kick"
+    },
+    {
+      "aliases": [
+        "Mahjong Treasure Quest: Club"
+      ],
+      "claim_ids": [
+        "game-b02-034-identity"
+      ],
+      "confidence": "C",
+      "id": "game_f65c65c96ff543be",
+      "official_url": "https://play.google.com/store/apps/dev?id=8530020481101400394",
+      "platforms": [
+        "Android",
+        "iOS"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.vizorapps.mahjong"
+      },
+      "title": "Mahjong Treasure Quest"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [
+    {
+      "claim_ids": [
+        "game-b02-003-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_f3c7f44ac23dde81",
+      "id": "relation_01e4c62dc28ea874",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-017-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_d7e00446cb38e419",
+      "id": "relation_0d1cd23cc98223d7",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-012-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_d8f28c753045a82f",
+      "id": "relation_121d557e7334f237",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-007-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_c7e3fc2c075c3bf6",
+      "id": "relation_12b56d9eb468e7e7",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-027-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e152ee32777828fe",
+      "id": "relation_1641858cfd5264c9",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-020-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_2f678d55e2c439d6",
+      "id": "relation_18f03177493bb975",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-006-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_833b98cb9d40224f",
+      "id": "relation_194850c4bebb9074",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-032-company-role"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e9edffd51f4fb5c4",
+      "id": "relation_1b47c47c5582bbd8",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-004-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_868de90451b1f481",
+      "id": "relation_2414be094c596570",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-015-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_98e0ea5b9f2a7968",
+      "id": "relation_29fd4d7d6d0a89df",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-040-company-role"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7715d1b457e31816",
+      "id": "relation_2c2b4cb06f9da4ac",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-009-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_39235ac5ee92be58",
+      "id": "relation_321b0f8e7206e6d5",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-008-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_58af33e642b7000f",
+      "id": "relation_34d796a5f8823ba6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-019-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_727187a273375b5e",
+      "id": "relation_370415aff75dc756",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-022-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_2e389c4f2b2bdddb",
+      "id": "relation_3bab24b9775c7c84",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-037-company-role"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_4300952aa245e453",
+      "id": "relation_3ea60b2fd58376b6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-025-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_52096b0ddaa6f6e7",
+      "id": "relation_457ab18578b7a4df",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-030-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ec6c9f9cb6e39486",
+      "id": "relation_4a3c16afeeaf8d95",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-028-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_9435969a1abee937",
+      "id": "relation_50eba3ea6f898af6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-034-company-role"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_f65c65c96ff543be",
+      "id": "relation_5a516ad6a6965e1a",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-039-company-role"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_601df2de9270b5a9",
+      "id": "relation_5d6e326e468e1e2e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-018-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_279a345cd549fc6b",
+      "id": "relation_5e713a9aa5ef6f2e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-014-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_66566ab1f8691e49",
+      "id": "relation_68b67e2a9ca36523",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-010-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e0dfaa1966f4b656",
+      "id": "relation_68d80339ac7541b6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-016-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_4b93ad057109f74d",
+      "id": "relation_7cdcd6f6b9531748",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-005-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e15eef7d8349aa2b",
+      "id": "relation_85c7d9e97d25c989",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-011-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_a7accfa88ea4df07",
+      "id": "relation_93a5cb0f19b5a28e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-036-company-role"
+      ],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e9572110cac9ac1d",
+      "id": "relation_9608ae904a123ac6",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-013-company-role"
+      ],
+      "company_id": "company_9d0d1e25328a5c8b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_b4d410a02247f9fc",
+      "id": "relation_962d151ab58f02c4",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-023-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_8f256463f8f766a9",
+      "id": "relation_9acdf76113a9e47e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-038-company-role"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_5573790ab8e55543",
+      "id": "relation_a1606598810cdc04",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-031-company-role"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7c6806d2d32d3cca",
+      "id": "relation_a356d200c0add86c",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-029-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_538af9391de89e6d",
+      "id": "relation_a4d0be3ad08e37f4",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-021-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_b98a83eb9e9e1d49",
+      "id": "relation_ab4e40a46fa94143",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-002-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_cf5eba8d7c970979",
+      "id": "relation_b3c6b1a2f4b74660",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-024-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_0b8877131e0b8002",
+      "id": "relation_ba22d0bd5970b7c9",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-001-company-role"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ba50f950cd236602",
+      "id": "relation_bd3018d42aa84223",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-033-company-role"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_05bf32639fae082c",
+      "id": "relation_cd03c98f4144b5ce",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-026-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_e81c0f5949cb8360",
+      "id": "relation_d8462fb2b7b936c3",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b02-035-company-role"
+      ],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_aaf669971bc8e087",
+      "id": "relation_db47b3ac8c4ee874",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_04acdd7a3e455871",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "I, Gladiator Release Information for PC - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_08c3af86fe94743d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Train of Hope: Survival Game - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1198035e6f757bc7",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Johnny Trigger: Action Shooter APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/johnny-trigger-action-shooter/com.time.trigger"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_18c12f2d26aa5f24",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "My Perfect Hotel for iPhone - AppBrain",
+      "url": "https://www.appbrain.com/appstore/my-perfect-hotel/ios-1635760774"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1e84dc937b012ff0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Playgendary Limited on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2020a3d34babbec7",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Jigsaw Puzzles - Puzzle Games APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/jigsaw-puzzles-puzzle-games/com.easybrain.jigsaw.puzzles"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e7ced1095f78f86",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Dreamdale - Fairy Adventure APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/dreamdale-fairy-adventure/com.dream.dale"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_302ababd1f3e4851",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Sudoku.com - Classic Sudoku APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/sudoku-com-classic-sudoku/com.easybrain.sudoku.android"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_36ee7cb7c939b7ab",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Bermuda Adventures Farm Island Release Information for Android - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_40ffd64c76665f45",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Ultimate Bowmasters APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/ultimate-bowmasters/com.playgendary.bowmastersremastered"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_42cbd0b438cb05a8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Tomb of the Mask: Old Maze APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/tomb-of-the-mask-old-maze/com.playgendary.tom"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_47c0c443ced1c79d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Bowmasters: Archery Shooting APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/bowmasters-archery-shooting/com.playgendary.bowmasters"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4964393ae1b32887",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "I, Gladiator on Steam",
+      "url": "https://store.steampowered.com/app/339700/I_Gladiator"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_52348708f53d90f4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Twist Hit! - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.twist.hit"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_527b66509d1607c2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Train Taxi - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.train.taxi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_52cf7294d39607fa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "TDS - Tower Destiny Survive APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/tds-tower-destiny-survive/com.playstrom.hero.tower"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_53e9fe11040cfdef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Drum Pad Machine - beat maker APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/drum-pad-machine-beat-maker/com.agminstruments.drumpadmachine"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_548e42a24f0d87b0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Dreamdale - Fairy Adventure - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.dream.dale"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5e63994b6022355e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Drive and Park APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/drive-and-park/com.parking.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_616b8f60314f487a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Train of Hope - VGTimes",
+      "url": "https://vgtimes.com/games/train-of-hope"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_63bf0fa376eafeb4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Color Cube Match: Sort Puzzle on PC with BlueStacks",
+      "url": "https://www.bluestacks.com/apps/puzzle/color-cube-match-on-pc.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_64a5ef09e13008dd",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Number Match - Number Games APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/number-match-number-games/com.easybrain.number.puzzle.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6825165e1c5268cf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Easybrain on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=7473634688510685864"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7ee4a64b15ef2b83",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Train Taxi APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/train-taxi/com.train.taxi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7ef8c7fa64bd931f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Blockudoku®: Block Puzzle Game APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/blockudoku%C2%AE-block-puzzle-game/com.easybrain.block.puzzle.games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_81fe530961a63003",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "My Little Universe APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/my-little-universe/com.savetheworld.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_839e7d2cd71a5e01",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Klondike Adventures Release Information for Android - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_84552a8acbb3ab44",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Nonogram.com - Puzzle Games APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/nonogram-com-puzzle-games/com.easybrain.nonogram"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_845d428de05a5984",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Arrow Puzzle: Tap Puzzle Games APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/arrow-puzzle-tap-puzzle-games/com.easybrain.arrow.puzzle.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_86cdfc62550bfa47",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Atlantis Odyssey on RAWG",
+      "url": "https://rawg.io/games/atlantis-odyssey"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_90803b85c06b77c3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Johnny Trigger: Action Shooter - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.time.trigger"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_94d133245edc06f7",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Post Apocalyptic Mayhem on Steam",
+      "url": "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9706820ad91e4ec9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Tomb of the Mask: Color Maze APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/tomb-of-the-mask-color-maze/com.playgendary.tombpaint"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9acb17dc81afbc52",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Perfect Slices - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.perfect.slices"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9b46114ea9bd05e9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Stealth Master: Assassin Ninja APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/stealth-master-assassin-ninja/com.stealthgame.master"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9d2b03a9abe9e80a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Pixel Art - Color by Number APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/pixel-art-color-by-number/com.europosit.pixelcoloring"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_aee95ab561e14c4c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Twist Hit! APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/twist-hit/com.twist.hit"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b1d4d4a1f1ca31e6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "PAM: Post Apocalyptic Mayhem Release Information for PC - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b7ae25044d6cba1b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Vehicle Masters APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/vehicle-masters/com.pd.vehiclemasters"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c1f5a6c9dac7028a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Kick the Buddy－Fun Action Game APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/kick-the-buddy%EF%BC%8Dfun-action-game/com.playgendary.kickthebuddy"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c57a9bd74040b6bf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Kick the Buddy: Forever APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/kick-the-buddy-forever/com.playgendary.ktb2"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c6ccce4ae6b9e1b8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by VIZOR APPS LTD. on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=8530020481101400394"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c730290145089f2d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Kick the Buddy: Second Kick APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/kick-the-buddy%3A-second-kick/com.playgendary.ktbremaster"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cfdbafbf1ff99218",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Decor Life - Home Design Game APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/decor-life-home-design-game/com.decor.life"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d79c21828613bd4f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Belka Games announces Roger That! - GamingonPhone via GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/news?id=120095"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_db9d3af46a9f9e04",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Mahjong Treasure Quest for iPhone/iPad - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/iphone/190419-mahjong-treasure-quest"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dbbe1bcdc1fcbe84",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Drive and Park - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.parking.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e04067c735154551",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Brick Blast - Ball Breaker APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/brick-blast-ball-breaker/com.easybrain.brick.balls.blast"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e1d6236350ec9eda",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by SayGames Ltd on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6392896734092635573"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e4a71d0a6b3fc119",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Crossword Master - Word Puzzle APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/crossword-master-word-puzzle/com.easybrain.crossword.puzzles"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e5285df256563052",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Zombie Castaways for iPhone/iPad - GameFAQs",
+      "url": "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e74c1e8daa3d29ab",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by BELKA GAMES on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6293068219283584514"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f2742d296d523038",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Perfect Slices APK Download - AppBrain",
+      "url": "https://www.appbrain.com/app/perfect-slices/com.perfect.slices"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ff5c32646b5828aa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "DOP 2: Delete One Part for iPhone - AppBrain",
+      "url": "https://www.appbrain.com/appstore/dop-2-delete-one-part/ios-1543160727"
+    }
+  ]
+}

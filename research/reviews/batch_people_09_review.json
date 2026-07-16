@@ -1,0 +1,186 @@
+{
+  "id": "batch_people_09_review",
+  "source_sha256": "77a78e4e2ee8f4ae1c19d27b6d78427353bd2d25b611f510c911139fa111a99d",
+  "reviewer": "codex-independent-reviewer-people-09",
+  "reviewed_at": "2026-07-16T01:39:55Z",
+  "claims": [
+    {
+      "person": "Alexander Minets",
+      "claim_id": "alexander-minets-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "Интервью App2Top прямо представляет Alexander Mints/Minets как co-founder и CTO Gismart. Nasha Niva независимо сообщает, что Александр Минц вместе с Дмитрием Липницким создал Gismart в 2013 году. Вариант фамилии согласуется с именным профилем и контекстом компании."
+    },
+    {
+      "person": "Alexander Minets",
+      "claim_id": "alexander-minets-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://es.linkedin.com/in/alex-minets",
+        "https://ngl.media/2024/03/30/horoshi-rosiyani/"
+      ],
+      "notes": "Гостевая версия exact LinkedIn-профиля показывает Alex Minets и BSUIR; профиль связан с Gismart. NGL.media независимо называет владельца Gismart Олександра Мінєца гражданином Беларуси. Это подтверждает узкий тезис, но не место рождения или текущую резиденцию."
+    },
+    {
+      "person": "Dmitri Molchanov",
+      "claim_id": "dmitri-molchanov-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/dmitri-molchanov/en",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+      ],
+      "notes": "Публичный LinkedIn-профиль Dmitri Molchanov содержит его прямое описание как CEO и Founder Flying Whale Games. dev.by независимо называет Дмитрия Молчанова CEO и co-founder той же студии. Формулировка историческая и не утверждает текущую должность."
+    },
+    {
+      "person": "Dmitri Molchanov",
+      "claim_id": "dmitri-molchanov-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/dmitri-molchanov/en",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+      ],
+      "notes": "Exact LinkedIn-профиль показывает Shirokov's Institute of Contemporary Knowledge и обучение в 2006–2011 годах. dev.by независимо уточняет первый выпуск по дизайну виртуальной среды в Институте современных знаний в Минске. Это связь через образование, не вывод о происхождении."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/"
+      ],
+      "notes": "Публикация Belka Games прямо называет Dzmitry Khusainau и Yury Mazanik сооснователями. Интервью Gaming.net независимо сообщает, что студию основали Dzmitry Khusainau и Yury Mazanik. Имя и компания совпадают без неоднозначной привязки."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://ioi.te.lv/locations/ioi04/contest/results.pdf",
+        "https://nashaniva.com/en/297567",
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+      ],
+      "notes": "Визуально проверенная таблица IOI 2004 содержит точную строку Dzmitry Khusainau — Belarus — Silver. Публикация Belka Games фиксирует то же точное имя как co-founder, а Nasha Niva независимо описывает Дмитрия Хусаинова как основателя Belka Games. Это представительство Беларуси, не гражданство или место рождения."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/amp/2754",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF интервьюирует Винсента Найдена как управляющего партнёра и подписывает его как сооснователя Vizor Games. Belmarket независимо сообщает, что он присоединился к Vizor Games как совладелец. Узкая историческая формулировка owner-partner подтверждена без утверждения текущего статуса."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/vincent-naiden-a0850852",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "Публичная гостевая версия LinkedIn показывает Vincent Naiden, Vizor Interactive и образование BSU в 1997–2002 годах. Belmarket независимо расшифровывает вуз как Белорусский государственный университет. Это подтверждает образование, но не происхождение."
+    },
+    {
+      "person": "Ivan Mikhnevich",
+      "claim_id": "ivan-mikhnevich-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e",
+        "https://nashaniva.com/ru/articles/192018/?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+      ],
+      "notes": "Belmarket в интервью прямо представляет Ивана Михневича сооснователем Wargaming Group и описывает раннее партнёрство. Nasha Niva независимо называет его сооснователем Wargaming и руководителем главного центра разработок. Роль историческая."
+    },
+    {
+      "person": "Ivan Mikhnevich",
+      "claim_id": "ivan-mikhnevich-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e",
+        "https://nashaniva.com/ru/articles/192018/?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+      ],
+      "notes": "В интервью Belmarket Михневич прямо говорит, что Беларусь навсегда останется его родиной; материал также описывает учёбу в БГУ. Nasha Niva независимо связывает того же сооснователя с окончанием факультета БГУ и руководством центром Wargaming в Минске."
+    },
+    {
+      "person": "Eugene Kislyi",
+      "claim_id": "eugene-kislyi-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://cyprus-mail.com/2021/04/25/wargaming-gaming-analytics-online/",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows/"
+      ],
+      "notes": "Cyprus Mail интервьюирует Eugene Kislyi как Chief of Data and Analytics at Wargaming. Exact MobyGames credits для Master of Orion независимо содержат Wargaming.net Administration: Chief Data Officer — Eugene Kislyi. Узкая историческая формулировка подтверждена."
+    },
+    {
+      "person": "Eugene Kislyi",
+      "claim_id": "eugene-kislyi-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.linkedin.com/in/ekislyi",
+        "https://theorg.com/org/wargaming/org-chart/eugene-kislyi",
+        "https://www.indiatimes.com/technology/news/this-game-studio-makes-war-history-fun-to-play-as-an-interactive-learning-experience-376558.html"
+      ],
+      "notes": "Публичная LinkedIn-страница Eugene Kislyi прямо показывает Belarusian State University и Wargaming. IndiaTimes независимо называет Eugene братом Victor и сооснователем начавшей работу в Минске студии. TheOrg URL теперь редиректит на карточку Wargaming и подтверждает лишь CDO/co-founder, поэтому образовательный вывод на него не опирается."
+    },
+    {
+      "person": "Nikolai Katselapov",
+      "claim_id": "nikolai-katselapov-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf",
+        "https://www.pcgamer.com/belarusian-kgb-adds-world-of-tanks-studio-boss-to-terrorist-list/"
+      ],
+      "notes": "Визуально проверенный листинговый документ Eurotorg прямо называет Nick Katselapov Chief Business Development Officer of Wargaming Group. PC Gamer независимо называет Nikolai Katselapov chief business development officer Wargaming. Транслитерация и компания согласуются."
+    },
+    {
+      "person": "Nikolai Katselapov",
+      "claim_id": "nikolai-katselapov-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf",
+        "https://nashaniva.com/ru/308405"
+      ],
+      "notes": "Визуально проверенный документ Eurotorg указывает окончание Belarusian State University в 2001 году и master's degree in radio physics. Nasha Niva независимо сообщает об окончании физфака БГУ. Узкий образовательный тезис подтверждён; происхождение не выводится."
+    },
+    {
+      "person": "Timofey Dvoskin",
+      "claim_id": "timofey-dvoskin-role-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "В интервью HardcoreDroid Tim Dvoskin называет себя главой европейской студии Steel Monkeys и прямо говорит, что основал компанию. КВ независимо представляет Тимофея Двоскина главой Steel Monkeys при посещении студии. Это историческая роль."
+    },
+    {
+      "person": "Timofey Dvoskin",
+      "claim_id": "timofey-dvoskin-belarus-connection-09",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Dvoskin в интервью HardcoreDroid объясняет, что начал Steel Monkeys при отсутствии развитого game dev в Беларуси. КВ независимо описывает посещение минского офиса Steel Monkeys и называет Тимофея Двоскина главой компании. Связь профессиональная, не происхождение."
+    }
+  ]
+}

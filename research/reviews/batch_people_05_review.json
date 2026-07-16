@@ -1,0 +1,175 @@
+{
+  "id": "batch_people_05_review",
+  "source_sha256": "306789a1edf041cb210431ac9ff7c09647eea625414aa8efd1f11af4ee9788c0",
+  "reviewer": "codex-independent-reviewer-people-05",
+  "reviewed_at": "2026-07-16T00:06:45Z",
+  "claims": [
+    {
+      "person": "Andrei Sokal",
+      "claim_id": "andrei-sokal-belarus-founding-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "Официальная история SayGames называет Andrei Sokal сооснователем и датирует начало 2017 годом; GamesBeat независимо прямо сообщает, что компания была основана в Беларуси в 2017 году Sokal и Vaikhanski. Nasha Niva дополнительно связывает их совместный проект с белорусским бизнесом."
+    },
+    {
+      "person": "Yegor Vaikhanski",
+      "claim_id": "yegor-vaikhanski-belarus-founding-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "Официальная история SayGames называет Yegor Vaikhanski сооснователем и указывает начало в 2017 году; GamesBeat независимо фиксирует основание компании в Беларуси в 2017 году Vaikhanski и Sokal. Nasha Niva подтверждает совместный белорусский проект."
+    },
+    {
+      "person": "Igor Lukyanov",
+      "claim_id": "igor-lukyanov-belarus-operation-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.google.com/ads/publisher/stories/pozirk_games/",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "В интервью Google for Publishers прямо сказано, что Лукьянов создал Pozirk Games в 2005 году, учась и работая в Беларуси. dev.by независимо помещает Игоря Лукьянова как единственного штатного сотрудника Pozirk Games в Горках. Тезис исторический и person-specific."
+    },
+    {
+      "person": "Ilya Yanovich",
+      "claim_id": "ilya-yanovich-role-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police",
+        "https://www.wired.com/2016/05/this-is-the-police-preview/"
+      ],
+      "notes": "DTF представляет Илью Яновича руководителем разработки Weappy, а WIRED независимо называет Ilya Yanovich director at Weappy. Источники совпадают по личности, студии и руководящей игровой роли."
+    },
+    {
+      "person": "Ilya Yanovich",
+      "claim_id": "ilya-yanovich-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police",
+        "https://www.wired.com/2016/05/this-is-the-police-preview/"
+      ],
+      "notes": "DTF person-specific связывает Яновича с руководством разработки в белорусской Weappy; WIRED независимо называет его директором Weappy и прямо указывает базу студии в Minsk, Belarus. Текущая роль не утверждается."
+    },
+    {
+      "person": "Dmitriy Shelengovskiy",
+      "claim_id": "dmitriy-shelengovskiy-role-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.ru/marketing/kak-mashinnoe-obuchenie-pomogaet-gejmdevu-zarabaty-vat-i-e-konomit-rasskaz-playgendary-130592.html",
+        "https://devby.io/news/plagendary-350mln"
+      ],
+      "notes": "App2Top публикует авторский материал Дмитрия Шеленговского и прямо представляет его основателем Playgendary; dev.by независимо называет Шеленговского основателем той же компании."
+    },
+    {
+      "person": "Dmitriy Shelengovskiy",
+      "claim_id": "dmitriy-shelengovskiy-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://rb.ru/columns/risk-opravdan/",
+        "https://devby.io/news/plagendary-350mln"
+      ],
+      "notes": "Страница RB.ru доступна прямым запросом: она идентифицирует Шеленговского как автора и основателя Playgendary и отдельно подтверждает работу минского офиса. Фраза о главе разработки относится к Евгению, а не к Шеленговскому, и не использована как его должность. dev.by независимо подтверждает основателя и минский офис на 200 сотрудников; заявленный тезис этим не искажается."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-role-05",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://forum.defold.com/t/developer-case-study-open-my-game/67819",
+        "https://companies.devby.io/openmygame"
+      ],
+      "notes": "Defold прямо называет Vladimir Timoshkov CEO OpenMyGame. Карточка dev.by указывает Владимира Тимошкова директором, но запись находится в разделе «Официальные представители» и управляется представителями компании, поэтому не является независимой редакционной проверкой. Для A нужен независимый exact-role источник."
+    },
+    {
+      "person": "Vladimir Timoshkov",
+      "claim_id": "vladimir-timoshkov-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://forum.defold.com/t/developer-case-study-open-my-game/67819",
+        "https://devby.io/news/open-my-game"
+      ],
+      "notes": "Defold представляет Тимошкова CEO белорусского разработчика OpenMyGame; редакционное интервью dev.by независимо называет его сооснователем гомельской команды и содержит его рассказ о создании компании в Гомеле. Происхождение не выводится."
+    },
+    {
+      "person": "Sergey Neskin",
+      "claim_id": "sergey-neskin-role-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://wnhub.io/news/other/item-18033"
+      ],
+      "notes": "dev.by интервьюирует Сергея Нескина как сооснователя и CEO Neskin Games и отдельно подтверждает двух фаундеров; WN Hub независимо представляет Sergey Neskin как CEO компании. Исторический характер роли соблюдён."
+    },
+    {
+      "person": "Sergey Neskin",
+      "claim_id": "sergey-neskin-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://wnhub.io/news/other/item-18033"
+      ],
+      "notes": "dev.by person-specific связывает Нескина с руководством минской Neskin Games и его переездом в Минск; WN Hub независимо называет его CEO и сообщает об офисе студии в центре Минска."
+    },
+    {
+      "person": "Alexey Meleshkevich",
+      "claim_id": "alexey-meleshkevich-role-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html",
+        "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+      ],
+      "notes": "App2Top интервьюирует Алексея Мелешкевича как основателя Melsoft; dev.by независимо называет его основателем и бывшим руководителем Melsoft и фиксирует основание студии им в 2007 году."
+    },
+    {
+      "person": "Alexey Meleshkevich",
+      "claim_id": "alexey-meleshkevich-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html",
+        "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+      ],
+      "notes": "Мелешкевич от первого лица описывает начало игровой разработки в минской квартире в 2002 году; dev.by независимо сообщает, что основанная им Melsoft Games была минской студией. Два этапа составного исторического тезиса подтверждены."
+    },
+    {
+      "person": "Sergey Bruy",
+      "claim_id": "sergey-bruy-role-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "DTF представляет Сергея Бруя сооснователем и управляющим директором Vizor Games; Nasha Niva независимо называет его CEO, бизнес-основателем и одним из создателей Vizor Games."
+    },
+    {
+      "person": "Sergey Bruy",
+      "claim_id": "sergey-bruy-belarus-activity-05",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "DTF прямо сообщает, что Бруй вернулся в Минск в 2007 году и основал Vizor Interactive вместе с Антоном Ярушуком. Nasha Niva независимо подтверждает возвращение из США в 2007 году и совместное создание Vizor Games; материал помещает компанию среди основанных в Беларуси."
+    }
+  ]
+}

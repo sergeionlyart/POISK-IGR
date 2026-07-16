@@ -1,0 +1,59 @@
+schema_version = 1
+
+[responses]
+model = "gpt-5.6-sol"
+beta = "responses_multi_agent=v1"
+max_concurrent_subagents = 3
+store = false
+strict_output = true
+
+[orchestration]
+mode = "manager_as_tools"
+root_id = "registry_manager"
+max_specialists = 3
+handoffs_enabled = false
+
+[agents_sdk]
+manager_max_turns = 30
+specialist_max_turns = 12
+
+[tracing]
+enabled = true
+workflow_name = "Belarus game-development registry research"
+include_sensitive_data = false
+
+[[agents]]
+id = "registry_manager"
+name = "Registry research manager"
+role = "manager"
+exposure = "root"
+prompt_file = "manager.md"
+description = "Owns task decomposition, evidence reconciliation, and the final batch."
+tool_name = ""
+
+[[agents]]
+id = "company_game_researcher"
+name = "Company and game researcher"
+role = "specialist"
+exposure = "tool"
+prompt_file = "company_game_researcher.md"
+description = "Finds and verifies companies, teams, games, credits, and historical Belarus links."
+tool_name = "research_companies_and_games"
+
+[[agents]]
+id = "people_contact_researcher"
+name = "People and public-contact researcher"
+role = "specialist"
+exposure = "tool"
+prompt_file = "people_contact_researcher.md"
+description = "Verifies professional identities, roles, and deliberately published business contacts."
+tool_name = "research_people_and_contacts"
+
+[[agents]]
+id = "evidence_qa_reviewer"
+name = "Evidence and entity-resolution reviewer"
+role = "specialist"
+exposure = "tool"
+prompt_file = "evidence_qa_reviewer.md"
+description = "Challenges source quality, confidence, identity merges, spin-offs, relocations, and false positives."
+tool_name = "review_evidence_and_identity"

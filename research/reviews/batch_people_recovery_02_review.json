@@ -1,0 +1,19 @@
+{
+  "id": "batch_people_recovery_02_review",
+  "source_sha256": "db290749f49a675b0c05ed3085ea7aafa88324d8278659ed115b3c660bb107e5",
+  "reviewer": "codex-independent-reviewer-people-recovery-02-people09",
+  "reviewed_at": "2026-07-16T02:57:12Z",
+  "claims": [
+    {
+      "person": "Alexander Danilov",
+      "claim_id": "alexander-danilov-belarus-connection-recovery-02",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://render.ru/ru/articles/post/16321",
+        "https://events.devby.io/vstrecha-2d-hudozhnik-v-mobilnom-geymdeve-ot-ctazhera-do-art-direktora"
+      ],
+      "notes": "The reopened Render interview identifies Alexander Danilov as Playgendary's art director and quotes him saying that he worked in Minsk. The exact dev.by event page independently lists him as Playgendary's art director at a mobile-game-art event held in Minsk, with a Minsk venue address. This supports professional game-industry activity in Minsk without asserting origin, citizenship, or current residence."
+    }
+  ]
+}

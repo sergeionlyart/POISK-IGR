@@ -1,0 +1,35 @@
+{
+  "id": "batch_people_03_relations_review",
+  "source_sha256": "1c1113f193d80d405b382e54cc26ca98de5f83f8b3277f0ea6d9f14236082981",
+  "reviewer": "codex-independent-reviewer-people-relations-03",
+  "reviewed_at": "2026-07-16T01:11:22+02:00",
+  "claims": [
+    {
+      "claim_id": "claim_0b3b340e34a2be28",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://rpgcodex.net/content.php?id=8126",
+        "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1"
+      ],
+      "notes": "The underlying independently reviewed professional-role claim explicitly links Alexander Dergay to Aterdux Entertainment as CEO during Legends of Eisenwald development."
+    },
+    {
+      "claim_id": "claim_0cf1d4699ca1eae6",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/qa_with_wotb_developers/",
+        "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz/"
+      ],
+      "notes": "The underlying independently reviewed professional-role claim explicitly links Dmitry Yudo to Wargaming as World of Tanks Blitz producer and lead producer."
+    },
+    {
+      "claim_id": "claim_2a974a6925b55271",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/"
+      ],
+      "notes": "The underlying independently reviewed professional-role claim explicitly links Igor Gritsay to Sad Cat Studios as co-founder."
+    }
+  ]
+}

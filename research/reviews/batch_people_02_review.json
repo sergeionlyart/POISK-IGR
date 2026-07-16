@@ -1,0 +1,362 @@
+{
+  "id": "batch_people_02_review",
+  "source_sha256": "51be9fc51148ac000d49b5b6785621d4065c3b3e7c6237ffa48be05f933adf30",
+  "reviewer": "codex-independent-reviewer-people-02",
+  "reviewed_at": "2026-07-15T23:56:25+02:00",
+  "claims": [
+    {
+      "person": "Dmitry Minsky",
+      "claim_id": "dmitry-minsky-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+      ],
+      "notes": "Halfbus directly lists Minsky as a core-team programmer; dev.by independently identifies the same person as Halfbus co-founder and lead developer. The person scope and A-level source mix are direct."
+    },
+    {
+      "person": "Dmitry Minsky",
+      "claim_id": "dmitry-minsky-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+      ],
+      "notes": "The Halfbus press kit lists Minsky in the core team and the developer as based in Minsk; his independent dev.by interview directly describes the team's Minsk coworking origin."
+    },
+    {
+      "person": "Alexander Degtyarev",
+      "claim_id": "alexander-degtyarev-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://xdegtyarev.com/cv/",
+        "https://www.gamesradar.com/indie-game-week/"
+      ],
+      "notes": "Degtyarev's CV directly records Halfbus developer and studio co-founder work on Basement; GamesRadar independently identifies him as the game's programmer. Identity and role are unambiguous."
+    },
+    {
+      "person": "Alexander Degtyarev",
+      "claim_id": "alexander-degtyarev-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamesradar.com/indie-game-week/"
+      ],
+      "notes": "Halfbus directly lists Degtyarev in its Minsk-based core team; GamesRadar quotes Degtyarev saying that they organized the originating Ludum gathering in Minsk."
+    },
+    {
+      "person": "Vadim Kovtun",
+      "claim_id": "vadim-kovtun-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The claim relies on Kovtun's self-maintained ArtStation resume and the Halfbus first-party press kit. A reliable independent source must corroborate the exact co-founder and multi-role scope."
+    },
+    {
+      "person": "Vadim Kovtun",
+      "claim_id": "vadim-kovtun-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Only one self-maintained professional profile supports the exact Minsk work period. Independent person-specific corroboration is required."
+    },
+    {
+      "person": "Sergey Neskin",
+      "claim_id": "sergey-neskin-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/sergey-neskin-4aa85141",
+        "https://devby.io/news/neskin-interview"
+      ],
+      "notes": "dev.by directly identifies Neskin as co-founder and CEO, but the cited LinkedIn page was denied by robots and could not be inspected. The complete A-level evidence audit is therefore unavailable."
+    },
+    {
+      "person": "Sergey Neskin",
+      "claim_id": "sergey-neskin-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "Two reliable secondary articles support Minsk study and work, but no person-specific primary source is present. The claim remains B."
+    },
+    {
+      "person": "Valentin Merzlikin",
+      "claim_id": "valentin-merzlikin-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [],
+      "notes": "Three secondary industry sources agree on the founder and producer roles, but the batch has no primary source for Merzlikin's exact professional role."
+    },
+    {
+      "person": "Valentin Merzlikin",
+      "claim_id": "valentin-merzlikin-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://habr.com/ru/users/woobinda/",
+        "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+      ],
+      "notes": "Merzlikin's named Habr profile directly lists Minsk, Belarus; the independent AFP report identifies the same game creator as originally from Moscow and having moved to Belarus."
+    },
+    {
+      "person": "Igor Lukyanov",
+      "claim_id": "igor-lukyanov-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pozirk.com/about/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Pozirk directly names Lukyanov and his home-made games; Google's case study calls him founder and game creator; dev.by independently identifies him as Pozirk's staff member. The deterministic mix retains a separate Pozirk primary."
+    },
+    {
+      "person": "Igor Lukyanov",
+      "claim_id": "igor-lukyanov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.google.com/ads/publisher/stories/pozirk_games/",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Both pages directly support Lukyanov's Belarus education and Horki work. However, the current existing source record classifies the Google page as reliable secondary, so this claim has no deterministic primary and cannot retain A."
+    },
+    {
+      "person": "Dmitri Molchanov",
+      "claim_id": "dmitri-molchanov-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/dmitri-molchanov",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+      ],
+      "notes": "dev.by directly identifies Molchanov as Flying Whale Games CEO and co-founder, but the cited LinkedIn page returned an internal fetch error and could not complete the primary-source audit."
+    },
+    {
+      "person": "Dmitri Molchanov",
+      "claim_id": "dmitri-molchanov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The two articles reproduce the same underlying interview and are not independent corroboration. A separate person-specific source is required."
+    },
+    {
+      "person": "Roman Artyomov",
+      "claim_id": "roman-artyomov-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "One self-maintained LinkedIn profile is the sole support for both the art-director role and CowLifters association. Independent credits are needed."
+    },
+    {
+      "person": "Roman Artyomov",
+      "claim_id": "roman-artyomov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Only one self-maintained profile supports Minsk activity; no independent person-specific source is supplied."
+    },
+    {
+      "person": "Denis Voykhansky",
+      "claim_id": "denis-voykhansky-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "A single 2014 secondary article supports the studio-lead role. It needs a primary or an independent second source."
+    },
+    {
+      "person": "Denis Voykhansky",
+      "claim_id": "denis-voykhansky-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The Minsk activity is supported by the same single 2014 article as the role claim and remains a C lead."
+    },
+    {
+      "person": "Aleksandr Shevadzutski",
+      "claim_id": "aleksandr-shevadzutski-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The industry report is supplementary and explicitly LinkedIn-derived, so it is not independent corroboration of the profile. The exact founder and lead-designer role remains C."
+    },
+    {
+      "person": "Aleksandr Shevadzutski",
+      "claim_id": "aleksandr-shevadzutski-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Both evidence entries come from the same self-maintained LinkedIn page. Independent person-specific support for Minsk work is required."
+    },
+    {
+      "person": "Artem Hodas",
+      "claim_id": "artem-hodas-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The LinkedIn evidence confirms affiliation only, while the CEO wording comes from a supplementary LinkedIn-derived report. Independent exact-role corroboration is absent."
+    },
+    {
+      "person": "Artem Hodas",
+      "claim_id": "artem-hodas-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Location and education are supported only by one self-maintained LinkedIn profile. The claim needs an independent source."
+    },
+    {
+      "person": "Dorzhgotov Bum-Erdenehiyn",
+      "claim_id": "dorzhgotov-bum-erdenehiyn-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Behance and LinkedIn are both self-maintained professional profiles; no reliable independent source confirms the co-founder and art-director role."
+    },
+    {
+      "person": "Dorzhgotov Bum-Erdenehiyn",
+      "claim_id": "dorzhgotov-bum-erdenehiyn-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Both activity excerpts come from one self-maintained Behance page. Independent person-specific corroboration is required."
+    },
+    {
+      "person": "Uladzislau Kachanovich",
+      "claim_id": "uladzislau-kachanovich-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Both role excerpts come from one LinkedIn profile and provide no independent confirmation of the Guli Games role."
+    },
+    {
+      "person": "Uladzislau Kachanovich",
+      "claim_id": "uladzislau-kachanovich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Minsk work and Belarusian education are supported only by the same self-maintained profile."
+    },
+    {
+      "person": "Yuliya Medvedeva",
+      "claim_id": "yuliya-medvedeva-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The 3D-artist title and Guli Games affiliation rely on one self-maintained LinkedIn profile. Independent corroboration is absent."
+    },
+    {
+      "person": "Yuliya Medvedeva",
+      "claim_id": "yuliya-medvedeva-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The Minsk work and education fields are sourced only to the same LinkedIn profile and remain a C lead."
+    },
+    {
+      "person": "Diana Znaydyuk",
+      "claim_id": "diana-znaydyuk-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The narrative-designer wording and Guli Games affiliation come from one self-maintained profile without dates or independent credits."
+    },
+    {
+      "person": "Diana Znaydyuk",
+      "claim_id": "diana-znaydyuk-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Location and education are supported only by the same LinkedIn profile. Independent person-specific evidence is needed."
+    },
+    {
+      "person": "Marina Khodas",
+      "claim_id": "marina-khodas-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The dev.by company directory is supplementary and the LinkedIn profile does not expose exact dates or status. The current HR role is not independently established."
+    },
+    {
+      "person": "Marina Khodas",
+      "claim_id": "marina-khodas-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Minsk work and education are supported only by one self-maintained LinkedIn profile."
+    },
+    {
+      "person": "Alexey Gusarov",
+      "claim_id": "alexey-gusarov-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Both evidence items are from the same vendor case study. Independent professional credits must confirm the Guli Games and Fablewood role."
+    },
+    {
+      "person": "Alexey Gusarov",
+      "claim_id": "alexey-gusarov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Education and prior Minsk experience rely on a single self-maintained LinkedIn profile."
+    },
+    {
+      "person": "Konstantin Mironovich",
+      "claim_id": "konstantin-mironovich-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/kmir",
+        "https://www.mobygames.com/person/26670/konstantin-mironovich/"
+      ],
+      "notes": "LinkedIn was denied by robots and the MobyGames page failed to fetch, so neither exact evidence page could be inspected. The claimed God of Light credit cannot be approved from the supplied pages."
+    },
+    {
+      "person": "Konstantin Mironovich",
+      "claim_id": "konstantin-mironovich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Belarus location, Minsk roles, and education rely only on one self-maintained LinkedIn profile."
+    },
+    {
+      "person": "Pavel Baslak",
+      "claim_id": "pavel-baslak-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavel-baslak-82355966",
+        "https://companies.devby.io/storymode"
+      ],
+      "notes": "The dev.by directory directly lists Pavel Baslak as Storymode CEO, but the cited LinkedIn page returned an internal fetch error. The complete primary-plus-secondary A audit is unavailable."
+    },
+    {
+      "person": "Pavel Baslak",
+      "claim_id": "pavel-baslak-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The education claim relies on one self-maintained LinkedIn profile and has no independent corroboration."
+    },
+    {
+      "person": "Victoria Kazantseva",
+      "claim_id": "victoria-kazantseva-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "The project-manager title and Guli Games experience are supported only by one self-maintained LinkedIn profile."
+    },
+    {
+      "person": "Victoria Kazantseva",
+      "claim_id": "victoria-kazantseva-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "C",
+      "checked_source_urls": [],
+      "notes": "Minsk work and local education are sourced only to the same LinkedIn profile and remain uncorroborated."
+    }
+  ]
+}

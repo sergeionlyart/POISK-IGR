@@ -1,0 +1,51 @@
+{
+  "imported": {
+    "claims": 677,
+    "companies": 50,
+    "contacts": 29,
+    "games": 155,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 70,
+    "relations": 255,
+    "search_log": 0,
+    "sources": 511
+  },
+  "ingest": {
+    "company_relations": 0,
+    "derived_relation_claims": 0,
+    "game_relations": 0,
+    "new_games": 0,
+    "people": 11,
+    "people_missing_required_claims": 0,
+    "person_claims": 22,
+    "reviewable_level_a_claims": 22,
+    "source_mix_blocked_claims": 0,
+    "sources": 14,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 677,
+    "companies": 50,
+    "contacts": 29,
+    "games": 155,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 70,
+    "relations": 255,
+    "search_log": 0,
+    "sources": 511
+  },
+  "review": {
+    "approved": 21,
+    "deterministic_blocks": 0,
+    "needs_more_evidence": 1,
+    "promoted_claims": 21,
+    "promoted_people": 10,
+    "rejected": 0,
+    "warnings": []
+  },
+  "review_id": "batch_people_06_review",
+  "reviewer": "codex-independent-reviewer-people-06"
+}

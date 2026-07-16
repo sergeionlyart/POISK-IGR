@@ -1,0 +1,1491 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and former head of Melsoft/Melesta",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Началось все в 2002 году с маленькой квартирки в Минске, где мы пытались сделать игру Arise.",
+          "is_primary": true,
+          "published_at": "2017-01-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_721d95cdf122c0d0",
+          "source_type": "founder_interview",
+          "title": "«На Toy Defense мы осваивали фритуплей с нуля»: основатель Melsoft об истории студии",
+          "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Минская геймдев-студия Melsoft Games ... основана в 2007 году Алексеем Мелешкевичем",
+          "is_primary": false,
+          "published_at": "2020-12-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e05b01d243a4183f",
+          "source_type": "industry_media",
+          "title": "«По внешним признакам у них всё прекрасно». Основатель Melsoft о продаже студии",
+          "url": "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+        }
+      ],
+      "id": "alexey-meleshkevich-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Meleshkevich began game development in Minsk and founded the Minsk studio that became Melsoft Games.",
+      "status": "pending",
+      "subject_id": "person_722eece7e76c373b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and former head of Melsoft/Melesta",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Основатель Melsoft Алексей Мелешкевич рассказал ... об истории студии",
+          "is_primary": true,
+          "published_at": "2017-01-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_721d95cdf122c0d0",
+          "source_type": "founder_interview",
+          "title": "«На Toy Defense мы осваивали фритуплей с нуля»: основатель Melsoft об истории студии",
+          "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "основателя и бывшего руководителя Melsoft Алексея Мелешкевича",
+          "is_primary": false,
+          "published_at": "2020-12-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e05b01d243a4183f",
+          "source_type": "industry_media",
+          "title": "«По внешним признакам у них всё прекрасно». Основатель Melsoft о продаже студии",
+          "url": "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+        }
+      ],
+      "id": "alexey-meleshkevich-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexey Meleshkevich founded and formerly led the studio that became Melsoft Games.",
+      "status": "pending",
+      "subject_id": "person_722eece7e76c373b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CTO of SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Founded by Yegor Vaikhanski and Andrei Sokal, SayGames started with one self-published title",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "The company was started in Belarus in 2017 by CEO Yegor Vaikhanski and Andrei Sokal, CTO.",
+          "is_primary": false,
+          "published_at": "2023-09-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_bb276799a65e3210",
+          "source_type": "industry_media",
+          "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+          "url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Yegor Vaikhansky and Andrey Sokol, SayGames ... main discovery in Belarusian business",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "andrei-sokal-belarus-founding-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Andrei Sokal co-founded SayGames, which was started in Belarus in 2017.",
+      "status": "pending",
+      "subject_id": "person_65042d5978f3c864",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Neskin Games",
+        "origin_claim_id": "sergey-neskin-role-05",
+        "period": "documented in 2020–2021",
+        "raw_confidence": "A",
+        "role": "co-founder and CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "dev.by поговорил с сооснователем и CEO компании Сергеем Нескиным",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Neskin, CEO of Neskin Games",
+          "is_primary": false,
+          "published_at": "2020-12-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7b067c623ff0b1",
+          "source_type": "industry_media",
+          "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+          "url": "https://wnhub.io/news/other/item-18033"
+        }
+      ],
+      "id": "claim_184a9274b11ef799",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Neskin co-founded Neskin Games and served as CEO.",
+      "status": "pending",
+      "subject_id": "relation_a345d61384c84b25",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "origin_claim_id": "dmitriy-shelengovskiy-role-05",
+        "period": "documented in 2018",
+        "raw_confidence": "A",
+        "role": "founder and CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "основатель компании Playgendary Дмитрий Шеленговский",
+          "is_primary": true,
+          "published_at": "2018-09-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4bb564226f0ab8a0",
+          "source_type": "official_credits",
+          "title": "Как машинное обучение помогает геймдеву зарабатывать и экономить — рассказ Playgendary",
+          "url": "https://app2top.ru/marketing/kak-mashinnoe-obuchenie-pomogaet-gejmdevu-zarabaty-vat-i-e-konomit-rasskaz-playgendary-130592.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Основатель компании Дмитрий Шеленговский рассказал",
+          "is_primary": false,
+          "published_at": "2018-10-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dfb0262eb31c64ec",
+          "source_type": "industry_media",
+          "title": "Разработчик игр Playgendary рассказала о 350 миллионах скачиваний",
+          "url": "https://devby.io/news/plagendary-350mln"
+        }
+      ],
+      "id": "claim_442abb5311b8481d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitriy Shelengovskiy founded Playgendary.",
+      "status": "pending",
+      "subject_id": "relation_a5e18ae08c1a68b5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "origin_claim_id": "sergey-bruy-role-05",
+        "period": "company founded in 2007; management role documented in 2021",
+        "raw_confidence": "A",
+        "role": "co-founder and managing director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сергей Бруй, сооснователь и управляющий директор Vizor Games",
+          "is_primary": true,
+          "published_at": "2021-02-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_5d070730a955d55b",
+          "source_type": "founder_interview",
+          "title": "Проблемы роста компании в геймдеве — «Как делают игры. 285»",
+          "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vizor Games CEO Sergey Bruy ... created Vizor Games together with Anton Yarashuk",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "claim_5b5f299649aaa151",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Bruy co-founded Vizor Games and served as managing director.",
+      "status": "pending",
+      "subject_id": "relation_5e42fb66e78ff865",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Weappy",
+        "origin_claim_id": "ilya-yanovich-role-05",
+        "period": "documented in 2016",
+        "raw_confidence": "A",
+        "role": "co-founder and game director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "ныне руководителем разработки в белорусской студии Weappy Ильей Яновичем",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ilya Yanovich, director at Weappy",
+          "is_primary": false,
+          "published_at": "2016-05-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_aa29fb8c63b8a9a9",
+          "source_type": "industry_media",
+          "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+        }
+      ],
+      "id": "claim_73af8d0aae56d2c1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ilya Yanovich led game development at Weappy Studio.",
+      "status": "pending",
+      "subject_id": "relation_8d3436873d4f9957",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "OpenMyGame",
+        "origin_claim_id": "vladimir-timoshkov-role-05",
+        "period": "documented in 2018–2021",
+        "raw_confidence": "A",
+        "role": "co-founder, CEO, and director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We had a chance to speak to OpenMyGame CEO Vladimir Timoshkov",
+          "is_primary": true,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_535487a644367faa",
+          "source_type": "founder_interview",
+          "title": "Developer case study - Open My Game",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Тимошков Владимир — Директор",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_84ca14718d8c1644",
+          "source_type": "industry_database",
+          "title": "OpenMyGame — компания",
+          "url": "https://companies.devby.io/openmygame"
+        }
+      ],
+      "id": "claim_8a174120ec153c83",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vladimir Timoshkov served as OpenMyGame CEO and company director.",
+      "status": "pending",
+      "subject_id": "relation_92f7d3145fd33965",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Melsoft Games",
+        "origin_claim_id": "alexey-meleshkevich-role-05",
+        "period": "studio founded in 2007; later described as former head",
+        "raw_confidence": "A",
+        "role": "founder and former head"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Основатель Melsoft Алексей Мелешкевич рассказал ... об истории студии",
+          "is_primary": true,
+          "published_at": "2017-01-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_721d95cdf122c0d0",
+          "source_type": "founder_interview",
+          "title": "«На Toy Defense мы осваивали фритуплей с нуля»: основатель Melsoft об истории студии",
+          "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "основателя и бывшего руководителя Melsoft Алексея Мелешкевича",
+          "is_primary": false,
+          "published_at": "2020-12-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e05b01d243a4183f",
+          "source_type": "industry_media",
+          "title": "«По внешним признакам у них всё прекрасно». Основатель Melsoft о продаже студии",
+          "url": "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+        }
+      ],
+      "id": "claim_be191cf3259aab1a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexey Meleshkevich founded and formerly led the studio that became Melsoft Games.",
+      "status": "pending",
+      "subject_id": "relation_58007748da577c9a",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and former CEO of Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дмитрий Шеленговский, основатель Playgendary ... глава разработки минского офиса Playgendary",
+          "is_primary": true,
+          "published_at": "2018-10-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_9b6506bad725111a",
+          "source_type": "official_credits",
+          "title": "Бизнес должен рискнуть, чтобы вырастить рок-звезд из студентов",
+          "url": "https://rb.ru/columns/risk-opravdan"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Основатель компании Дмитрий Шеленговский ... Сейчас в минском офисе работает 200 сотрудников",
+          "is_primary": false,
+          "published_at": "2018-10-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dfb0262eb31c64ec",
+          "source_type": "industry_media",
+          "title": "Разработчик игр Playgendary рассказала о 350 миллионах скачиваний",
+          "url": "https://devby.io/news/plagendary-350mln"
+        }
+      ],
+      "id": "dmitriy-shelengovskiy-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Shelengovskiy founded Playgendary while its development office operated in Minsk.",
+      "status": "pending",
+      "subject_id": "person_082c5c608a306fc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and former CEO of Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "основатель компании Playgendary Дмитрий Шеленговский",
+          "is_primary": true,
+          "published_at": "2018-09-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4bb564226f0ab8a0",
+          "source_type": "official_credits",
+          "title": "Как машинное обучение помогает геймдеву зарабатывать и экономить — рассказ Playgendary",
+          "url": "https://app2top.ru/marketing/kak-mashinnoe-obuchenie-pomogaet-gejmdevu-zarabaty-vat-i-e-konomit-rasskaz-playgendary-130592.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Основатель компании Дмитрий Шеленговский рассказал",
+          "is_primary": false,
+          "published_at": "2018-10-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dfb0262eb31c64ec",
+          "source_type": "industry_media",
+          "title": "Разработчик игр Playgendary рассказала о 350 миллионах скачиваний",
+          "url": "https://devby.io/news/plagendary-350mln"
+        }
+      ],
+      "id": "dmitriy-shelengovskiy-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitriy Shelengovskiy founded Playgendary.",
+      "status": "pending",
+      "subject_id": "person_082c5c608a306fc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and indie developer of Pozirk Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "while still studying computer science in Belarus and holding down a job, Igor ... created ... Pozirk Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "founder_interview",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "в Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "igor-lukyanov-belarus-operation-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Lukyanov created and operated Pozirk Games while based in Belarus.",
+      "status": "pending",
+      "subject_id": "person_14e601f876fcc43c",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and game-development lead at Weappy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "руководителем разработки в белорусской студии Weappy Ильей Яновичем",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Weappy Studio, a small indie joint based out of Minsk, Belarus",
+          "is_primary": false,
+          "published_at": "2016-05-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_aa29fb8c63b8a9a9",
+          "source_type": "industry_media",
+          "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+        }
+      ],
+      "id": "ilya-yanovich-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yanovich led game development at Belarusian studio Weappy, based in Minsk.",
+      "status": "pending",
+      "subject_id": "person_7150110f0e9e6480",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and game-development lead at Weappy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "ныне руководителем разработки в белорусской студии Weappy Ильей Яновичем",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ilya Yanovich, director at Weappy",
+          "is_primary": false,
+          "published_at": "2016-05-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_aa29fb8c63b8a9a9",
+          "source_type": "industry_media",
+          "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+        }
+      ],
+      "id": "ilya-yanovich-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ilya Yanovich led game development at Weappy Studio.",
+      "status": "pending",
+      "subject_id": "person_7150110f0e9e6480",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and Managing Director of VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В 2007 году он вернулся в Минск и вместе с Антоном Ярушуком основал компанию Vizor Interactive.",
+          "is_primary": true,
+          "published_at": "2021-02-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_5d070730a955d55b",
+          "source_type": "founder_interview",
+          "title": "Проблемы роста компании в геймдеве — «Как делают игры. 285»",
+          "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "In 2007, after returning from the USA ... created Vizor Games together with Anton Yarashuk",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "sergey-bruy-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Bruy returned to Minsk in 2007 and co-founded Vizor Games there.",
+      "status": "pending",
+      "subject_id": "person_ede05005b1339a2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and Managing Director of VIZOR",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сергей Бруй, сооснователь и управляющий директор Vizor Games",
+          "is_primary": true,
+          "published_at": "2021-02-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_5d070730a955d55b",
+          "source_type": "founder_interview",
+          "title": "Проблемы роста компании в геймдеве — «Как делают игры. 285»",
+          "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vizor Games CEO Sergey Bruy ... created Vizor Games together with Anton Yarashuk",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "sergey-bruy-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Bruy co-founded Vizor Games and served as managing director.",
+      "status": "pending",
+      "subject_id": "person_ede05005b1339a2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Neskin Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Минская студия Neskin Games ... сооснователем и CEO компании Сергеем Нескиным",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Neskin, CEO of Neskin Games ... office in the center of Minsk",
+          "is_primary": false,
+          "published_at": "2020-12-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7b067c623ff0b1",
+          "source_type": "industry_media",
+          "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+          "url": "https://wnhub.io/news/other/item-18033"
+        }
+      ],
+      "id": "sergey-neskin-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Neskin led Neskin Games while the studio operated from Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_52e62073e622fa1f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Neskin Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "dev.by поговорил с сооснователем и CEO компании Сергеем Нескиным",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Neskin, CEO of Neskin Games",
+          "is_primary": false,
+          "published_at": "2020-12-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7b067c623ff0b1",
+          "source_type": "industry_media",
+          "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+          "url": "https://wnhub.io/news/other/item-18033"
+        }
+      ],
+      "id": "sergey-neskin-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Neskin co-founded Neskin Games and served as CEO.",
+      "status": "pending",
+      "subject_id": "person_52e62073e622fa1f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and former CEO of OpenMyGame",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belarusian game developer OpenMyGame ... OpenMyGame CEO Vladimir Timoshkov",
+          "is_primary": true,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_535487a644367faa",
+          "source_type": "founder_interview",
+          "title": "Developer case study - Open My Game",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "у гомельской команды Open My Game ... сооснователь студии Владимир Тимошков",
+          "is_primary": false,
+          "published_at": "2018-05-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_55f3294de306a154",
+          "source_type": "industry_media",
+          "title": "Как разработчики из Гомеля подсадили миллион игроков на «Крокодила»",
+          "url": "https://devby.io/news/open-my-game"
+        }
+      ],
+      "id": "vladimir-timoshkov-belarus-activity-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Timoshkov led Belarusian game developer OpenMyGame while its team operated in Gomel.",
+      "status": "pending",
+      "subject_id": "person_386bb5d22d73f1b2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and former CEO of OpenMyGame",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We had a chance to speak to OpenMyGame CEO Vladimir Timoshkov",
+          "is_primary": true,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_535487a644367faa",
+          "source_type": "founder_interview",
+          "title": "Developer case study - Open My Game",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Тимошков Владимир — Директор",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_84ca14718d8c1644",
+          "source_type": "industry_database",
+          "title": "OpenMyGame — компания",
+          "url": "https://companies.devby.io/openmygame"
+        }
+      ],
+      "id": "vladimir-timoshkov-role-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vladimir Timoshkov served as OpenMyGame CEO and company director.",
+      "status": "pending",
+      "subject_id": "person_386bb5d22d73f1b2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of SayGames",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Founded by Yegor Vaikhanski and Andrei Sokal, SayGames started with one self-published title",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "The company was started in Belarus in 2017 by CEO Yegor Vaikhanski and Andrei Sokal, CTO.",
+          "is_primary": false,
+          "published_at": "2023-09-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_bb276799a65e3210",
+          "source_type": "industry_media",
+          "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+          "url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Yegor Vaikhansky and Andrey Sokol, SayGames ... main discovery in Belarusian business",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "yegor-vaikhanski-belarus-founding-05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yegor Vaikhanski co-founded SayGames, which was started in Belarus in 2017.",
+      "status": "pending",
+      "subject_id": "person_0c72c0940142f16d",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitriy-shelengovskiy-role-05",
+        "dmitriy-shelengovskiy-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitriy Shelengovskiy",
+      "id": "person_082c5c608a306fc0",
+      "name_variants": [
+        "Dmitry Shelengovsky",
+        "Dmitry Shelyangovsky",
+        "Дмитрий Шеленговский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://rb.ru/columns/risk-opravdan"
+        }
+      ],
+      "public_role": "Founder and former CEO of Playgendary",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "yegor-vaikhanski-belarus-founding-05"
+      ],
+      "confidence": "C",
+      "display_name": "Yegor Vaikhanski",
+      "id": "person_0c72c0940142f16d",
+      "name_variants": [
+        "Egor Voikhansky",
+        "Егор Войханский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://say.games/about"
+        }
+      ],
+      "public_role": "Co-founder and CEO of SayGames",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "igor-lukyanov-belarus-operation-05"
+      ],
+      "confidence": "C",
+      "display_name": "Igor Lukyanov",
+      "id": "person_14e601f876fcc43c",
+      "name_variants": [
+        "Игорь Лукьянов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        }
+      ],
+      "public_role": "Founder and indie developer of Pozirk Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vladimir-timoshkov-role-05",
+        "vladimir-timoshkov-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Vladimir Timoshkov",
+      "id": "person_386bb5d22d73f1b2",
+      "name_variants": [
+        "Uladzimir Tsimashkou",
+        "Владимир Тимошков"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+        }
+      ],
+      "public_role": "Co-founder and former CEO of OpenMyGame",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-neskin-role-05",
+        "sergey-neskin-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Sergey Neskin",
+      "id": "person_52e62073e622fa1f",
+      "name_variants": [
+        "Сергей Нескин"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://devby.io/news/neskin-interview"
+        }
+      ],
+      "public_role": "Co-founder and CEO of Neskin Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrei-sokal-belarus-founding-05"
+      ],
+      "confidence": "C",
+      "display_name": "Andrei Sokal",
+      "id": "person_65042d5978f3c864",
+      "name_variants": [
+        "Andrey Sokol",
+        "Андрей Сокол"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://say.games/about"
+        }
+      ],
+      "public_role": "Co-founder and CTO of SayGames",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "ilya-yanovich-role-05",
+        "ilya-yanovich-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Ilya Yanovich",
+      "id": "person_7150110f0e9e6480",
+      "name_variants": [
+        "Илья Янович"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        }
+      ],
+      "public_role": "Co-founder and game-development lead at Weappy",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexey-meleshkevich-role-05",
+        "alexey-meleshkevich-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Alexey Meleshkevich",
+      "id": "person_722eece7e76c373b",
+      "name_variants": [
+        "Aleksey Meleshkevich",
+        "Алексей Мелешкевич"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+        }
+      ],
+      "public_role": "Founder and former head of Melsoft/Melesta",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-bruy-role-05",
+        "sergey-bruy-belarus-activity-05"
+      ],
+      "confidence": "C",
+      "display_name": "Sergey Bruy",
+      "id": "person_ede05005b1339a2d",
+      "name_variants": [
+        "Siarhei Bruy",
+        "Сергей Бруй"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+        }
+      ],
+      "public_role": "Co-founder and Managing Director of VIZOR",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_be191cf3259aab1a"
+      ],
+      "company_id": "company_5e76350248f56108",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_58007748da577c9a",
+      "person_id": "person_722eece7e76c373b",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and former head",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_5b5f299649aaa151"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_5e42fb66e78ff865",
+      "person_id": "person_ede05005b1339a2d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and managing director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_73af8d0aae56d2c1"
+      ],
+      "company_id": "company_4fa06bf6f4b83592",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_8d3436873d4f9957",
+      "person_id": "person_7150110f0e9e6480",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and game director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_8a174120ec153c83"
+      ],
+      "company_id": "company_679dfa8f6d7bf095",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_92f7d3145fd33965",
+      "person_id": "person_386bb5d22d73f1b2",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder, CEO, and director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_184a9274b11ef799"
+      ],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a345d61384c84b25",
+      "person_id": "person_52e62073e622fa1f",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_442abb5311b8481d"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a5e18ae08c1a68b5",
+      "person_id": "person_082c5c608a306fc0",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and CEO",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e7b067c623ff0b1",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+      "url": "https://wnhub.io/news/other/item-18033"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_344b06b2abbbc62f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-08-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Who is behind Belarusian game development companies?",
+      "url": "https://nashaniva.com/en/297567"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_346ddf83335ba37f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About SayGames",
+      "url": "https://say.games/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4512be5933a3e8da",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4bb564226f0ab8a0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-09-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Как машинное обучение помогает геймдеву зарабатывать и экономить — рассказ Playgendary",
+      "url": "https://app2top.ru/marketing/kak-mashinnoe-obuchenie-pomogaet-gejmdevu-zarabaty-vat-i-e-konomit-rasskaz-playgendary-130592.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_535487a644367faa",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-03-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Developer case study - Open My Game",
+      "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_55f3294de306a154",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-05-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как разработчики из Гомеля подсадили миллион игроков на «Крокодила»",
+      "url": "https://devby.io/news/open-my-game"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_576967d209bb5dc0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-08-04T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+      "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5d070730a955d55b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-02-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Проблемы роста компании в геймдеве — «Как делают игры. 285»",
+      "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71a0df46a198b62a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-04-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Интервью с CEO Neskin Games",
+      "url": "https://devby.io/news/neskin-interview"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_721d95cdf122c0d0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-01-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«На Toy Defense мы осваивали фритуплей с нуля»: основатель Melsoft об истории студии",
+      "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_84ca14718d8c1644",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "OpenMyGame — компания",
+      "url": "https://companies.devby.io/openmygame"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9b6506bad725111a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-10-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Бизнес должен рискнуть, чтобы вырастить рок-звезд из студентов",
+      "url": "https://rb.ru/columns/risk-opravdan"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_aa29fb8c63b8a9a9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-05-05T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+      "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bb276799a65e3210",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-09-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+      "url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dfb0262eb31c64ec",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-10-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Разработчик игр Playgendary рассказала о 350 миллионах скачиваний",
+      "url": "https://devby.io/news/plagendary-350mln"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e05b01d243a4183f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«По внешним признакам у них всё прекрасно». Основатель Melsoft о продаже студии",
+      "url": "https://devby.io/news/osnovatel-melsoft-o-prodazhe-studii"
+    }
+  ]
+}

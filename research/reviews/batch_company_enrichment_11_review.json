@@ -1,0 +1,26 @@
+{
+  "id": "review-company-enrichment-11",
+  "source_sha256": "971957f368357c90b42e6a7f720311c385f6fd1e13db439b87eb84b419dfae80",
+  "reviewer": "codex-independent-evidence-reviewer-company-11",
+  "reviewed_at": "2026-07-16T02:06:00Z",
+  "claims": [
+    {
+      "claim_id": "claim_8a0bc7c97609ad33",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://t.me/s/gameexpominsk?before=2546"
+      ],
+      "notes": "Flying Bears' live site directly states MINSK. The GameExpo Minsk organizer independently advertises HiddenLight by Flying Bears, a demo at its stand, and the 12–14 September 2025 Minsk program. Approval is limited to that professional connection, not completed attendance."
+    },
+    {
+      "claim_id": "claim_c44ba03392977adf",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://neltile.com/",
+        "https://store.steampowered.com/app/2438260/Tiny_Kingdom"
+      ],
+      "notes": "neltile's live site presents the studio and catalog but has only a 2025 footer. Steam identifies neltile as Tiny Kingdom developer/publisher and dates release to 30 January 2025. Neither page asserts July 2026 operations, supporting only status unknown."
+    }
+  ]
+}

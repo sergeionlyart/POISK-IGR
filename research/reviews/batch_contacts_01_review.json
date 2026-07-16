@@ -1,0 +1,215 @@
+{
+  "id": "batch_contacts_01_review",
+  "source_sha256": "a76d80571b16827db9d3adc38ca7cf378ddcc97bdf1fb420e47961d174c6e434",
+  "reviewer": "codex-independent-reviewer-contacts-01-people11",
+  "reviewed_at": "2026-07-16T03:09:16Z",
+  "claims": [
+    {
+      "claim_id": "contact-aliasworlds-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about",
+        "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+      ],
+      "notes": "Aliasworlds' public site identifies the game studio; AppBrain independently links the listed developer to www.aliasworlds.com. The value is a company channel, not personal data."
+    },
+    {
+      "claim_id": "contact-awem-games-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://awem.com/en",
+        "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+      ],
+      "notes": "Awem's public site identifies the studio and games; AppBrain independently identifies Awem Games Limited and its Website link resolves to awem.com. No personal channel is asserted."
+    },
+    {
+      "claim_id": "contact-belka-games-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://appagg.com/developer/belka-games?hl=en"
+      ],
+      "notes": "Google Play visibly publishes BELKA GAMES' developer page, but the exact AppAgg evidence URL could not be read or followed reliably, so the secondary link to this exact channel was not verified."
+    },
+    {
+      "claim_id": "contact-easybrain-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://easybrain.com/",
+        "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+      ],
+      "notes": "Easybrain's site is an official company channel. The CBN article identifies Easybrain but contains no verifiable link to easybrain.com, so it does not independently bind the claimed value."
+    },
+    {
+      "claim_id": "contact-flying-whale-games-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingwhalegames.com/",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+      ],
+      "notes": "The public studio site presents Flying Whale Games and its products; dev.by independently names the exact studio and links directly to flyingwhalegames.com. No personal channel is asserted."
+    },
+    {
+      "claim_id": "contact-freeplay-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://www.pocketgamer.biz/freeplay-talks-2bn-downloads-and-hybridcasuals-rapid-growth"
+      ],
+      "notes": "freeplay.io is a public company site, and PocketGamer.biz covers FreePlay, but the secondary page contains no verifiable link to freeplay.io and therefore does not bind the exact channel."
+    },
+    {
+      "claim_id": "contact-gismart-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6462287121578018300",
+        "https://www.appbrain.com/dev/Gismart"
+      ],
+      "notes": "Google Play visibly publishes Gismart's developer page. AppBrain identifies the developer and links gismart.com, but it does not link or otherwise verify the exact claimed Google Play developer-page value."
+    },
+    {
+      "claim_id": "contact-guli-games-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.guli-games.com/home",
+        "https://www.cbinsights.com/company/guli-games"
+      ],
+      "notes": "The official site presents Guli Games. CB Insights identifies the company, but its accessible page data contains no verified link to guli-games.com, so the exact professional channel is not independently bound."
+    },
+    {
+      "claim_id": "contact-halfbus-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://steamdb.info/app/340150"
+      ],
+      "notes": "Halfbus' presskit is public and company-authored. SteamDB identifies Halfbus and links the Steam product page, but provides no link to halfbus.co/presskit or the claimed company channel."
+    },
+    {
+      "claim_id": "contact-indiesoft-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/es/g/fish-eat-fish"
+      ],
+      "notes": "Indiesoft's public site presents the studio and games; Poki independently names Indiesoft as the developer and publishes a working indiesoft.by policy link, binding the official domain."
+    },
+    {
+      "claim_id": "contact-neskin-games-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.neskin.games/",
+        "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+      ],
+      "notes": "Neskin Games' public site identifies the studio. Sorainen independently identifies the exact company and its article links the company name directly to https://www.neskin.games/."
+    },
+    {
+      "claim_id": "contact-openmygame-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.openmygame.com/?lang=en",
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+      ],
+      "notes": "OpenMyGame's public site identifies the studio. Defold's independent case study names OpenMyGame and links both the company name and contact route to www.openmygame.com."
+    },
+    {
+      "claim_id": "contact-playgendary-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+        "https://appagg.com/developer/playgendary-limited?hl=en"
+      ],
+      "notes": "Google Play visibly publishes Playgendary Limited's developer page, but the exact AppAgg evidence URL could not be read or followed reliably, so its link to the claimed channel was not verified."
+    },
+    {
+      "claim_id": "contact-playrix-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6598096594674427568",
+        "https://www.appbrain.com/dev/Playrix"
+      ],
+      "notes": "Google Play visibly publishes Playrix's developer page. AppBrain identifies Playrix and links playrix.com, but does not link or verify the exact claimed Google Play developer-page value."
+    },
+    {
+      "claim_id": "contact-saber-interactive-belarus-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://saber.games/",
+        "https://www.mobygames.com/company/3918/saber-interactive-inc"
+      ],
+      "notes": "Saber's homepage is public but does not identify a Belarus entity on the checked page. The exact MobyGames URL returned a challenge/error, so neither the scoped entity nor the link was independently verified."
+    },
+    {
+      "claim_id": "contact-sad-cat-studios-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/games/replaced",
+        "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+      ],
+      "notes": "Thunderful's official product page and Windows Central both identify Sad Cat Studios as REPLACED's developer, but the secondary page does not link the claimed Thunderful official-page value."
+    },
+    {
+      "claim_id": "contact-sector-13-studio-professional-website-01",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/3999100/PsyPro",
+        "https://steamdb.info/app/3999100/info"
+      ],
+      "notes": "Steam publicly identifies Sector13Studio as PsyPro's developer and publisher. SteamDB independently identifies the same app ID and developer and its Store link resolves to the claimed Steam page."
+    },
+    {
+      "claim_id": "contact-storymode-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.storymode.pro/",
+        "https://www.mobygames.com/company/53772/storymode-llc"
+      ],
+      "notes": "storymode.pro is a public professional studio site, but the exact MobyGames evidence URL returned a challenge/error and no verifiable storymode.pro link, so the secondary binding could not be checked."
+    },
+    {
+      "claim_id": "contact-vizor-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://vizor-games.com/",
+        "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+      ],
+      "notes": "vizor-games.com presents VIZOR and its games. Appalize identifies VIZOR APPS LTD and matching products but contains no verifiable link to vizor-games.com, so the exact channel is not independently bound."
+    },
+    {
+      "claim_id": "contact-vaveda-games-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://vaveda.games/",
+        "https://www.taptap.io/id/app/217319/review"
+      ],
+      "notes": "vaveda.games is a public company site. TapTap identifies Vaveda Games LLC as the provider but contains no verifiable link to vaveda.games, so it does not independently bind the claimed value."
+    },
+    {
+      "claim_id": "contact-wargaming-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+      ],
+      "notes": "The official World of Tanks article and GamesBeat independently cover Wargaming's history, but GamesBeat contains no verifiable link to the exact World of Tanks article or its domain."
+    },
+    {
+      "claim_id": "contact-wild-spike-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.wildspike.com/",
+        "https://www.crazygames.com/game/worm-hunt"
+      ],
+      "notes": "wildspike.com is a public company site, and CrazyGames names Wild Spike as Worm Hunt's developer, but the secondary page contains no verifiable link to wildspike.com."
+    },
+    {
+      "claim_id": "contact-zephyrmobile-professional-website-01",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://zephyrmobile.com/",
+        "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+      ],
+      "notes": "zephyrmobile.com is a public company site, and PocketGamer.biz independently identifies Zephyr Mobile and its games, but the article contains no verifiable link to zephyrmobile.com."
+    }
+  ]
+}

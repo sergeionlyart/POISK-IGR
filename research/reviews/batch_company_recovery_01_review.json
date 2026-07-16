@@ -1,0 +1,17 @@
+{
+  "id": "review-company-recovery-01",
+  "source_sha256": "14aed37a79d0286a0ad7f7fa8058dac3bebdec295b387aba1a169cd1840f00d5",
+  "reviewer": "codex-independent-evidence-reviewer-company-recovery-01",
+  "reviewed_at": "2026-07-16T02:38:00Z",
+  "claims": [
+    {
+      "claim_id": "claim_303c869154fe640f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/about",
+        "https://devby.io/news/what-do-new-htp-residents-do"
+      ],
+      "notes": "StoryMode's live page calls it a game-development and AA/AAA co-development studio. The independently opened dev.by article says StoryMode develops games and applications with Unity 3D and Unreal Engine 4. Both exact pages support the atomic relevance claim."
+    }
+  ]
+}

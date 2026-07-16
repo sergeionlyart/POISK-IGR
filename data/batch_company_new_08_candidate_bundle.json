@@ -1,0 +1,218 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:26:50Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "Independent Android game developer creating sandbox and crafting games for millions of players worldwide.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ac875082fc227807",
+          "source_type": "official_website",
+          "title": "Slbzer – Official Developer Page",
+          "url": "https://slbzer.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "Craftsman 4. Slbzer. 10M+ Downloads. Simulation. Sandbox.",
+          "is_primary": false,
+          "published_at": "2026-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_663ae19678be6449",
+          "source_type": "industry_database",
+          "title": "Craftsman 4 – Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+        }
+      ],
+      "id": "claim_154b82bd6cbdcc36",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Slbzer — бренд самостоятельного Android-разработчика, выпускающего sandbox- и crafting-игры Craftsman; он не заявляется как команда.",
+      "status": "pending",
+      "subject_id": "company_74608e6f82dcf927",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:26:50Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "I'm Sergey Rasich, an independent Android game developer from Belarus, known as Slbzer.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ac875082fc227807",
+          "source_type": "official_website",
+          "title": "Slbzer – Official Developer Page",
+          "url": "https://slbzer.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "Slbzer. About the developer: Сергей Расич. Брест Брестская область 224032 Belarus.",
+          "is_primary": false,
+          "published_at": "2026-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_663ae19678be6449",
+          "source_type": "industry_database",
+          "title": "Craftsman 4 – Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+        }
+      ],
+      "id": "claim_19847165bc0dc781",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Slbzer — белорусский бренд самостоятельного Android-разработчика Сергея Расича; это не компания и не команда.",
+      "status": "pending",
+      "subject_id": "company_74608e6f82dcf927",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:26:50Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "© 2021–2026 Slbzer (Sergey Rasich). All rights reserved.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ac875082fc227807",
+          "source_type": "official_website",
+          "title": "Slbzer – Official Developer Page",
+          "url": "https://slbzer.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:26:50Z",
+          "excerpt": "Craftsman 4. Slbzer. Updated on Jul 10, 2026.",
+          "is_primary": false,
+          "published_at": "2026-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_663ae19678be6449",
+          "source_type": "industry_database",
+          "title": "Craftsman 4 – Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+        }
+      ],
+      "id": "claim_4f82e1b62e82dcfe",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "На 2026-07-16 бренд самостоятельного разработчика Slbzer активен: официальный сайт датирован 2026 годом, а Craftsman 4 обновлён 2026-07-10.",
+      "status": "pending",
+      "subject_id": "company_74608e6f82dcf927",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_19847165bc0dc781",
+        "claim_154b82bd6cbdcc36",
+        "claim_4f82e1b62e82dcfe"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:26:50Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_74608e6f82dcf927",
+      "name": "Slbzer",
+      "status": "active",
+      "updated_at": "2026-07-16T00:26:50Z",
+      "website": "https://slbzer.com/"
+    }
+  ],
+  "contacts": [],
+  "games": [
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_505f9bdb41b42a72",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4",
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Craftsman 4"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [
+    {
+      "claim_ids": [],
+      "company_id": "company_74608e6f82dcf927",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_505f9bdb41b42a72",
+      "id": "relation_75f0fb566f346933",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer (independent brand)",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:26:50Z",
+      "archived_url": null,
+      "id": "source_663ae19678be6449",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Craftsman 4 – Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+    },
+    {
+      "accessed_at": "2026-07-16T00:26:50Z",
+      "archived_url": null,
+      "id": "source_ac875082fc227807",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Slbzer – Official Developer Page",
+      "url": "https://slbzer.com/"
+    }
+  ]
+}

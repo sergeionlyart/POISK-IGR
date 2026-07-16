@@ -1,0 +1,82 @@
+[
+  {
+    "id": "manual-game-sample-001",
+    "claim_id": "game-b02-031-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Klondike Adventures as a released game."
+  },
+  {
+    "id": "manual-game-sample-002",
+    "claim_id": "game-b02-032-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Zombie Castaways as a released game."
+  },
+  {
+    "id": "manual-game-sample-003",
+    "claim_id": "game-b02-035-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify I, Gladiator as a released game."
+  },
+  {
+    "id": "manual-game-sample-004",
+    "claim_id": "game-b02-036-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Post Apocalyptic Mayhem as a released game."
+  },
+  {
+    "id": "manual-game-sample-005",
+    "claim_id": "game-b02-037-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Bermuda Adventures Farm Island as a released game."
+  },
+  {
+    "id": "manual-game-sample-006",
+    "claim_id": "game-b03-001-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Massive Assault as a released PC game."
+  },
+  {
+    "id": "manual-game-sample-007",
+    "claim_id": "game-b03-002-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Massive Assault: Phantom Renaissance as released."
+  },
+  {
+    "id": "manual-game-sample-008",
+    "claim_id": "game-b03-004-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Order of War as a released PC game."
+  },
+  {
+    "id": "manual-game-sample-009",
+    "claim_id": "game-b03-005-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Galactic Assault: Prisoner of Power as released."
+  },
+  {
+    "id": "manual-game-sample-010",
+    "claim_id": "game-b03-006-identity",
+    "reviewer": "codex-manual-auditor-games-01-root",
+    "reviewed_at": "2026-07-16T02:04:40Z",
+    "correct": true,
+    "notes": "Both reopened sources identify Cradle of Persia as a released PC game."
+  }
+]

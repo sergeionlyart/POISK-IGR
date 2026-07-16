@@ -1,0 +1,144 @@
+{
+  "id": "review-company-enrichment-07",
+  "source_sha256": "14711a2ccf5a8c4b28c145259e95e472046ba7d57a271d55f4164f068caf45a0",
+  "reviewer": "independent-evidence-reviewer-07",
+  "reviewed_at": "2026-07-16T00:33:40Z",
+  "claims": [
+    {
+      "claim_id": "claim_fdd3100c404c3fc5",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/",
+        "https://steamdb.info/app/340150/info/"
+      ],
+      "notes": "The official blog's latest visible dated entry is 3 February 2019. SteamDB identifies Halfbus, shows Store Asset Modification Time 2 November 2019, and separately shows a later 2026 record update; that database change is not treated as studio activity. This supports status unknown, not inactive."
+    },
+    {
+      "claim_id": "claim_3d30324876713a0f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945",
+        "https://infiniteartsolutions.com/case/wild-spike/"
+      ],
+      "notes": "Google Play directly presents Wild Spike, LLC as a multi-platform game-development company. Infinite Art Solutions independently records a 2021 UI/UX task for a new Wild Spike game, Worm Hunt. Approval is limited to that dated attribution and does not assert current Worm Hunt ownership."
+    },
+    {
+      "claim_id": "claim_7fc76b5ebd329a03",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://t.me/gameexpominsk/2529"
+      ],
+      "notes": "The official site directly supports MINSK. The organizer post is a pre-event announcement: it says the demo will be shown and invites visitors to the stand, but does not verify that this occurred. The past-tense September 2025 participation statement needs post-event evidence."
+    },
+    {
+      "claim_id": "claim_4e20a12e518b783d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+      ],
+      "notes": "Gameloft directly states that Kiryl Krayushkin joined Gameloft Minsk in 2015 as a game designer. The independent EY/EU4Business report identifies Gameloft in Minsk as a production studio using iOS and Android for development. The narrow staffing-and-platform statement is fully supported."
+    },
+    {
+      "claim_id": "claim_e85c6b2520f7089b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gameloft.com/corporate/en/?lang=en",
+        "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+      ],
+      "notes": "Gameloft's live corporate page enumerates its current studios and does not list Minsk. App2Top independently reports that Gameloft confirmed the Minsk office was closed in 2019. Together they support inactive status without inferring more from current-list absence alone."
+    },
+    {
+      "claim_id": "claim_152a646c68762bb6",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://neltile.com/",
+        "https://t.me/gameexpominsk/2460"
+      ],
+      "notes": "neltile's official site directly identifies the studio as based in Minsk, Belarus. The GameExpo Minsk organizer's 2025 post features Tiny Kingdom, links neltile.com and the Steam page, and tags it as part of the indie hub. This supports only the stated Minsk connection and organizer feature."
+    },
+    {
+      "claim_id": "claim_54499649b8711054",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2438260/Tiny_Kingdom/",
+        "https://steamdb.info/app/2438260/info/"
+      ],
+      "notes": "Steam directly lists neltile as both developer and publisher of Tiny Kingdom and describes the card-based city-building game. SteamDB independently reproduces the developer, publisher, released state, and 30 January 2025 release date."
+    },
+    {
+      "claim_id": "claim_178dcc2301a08a8f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://neltile.com/",
+        "https://steamdb.info/app/2438260/info/"
+      ],
+      "notes": "The studio site is live and presents its catalog, but the exact SteamDB page now shows Last Record Update 10 July 2026, not the claimed June date. The June excerpt is no longer reproducible from the cited URL, so the exact dated status statement cannot be approved."
+    },
+    {
+      "claim_id": "claim_ff3ebb96f59d8e73",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+        "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+      ],
+      "notes": "A first-person post under the Sector 13 Studio account identifies the team as from Belarus. dev.by independently calls Sector13 a Belarusian game-development studio. The evidence supports country-level geography only, with no narrower location inferred."
+    },
+    {
+      "claim_id": "claim_d7a98109175bf2c2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/3999100/PsyPro",
+        "https://steamdb.info/app/3999100/info/"
+      ],
+      "notes": "Steam lists Sector13Studio as PsyPro's developer and publisher, describes it as first-person psychological horror, and exposes a downloadable demo. SteamDB independently confirms the app, developer, publisher, Windows platform, and prerelease state."
+    },
+    {
+      "claim_id": "claim_705fd06dff2da0cb",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/3999100/PsyPro",
+        "https://steamdb.info/app/3999100/info/"
+      ],
+      "notes": "The Steam page currently offers a demo and SteamDB shows a 3 April 2026 record update. Neither source identifies that database change as a studio action, and a still-downloadable demo alone does not prove the team remained operational in April 2026. Direct dated studio activity is required."
+    },
+    {
+      "claim_id": "claim_dddbc52c152fab56",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://cherrygamess.itch.io/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.VgamesStudio.SurvivalwithFloppa",
+        "https://mmo13.ru/games/186765_solaris"
+      ],
+      "notes": "CherryGamess's itch.io catalog contains Solaris and Survival with Floppa. Google Play maps Survival with Floppa to Cherry Games Inc.; MMO13 independently maps Solaris to Cherry Games. Those title bridges support a shared public catalog, not legal-entity equivalence."
+    },
+    {
+      "claim_id": "claim_bf49713dddd090c8",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.VgamesStudio.SurvivalwithFloppa",
+        "https://chrome-stats.com/d/com.VgamesStudio.SurvivalwithFloppa"
+      ],
+      "notes": "Google Play's Survival with Floppa record under Cherry Games Inc. gives a Grodno, Belarus developer address. ChromeStats independently shows the same app ID, publisher, and publisher country BY. This supports the app/developer record only, not broader legal identity."
+    },
+    {
+      "claim_id": "claim_a6f5ecea9eff117d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/4688610/Solaris/",
+        "https://mmo13.ru/games/186765_solaris"
+      ],
+      "notes": "Steam directly lists Cherry Games as developer and publisher of Solaris, classifies it as Adventure and Early Access, and gives 5 June 2026 as both release dates. MMO13 independently records Cherry Games, PC, early access, and the same date."
+    },
+    {
+      "claim_id": "claim_2c27c79f901aef52",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/4688610/Solaris/",
+        "https://appagg.com/developer/cherry-games-inc/?hl=en"
+      ],
+      "notes": "The dated Solaris Early Access release directly demonstrates Cherry Games activity in June 2026. AppAgg independently shows Cherry Games Inc.'s two-title Google Play portfolio, including a title dated January 2026. Approval is limited to June 2026 and does not assert later activity."
+    }
+  ]
+}

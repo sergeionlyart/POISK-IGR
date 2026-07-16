@@ -1,0 +1,278 @@
+{
+  "id": "review-batch-games-03-independent",
+  "source_sha256": "d932ada31c8d4c45c7a9d36ae3979fa2c2b9551dfa14a7b6f35865f736839990",
+  "reviewer": "codex-independent-review-games-03",
+  "reviewed_at": "2026-07-15T22:37:36Z",
+  "claims": [
+    {
+      "claim_id": "game-b03-001-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault",
+        "https://gamefaqs.gamespot.com/pc/914546-massive-assault"
+      ],
+      "notes": "GOG и GameFAQs независимо и прямо подтверждают название, выпуск и PC/Windows-платформу Massive Assault."
+    },
+    {
+      "claim_id": "game-b03-001-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault",
+        "https://gamefaqs.gamespot.com/pc/914546-massive-assault"
+      ],
+      "notes": "GameFAQs прямо указывает Wargaming.net как developer, но GOG показывает только неоднозначное поле Company без прямой метки роли."
+    },
+    {
+      "claim_id": "game-b03-002-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+        "https://gamefaqs.gamespot.com/pc/634459-massive-assault-phantom-renaissance/data"
+      ],
+      "notes": "Оба точных источника прямо подтверждают выпущенную PC/Windows-игру Massive Assault: Phantom Renaissance."
+    },
+    {
+      "claim_id": "game-b03-002-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+        "https://gamefaqs.gamespot.com/pc/634459-massive-assault-phantom-renaissance/data"
+      ],
+      "notes": "GameFAQs прямо указывает developer Wargaming.net, но GOG не отделяет developer от publisher и выводит лишь поле Company."
+    },
+    {
+      "claim_id": "game-b03-003-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://massiveassaultnetwork.com/forum/viewtopic.php?p=34117",
+        "https://gamefaqs.gamespot.com/pc/930749-massive-assault-network-2/data"
+      ],
+      "notes": "GameFAQs подтверждает релиз PC-игры, а официальный forum post прямо сообщает только о выпуске refined demo, не полного релиза."
+    },
+    {
+      "claim_id": "game-b03-003-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://massiveassaultnetwork.com/forum/viewtopic.php?p=34117",
+        "https://gamefaqs.gamespot.com/pc/930749-massive-assault-network-2/data"
+      ],
+      "notes": "GameFAQs прямо указывает developer; форум называет игру Wargaming.net и цитирует development team, но не формулирует роль компании как developer прямо."
+    },
+    {
+      "claim_id": "game-b03-004-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/34600/Order_of_War/",
+        "https://gamefaqs.gamespot.com/pc/959472-order-of-war"
+      ],
+      "notes": "Steam и GameFAQs независимо и прямо подтверждают название, PC-платформу и состоявшийся релиз Order of War."
+    },
+    {
+      "claim_id": "game-b03-004-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/34600/Order_of_War/",
+        "https://gamefaqs.gamespot.com/pc/959472-order-of-war"
+      ],
+      "notes": "Оба точных источника прямо указывают Wargaming.net как developer Order of War."
+    },
+    {
+      "claim_id": "game-b03-005-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+        "https://gamefaqs.gamespot.com/pc/939272-galactic-assault-prisoner-of-power"
+      ],
+      "notes": "GOG и GameFAQs независимо и прямо подтверждают выпущенную PC/Windows-игру Galactic Assault: Prisoner of Power."
+    },
+    {
+      "claim_id": "game-b03-005-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+        "https://gamefaqs.gamespot.com/pc/939272-galactic-assault-prisoner-of-power"
+      ],
+      "notes": "GameFAQs прямо указывает Wargaming.net как developer, но GOG выводит Wargaming.net и Akella в неразмеченном поле Company."
+    },
+    {
+      "claim_id": "game-b03-006-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/38180/Cradle_of_Persia/",
+        "https://gamefaqs.gamespot.com/pc/945003-cradle-of-persia/data"
+      ],
+      "notes": "Steam и GameFAQs независимо и прямо подтверждают выпущенную PC-игру Cradle of Persia."
+    },
+    {
+      "claim_id": "game-b03-006-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/38180/Cradle_of_Persia/",
+        "https://gamefaqs.gamespot.com/pc/945003-cradle-of-persia/data"
+      ],
+      "notes": "Оба точных источника прямо указывают Awem Studio как developer Cradle of Persia; нормализованная сущность — Awem Games."
+    },
+    {
+      "claim_id": "game-b03-007-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/38190/Romance_of_Rome/",
+        "https://gamefaqs.gamespot.com/pc/977466-romance-of-rome/data"
+      ],
+      "notes": "GameFAQs прямо подтверждает PC-релиз, но точный Steam URL вернул Site Error и не дал независимо проверить тезис."
+    },
+    {
+      "claim_id": "game-b03-007-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/38190/Romance_of_Rome/",
+        "https://gamefaqs.gamespot.com/pc/977466-romance-of-rome/data"
+      ],
+      "notes": "GameFAQs указывает AWEM Studio как developer, но точный Steam URL недоступен для независимой проверки второй опоры."
+    },
+    {
+      "claim_id": "game-b03-008-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз Cooking Dash; официальный список подтверждает публикацию игры, но не привязывает к ней PC-платформу прямо."
+    },
+    {
+      "claim_id": "game-b03-008-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Aliasworlds прямо заявляет разработку Cooking Dash, но GameFAQs объединяет developed/published и не размечает роль в строке игры."
+    },
+    {
+      "claim_id": "game-b03-009-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз; официальный список подтверждает публикацию Cooking Dash: DinerTown Studios, но не её конкретную платформу."
+    },
+    {
+      "claim_id": "game-b03-009-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Официальный источник прямо подтверждает разработку, но GameFAQs не отделяет developer от publisher для конкретной строки."
+    },
+    {
+      "claim_id": "game-b03-010-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз; официальный список подтверждает публикацию Cooking Dash 3, но не связывает эту игру с PC прямо."
+    },
+    {
+      "claim_id": "game-b03-010-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Aliasworlds прямо заявляет разработку игры, но в точном GameFAQs URL таблица не различает developer и publisher."
+    },
+    {
+      "claim_id": "game-b03-011-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз Kingdom Chronicles; официальный список даёт публикацию, но не конкретную PC-платформу."
+    },
+    {
+      "claim_id": "game-b03-011-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Официальный список прямо подтверждает разработку, но вторичная страница смешивает developed/published без роли конкретной записи."
+    },
+    {
+      "claim_id": "game-b03-012-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз Solitaire Perfect Match; официальный список подтверждает публикацию, но не платформу этой игры."
+    },
+    {
+      "claim_id": "game-b03-012-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Aliasworlds прямо указывает игру в developed list, но GameFAQs не даёт прямой developer-разметки для строки."
+    },
+    {
+      "claim_id": "game-b03-013-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз My Farm Life 2; официальный список подтверждает публикацию, но не её PC-платформу прямо."
+    },
+    {
+      "claim_id": "game-b03-013-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Официальный источник прямо подтверждает разработку, но GameFAQs объединяет роли developer и publisher."
+    },
+    {
+      "claim_id": "game-b03-014-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз Kingdom Chronicles 2; официальный список не указывает платформу конкретной игры."
+    },
+    {
+      "claim_id": "game-b03-014-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Aliasworlds прямо включает игру в developed list, но точная страница GameFAQs не размечает роль записи как developer."
+    },
+    {
+      "claim_id": "game-b03-015-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "GameFAQs прямо показывает PC-релиз Cooking Stars, но точный официальный URL заканчивает список 2015 годом и Cooking Stars не содержит."
+    },
+    {
+      "claim_id": "game-b03-015-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://aliasworlds.net/about/",
+        "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment"
+      ],
+      "notes": "Официальный URL не содержит Cooking Stars, а GameFAQs не отделяет developer от publisher; двух прямых подтверждений роли нет."
+    }
+  ]
+}

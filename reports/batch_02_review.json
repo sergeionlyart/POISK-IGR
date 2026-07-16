@@ -1,0 +1,45 @@
+{
+  "imported": {
+    "claims": 30,
+    "companies": 15,
+    "contacts": 9,
+    "games": 34,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 0,
+    "relations": 34,
+    "search_log": 0,
+    "sources": 40
+  },
+  "ingest": {
+    "claims": 30,
+    "companies": 15,
+    "companies_missing_required_claims": 15,
+    "contacts": 9,
+    "downgraded_claims": 30,
+    "games": 34,
+    "ignored_people": 1,
+    "relations": 34,
+    "reviewable_level_a_claims": 14,
+    "source_mix_blocked_claims": 0,
+    "sources": 40,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 145,
+    "companies": 44,
+    "contacts": 29,
+    "games": 93,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 22,
+    "relations": 125,
+    "search_log": 0,
+    "sources": 163
+  },
+  "promoted_claims": 10,
+  "promoted_companies": 0,
+  "review_id": "review_487d38941e0ef889",
+  "reviewer": "codex-independent-reviewer-batch-02"
+}

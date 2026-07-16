@@ -1,0 +1,44 @@
+{
+  "imported": {
+    "claims": 764,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 76,
+    "relations": 272,
+    "search_log": 0,
+    "sources": 564
+  },
+  "ingest": {
+    "company_relations": 16,
+    "derived_relation_claims": 16,
+    "game_relations": 0,
+    "new_games": 0,
+    "people": 16,
+    "people_missing_required_claims": 16,
+    "person_claims": 16,
+    "reviewable_level_a_claims": 16,
+    "source_mix_blocked_claims": 0,
+    "sources": 24,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 764,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 76,
+    "relations": 272,
+    "search_log": 0,
+    "sources": 564
+  },
+  "promoted_claims": 14,
+  "review_id": "batch_people_relation_enrichment_01_review",
+  "reviewer": "codex-independent-reviewer-people-relations-enrichment-01",
+  "total_level_a_person_relations": 31
+}

@@ -1,0 +1,363 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://melsoft-games.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "<meta http-equiv=\"refresh\" content=\"0; url='https://www.moonactive.com'\" />",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b5552d454b6a84c3",
+          "source_type": "official_website",
+          "title": "melsoft-games.com",
+          "url": "https://melsoft-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Melsoft Games — melsoft-games.com. On December 23rd, 2020, Melsoft Games was acquired by Moon Active.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ba40056d02bb95f8",
+          "source_type": "industry_database",
+          "title": "Melsoft Games — CB Insights",
+          "url": "https://www.cbinsights.com/company/melsoft-games"
+        }
+      ],
+      "id": "contact-melsoft-games-professional-website-recovery-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:15:58Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-01-profile-research",
+      "statement": "Melsoft Games maintains a public professional domain that routes visitors to its parent Moon Active's corporate website.",
+      "status": "rejected",
+      "subject_id": "contact_a5241780cd388fb1",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://neltile.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Neltile is a game development studio based in Minsk, Belarus, was founded in 2021.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d814ccd10a03d850",
+          "source_type": "official_website",
+          "title": "neltile",
+          "url": "https://neltile.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Neltile — neltile.com — crafting worlds with pixel-perfect precision.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f4c1fd1c9fda4841",
+          "source_type": "industry_database",
+          "title": "Steam Publisher: Neltile",
+          "url": "https://store.steampowered.com/publisher/neltile"
+        }
+      ],
+      "id": "contact-neltile-professional-website-recovery-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:15:58Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-01-profile-research",
+      "statement": "neltile publishes a public professional website for studio, product, and business information.",
+      "status": "verified",
+      "subject_id": "contact_6a473be431d0de7b",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.pozirk.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Pozirk Games is a Canadian indie game development company founded on Wednesday, August 24, 2005.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d4ad21211a96b5f4",
+          "source_type": "official_website",
+          "title": "About – Pozirk Games",
+          "url": "https://www.pozirk.com/about"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Pozirk Games Inc. ... So, if you visit Pozirk.com today, that’s exactly what you’ll find.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        }
+      ],
+      "id": "contact-pozirk-games-professional-website-recovery-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:15:58Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-01-profile-research",
+      "statement": "Pozirk Games publishes a public professional website for company, product, and support information.",
+      "status": "verified",
+      "subject_id": "contact_d24b47aece5a3b1f",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://weappy-studio.com/home"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Weappy is a game developer for PC and consoles, founded in 2015.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e4531a6eb702295f",
+          "source_type": "official_website",
+          "title": "Weappy - Games developed by Weappy",
+          "url": "https://weappy-studio.com/home"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Weappy Studio — 関連サイト：http://weappy-studio.com/",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_d9097329d7ccad30",
+          "source_type": "industry_media",
+          "title": "Weappy Studio — 4Gamer.net",
+          "url": "https://www.4gamer.net/developer/030/D03059"
+        }
+      ],
+      "id": "contact-weappy-professional-website-recovery-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:15:58Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-01-profile-research",
+      "statement": "Weappy publishes a public professional website for company and product information.",
+      "status": "verified",
+      "subject_id": "contact_88b9505dddfe6652",
+      "subject_type": "contact"
+    }
+  ],
+  "companies": [],
+  "contacts": [
+    {
+      "business_purpose": "Public studio, product, and business information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-neltile-professional-website-recovery-01"
+      ],
+      "company_id": "company_8e35e7cd4acc97b5",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_6a473be431d0de7b",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_d814ccd10a03d850",
+      "source_url": "https://neltile.com/",
+      "value": "https://neltile.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-weappy-professional-website-recovery-01"
+      ],
+      "company_id": "company_4fa06bf6f4b83592",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_88b9505dddfe6652",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_e4531a6eb702295f",
+      "source_url": "https://weappy-studio.com/home",
+      "value": "https://weappy-studio.com/home",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public parent-company and corporate information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-melsoft-games-professional-website-recovery-01"
+      ],
+      "company_id": "company_5e76350248f56108",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_a5241780cd388fb1",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_b5552d454b6a84c3",
+      "source_url": "https://melsoft-games.com/",
+      "value": "https://melsoft-games.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-pozirk-games-professional-website-recovery-01"
+      ],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_d24b47aece5a3b1f",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_d4ad21211a96b5f4",
+      "source_url": "https://www.pozirk.com/about",
+      "value": "https://www.pozirk.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    }
+  ],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4512be5933a3e8da",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b5552d454b6a84c3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "melsoft-games.com",
+      "url": "https://melsoft-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ba40056d02bb95f8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Melsoft Games — CB Insights",
+      "url": "https://www.cbinsights.com/company/melsoft-games"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_d4ad21211a96b5f4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About – Pozirk Games",
+      "url": "https://www.pozirk.com/about"
+    },
+    {
+      "accessed_at": "2026-07-16T02:05:00Z",
+      "archived_url": null,
+      "id": "source_d814ccd10a03d850",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "neltile",
+      "url": "https://neltile.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d9097329d7ccad30",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Weappy Studio — 4Gamer.net",
+      "url": "https://www.4gamer.net/developer/030/D03059"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e4531a6eb702295f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Weappy - Games developed by Weappy",
+      "url": "https://weappy-studio.com/home"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f4c1fd1c9fda4841",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Steam Publisher: Neltile",
+      "url": "https://store.steampowered.com/publisher/neltile"
+    }
+  ]
+}

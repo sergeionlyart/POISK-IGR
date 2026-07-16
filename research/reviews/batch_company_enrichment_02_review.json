@@ -1,0 +1,224 @@
+{
+  "id": "review-company-enrichment-02",
+  "source_sha256": "5fa5fb68aa8c39eccc3fd737f29b1ef4c251d673bf537b8e7b6bf9706224e733",
+  "reviewer": "independent-evidence-reviewer-02",
+  "reviewed_at": "2026-07-15T22:29:54Z",
+  "claims": [
+    {
+      "claim_id": "claim_0def6d22159218f2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vaveda.games/",
+        "https://www.taptap.io/id/app/217319/review"
+      ],
+      "notes": "Официальный сайт прямо предлагает игры Vaveda Games LLC, а TapTap фиксирует для той же компании версию с обновлением 5 июля 2026 года."
+    },
+    {
+      "claim_id": "claim_15147a8d52c7fd05",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://fabros.by/en",
+        "https://by.linkedin.com/company/fabros-llc"
+      ],
+      "notes": "Raw C не повышается: официальный self-report и supplementary-профиль не дают надёжной независимой проверки текущего статуса."
+    },
+    {
+      "claim_id": "claim_15bfe5d92a5615a2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/news/neskin-interview",
+        "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+      ],
+      "notes": "Интервью прямо указывает минский офис Neskin, а Sorainen независимо называет студию базирующейся в Минске и резидентом ПВТ."
+    },
+    {
+      "claim_id": "claim_2f712ef2143650a5",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://neoviso.com/",
+        "https://play.google.com/store/apps/developer?hl=en&id=neoviso"
+      ],
+      "notes": "Raw C не повышается: доступные страницы не содержат свежей независимо датированной операционной активности на 2026-07-15."
+    },
+    {
+      "claim_id": "claim_38dafeddecd69e7a",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf",
+        "https://www.cbinsights.com/company/guli-games"
+      ],
+      "notes": "Raw B не повышается: оба источника вторичные, первичного источника для Level-A mix нет."
+    },
+    {
+      "claim_id": "claim_40d31dbee0ed187f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/",
+        "https://www.mobygames.com/company/53772/storymode-llc"
+      ],
+      "notes": "Официальный сайт прямо описывает StoryMode как Game Development & Co-Dev Studio, а MobyGames подтверждает отдельный игровой кредит Storymode LLC."
+    },
+    {
+      "claim_id": "claim_4e9bdec903d496d7",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://halfbus.co/",
+        "https://steamdb.info/app/340150"
+      ],
+      "notes": "Raw C не повышается: запись SteamDB 2026 года не доказывает деятельность студии, а официальный материал датирован 2019 годом."
+    },
+    {
+      "claim_id": "claim_54c673d49dbe37fd",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=es&id=com.aliasworlds.cookingstars",
+        "https://apkcombo.com/fr/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+      ],
+      "notes": "Raw C не повышается: обе датированные записи заканчиваются октябрём 2025 года и не подтверждают статус на 2026-07-15."
+    },
+    {
+      "claim_id": "claim_60bfa7b1467b61f4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw",
+        "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave"
+      ],
+      "notes": "Оба источника прямо указывают основание Flying Whale Games в Беларуси и последующий переезд студии в Польшу; Level-A mix соблюдён."
+    },
+    {
+      "claim_id": "claim_9551609c69210752",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Первичный источник прямо называет AltWolf белорусской, но второй excerpt подтверждает только игру в портфолио и не подтверждает базирование студии в Беларуси."
+    },
+    {
+      "claim_id": "claim_96241be9e0f5bb39",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://fabros.by/en",
+        "https://by.linkedin.com/company/fabros-llc"
+      ],
+      "notes": "Raw C не повышается: официальный self-report и supplementary-профиль не образуют надёжную независимую пару для BY-связи."
+    },
+    {
+      "claim_id": "claim_9c9d399387350adc",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.neskin.games/privacy-policy",
+        "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+      ],
+      "notes": "Официальная страница прямо называет Neskin Games CY LTD разработчиком и издателем мобильных игр; Sorainen независимо подтверждает разработку мобильных F2P-игр."
+    },
+    {
+      "claim_id": "claim_9fee5205bb123500",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://companies.devby.io/storymode",
+        "https://www.designrush.com/agency/profile/storymode"
+      ],
+      "notes": "Raw C не повышается: оба каталога имеют supplementary-уровень и не дают Level-A source mix для исторической BY-связи."
+    },
+    {
+      "claim_id": "claim_a1bb59439ec33c84",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.mobygames.com/company/21235/eon-games"
+      ],
+      "notes": "Официальный сайт прямо перечисляет три разработанные Eon Games игры, а MobyGames независимо подтверждает кредиты God of Light."
+    },
+    {
+      "claim_id": "claim_b626b89b07fa50e9",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gamespark.jp/article/2022/02/19/116155.html?from=image-page-title",
+        "https://www.door407.com/eula"
+      ],
+      "notes": "Raw C не повышается: источники прямо указывают Россию и Кыргызстан, но не устанавливают квалифицирующую связь Door 407 с Беларусью."
+    },
+    {
+      "claim_id": "claim_ba806c4e3e7dc7d9",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://fabros.by/en",
+        "https://play.google.com/store/apps/dev?hl=en_US&id=8125340861419401744"
+      ],
+      "notes": "Raw C не повышается: два первичных источника не дают обязательной надёжной независимой вторичной проверки."
+    },
+    {
+      "claim_id": "claim_c2fbbedabf47e750",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://by.linkedin.com/company/altwolf",
+        "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+      ],
+      "notes": "Raw C не повышается: supplementary-профиль и релиз 2023 года не подтверждают текущий статус Altwolf на 2026-07-15."
+    },
+    {
+      "claim_id": "claim_d11f7a2772342acf",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.google.com/ads/publisher/stories/pozirk_games",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Google прямо связывает создание Pozirk Games с учёбой Игоря Лукьянова в Беларуси, а dev.by независимо подтверждает работу студии из Горок."
+    },
+    {
+      "claim_id": "claim_d1abc02af986f402",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://tr.linkedin.com/company/eon-games"
+      ],
+      "notes": "Raw C не повышается: заявление официального сайта не подкреплено свежим надёжным независимым источником о статусе на 2026-07-15."
+    },
+    {
+      "claim_id": "claim_dd37c611a06434cf",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://saber.games/privacy-policy-new",
+        "https://www.mobygames.com/company/3918/saber-interactive-inc"
+      ],
+      "notes": "Действующая политика Saber прямо перечисляет студии в Беларуси, а MobyGames в актуальном перечне текущих дочерних компаний указывает точную сущность Saber Interactive Belarus."
+    },
+    {
+      "claim_id": "claim_decf61a1505da33d",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://devby.io/news/devgamm-minsk-vybrali-luchshie-igry-i-samyh-yarkih-person-goda",
+        "https://www.mobygames.com/company/21235/eon-games"
+      ],
+      "notes": "Raw C не повышается: два вторичных источника противоречат друг другу по географии Eon Games и не дают первичной верификации."
+    },
+    {
+      "claim_id": "claim_f291962a09c37686",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/361550/Cradle",
+        "https://www.4gamer.net/developer/019/D01918"
+      ],
+      "notes": "Raw C не повышается: оба прямых свидетельства относятся к релизу 2015 года и не подтверждают статус на 2026-07-15."
+    },
+    {
+      "claim_id": "claim_f7d0f5826520007a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million",
+        "https://www.mobygames.com/company/47795/saber-interactive-belarus"
+      ],
+      "notes": "Embracer прямо подтверждает игровую студию Saber в Минске, а страница точной сущности Saber Interactive Belarus в MobyGames подтверждает кредит Additional Development."
+    },
+    {
+      "claim_id": "claim_fd9c34401782e097",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.linkedin.com/company/flying-cafe-for-semianimals",
+        "https://www.4gamer.net/developer/019/D01918"
+      ],
+      "notes": "Raw C не повышается: источники связывают студию с Киевом и Украиной, а квалифицирующая BY-связь не подтверждена."
+    }
+  ]
+}

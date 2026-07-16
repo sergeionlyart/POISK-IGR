@@ -1,0 +1,161 @@
+{
+  "id": "batch_contacts_recovery_02_review_b",
+  "source_sha256": "6559d80cd595dedd54ed8dc7714e6d98f55c70f7b1fdf6d5fa983100bef7f41f",
+  "reviewer": "codex-independent-reviewer-contacts-recovery-02-b",
+  "reviewed_at": "2026-07-16T03:38:05Z",
+  "claims": [
+    {
+      "claim_id": "contact-aterdux-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://aterdux.com/",
+        "https://www.moddb.com/company/aterdux-entertainment/downloads"
+      ],
+      "notes": "ModDB identifies Aterdux Entertainment and links Aterdux.com, but the claimed HTTPS primary returned a fetch error and failed normal TLS validation. A currently usable public channel was not verified."
+    },
+    {
+      "claim_id": "contact-byril-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://byril.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.byril.seabattle"
+      ],
+      "notes": "BYRIL's site identifies the mobile-game company and publishes games, vacancies, and contacts. Google Play identifies OOO BYRIL and links App support Website directly to byril.com."
+    },
+    {
+      "claim_id": "contact-belka-games-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.belka-games.com/",
+        "https://play.google.com/store/apps/details?id=com.samfinaco.tos&hl=en_US"
+      ],
+      "notes": "The www URL resolves to Belka Games' official company site. Google Play identifies BELKA GAMES for Train of Hope and links App support Website to the same belka-games.com domain."
+    },
+    {
+      "claim_id": "contact-easybrain-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/",
+        "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android&hl=en_US"
+      ],
+      "notes": "Easybrain's site identifies the mobile-game developer and its portfolio. Google Play identifies EASYBRAIN LTD and links App support Website directly to easybrain.com."
+    },
+    {
+      "claim_id": "contact-freeplay-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://play.google.com/store/apps/details?hl=en-US&id=freeplay.crowdrun.com&listing=cpp_yellow"
+      ],
+      "notes": "FreePlay's site presents its mobile-game publishing business. Google Play identifies the Freeplay developer account and links App support Website directly to freeplay.io."
+    },
+    {
+      "claim_id": "contact-gismart-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://gismart.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.gismart.karaoke"
+      ],
+      "notes": "Gismart's site identifies its app-development business and products. Google Play identifies GISMART LIMITED and links App support Website directly to gismart.com."
+    },
+    {
+      "claim_id": "contact-guli-games-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.guli-games.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.theguligames.landsofadventure"
+      ],
+      "notes": "Guli Games' site identifies the independent studio and Legendale. Google Play identifies GULI GAMES LTD and links App support Website directly to guli-games.com."
+    },
+    {
+      "claim_id": "contact-halfbus-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/",
+        "https://www.indiedb.com/company/halfbus"
+      ],
+      "notes": "halfbus.co is a public studio site with team, contact, press-kit, and product material. IndieDB identifies Halfbus as a Belarusian developer/publisher and links Homepage directly to Halfbus.co."
+    },
+    {
+      "claim_id": "contact-playgendary-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://playgendary.com/",
+        "https://play.google.com/store/apps/details?id=com.playgendary.lightstars&hl=en"
+      ],
+      "notes": "Google Play identifies PLAYGENDARY LIMITED and links playgendary.com, but the claimed primary currently fails normal TLS validation and returns no usable company page. The asserted primary excerpt was not verified."
+    },
+    {
+      "claim_id": "contact-playrix-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://playrix.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.playrix.gardenscapes"
+      ],
+      "notes": "Playrix's official site identifies the mobile-game developer. Google Play identifies Playrix for Gardenscapes and links App support Website directly to playrix.com."
+    },
+    {
+      "claim_id": "contact-press-fire-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://battleprime.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+      ],
+      "notes": "battleprime.com is the public Battle Prime product and support site. Google Play identifies PRESS FIRE GAMES LIMITED and links App support Website directly to battleprime.com, establishing the scoped product channel."
+    },
+    {
+      "claim_id": "contact-sad-cat-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://playreplaced.com/",
+        "https://store.steampowered.com/app/1663850/REPLACED/"
+      ],
+      "notes": "playreplaced.com is the public REPLACED product site. Steam identifies Sad Cat Studios as developer, and its Visit the website outbound notice exposes the exact target https://playreplaced.com/."
+    },
+    {
+      "claim_id": "contact-swag-masha-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://swagmasha.org/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.swagmasha.lovespark"
+      ],
+      "notes": "SWAG MASHA's site identifies the international mobile-game developer and lists Love Sparks. Google Play identifies SWAG MASHA and links App support Website directly to swagmasha.org."
+    },
+    {
+      "claim_id": "contact-vizor-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vizor-games.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.vizorapps.klondike"
+      ],
+      "notes": "VIZOR's site identifies the company, games, jobs, contacts, and support. Google Play identifies VIZOR APPS LTD and links App support Website directly to vizor-games.com."
+    },
+    {
+      "claim_id": "contact-wargaming-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wotblitz.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=net.wargaming.wot.blitz"
+      ],
+      "notes": "wotblitz.com resolves to the official regional World of Tanks Blitz product site. Google Play identifies WARGAMING GROUP LIMITED and links App support Website directly to wotblitz.com."
+    },
+    {
+      "claim_id": "contact-wild-spike-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.wildspike.com/",
+        "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+      ],
+      "notes": "Wild Spike's site identifies the game company and its products. Google Play identifies Wild Spike, LLC and links Visit website directly to wildspike.com."
+    },
+    {
+      "claim_id": "contact-zephyrmobile-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://zephyrmobile.com/",
+        "https://play.google.com/store/apps/dev?id=7406851841808495226"
+      ],
+      "notes": "ZephyrMobile's site identifies its games and public company channel. Google Play identifies ZephyrMobile and links Visit website directly to zephyrmobile.com."
+    }
+  ]
+}

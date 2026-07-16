@@ -1,0 +1,1701 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former CEO and managing director of SWAG MASHA",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Алексей Корнеев, сооснователь и CEO ... В Минске принимаются ключевые решения по продукту и маркетингу",
+          "is_primary": true,
+          "published_at": "2019-08-08T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_1f544f781810120d",
+          "source_type": "founder_interview",
+          "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+          "url": "https://devby.io/be/news/swag-masha"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "SWAG MASHA is a young studio from Minsk ... Alexey Korneev, managing director",
+          "is_primary": false,
+          "published_at": "2019-07-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_40ddd2cdfbc33868",
+          "source_type": "industry_media",
+          "title": "The Belarusian SWAG MASHA was acquired by the gaming division Mail.ru Group",
+          "url": "https://wnhub.io/news/other/item-15865"
+        }
+      ],
+      "id": "aleksei-korneev-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Korneev led product and marketing work at SWAG MASHA's Minsk studio.",
+      "status": "verified",
+      "subject_id": "person_1765ad07a7ba3601",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former CEO and managing director of SWAG MASHA",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Алексей Корнеев, сооснователь и CEO",
+          "is_primary": true,
+          "published_at": "2019-08-08T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_1f544f781810120d",
+          "source_type": "founder_interview",
+          "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+          "url": "https://devby.io/be/news/swag-masha"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Alexey Korneev, managing director of the SWAG MASHA studio",
+          "is_primary": false,
+          "published_at": "2019-07-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_40ddd2cdfbc33868",
+          "source_type": "industry_media",
+          "title": "The Belarusian SWAG MASHA was acquired by the gaming division Mail.ru Group",
+          "url": "https://wnhub.io/news/other/item-15865"
+        }
+      ],
+      "id": "aleksei-korneev-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Aleksei Korneev led SWAG MASHA as CEO and managing director.",
+      "status": "verified",
+      "subject_id": "person_1765ad07a7ba3601",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder of VIZOR",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "разработанные в минской и вильнюсской студиях Vizor Interactive ... сообщил DTF основатель компании Антон Ярошук",
+          "is_primary": true,
+          "published_at": "2016-12-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3a1a39d59f00b333",
+          "source_type": "founder_interview",
+          "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+          "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Антон Ярошук является сооснователем одного из самых крупных белорусских разработчиков мобильных игр — компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a600ffafb73bbe",
+          "source_type": "industry_media",
+          "title": "Антон Ярошук",
+          "url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+        }
+      ],
+      "id": "anton-yaroshuk-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Yaroshuk's founder work at Vizor included games developed by the studio's Minsk operation.",
+      "status": "verified",
+      "subject_id": "person_51056402dd399814",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder of VIZOR",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "сообщил DTF основатель компании Антон Ярошук",
+          "is_primary": true,
+          "published_at": "2016-12-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3a1a39d59f00b333",
+          "source_type": "founder_interview",
+          "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+          "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vizor Games CEO Sergey Bruy ... created Vizor Games together with Anton Yarashuk",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "anton-yaroshuk-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Anton Yaroshuk founded Vizor Interactive, now represented by the canonical VIZOR company record.",
+      "status": "verified",
+      "subject_id": "person_51056402dd399814",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "sergey-burkatovskiy-role-10",
+        "period": "role documented in 2013; Minsk work documented in 2014–2015",
+        "raw_confidence": "A",
+        "role": "vice president of game design and World of Tanks lead game designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, the World of Tanks lead game designer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1ed943a0081ec14d",
+          "source_type": "founder_interview",
+          "title": "Exclusive Interview with Sergey Burkatovskiy, Lead Game Designer",
+          "url": "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, Wargaming's vice president of Game Design",
+          "is_primary": false,
+          "published_at": "2013-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_36e194d4c7897dfa",
+          "source_type": "industry_media",
+          "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+          "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+        }
+      ],
+      "id": "claim_2757af0eff6ba870",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Burkatovskiy served as Wargaming's vice president of game design and World of Tanks lead game designer.",
+      "status": "pending",
+      "subject_id": "relation_cdee93cb6b66921e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "origin_claim_id": "anton-yaroshuk-role-10",
+        "period": "founded in 2007; role documented in 2016",
+        "raw_confidence": "A",
+        "role": "founder"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "сообщил DTF основатель компании Антон Ярошук",
+          "is_primary": true,
+          "published_at": "2016-12-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3a1a39d59f00b333",
+          "source_type": "founder_interview",
+          "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+          "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vizor Games CEO Sergey Bruy ... created Vizor Games together with Anton Yarashuk",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        }
+      ],
+      "id": "claim_2c4e260340f3da0e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Anton Yaroshuk founded Vizor Interactive, now represented by the canonical VIZOR company record.",
+      "status": "pending",
+      "subject_id": "relation_831149bac8ee648b",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "slava-makarov-role-10",
+        "period": "worked on World of Tanks from 2008 until departure in 2020",
+        "raw_confidence": "A",
+        "role": "lead producer and product director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "closely related to World of Tanks, lead producer Slava Makarov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_26d2b7ec1e25013d",
+          "source_type": "official_website",
+          "title": "The Chieftain's Hatch: Wargaming Veterans",
+          "url": "https://worldoftanks.com/en/news/history/wargaming-veterans"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vice President of Product Vision Slava Makarov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ffe2b7c896236bd3",
+          "source_type": "industry_database",
+          "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+          "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+        }
+      ],
+      "id": "claim_ae02794c672d2f77",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Slava Makarov served as a Wargaming lead producer and vice president of product vision.",
+      "status": "pending",
+      "subject_id": "relation_57789fd61f37954f",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Alis Games",
+        "origin_claim_id": "denis-voykhansky-role-10",
+        "period": "documented in 2014",
+        "raw_confidence": "A",
+        "role": "head of the Minsk studio"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "the Minsk company Alis Games ... We talked with its head Denis Voikhansky",
+          "is_primary": true,
+          "published_at": "2014-02-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f8f74e9609f35484",
+          "source_type": "founder_interview",
+          "title": "Interview with Alis Games",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_b41895354a11d3a8",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Denis Voykhansky led Alis Games.",
+      "status": "pending",
+      "subject_id": "relation_ab9fdbde5d90f2c5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Mamboo Entertainment",
+        "origin_claim_id": "ivan-leshkevich-role-10",
+        "period": "documented in 2020–2021",
+        "raw_confidence": "A",
+        "role": "CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ivan Leshkevich, CEO of Mamboo Games",
+          "is_primary": true,
+          "published_at": "2021-10-26T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c39eb786f5f0334b",
+          "source_type": "founder_interview",
+          "title": "Mamboo Games: From hypercasual to hybrid-casual",
+          "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "said Ivan Leshkevich, Mamboo Games CEO",
+          "is_primary": false,
+          "published_at": "2020-10-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a867537f2146c97e",
+          "source_type": "industry_media",
+          "title": "MY.GAMES invests in Mamboo Games",
+          "url": "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games"
+        }
+      ],
+      "id": "claim_b54d1e501331b712",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ivan Leshkevich served as CEO of Mamboo Games.",
+      "status": "pending",
+      "subject_id": "relation_f4c9f3d96e261ecb",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "origin_claim_id": "vincent-naiden-role-10",
+        "period": "role documented in 2016; historical co-owner biography updated later",
+        "raw_confidence": "A",
+        "role": "co-founder and managing partner"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "управляющим партнером студии Винсентом Найденом ... Винсент Найден, сооснователь Vizor Games",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_44c1504c65620acd",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "в начале 2010-х в качестве совладельца присоединился к компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "claim_bb3c730b0e68b342",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vincent Naiden served as a co-founder and managing partner of Vizor Games.",
+      "status": "pending",
+      "subject_id": "relation_30b936746ce075ba",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "origin_claim_id": "yury-mazanik-role-10",
+        "period": "founded in 2010; role documented through 2026 biography",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I helped start a company called Belka Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_839020191e2040b9",
+          "source_type": "professional_profile",
+          "title": "Yury Mazanik",
+          "url": "https://about.me/mazanik"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Юрий Мазаник вместе с Дмитрием Хусаиновым стал основателем ... Belka Games",
+          "is_primary": false,
+          "published_at": "2026-04-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2e593b7bab6bf00",
+          "source_type": "industry_media",
+          "title": "98 - Юрий Мазаник",
+          "url": "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+        }
+      ],
+      "id": "claim_f6805f180da1c4b3",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yury Mazanik co-founded Belka Games.",
+      "status": "pending",
+      "subject_id": "relation_a0ceb243ca3fd3d6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "SWAG MASHA",
+        "origin_claim_id": "aleksei-korneev-role-10",
+        "period": "documented in 2019",
+        "raw_confidence": "A",
+        "role": "CEO and managing director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Алексей Корнеев, сооснователь и CEO",
+          "is_primary": true,
+          "published_at": "2019-08-08T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_1f544f781810120d",
+          "source_type": "founder_interview",
+          "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+          "url": "https://devby.io/be/news/swag-masha"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Alexey Korneev, managing director of the SWAG MASHA studio",
+          "is_primary": false,
+          "published_at": "2019-07-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_40ddd2cdfbc33868",
+          "source_type": "industry_media",
+          "title": "The Belarusian SWAG MASHA was acquired by the gaming division Mail.ru Group",
+          "url": "https://wnhub.io/news/other/item-15865"
+        }
+      ],
+      "id": "claim_fac5b1c5c32cb315",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aleksei Korneev led SWAG MASHA as CEO and managing director.",
+      "status": "pending",
+      "subject_id": "relation_023f91f16204a002",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former head of Alis Games' Minsk studio",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Did you move to Moscow or stay in Minsk? We have always been in Minsk ... we are in Minsk",
+          "is_primary": true,
+          "published_at": "2014-02-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f8f74e9609f35484",
+          "source_type": "founder_interview",
+          "title": "Interview with Alis Games",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "denis-voykhansky-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Voykhansky carried out sustained game-development leadership work with Alis Games in Minsk.",
+      "status": "verified",
+      "subject_id": "person_7cf41eaff2777f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former head of Alis Games' Minsk studio",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "the Minsk company Alis Games ... We talked with its head Denis Voikhansky",
+          "is_primary": true,
+          "published_at": "2014-02-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f8f74e9609f35484",
+          "source_type": "founder_interview",
+          "title": "Interview with Alis Games",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "denis-voykhansky-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Denis Voykhansky led Alis Games.",
+      "status": "verified",
+      "subject_id": "person_7cf41eaff2777f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former CEO of Mamboo Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ivan Leshkevich, CEO of Mamboo Games ... Mamboo Games is based in Minsk, Belarus",
+          "is_primary": true,
+          "published_at": "2021-10-26T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c39eb786f5f0334b",
+          "source_type": "founder_interview",
+          "title": "Mamboo Games: From hypercasual to hybrid-casual",
+          "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Mamboo Games, based in Belarus ... said Ivan Leshkevich, Mamboo Games CEO",
+          "is_primary": false,
+          "published_at": "2020-10-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a867537f2146c97e",
+          "source_type": "industry_media",
+          "title": "MY.GAMES invests in Mamboo Games",
+          "url": "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games"
+        }
+      ],
+      "id": "ivan-leshkevich-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Leshkevich led Mamboo Games while the studio operated from Belarus.",
+      "status": "verified",
+      "subject_id": "person_a5ba94e1dbb83943",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former CEO of Mamboo Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ivan Leshkevich, CEO of Mamboo Games",
+          "is_primary": true,
+          "published_at": "2021-10-26T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c39eb786f5f0334b",
+          "source_type": "founder_interview",
+          "title": "Mamboo Games: From hypercasual to hybrid-casual",
+          "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "said Ivan Leshkevich, Mamboo Games CEO",
+          "is_primary": false,
+          "published_at": "2020-10-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a867537f2146c97e",
+          "source_type": "industry_media",
+          "title": "MY.GAMES invests in Mamboo Games",
+          "url": "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games"
+        }
+      ],
+      "id": "ivan-leshkevich-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Ivan Leshkevich served as CEO of Mamboo Games.",
+      "status": "verified",
+      "subject_id": "person_a5ba94e1dbb83943",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Inventor: Sergey Burkatovskiy, Minsk (BY) ... Assignee: Wargaming.net LLP",
+          "is_primary": true,
+          "published_at": "2014-09-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_61233dc8175328e4",
+          "source_type": "government_registry",
+          "title": "United States Design Patent US D712,786 S",
+          "url": "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "интервью мы брали в кабинете ведущего дизайнера WoT Сергея Буркатовского",
+          "is_primary": false,
+          "published_at": "2015-03-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_78b5e3c84f3aa0ae",
+          "source_type": "industry_media",
+          "title": "Репортаж из нового офиса Wargaming в Минске. Колыбель World of Tanks",
+          "url": "https://www.iphones.ru/iNotes/368454"
+        }
+      ],
+      "id": "sergey-burkatovskiy-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Burkatovskiy carried out World of Tanks design work from Wargaming's Minsk office.",
+      "status": "verified",
+      "subject_id": "person_5b12660274a34f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, the World of Tanks lead game designer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1ed943a0081ec14d",
+          "source_type": "founder_interview",
+          "title": "Exclusive Interview with Sergey Burkatovskiy, Lead Game Designer",
+          "url": "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, Wargaming's vice president of Game Design",
+          "is_primary": false,
+          "published_at": "2013-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_36e194d4c7897dfa",
+          "source_type": "industry_media",
+          "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+          "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+        }
+      ],
+      "id": "sergey-burkatovskiy-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Sergey Burkatovskiy served as Wargaming's vice president of game design and World of Tanks lead game designer.",
+      "status": "verified",
+      "subject_id": "person_5b12660274a34f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming lead producer and product director",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В.МАКАРОВ: В Минск я переехал только для того, чтобы заняться разработкой игры",
+          "is_primary": true,
+          "published_at": "2020-01-17T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fe6f426fd82105f3",
+          "source_type": "founder_interview",
+          "title": "Вячеслав Макаров",
+          "url": "https://govoritmoskva.ru/interviews/2687"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "в последних числах декабря 2008 года я уже выходил на работу в Минске ... В Минске находится офис Wargaming",
+          "is_primary": false,
+          "published_at": "2018-11-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2677e8400f9279a3",
+          "source_type": "industry_media",
+          "title": "«Нам понадобятся тяжелые тележки для денег»: Как делали World of Tanks",
+          "url": "https://www.the-village.ru/weekend/games/330465-sozdatel-world-of-tanks"
+        }
+      ],
+      "id": "slava-makarov-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Makarov relocated to Minsk specifically to develop World of Tanks and began work there in 2008.",
+      "status": "verified",
+      "subject_id": "person_4d9198e4005c3dc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming lead producer and product director",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "closely related to World of Tanks, lead producer Slava Makarov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_26d2b7ec1e25013d",
+          "source_type": "official_website",
+          "title": "The Chieftain's Hatch: Wargaming Veterans",
+          "url": "https://worldoftanks.com/en/news/history/wargaming-veterans"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vice President of Product Vision Slava Makarov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ffe2b7c896236bd3",
+          "source_type": "industry_database",
+          "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+          "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+        }
+      ],
+      "id": "slava-makarov-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Slava Makarov served as a Wargaming lead producer and vice president of product vision.",
+      "status": "verified",
+      "subject_id": "person_4d9198e4005c3dc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and managing partner of Vizor Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "проект создан совместно с ГрГУ им. Я.Купалы ... Мы планируем заниматься и обучением тоже ... гродненского филиала Парка высоких технологий",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_44c1504c65620acd",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Родился: 16.06.1980, Минск ... Образование: Белорусский государственный университет ... совладелец ... Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Naiden's managing-partner work at Vizor included sustained technology-development and teaching activity with Grodno State University in Belarus.",
+      "status": "verified",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and managing partner of Vizor Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "управляющим партнером студии Винсентом Найденом ... Винсент Найден, сооснователь Vizor Games",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_44c1504c65620acd",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "в начале 2010-х в качестве совладельца присоединился к компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Vincent Naiden served as a co-founder and managing partner of Vizor Games.",
+      "status": "verified",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Еврорадио побеседовало с одним из ее основателей Юрием Мазаником ... «Белка технолоджис». Это такой белорусский стартап",
+          "is_primary": true,
+          "published_at": "2010-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_e34fcdb8d8174754",
+          "source_type": "founder_interview",
+          "title": "Белорусский «Крокодил», который порвал «В Контакте»",
+          "url": "https://gazetaby.com/post/belorusskij-krokodil-kotoryj-porval-v-kontakte/30172"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Юрий Мазаник ... стал основателем одного из самых успешных белорусских геймдев-бизнесов Belka Games",
+          "is_primary": false,
+          "published_at": "2026-04-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2e593b7bab6bf00",
+          "source_type": "industry_media",
+          "title": "98 - Юрий Мазаник",
+          "url": "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+        }
+      ],
+      "id": "yury-mazanik-belarus-connection-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Mazanik's founder work began with a Belarusian game-development startup that became Belka Games.",
+      "status": "verified",
+      "subject_id": "person_49e8ebddc952eb94",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I helped start a company called Belka Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_839020191e2040b9",
+          "source_type": "professional_profile",
+          "title": "Yury Mazanik",
+          "url": "https://about.me/mazanik"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Юрий Мазаник вместе с Дмитрием Хусаиновым стал основателем ... Belka Games",
+          "is_primary": false,
+          "published_at": "2026-04-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2e593b7bab6bf00",
+          "source_type": "industry_media",
+          "title": "98 - Юрий Мазаник",
+          "url": "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+        }
+      ],
+      "id": "yury-mazanik-role-10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T01:34:21Z",
+      "reviewed_by": "codex-independent-reviewer-people-10-root",
+      "statement": "Yury Mazanik co-founded Belka Games.",
+      "status": "verified",
+      "subject_id": "person_49e8ebddc952eb94",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vincent-naiden-role-10",
+        "vincent-naiden-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Vincent Naiden",
+      "id": "person_13484a3ae749e8aa",
+      "name_variants": [
+        "Винсент Найден"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna"
+        }
+      ],
+      "public_role": "Co-founder and managing partner of Vizor Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "aleksei-korneev-role-10",
+        "aleksei-korneev-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Aleksei Korneev",
+      "id": "person_1765ad07a7ba3601",
+      "name_variants": [
+        "Alexei Korneev",
+        "Алексей Корнеев"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://devby.io/be/news/swag-masha"
+        }
+      ],
+      "public_role": "Former CEO and managing director of SWAG MASHA",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "yury-mazanik-role-10",
+        "yury-mazanik-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Yury Mazanik",
+      "id": "person_49e8ebddc952eb94",
+      "name_variants": [
+        "Yuriy Mazanik",
+        "Юрий Мазаник"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://about.me/mazanik"
+        },
+        {
+          "profile_type": "professional_website",
+          "url": "https://gazetaby.com/post/belorusskij-krokodil-kotoryj-porval-v-kontakte/30172"
+        }
+      ],
+      "public_role": "Co-founder of Belka Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "slava-makarov-role-10",
+        "slava-makarov-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Slava Makarov",
+      "id": "person_4d9198e4005c3dc0",
+      "name_variants": [
+        "Vyacheslav Makarov",
+        "Вячеслав Макаров",
+        "Слава Макаров"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://govoritmoskva.ru/interviews/2687"
+        }
+      ],
+      "public_role": "Former Wargaming lead producer and product director",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "anton-yaroshuk-role-10",
+        "anton-yaroshuk-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Anton Yaroshuk",
+      "id": "person_51056402dd399814",
+      "name_variants": [
+        "Anton Yarashuk",
+        "Антон Ярошук"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+        }
+      ],
+      "public_role": "Founder of VIZOR",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-burkatovskiy-role-10",
+        "sergey-burkatovskiy-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Sergey Burkatovskiy",
+      "id": "person_5b12660274a34f2d",
+      "name_variants": [
+        "Sergey Burkatovsky",
+        "Sergey Burkatovski",
+        "Сергей Буркатовский"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "denis-voykhansky-role-10",
+        "denis-voykhansky-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Denis Voykhansky",
+      "id": "person_7cf41eaff2777f2d",
+      "name_variants": [
+        "Denis Voikhansky",
+        "Денис Войханский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+        }
+      ],
+      "public_role": "Former head of Alis Games' Minsk studio",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "ivan-leshkevich-role-10",
+        "ivan-leshkevich-belarus-connection-10"
+      ],
+      "confidence": "A",
+      "display_name": "Ivan Leshkevich",
+      "id": "person_a5ba94e1dbb83943",
+      "name_variants": [
+        "Иван Лешкевич"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+        }
+      ],
+      "public_role": "Former CEO of Mamboo Games",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_fac5b1c5c32cb315"
+      ],
+      "company_id": "company_e313a591a726d08b",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_023f91f16204a002",
+      "person_id": "person_1765ad07a7ba3601",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO and managing director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_bb3c730b0e68b342"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_30b936746ce075ba",
+      "person_id": "person_13484a3ae749e8aa",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and managing partner",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_ae02794c672d2f77"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_57789fd61f37954f",
+      "person_id": "person_4d9198e4005c3dc0",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "lead producer and product director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2c4e260340f3da0e"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_831149bac8ee648b",
+      "person_id": "person_51056402dd399814",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_f6805f180da1c4b3"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a0ceb243ca3fd3d6",
+      "person_id": "person_49e8ebddc952eb94",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_b41895354a11d3a8"
+      ],
+      "company_id": "company_76c36697bef2f9dc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_ab9fdbde5d90f2c5",
+      "person_id": "person_7cf41eaff2777f2d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "head of the Minsk studio",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2757af0eff6ba870"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_cdee93cb6b66921e",
+      "person_id": "person_5b12660274a34f2d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "vice president of game design and World of Tanks lead game designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_b54d1e501331b712"
+      ],
+      "company_id": "company_6faa8ce48dba930f",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_f4c9f3d96e261ecb",
+      "person_id": "person_a5ba94e1dbb83943",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1ed943a0081ec14d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Exclusive Interview with Sergey Burkatovskiy, Lead Game Designer",
+      "url": "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1f544f781810120d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-08-08T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+      "url": "https://devby.io/be/news/swag-masha"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2677e8400f9279a3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-11-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Нам понадобятся тяжелые тележки для денег»: Как делали World of Tanks",
+      "url": "https://www.the-village.ru/weekend/games/330465-sozdatel-world-of-tanks"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_26d2b7ec1e25013d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "The Chieftain's Hatch: Wargaming Veterans",
+      "url": "https://worldoftanks.com/en/news/history/wargaming-veterans"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_344b06b2abbbc62f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-08-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Who is behind Belarusian game development companies?",
+      "url": "https://nashaniva.com/en/297567"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_36e194d4c7897dfa",
+      "is_public": true,
+      "language": null,
+      "published_at": "2013-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+      "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3a1a39d59f00b333",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+      "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_40ddd2cdfbc33868",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-07-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The Belarusian SWAG MASHA was acquired by the gaming division Mail.ru Group",
+      "url": "https://wnhub.io/news/other/item-15865"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_44c1504c65620acd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+      "url": "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_61233dc8175328e4",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "United States Design Patent US D712,786 S",
+      "url": "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_78b5e3c84f3aa0ae",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-03-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Репортаж из нового офиса Wargaming в Минске. Колыбель World of Tanks",
+      "url": "https://www.iphones.ru/iNotes/368454"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_82a600ffafb73bbe",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Антон Ярошук",
+      "url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_839020191e2040b9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Yury Mazanik",
+      "url": "https://about.me/mazanik"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9abfeb9fd898fda8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Винсент Найден",
+      "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a867537f2146c97e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-14T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "MY.GAMES invests in Mamboo Games",
+      "url": "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b2e593b7bab6bf00",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "98 - Юрий Мазаник",
+      "url": "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c39eb786f5f0334b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-10-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mamboo Games: From hypercasual to hybrid-casual",
+      "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e34fcdb8d8174754",
+      "is_public": true,
+      "language": null,
+      "published_at": "2010-08-04T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Белорусский «Крокодил», который порвал «В Контакте»",
+      "url": "https://gazetaby.com/post/belorusskij-krokodil-kotoryj-porval-v-kontakte/30172"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f8f74e9609f35484",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-02-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Interview with Alis Games",
+      "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fe6f426fd82105f3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-01-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Вячеслав Макаров",
+      "url": "https://govoritmoskva.ru/interviews/2687"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ffe2b7c896236bd3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+      "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+    }
+  ]
+}

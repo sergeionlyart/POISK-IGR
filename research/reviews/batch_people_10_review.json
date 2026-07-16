@@ -1,0 +1,184 @@
+{
+  "id": "review-people-10",
+  "source_sha256": "95c3b6836043c69f4cc88729a25ab90cdea91eaa4d9157f60db82ac6ef4eef8f",
+  "reviewer": "codex-independent-reviewer-people-10-root",
+  "reviewed_at": "2026-07-16T01:34:21Z",
+  "claims": [
+    {
+      "person": "Denis Voykhansky",
+      "claim_id": "denis-voykhansky-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.com/industry/interview-with-alis-games-37249.html",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "The direct App2Top interview identifies Voykhansky as Alis Games' head; dev.by independently calls him head of the Minsk studio."
+    },
+    {
+      "person": "Denis Voykhansky",
+      "claim_id": "denis-voykhansky-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.com/industry/interview-with-alis-games-37249.html",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Voykhansky says the team always remained in Minsk; dev.by independently identifies his studio and leadership as Minsk-based."
+    },
+    {
+      "person": "Ivan Leshkevich",
+      "claim_id": "ivan-leshkevich-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+        "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games/"
+      ],
+      "notes": "PocketGamer's sponsored interview and MCV's independent report both explicitly identify Ivan Leshkevich as Mamboo Games CEO."
+    },
+    {
+      "person": "Ivan Leshkevich",
+      "claim_id": "ivan-leshkevich-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+        "https://mcvuk.com/business-news/my-games-invests-in-mamboo-games/"
+      ],
+      "notes": "The interview places Leshkevich's studio in Minsk, Belarus; MCV independently places the CEO-led studio in Belarus."
+    },
+    {
+      "person": "Aleksei Korneev",
+      "claim_id": "aleksei-korneev-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://wnhub.io/news/other/item-15865"
+      ],
+      "notes": "The founder interview identifies Korneev as co-founder and CEO; WN independently identifies him as managing director."
+    },
+    {
+      "person": "Aleksei Korneev",
+      "claim_id": "aleksei-korneev-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://wnhub.io/news/other/item-15865"
+      ],
+      "notes": "The direct interview ties Korneev's product and marketing leadership to Minsk; WN independently describes the studio as Minsk-based."
+    },
+    {
+      "person": "Yury Mazanik",
+      "claim_id": "yury-mazanik-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://about.me/mazanik",
+        "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+      ],
+      "notes": "Mazanik's public self-profile says he helped start Belka Games; Belmarket independently names him as a founder."
+    },
+    {
+      "person": "Yury Mazanik",
+      "claim_id": "yury-mazanik-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://gazetaby.com/post/belorusskij-krokodil-kotoryj-porval-v-kontakte/30172/",
+        "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+      ],
+      "notes": "The direct founder interview calls Belka Technologies a Belarusian startup and says its founders were from Belarus; Belmarket independently corroborates the Belarusian business."
+    },
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "DTF attributes company information directly to founder Anton Yaroshuk; Nasha Niva independently names him among Vizor's founders."
+    },
+    {
+      "person": "Anton Yaroshuk",
+      "claim_id": "anton-yaroshuk-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii",
+        "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d"
+      ],
+      "notes": "DTF ties Yaroshuk's founder work to games developed in Vizor's Minsk studio; Belmarket independently describes him as co-founder of the Belarusian developer."
+    },
+    {
+      "person": "Slava Makarov",
+      "claim_id": "slava-makarov-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/history/wargaming-veterans/",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows/"
+      ],
+      "notes": "Wargaming's official article identifies Makarov as World of Tanks lead producer; MobyGames credits independently record his product-vision vice presidency."
+    },
+    {
+      "person": "Slava Makarov",
+      "claim_id": "slava-makarov-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://govoritmoskva.ru/interviews/2687/",
+        "https://www.the-village.ru/weekend/games/330465-sozdatel-world-of-tanks"
+      ],
+      "notes": "Makarov directly says he moved to Minsk to develop the game; The Village's independent interview corroborates his World of Tanks work in Minsk from 2008."
+    },
+    {
+      "person": "Sergey Burkatovskiy",
+      "claim_id": "sergey-burkatovskiy-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer/",
+        "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy/"
+      ],
+      "notes": "Wargaming identifies Burkatovskiy as World of Tanks lead game designer; Gameranx independently interviewed him as Wargaming VP of Game Design."
+    },
+    {
+      "person": "Sergey Burkatovskiy",
+      "claim_id": "sergey-burkatovskiy-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf",
+        "https://www.iphones.ru/iNotes/368454"
+      ],
+      "notes": "The official patent lists Sergey Burkatovskiy in Minsk with Wargaming as assignee; the independent office report places his WoT design office in Minsk."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-role-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF's direct interview identifies Naiden as managing partner and co-founder; Belmarket independently records him as a Vizor co-owner."
+    },
+    {
+      "person": "Vincent Naiden",
+      "claim_id": "vincent-naiden-belarus-connection-10",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "The direct interview documents Naiden's Vizor partnership with Grodno State University and Belarus HTP activity; Belmarket independently confirms his Minsk origin and BSU education."
+    }
+  ]
+}

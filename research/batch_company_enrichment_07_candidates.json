@@ -1,0 +1,539 @@
+[
+  {
+    "canonical_name": "Halfbus",
+    "aliases": [
+      "KHALFBAS, OOO",
+      "ООО ХАЛФБАС"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://halfbus.co/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "Halfbus's status is unknown: its last official studio post and Steam store-asset change date are from 2019, despite later database record changes.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://halfbus.co/",
+            "title": "Halfbus",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2019-02-03",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Time to expand the business. Posted by halfbusstudio on 3 February 2019."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/340150/info/",
+            "title": "Basement — SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Developer Halfbus; Store Asset Modification Time 2 November 2019; later record changes do not identify studio activity."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Wild Spike",
+    "aliases": [
+      "Wild Spike, LLC",
+      "ООО Уайлдспайк"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.wildspike.com/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Wild Spike publicly identifies as a multi-platform game-development company; a 2021 vendor case records UI/UX work for its game Worm Hunt.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945",
+            "title": "Android Apps by Wild Spike, LLC on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "We are a small independent game development company, focused on games for Android, iOS, macOS, Linux, and Web."
+          },
+          {
+            "exact_url": "https://infiniteartsolutions.com/case/wild-spike/",
+            "title": "Wild Spike — Infinite Art Solutions",
+            "source_type": "independent_platform_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": "2021-01-01",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Task: Develop UI/UX for a new game by Wild Spike — Worm Hunt. Year: 2021."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Flying Bears",
+    "aliases": [
+      "Flying Bears Studio"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "active",
+    "official_url": "https://flyingbears.studio/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Flying Bears identifies Minsk as its studio location and presented its HiddenLight demo at Minsk GameExpo in September 2025.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://flyingbears.studio/",
+            "title": "Flying Bears — Game Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "CONTACTS. INFO@FLYINGBEARS.BY. MINSK."
+          },
+          {
+            "exact_url": "https://t.me/gameexpominsk/2529",
+            "title": "HiddenLight by Flying Bears at GameExpo Minsk 2025",
+            "source_type": "industry_organization",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-09-08",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "HiddenLight by Flying Bears; demo at the stand, 12–14 September 2025, Minsk, Pobediteley Avenue 20/2."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Gameloft Minsk",
+    "aliases": [
+      "Gameloft LLC in Belarus",
+      "ООО Геймлофт"
+    ],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "inactive",
+    "official_url": "https://www.gameloft.com/",
+    "geography_current": [],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Gameloft Minsk employed game-design staff and operated as a production studio developing for iOS and Android.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+            "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2021-10-15",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Kiryl Krayushkin joined Gameloft Minsk in 2015 as a game designer before moving to Paris in 2019."
+          },
+          {
+            "exact_url": "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf",
+            "title": "The IT Industry in Belarus: 2017 and Beyond",
+            "source_type": "industry_case_study",
+            "reliability": "reliable_secondary",
+            "publication_date": "2017-01-01",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Gameloft in Minsk is a production studio that uses iOS and Android for development."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Gameloft Minsk is inactive: Gameloft confirmed the office's 2019 closure, and Minsk is absent from Gameloft's current studio list.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.gameloft.com/corporate/en/?lang=en",
+            "title": "Gameloft Official — Our Studios",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Current studios listed: Barcelona, Bucharest, Budapest, Kharkiv, Montreal, Brisbane, Cluj, SEA, Lviv, Sofia, Toronto; Minsk is absent."
+          },
+          {
+            "exact_url": "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html",
+            "title": "Gameloft closed its Minsk office — confirmed",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2019-02-22",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "UPDATE: Gameloft confirmed to App2Top.ru that the office was closed."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "neltile",
+    "aliases": [
+      "Neltile",
+      "neltile LLC"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "active",
+    "official_url": "https://neltile.com/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "neltile identifies itself as a Minsk-based studio; the Minsk GameExpo organizer featured its Tiny Kingdom in the 2025 indie program.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://neltile.com/",
+            "title": "neltile",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Neltile is a game development studio based in Minsk, Belarus, founded in 2021."
+          },
+          {
+            "exact_url": "https://t.me/gameexpominsk/2460",
+            "title": "Tiny Kingdom in the GameExpo Minsk indie program",
+            "source_type": "industry_organization",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-09-05",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Tiny Kingdom is a minimalist city-building strategy; the organizer links neltile.com and the game's Steam page."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "neltile developed and published the card-based city-building game Tiny Kingdom.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/2438260/Tiny_Kingdom/",
+            "title": "Tiny Kingdom on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2025-01-30",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Tiny Kingdom. Developer: neltile. Publisher: neltile. Released 30 January 2025."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/2438260/info/",
+            "title": "Tiny Kingdom — SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "App 2438260 Tiny Kingdom; developer and publisher neltile; release date 30 January 2025."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "neltile maintained a public studio site and released Steam catalog whose Tiny Kingdom record was updated in June 2026.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://neltile.com/",
+            "title": "neltile",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "The official studio site presents Tiny Kingdom, featured itch.io games, and current support, business, and press channels."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/2438260/info/",
+            "title": "Tiny Kingdom — SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Developer neltile; Last Record Update 3 June 2026; release state released."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Sector 13 Studio",
+    "aliases": [
+      "Sector13",
+      "Sector13Studio",
+      "SECTOR 13"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "active",
+    "official_url": "https://sector13studio.com/en",
+    "geography_current": [
+      "Belarus"
+    ],
+    "geography_historical": [
+      "Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Sector 13 Studio publicly identifies as an indie team from Belarus, corroborated by dev.by describing Sector13 as a Belarusian game-development studio.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+            "title": "We are Sector 13 — an indie team from Belarus",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2025-11-07",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "We are 13 — an indie team from Belarus. Today the team has 18 people across game design, animation, 3D, and development."
+          },
+          {
+            "exact_url": "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve",
+            "title": "Belarusians are developing a game about medieval Polotsk",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2022-11-29",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "The Belarusian game-development studio Sector13 described work on the Belarus-set game Losted."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Sector13Studio develops and publishes PsyPro, a first-person psychological horror game with a public Steam demo.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/3999100/PsyPro",
+            "title": "PsyPro on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "PsyPro. Developer: Sector13Studio. Publisher: Sector13Studio. Download demo."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/3999100/info/",
+            "title": "PsyPro — SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "App 3999100 PsyPro; developer and publisher Sector13Studio; Windows game."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Sector 13 Studio remained operational in April 2026 through the maintained PsyPro Steam listing and downloadable demo.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/3999100/PsyPro",
+            "title": "PsyPro on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "PsyPro by Sector13Studio has a public Steam page and a downloadable demo."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/3999100/info/",
+            "title": "PsyPro — SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Developer Sector13Studio; Last Record Update 3 April 2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Cherry Games",
+    "aliases": [
+      "Cherry Games Inc.",
+      "CherryGamess",
+      "V Games Studio"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "active",
+    "official_url": "https://cherrygamess.itch.io/",
+    "geography_current": [
+      "Grodno, Belarus"
+    ],
+    "geography_historical": [
+      "Grodno, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "identity_match",
+        "statement": "Cherry Games, Cherry Games Inc., and CherryGamess identify one public catalog spanning Solaris and Survival with Floppa.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://cherrygamess.itch.io/",
+            "title": "CherryGamess on itch.io",
+            "source_type": "official_game",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "CherryGamess lists Solaris and Survival with Floppa in the same author catalog."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.VgamesStudio.SurvivalwithFloppa",
+            "title": "Survival with Floppa on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2025-12-27",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Survival with Floppa is published under the developer name Cherry Games Inc."
+          },
+          {
+            "exact_url": "https://mmo13.ru/games/186765_solaris",
+            "title": "Solaris — MMO13",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Solaris is developed and published by Cherry Games for PC."
+          }
+        ]
+      },
+      {
+        "predicate": "belarus_connection",
+        "statement": "Cherry Games Inc.'s Google Play developer record gives a Grodno, Belarus address; ChromeStats independently records the app publisher country as Belarus.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.VgamesStudio.SurvivalwithFloppa",
+            "title": "Survival with Floppa on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2025-12-27",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "About the developer: Cherry Games Inc.; 2nd Dzherzhinsky Lane, Grodno, Grodno Region 230021, Belarus."
+          },
+          {
+            "exact_url": "https://chrome-stats.com/d/com.VgamesStudio.SurvivalwithFloppa",
+            "title": "Survival with Floppa — ChromeStats",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Publisher: Cherry Games Inc.; publisher country: BY; app identifier com.VgamesStudio.SurvivalwithFloppa."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Cherry Games develops and publishes Solaris, a PC adventure released in Steam Early Access in June 2026.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/4688610/Solaris/",
+            "title": "Solaris on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2026-06-05",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Solaris. Developer: Cherry Games. Publisher: Cherry Games. Released 5 June 2026."
+          },
+          {
+            "exact_url": "https://mmo13.ru/games/186765_solaris",
+            "title": "Solaris — MMO13",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Solaris is developed by Cherry Games for PC; Early Access event dated 5 June 2026."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Cherry Games remained operational in June 2026 through the Steam Early Access release of Solaris and a maintained mobile-game portfolio.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/4688610/Solaris/",
+            "title": "Solaris on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2026-06-05",
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Solaris by Cherry Games entered Steam Early Access on 5 June 2026."
+          },
+          {
+            "exact_url": "https://appagg.com/developer/cherry-games-inc/?hl=en",
+            "title": "Cherry Games Inc. — AppAgg",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:23:39+02:00",
+            "excerpt": "Cherry Games Inc. is a Google Play game developer; ZYALYONYA HLOPCY is dated 30 January 2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "batch_id": "batch_people_recovery_01",
+  "accessed_at": "2026-07-16T02:41:00Z",
+  "scope": "Minimal recovery of one previously probable specialist after completed contradiction review.",
+  "methodology": {
+    "identity_rule": "Promote only an atomic role claim supported by a named primary interview and an independent industry source.",
+    "belarus_rule": "Reuse the already reviewed exact Belarus-activity claim; do not infer origin from name or employer.",
+    "privacy_rule": "Keep only public professional evidence and no personal contact data."
+  },
+  "candidates": [
+    {
+      "canonical_name": "Valentin Merzlikin",
+      "name_variants": [
+        "Валентин Мерзликин",
+        "woobinda"
+      ],
+      "public_role": "Co-founder of Neskin Games",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Neskin Games",
+          "role": "co-founder",
+          "period": "since 2011 in the cited historical sources",
+          "claim_ids": [
+            "valentin-merzlikin-role-recovery-01"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "valentin-merzlikin-role-recovery-01",
+          "predicate": "professional_role",
+          "statement": "Valentin Merzlikin co-founded Neskin Games.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/neskin-interview",
+              "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-04-06T00:00:00Z",
+              "accessed_at": "2026-07-16T02:41:00Z",
+              "excerpt": "У Neskin Games два фаундера (Сергей Нескин и Валентин Мерзликин)"
+            },
+            {
+              "exact_url": "https://wnhub.io/news/other/item-17547",
+              "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-10-02T00:00:00Z",
+              "accessed_at": "2026-07-16T02:41:00Z",
+              "excerpt": "Neskin is a small indie team founded in 2011 by Sergey Neskin and Valentin Merzlikin."
+            }
+          ]
+        },
+        {
+          "claim_id": "valentin-merzlikin-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Merzlikin moved from Moscow to Belarus and publicly listed Minsk as his location.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://habr.com/ru/users/woobinda/",
+              "title": "Валентин Мерзликин aka woobinda",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16T02:41:00Z",
+              "excerpt": "Откуда Минск, Минская обл., Беларусь"
+            },
+            {
+              "exact_url": "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html",
+              "title": "Demokratia: mocking Russian politics through a videogame",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2014-03-05T00:00:00Z",
+              "accessed_at": "2026-07-16T02:41:00Z",
+              "excerpt": "originally from Moscow, has made the strange decision to move to Belarus"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://habr.com/ru/users/woobinda/",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only as evidence; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No current Neskin Games role or residence is asserted."
+      ]
+    }
+  ]
+}

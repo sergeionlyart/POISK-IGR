@@ -1,0 +1,2025 @@
+{
+  "batch_id": "batch_people_01",
+  "accessed_at": "2026-07-15",
+  "scope": "Public OSINT candidates connected to companies in research/batch_01_candidates.json",
+  "methodology": {
+    "connection_levels": {
+      "confirmed": "Belarusian origin is stated by the person or a reliable biography.",
+      "strong_connection": "Education, work, or sustained professional activity in Belarus is directly documented; origin is not asserted.",
+      "candidate": "Only indirect evidence exists; not publishable as confirmed."
+    },
+    "confidence_levels": {
+      "A": "A primary source and a reliable independent source support the same material claim.",
+      "B": "At least two agreeing reliable secondary sources support the claim.",
+      "C": "One, indirect, or stale source supports the claim."
+    },
+    "privacy": "No private email addresses, telephone numbers, residential addresses, data-broker records, leaks, guessed contacts, or search-result snippets are included."
+  },
+  "candidates": [
+    {
+      "canonical_name": "Victor Kislyi",
+      "name_variants": [
+        "Viktor Kislyi",
+        "Виктор Кислый"
+      ],
+      "public_role": "Founder of Wargaming",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "founder",
+          "period": "since 1998",
+          "claim_ids": [
+            "victor-kislyi-role",
+            "victor-kislyi-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "World of Tanks",
+          "role": "founder of the developer/publisher; no individual development credit asserted",
+          "claim_ids": [
+            "victor-kislyi-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "victor-kislyi-role",
+          "predicate": "professional_role",
+          "statement": "Victor Kislyi founded Wargaming in 1998.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://modernarmor.worldoftanks.com/cms/news/wg-25-anniversary-week-1/",
+              "title": "Wargaming 25th Anniversary: Week 1",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2023-07-31",
+              "accessed_at": "2026-07-15",
+              "excerpt": "On August 2nd, 1998, Victor Kislyi founded a company"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/",
+              "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-21",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Kislyi started Wargaming 25 years ago"
+            }
+          ]
+        },
+        {
+          "claim_id": "victor-kislyi-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Kislyi founded and led Wargaming from Minsk during the company's early history.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong/",
+              "title": "Wargaming: 20 Years Strong!",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-08-02",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Founded two decades ago in Minsk, Belarus as a small game studio"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/",
+              "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-21",
+              "accessed_at": "2026-07-15",
+              "excerpt": "For much of its existence, including its early years, the company was based in Minsk, Belarus."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://belprauda.org/en/profile/victor-kislyi/",
+          "type": "public_business_biography",
+          "note": "Public biography; not treated as a private contact channel."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not elevated to a claim because the A-level evidence here proves professional activity in Minsk, not origin."
+      ]
+    },
+    {
+      "canonical_name": "Thaine Lyman",
+      "name_variants": [],
+      "public_role": "General Manager of Wargaming Mobile Minsk",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "general manager, Wargaming Mobile Minsk",
+          "period": "documented in 2019–2020",
+          "claim_ids": [
+            "thaine-lyman-role",
+            "thaine-lyman-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "World of Tanks Blitz",
+          "role": "general-management relation through Wargaming Mobile",
+          "claim_ids": [
+            "thaine-lyman-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "thaine-lyman-role",
+          "predicate": "professional_role",
+          "statement": "Thaine Lyman served as General Manager of Wargaming Mobile Minsk.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/employee-spotlight-thaine-lyman/",
+              "title": "Employee Spotlight: Thaine Lyman",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-06-13",
+              "accessed_at": "2026-07-15",
+              "excerpt": "General Manager of Wargaming Mobile Minsk"
+            },
+            {
+              "exact_url": "https://80.lv/articles/how-wargaming-ported-world-of-tanks-to-nintendo-switch",
+              "title": "How Wargaming Ported World of Tanks to Nintendo Switch",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-10-12",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Thaine Lyman, General Manager at Wargaming"
+            }
+          ]
+        },
+        {
+          "claim_id": "thaine-lyman-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Lyman moved to Minsk and managed a Wargaming team there.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/employee-spotlight-thaine-lyman/",
+              "title": "Employee Spotlight: Thaine Lyman",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-06-13",
+              "accessed_at": "2026-07-15",
+              "excerpt": "I moved full-time to Minsk just over a year ago"
+            },
+            {
+              "exact_url": "https://80.lv/articles/how-wargaming-ported-world-of-tanks-to-nintendo-switch",
+              "title": "How Wargaming Ported World of Tanks to Nintendo Switch",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-10-12",
+              "accessed_at": "2026-07-15",
+              "excerpt": "which finally led to a full move to Minsk"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://wargaming.com/en/news/employee-spotlight-thaine-lyman/",
+          "type": "official_professional_interview",
+          "note": "Public company interview."
+        }
+      ],
+      "verification_gaps": [
+        "No claim of Belarusian origin is made."
+      ]
+    },
+    {
+      "canonical_name": "Alexey Meleshkevich",
+      "name_variants": [
+        "Aleksey Meleshkevich",
+        "Алексей Мелешкевич"
+      ],
+      "public_role": "Founder and former head of Melsoft/Melesta",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Melsoft Games",
+          "role": "founder and former head",
+          "period": "studio founded in 2007; role later described as former head",
+          "claim_ids": [
+            "alexey-meleshkevich-role",
+            "alexey-meleshkevich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "alexey-meleshkevich-role",
+          "predicate": "professional_role",
+          "statement": "Alexey Meleshkevich founded the studio that became Melsoft and formerly headed it.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/ru/news/osnovatel-melsoft-o-prodazhe-studii",
+              "title": "Основатель Melsoft о продаже студии",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Основатель и бывший руководитель Melsoft Алексей Мелешкевич"
+            },
+            {
+              "exact_url": "https://devby.io/news/total-games",
+              "title": "Total Games: как ветеран белорусского геймдева начинает сначала",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-10-19",
+              "accessed_at": "2026-07-15",
+              "excerpt": "основатель Melesta Алексей Мелешкевич"
+            }
+          ]
+        },
+        {
+          "claim_id": "alexey-meleshkevich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Meleshkevich built and led game-development businesses in Belarus for more than a decade.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/total-games",
+              "title": "Total Games: как ветеран белорусского геймдева начинает сначала",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-10-19",
+              "accessed_at": "2026-07-15",
+              "excerpt": "более 10 лет занимается разработкой игр"
+            },
+            {
+              "exact_url": "https://planbmedia.io/important/research/starozhily-na-vyhod-iz-parka-vysokih-tehnologij-potyanulis-poslednie-izrailtyane-chehi-i-belgijcy.html",
+              "title": "Старожилы на выход из Парка высоких технологий",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "один из пионеров белорусского геймдева Алексей Мелешкевич"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://devby.io/ru/news/osnovatel-melsoft-o-prodazhe-studii",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No primary source on a separate domain was located for an A-level upgrade.",
+        "Belarusian origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Yura Zhdanovich",
+      "name_variants": [
+        "Yury Zhdanovich",
+        "Юра Жданович"
+      ],
+      "public_role": "Co-founder and Game Director at Sad Cat Studios",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Sad Cat Studios",
+          "role": "co-founder and game director",
+          "period": "since 2018",
+          "claim_ids": [
+            "yura-zhdanovich-role",
+            "yura-zhdanovich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "REPLACED",
+          "role": "creative and game director",
+          "claim_ids": [
+            "yura-zhdanovich-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "yura-zhdanovich-role",
+          "predicate": "professional_role",
+          "statement": "Yura Zhdanovich co-founded Sad Cat Studios and directs REPLACED.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://news.xbox.com/en-us/2026/04/14/replaced-combat/",
+              "title": "How We Built the Combat of Replaced",
+              "source_type": "official_platform_authored_article",
+              "reliability_candidate": "primary",
+              "publication_date": "2026-04-14",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Yura Zhdanovich, Creative and Game Director"
+            },
+            {
+              "exact_url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+              "title": "REPLACED Interview with Sad Cat Studios",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-07-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "studio founder and game director Yura Zhdanovich"
+            }
+          ]
+        },
+        {
+          "claim_id": "yura-zhdanovich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Zhdanovich co-founded Sad Cat Studios in Minsk and worked there on REPLACED.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+              "title": "REPLACED Gets New Spring Launch Window",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": "2025-08-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "founded in 2018 in Minsk, Belarus, by Yura Zhdanovich and Igor Gritsay"
+            },
+            {
+              "exact_url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+              "title": "REPLACED Interview with Sad Cat Studios",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-07-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Sad Cat Studios is making REPLACED in Minsk, Belarus"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://news.xbox.com/en-us/2026/04/14/replaced-combat/",
+          "type": "public_authored_professional_article",
+          "note": "Official platform byline and role."
+        }
+      ],
+      "verification_gaps": [
+        "No claim of Belarusian origin is made."
+      ]
+    },
+    {
+      "canonical_name": "Igor Gritsay",
+      "name_variants": [
+        "Игорь Грицай"
+      ],
+      "public_role": "Co-founder of Sad Cat Studios and composer for REPLACED",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Sad Cat Studios",
+          "role": "co-founder",
+          "period": "since 2018",
+          "claim_ids": [
+            "igor-gritsay-role",
+            "igor-gritsay-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "REPLACED",
+          "role": "composer",
+          "claim_ids": [
+            "igor-gritsay-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "igor-gritsay-role",
+          "predicate": "professional_role",
+          "statement": "Igor Gritsay co-founded Sad Cat Studios and composed the score for REPLACED.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://news.xbox.com/en-us/2022/12/08/replaced-launches-with-xbox-game-pass-in-2023/",
+              "title": "REPLACED Launches with Xbox Game Pass",
+              "source_type": "official_platform",
+              "reliability_candidate": "primary",
+              "publication_date": "2022-12-08",
+              "accessed_at": "2026-07-15",
+              "excerpt": "the score is composed by Igor Gritsay"
+            },
+            {
+              "exact_url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+              "title": "REPLACED Interview with Sad Cat Studios",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-07-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "studio co-founder Igor Gritsay"
+            }
+          ]
+        },
+        {
+          "claim_id": "igor-gritsay-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Gritsay co-founded Sad Cat Studios in Minsk and worked there on REPLACED.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+              "title": "REPLACED Gets New Spring Launch Window",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": "2025-08-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "founded in 2018 in Minsk, Belarus, by Yura Zhdanovich and Igor Gritsay"
+            },
+            {
+              "exact_url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+              "title": "REPLACED Interview with Sad Cat Studios",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-07-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Sad Cat Studios is making REPLACED in Minsk, Belarus"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No claim of Belarusian origin is made."
+      ]
+    },
+    {
+      "canonical_name": "Yegor Vaikhanski",
+      "name_variants": [
+        "Egor Voikhansky",
+        "Егор Войханский"
+      ],
+      "public_role": "Co-founder and CEO of SayGames",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SayGames",
+          "role": "co-founder and CEO",
+          "period": "since 2017",
+          "claim_ids": [
+            "yegor-vaikhanski-role",
+            "yegor-vaikhanski-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "My Perfect Hotel",
+          "role": "company executive; no individual development credit asserted",
+          "claim_ids": [
+            "yegor-vaikhanski-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "yegor-vaikhanski-role",
+          "predicate": "professional_role",
+          "statement": "Yegor Vaikhanski co-founded SayGames and serves as its CEO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://say.games/about/",
+              "title": "About SayGames",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "founded by Yegor Vaikhanski and Andrei Sokal"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+              "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "CEO Yegor Vaikhanski and CTO Andrei Sokal"
+            }
+          ]
+        },
+        {
+          "claim_id": "yegor-vaikhanski-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Vaikhanski has documented professional and educational activity in Belarus.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://belmarket.by/businessman/bdd892d9-4c9d-45e5-89be-c35f00e74bad",
+              "title": "Егор Войханский",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Образование: Белорусский государственный университет"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+              "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "started in Belarus in 2017 by CEO Yegor Vaikhanski and CTO Andrei Sokal"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://say.games/about/",
+          "type": "official_company_profile",
+          "note": "Public founder profile."
+        }
+      ],
+      "verification_gaps": [
+        "No primary personal source on a separate domain was located for an A-level Belarus-connection claim.",
+        "Belarusian origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Andrei Sokal",
+      "name_variants": [
+        "Andrey Sokol",
+        "Андрей Сокол"
+      ],
+      "public_role": "Co-founder and CTO of SayGames",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SayGames",
+          "role": "co-founder and CTO",
+          "period": "since 2017",
+          "claim_ids": [
+            "andrei-sokal-role",
+            "andrei-sokal-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "My Perfect Hotel",
+          "role": "company technology executive; no individual development credit asserted",
+          "claim_ids": [
+            "andrei-sokal-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "andrei-sokal-role",
+          "predicate": "professional_role",
+          "statement": "Andrei Sokal co-founded SayGames and serves as its CTO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://say.games/about/",
+              "title": "About SayGames",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "founded by Yegor Vaikhanski and Andrei Sokal"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+              "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "CEO Yegor Vaikhanski and CTO Andrei Sokal"
+            }
+          ]
+        },
+        {
+          "claim_id": "andrei-sokal-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Sokal has documented educational and professional activity in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://by.linkedin.com/in/andrei-sokal-322668169",
+              "title": "Andrei Sokal — SayGames",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "SayGames · Belarusian State University · Belarus"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel/",
+              "title": "SayGames hits 4B downloads and lands a No. 1 mobile hit",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "started in Belarus in 2017 by CEO Yegor Vaikhanski and CTO Andrei Sokal"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://by.linkedin.com/in/andrei-sokal-322668169",
+          "type": "public_professional_profile",
+          "note": "Public role and education only; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; education and professional activity establish the connection."
+      ]
+    },
+    {
+      "canonical_name": "Dmitri Lipnitsky",
+      "name_variants": [
+        "Dmitry Lipnitsky",
+        "Дмитрий Липницкий"
+      ],
+      "public_role": "Co-founder and CEO of Gismart",
+      "overall_confidence": "B",
+      "connection_level": "confirmed",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "co-founder and CEO",
+          "period": "documented since at least 2016",
+          "claim_ids": [
+            "dmitri-lipnitsky-role",
+            "dmitri-lipnitsky-belarus-origin"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "dmitri-lipnitsky-role",
+          "predicate": "professional_role",
+          "statement": "Dmitri Lipnitsky co-founded Gismart and served as CEO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html",
+              "title": "Gismart Launches Investment Program Within Its Publishing Division",
+              "source_type": "official_company_press_release",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-03-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Dmitri Lipnitsky, CEO and Co-Founder of Gismart"
+            },
+            {
+              "exact_url": "https://ain.ua/ru/2020/08/19/blitz-gismart/",
+              "title": "Blitz-интервью с CEO Gismart Дмитрием Липницким",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-08-19",
+              "accessed_at": "2026-07-15",
+              "excerpt": "сооснователь и CEO Gismart Дмитрий Липницкий"
+            }
+          ]
+        },
+        {
+          "claim_id": "dmitri-lipnitsky-belarus-origin",
+          "predicate": "belarus_connection",
+          "statement": "Reliable biographies describe Lipnitsky as Belarusian and document Gismart's Minsk team.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Как белорусы сделали музыкальный стартап Gismart",
+              "source_type": "independent_media_profile",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "оба основателя — белорусы"
+            },
+            {
+              "exact_url": "https://nashaniva.com/297567?lang=ru",
+              "title": "Белорусский геймдев: кто стоит за крупнейшими компаниями",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Один из ее основателей — выпускник БГУИР Дмитрий Липницкий"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://ain.ua/ru/2020/08/19/blitz-gismart/",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Origin is supported by two biographies but lacks a first-person origin statement; overall confidence remains B."
+      ]
+    },
+    {
+      "canonical_name": "Alexander Minets",
+      "name_variants": [
+        "Aleksandr Minets",
+        "Alaiksandr Minets",
+        "Alexander Mints",
+        "Александр Минец"
+      ],
+      "public_role": "Co-founder and CTO of Gismart",
+      "overall_confidence": "B",
+      "connection_level": "confirmed",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "co-founder and CTO",
+          "period": "documented since at least 2016",
+          "claim_ids": [
+            "alexander-minets-role",
+            "alexander-minets-belarus-origin"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "alexander-minets-role",
+          "predicate": "professional_role",
+          "statement": "Alexander Minets co-founded Gismart and served as CTO.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+              "title": "Gismart about itself and the market of mobile music games",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-12-20",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Alexander Minets, co-founder and CTO of Gismart"
+            },
+            {
+              "exact_url": "https://nashaniva.com/297567?lang=ru",
+              "title": "Белорусский геймдев: кто стоит за крупнейшими компаниями",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "партнерством с Александром Минцом, с которым в 2013 году он создал компанию-разработчика мобильных приложений Gismart"
+            }
+          ]
+        },
+        {
+          "claim_id": "alexander-minets-belarus-origin",
+          "predicate": "belarus_connection",
+          "statement": "Reliable profiles describe Minets as Belarusian and document Gismart's Minsk operations.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Как белорусы сделали музыкальный стартап Gismart",
+              "source_type": "independent_media_profile",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "оба основателя — белорусы"
+            },
+            {
+              "exact_url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+              "title": "Gismart about itself and the market of mobile music games",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-12-20",
+              "accessed_at": "2026-07-15",
+              "excerpt": "45 people who work in Minsk and London"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No first-person origin statement was located; overall confidence remains B.",
+        "The Companies House spelling Alaiksandr Minets is retained only as an identity alias, not as Belarus evidence."
+      ]
+    },
+    {
+      "canonical_name": "Peter Skoromnyi",
+      "name_variants": [
+        "Peter Skoromny",
+        "Пётр Скоромный",
+        "Петр Скоромный"
+      ],
+      "public_role": "Co-founder of Easybrain",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Easybrain",
+          "role": "co-founder and management-team member",
+          "period": "since 2016",
+          "claim_ids": [
+            "peter-skoromnyi-role",
+            "peter-skoromnyi-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "peter-skoromnyi-role",
+          "predicate": "professional_role",
+          "statement": "Peter Skoromnyi co-founded Easybrain and was part of its founding management team.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://easybrain.com/news/100-million-downloads",
+              "title": "Easybrain Reaches 100 Million Downloads",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-07-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "founding team managed by Peter Skoromnyi, Matvey Timoshenko and Oleg Grushevich"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3",
+              "title": "Петр Скоромный",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "сооснователь компании Easybrain Петр Скоромный"
+            }
+          ]
+        },
+        {
+          "claim_id": "peter-skoromnyi-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Skoromnyi has documented sustained professional activity in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://easybrain.com/news/100-million-downloads",
+              "title": "Easybrain Reaches 100 Million Downloads",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-07-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "opened two offices, one in Minsk and one in Limassol"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3",
+              "title": "Петр Скоромный",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "компанию, ведущую историю с 2016 года и имеющую центральный офис на Кипре и центр разработки в Беларуси"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.linkedin.com/posts/peterskoromnyi_after-co-founding-easybrain-in-2016-its-activity-7400109040971907073-NL4b",
+          "type": "public_professional_profile_post",
+          "note": "Public professional post; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The A-level claim is sustained activity and education in Belarus; origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Oleg Grushevich",
+      "name_variants": [
+        "Олег Грушевич"
+      ],
+      "public_role": "Co-founder and CEO of Easybrain",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Easybrain",
+          "role": "co-founder and CEO",
+          "period": "since 2016",
+          "claim_ids": [
+            "oleg-grushevich-role",
+            "oleg-grushevich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "oleg-grushevich-role",
+          "predicate": "professional_role",
+          "statement": "Oleg Grushevich co-founded Easybrain and served as CEO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://easybrain.com/news/easybrain-sponsored-two-stem-centres-in-primary-schools-in-belarus",
+              "title": "Easybrain Sponsored Two STEM Centres in Primary Schools in Belarus",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-09-04",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Oleg Grushevich, Easybrain co-founder and CEO"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7",
+              "title": "Олег Грушевич",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "сооснователь и генеральный директор Easybrain Олег Грушевич"
+            }
+          ]
+        },
+        {
+          "claim_id": "oleg-grushevich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Grushevich has documented sustained professional activity in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://easybrain.com/news/100-million-downloads",
+              "title": "Easybrain Reaches 100 Million Downloads",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-07-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "opened two offices, one in Minsk and one in Limassol"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7",
+              "title": "Олег Грушевич",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "учредителями разработчика и паблишера мобильных игр Easybrain. Компания с головным офисом на Кипре и центром разработки в белорусском Парке высоких технологий"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement",
+          "type": "public_professional_interview",
+          "note": "Public interview published 2026-07-14; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The A-level claim is sustained activity and education in Belarus; origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Oleg Rogovenko",
+      "name_variants": [
+        "Олег Роговенко"
+      ],
+      "public_role": "Founder and CEO of Awem Games",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Awem Games",
+          "role": "founder and CEO",
+          "period": "since 2002",
+          "claim_ids": [
+            "oleg-rogovenko-role",
+            "oleg-rogovenko-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Cradle of Rome",
+          "role": "founder and studio executive; no individual development credit asserted",
+          "claim_ids": [
+            "oleg-rogovenko-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "oleg-rogovenko-role",
+          "predicate": "professional_role",
+          "statement": "Oleg Rogovenko founded Awem Games and served as CEO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://identity-guide.awem.com/identity-guide-secret/",
+              "title": "Awem Identity Guide",
+              "source_type": "official_company_history",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Oleg Rogovenko founded Awem in 2002"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+              "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2013-05-20",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Awem founder and CEO Oleg Rogovenko"
+            }
+          ]
+        },
+        {
+          "claim_id": "oleg-rogovenko-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Rogovenko founded and operated Awem in Mogilev, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://identity-guide.awem.com/identity-guide-secret/",
+              "title": "Awem Identity Guide",
+              "source_type": "official_company_history",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Awem was founded in Mogilev, Belarus in 2002"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+              "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2013-05-20",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarusian developer Awem, based in Mogilev"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://cy.linkedin.com/in/oleg-rogovenko-4aaa1321",
+          "type": "public_professional_profile",
+          "note": "Public role profile; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; long-term professional activity in Mogilev is verified."
+      ]
+    },
+    {
+      "canonical_name": "Ilya Yanovich",
+      "name_variants": [
+        "Илья Янович"
+      ],
+      "public_role": "Co-founder and Game Director at Weappy",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Weappy",
+          "role": "co-founder and game director",
+          "period": "documented in 2015–2016",
+          "claim_ids": [
+            "ilya-yanovich-role",
+            "ilya-yanovich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "This Is the Police",
+          "role": "director and co-founder of the developer",
+          "claim_ids": [
+            "ilya-yanovich-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "ilya-yanovich-role",
+          "predicate": "professional_role",
+          "statement": "Ilya Yanovich co-founded Weappy and directed This Is the Police.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://www.wired.com/2016/05/this-is-the-police-preview/",
+              "title": "This Is the Police Is a Grim Take on Law Enforcement",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-05-05",
+              "accessed_at": "2026-07-15",
+              "excerpt": "game director Ilya Yanovich"
+            },
+            {
+              "exact_url": "https://www.vice.com/en/article/this-is-the-police-is-a-timely-video-game-about-police-corruption/",
+              "title": "This Is the Police Is a Timely Video Game About Police Corruption",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-07-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "game director and Weappy co-founder Ilya Yanovich"
+            }
+          ]
+        },
+        {
+          "claim_id": "ilya-yanovich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Yanovich directed Weappy's game-development work from Minsk.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://www.wired.com/2016/05/this-is-the-police-preview/",
+              "title": "This Is the Police Is a Grim Take on Law Enforcement",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-05-05",
+              "accessed_at": "2026-07-15",
+              "excerpt": "his Minsk-based studio Weappy"
+            },
+            {
+              "exact_url": "https://www.vice.com/en/article/this-is-the-police-is-a-timely-video-game-about-police-corruption/",
+              "title": "This Is the Police Is a Timely Video Game About Police Corruption",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-07-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarusian makers Weappy Studio"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview/",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        },
+        {
+          "url": "https://www.mobygames.com/game/103999/this-is-the-police-ii/credits/windows/",
+          "type": "public_game_credits",
+          "note": "Supplemental game-credit profile."
+        }
+      ],
+      "verification_gaps": [
+        "No primary source on a separate domain was located for an A-level upgrade.",
+        "Belarusian origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Ivan Leshkevich",
+      "name_variants": [
+        "Иван Лешкевич"
+      ],
+      "public_role": "Co-founder and CEO of Mamboo Games",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Mamboo Entertainment",
+          "role": "co-founder and CEO",
+          "period": "documented in 2020–2021",
+          "claim_ids": [
+            "ivan-leshkevich-role",
+            "ivan-leshkevich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "ivan-leshkevich-role",
+          "predicate": "professional_role",
+          "statement": "Ivan Leshkevich co-founded Mamboo Games and served as CEO.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+              "title": "Mamboo Games: From hypercasual to hybrid-casual",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-10-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Ivan Leshkevich, CEO of Mamboo Games"
+            },
+            {
+              "exact_url": "https://startupjedi.vc/content/acquisition-belarusian-mamboo-games-there-future-hyper-casual-games-and-why-mailru-needs-it",
+              "title": "Acquisition of Belarusian Mamboo Games",
+              "source_type": "independent_startup_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-09-21",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Mamboo Games CEO Ivan Leshkevich"
+            }
+          ]
+        },
+        {
+          "claim_id": "ivan-leshkevich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Leshkevich led Mamboo Games while it operated from Minsk, Belarus.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+              "title": "Mamboo Games: From hypercasual to hybrid-casual",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-10-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Mamboo Games is based in Minsk, Belarus"
+            },
+            {
+              "exact_url": "https://startupjedi.vc/content/acquisition-belarusian-mamboo-games-there-future-hyper-casual-games-and-why-mailru-needs-it",
+              "title": "Acquisition of Belarusian Mamboo Games",
+              "source_type": "independent_startup_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-09-21",
+              "accessed_at": "2026-07-15",
+              "excerpt": "The Belarusian startup has an office in Minsk"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+          "type": "public_professional_interview",
+          "note": "Sponsored public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The interview is sponsored, so it is not treated as independent evidence for level A.",
+        "No Belarusian-origin claim is made.",
+        "A similarly named software developer was excluded as a likely different person."
+      ]
+    },
+    {
+      "canonical_name": "Vladimir Timoshkov",
+      "name_variants": [
+        "Uladzimir Tsimashkou",
+        "Владимир Тимошков"
+      ],
+      "public_role": "Co-founder and CEO of OpenMyGame",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "OpenMyGame",
+          "role": "co-founder, CEO, and director",
+          "period": "documented in 2021 and current company directory",
+          "claim_ids": [
+            "vladimir-timoshkov-role",
+            "vladimir-timoshkov-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "vladimir-timoshkov-role",
+          "predicate": "professional_role",
+          "statement": "Vladimir Timoshkov co-founded OpenMyGame and served as CEO/director.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/",
+              "title": "Developer Case Study: Open My Game",
+              "source_type": "technology_vendor_case_study_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-03-15",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Vladimir Timoshkov, CEO of OpenMyGame"
+            },
+            {
+              "exact_url": "https://companies.devby.io/openmygame",
+              "title": "OpenMyGame — компания",
+              "source_type": "independent_company_directory",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Тимошков Владимир — Директор"
+            }
+          ]
+        },
+        {
+          "claim_id": "vladimir-timoshkov-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Timoshkov led OpenMyGame while its team operated in Gomel and Minsk, Belarus.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/",
+              "title": "Developer Case Study: Open My Game",
+              "source_type": "technology_vendor_case_study_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-03-15",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarusian game developer OpenMyGame"
+            },
+            {
+              "exact_url": "https://companies.devby.io/openmygame",
+              "title": "OpenMyGame — компания",
+              "source_type": "independent_company_directory",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Офисы компании находятся в Гомеле и Минске"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/",
+          "type": "public_professional_interview",
+          "note": "Public case-study interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The transliterations require a later entity-resolution pass against a primary identity profile.",
+        "No Belarusian-origin claim is made."
+      ]
+    },
+    {
+      "canonical_name": "Dmitriy Shelengovskiy",
+      "name_variants": [
+        "Dmitry Shelengovsky",
+        "Dmitry Shelyangovsky",
+        "Дмитрий Шеленговский"
+      ],
+      "public_role": "Founder and CEO of Playgendary",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Playgendary",
+          "role": "founder and CEO",
+          "period": "since 2016",
+          "claim_ids": [
+            "dmitriy-shelengovskiy-role",
+            "dmitriy-shelengovskiy-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "dmitriy-shelengovskiy-role",
+          "predicate": "professional_role",
+          "statement": "Dmitriy Shelengovskiy founded Playgendary and served as CEO.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://wnhub.io/news/other/item-14827",
+              "title": "Playgendary founder Dmitry Shelengovsky on the company's growth",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-09-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Playgendary founder Dmitry Shelengovsky"
+            },
+            {
+              "exact_url": "https://devby.io/news/kak-rabotaet-komanda-playgendary",
+              "title": "Как работает команда Playgendary",
+              "source_type": "independent_media_profile",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-02-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Playgendary основал Дмитрий Шеленговский"
+            }
+          ]
+        },
+        {
+          "claim_id": "dmitriy-shelengovskiy-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Shelengovskiy studied in Belarus and built Playgendary with a Minsk-based team.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://nashaniva.com/amp/en/297567",
+              "title": "Who is behind Belarusian game development companies?",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "studied physics at the Belarusian State University"
+            },
+            {
+              "exact_url": "https://devby.io/news/kak-rabotaet-komanda-playgendary",
+              "title": "Как работает команда Playgendary",
+              "source_type": "independent_media_profile",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-02-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "большая часть команды работала в Минске"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://rb.ru/author/shelengovsky/",
+          "type": "public_author_profile",
+          "note": "Public professional author profile; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No first-party profile on a separate domain was located for an A-level upgrade.",
+        "Belarusian origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Aleksei Korneev",
+      "name_variants": [
+        "Alexei Korneev",
+        "Алексей Корнеев"
+      ],
+      "public_role": "Co-founder and Managing Director of SWAG MASHA",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SWAG MASHA",
+          "role": "co-founder and managing director",
+          "period": "documented since at least 2019",
+          "claim_ids": [
+            "aleksei-korneev-role",
+            "aleksei-korneev-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Love Sick: Interactive Stories",
+          "role": "studio founder and executive; no individual development credit asserted",
+          "claim_ids": [
+            "aleksei-korneev-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "aleksei-korneev-role",
+          "predicate": "professional_role",
+          "statement": "Aleksei Korneev co-founded SWAG MASHA and served as Managing Director.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/be/news/swag-masha",
+              "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-08-08",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Алексей Корнеев, сооснователь и CEO"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+              "title": "SWAG MASHA on why it sold to MY.GAMES",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-08-14",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Swag Masha MD Alexei Korneev"
+            }
+          ]
+        },
+        {
+          "claim_id": "aleksei-korneev-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Korneev has documented sustained professional activity in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/be/news/swag-masha",
+              "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-08-08",
+              "accessed_at": "2026-07-15",
+              "excerpt": "В Минске принимаются ключевые решения по продукту и маркетингу"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+              "title": "SWAG MASHA on why it sold to MY.GAMES",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-08-14",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarus-based studio Swag Mash"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://devby.io/be/news/swag-masha",
+          "type": "public_founder_interview",
+          "note": "Public founder interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; sustained management activity in Minsk is verified."
+      ]
+    },
+    {
+      "canonical_name": "Dmitry Nikiforov",
+      "name_variants": [
+        "Dmitriy Nikiforov",
+        "Дмитрий Никифоров"
+      ],
+      "public_role": "Co-founder of SWAG MASHA",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SWAG MASHA",
+          "role": "co-founder",
+          "period": "documented since at least 2019",
+          "claim_ids": [
+            "dmitry-nikiforov-role",
+            "dmitry-nikiforov-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Love Sick: Interactive Stories",
+          "role": "studio founder; no individual development credit asserted",
+          "claim_ids": [
+            "dmitry-nikiforov-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "dmitry-nikiforov-role",
+          "predicate": "professional_role",
+          "statement": "Dmitry Nikiforov co-founded SWAG MASHA.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/be/news/swag-masha",
+              "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-08-08",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Дмитрий Никифоров, сооснователь и продюсер"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+              "title": "SWAG MASHA on why it sold to MY.GAMES",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-08-14",
+              "accessed_at": "2026-07-15",
+              "excerpt": "co-founders Dmitry Nikiforov and Kirill Nadezhdin"
+            }
+          ]
+        },
+        {
+          "claim_id": "dmitry-nikiforov-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Nikiforov has documented sustained professional activity in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/be/news/swag-masha",
+              "title": "Mail.ru Group купила белорусскую Swag Masha через полгода после релиза",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-08-08",
+              "accessed_at": "2026-07-15",
+              "excerpt": "В Минске принимаются ключевые решения по продукту и маркетингу"
+            },
+            {
+              "exact_url": "https://news.zerkalo.io/economics/101434.html",
+              "title": "История SWAG MASHA",
+              "source_type": "independent_media_profile",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2025-06-11",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Основана в 2018 году беларусами Дмитрием Никифоровым и Алексеем Корнеевым"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://devby.io/be/news/swag-masha",
+          "type": "public_founder_interview",
+          "note": "Public founder interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Although one biography calls the founders Belarusian, no first-person origin statement was located; the conservative classification is strong_connection."
+      ]
+    },
+    {
+      "canonical_name": "Sergey Bruy",
+      "name_variants": [
+        "Siarhei Bruy",
+        "Сергей Бруй"
+      ],
+      "public_role": "Co-founder and Managing Director of VIZOR",
+      "overall_confidence": "B",
+      "connection_level": "confirmed",
+      "company_relations": [
+        {
+          "company": "VIZOR",
+          "role": "co-founder and managing director",
+          "period": "company founded in 2007; management role documented in 2016–2021",
+          "claim_ids": [
+            "sergey-bruy-role",
+            "sergey-bruy-belarus-origin"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "UFL",
+          "role": "co-founder of VIZOR, the project's investor; no individual development credit asserted",
+          "claim_ids": [
+            "sergey-bruy-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "sergey-bruy-role",
+          "predicate": "professional_role",
+          "statement": "Sergey Bruy co-founded VIZOR and served as Managing Director.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/vizor-ufl",
+              "title": "Сооснователь Vizor вложился в футбольный симулятор UFL",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-08-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "сооснователь Vizor Сергей Бруй"
+            },
+            {
+              "exact_url": "https://devby.io/be/news/odin-iz-samyh-yarkih-itogi-2016-goda-ot-topov-belorusskogo-it",
+              "title": "Итоги 2016 года от топов белорусского ИТ",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-12-28",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Сергей Бруй, управляющий директор Vizor Interactive"
+            }
+          ]
+        },
+        {
+          "claim_id": "sergey-bruy-belarus-origin",
+          "predicate": "belarus_connection",
+          "statement": "Reliable biographies state that Bruy was born in Minsk and studied in Belarus.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://belmarket.by/businessman/1dc2884e-0c45-4e12-ad67-ed52863ed876",
+              "title": "Сергей Бруй",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Родился: 02.05.1984, Минск"
+            },
+            {
+              "exact_url": "https://nashaniva.com/en/297567",
+              "title": "Who is behind Belarusian game development companies?",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Sergey Bruy graduated from the Belarusian State Economic University"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://belmarket.by/businessman/1dc2884e-0c45-4e12-ad67-ed52863ed876",
+          "type": "public_business_biography",
+          "note": "Public business biography; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No first-person biography was located, so the record remains B despite two reliable biographies."
+      ]
+    },
+    {
+      "canonical_name": "Anton Yaroshuk",
+      "name_variants": [
+        "Anton Yarashuk",
+        "Антон Ярошук"
+      ],
+      "public_role": "Co-founder of VIZOR",
+      "overall_confidence": "B",
+      "connection_level": "confirmed",
+      "company_relations": [
+        {
+          "company": "VIZOR",
+          "role": "co-founder",
+          "period": "since 2007",
+          "claim_ids": [
+            "anton-yaroshuk-role",
+            "anton-yaroshuk-belarus-origin"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "anton-yaroshuk-role",
+          "predicate": "professional_role",
+          "statement": "Anton Yaroshuk co-founded VIZOR.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://dtf.ru/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii",
+              "title": "Две игры Vizor Interactive преодолели порог в 10 миллионов скачиваний",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-12-29",
+              "accessed_at": "2026-07-15",
+              "excerpt": "основатель Vizor Interactive Антон Ярошук"
+            },
+            {
+              "exact_url": "https://nashaniva.com/en/297567",
+              "title": "Who is behind Belarusian game development companies?",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Vizor was founded by Anton Yaroshuk and Sergey Bruy"
+            }
+          ]
+        },
+        {
+          "claim_id": "anton-yaroshuk-belarus-origin",
+          "predicate": "belarus_connection",
+          "statement": "Reliable biographies state that Yaroshuk was born in Minsk and studied in Belarus.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d",
+              "title": "Антон Ярошук",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "родился в Минске"
+            },
+            {
+              "exact_url": "https://nashaniva.com/en/297567",
+              "title": "Who is behind Belarusian game development companies?",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Anton Yaroshuk graduated from BSUIR"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://belmarket.by/businessman/1e832d94-a602-4e10-8a8d-0a515bb4974d",
+          "type": "public_business_biography",
+          "note": "Public business biography; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No first-person biography was located, so the record remains B despite two reliable biographies."
+      ]
+    },
+    {
+      "canonical_name": "Yury Mazanik",
+      "name_variants": [
+        "Yuriy Mazanik",
+        "Юрий Мазаник"
+      ],
+      "public_role": "Co-founder of Belka Games",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Belka Games",
+          "role": "co-founder",
+          "period": "since 2010",
+          "claim_ids": [
+            "yury-mazanik-role",
+            "yury-mazanik-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Clockmaker",
+          "role": "studio founder; no individual development credit asserted",
+          "claim_ids": [
+            "yury-mazanik-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "yury-mazanik-role",
+          "predicate": "professional_role",
+          "statement": "Yury Mazanik co-founded Belka Games.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+              "title": "Belka Games' Post",
+              "source_type": "official_company_social",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Yury Mazanik and Dzmitry Khusainau, Belka Games co-founders"
+            },
+            {
+              "exact_url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/",
+              "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-11-02",
+              "accessed_at": "2026-07-15",
+              "excerpt": "started by Dzmitry Khusainau and Yury Mazanik"
+            }
+          ]
+        },
+        {
+          "claim_id": "yury-mazanik-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Mazanik has documented sustained professional activity in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+              "title": "Belka Games' Post",
+              "source_type": "official_company_social",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarus is definitely a strong region for international investment"
+            },
+            {
+              "exact_url": "https://nashaniva.com/297567?lang=ru",
+              "title": "Не менее миллиона долларов в месяц. Топ белорусов, зарабатывающих на мобильных программах",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "студентом БГУ Юрием Мазаником. Еще будучи сотрудниками компании, они начали создавать игры для соцсетей"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://belmarket.by/businessman/7791f075-b09d-4634-b6b6-7aec0c3ef492",
+          "type": "public_business_biography",
+          "note": "Public business biography; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The primary company post does not state origin; the A-level connection is professional activity in Belarus."
+      ]
+    },
+    {
+      "canonical_name": "Dzmitry Khusainau",
+      "name_variants": [
+        "Dmitry Khusainov",
+        "Дмитрий Хусаинов"
+      ],
+      "public_role": "Co-founder of Belka Games",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Belka Games",
+          "role": "co-founder",
+          "period": "since 2010",
+          "claim_ids": [
+            "dzmitry-khusainau-role",
+            "dzmitry-khusainau-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Clockmaker",
+          "role": "studio founder; no individual development credit asserted",
+          "claim_ids": [
+            "dzmitry-khusainau-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "dzmitry-khusainau-role",
+          "predicate": "professional_role",
+          "statement": "Dzmitry Khusainau co-founded Belka Games.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+              "title": "Belka Games' Post",
+              "source_type": "official_company_social",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Yury Mazanik and Dzmitry Khusainau, Belka Games co-founders"
+            },
+            {
+              "exact_url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/",
+              "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-11-02",
+              "accessed_at": "2026-07-15",
+              "excerpt": "started by Dzmitry Khusainau and Yury Mazanik"
+            }
+          ]
+        },
+        {
+          "claim_id": "dzmitry-khusainau-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Khusainau has documented sustained professional activity in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+              "title": "Belka Games' Post",
+              "source_type": "official_company_social",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Belarus is definitely a strong region for international investment"
+            },
+            {
+              "exact_url": "https://nashaniva.com/297567?lang=ru",
+              "title": "Не менее миллиона долларов в месяц. Топ белорусов, зарабатывающих на мобильных программах",
+              "source_type": "independent_media_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-08-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Дмитрий Хусаинов в 2005—2010 гг. занимался в этой компании созданием прототипов"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+          "type": "official_company_profile_post",
+          "note": "Public company post; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The primary company post does not state origin; the A-level connection is documented professional activity in Belarus."
+      ]
+    }
+  ]
+}

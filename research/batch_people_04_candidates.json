@@ -1,0 +1,1260 @@
+{
+  "batch_id": "batch_people_04",
+  "accessed_at": "2026-07-16",
+  "scope": "Fifteen new public Belarus-game-development professionals, each with one professional-role claim and one Belarus-connection claim supported by a primary source and an independent reliable source on another domain.",
+  "methodology": {
+    "connection_levels": {
+      "confirmed": "A Belarusian birthplace or origin is directly stated by the person or a reliable biography.",
+      "strong_connection": "Education, work, or sustained professional activity in Belarus is directly documented; origin is not inferred.",
+      "candidate": "Only indirect evidence exists; not publishable as confirmed."
+    },
+    "confidence_levels": {
+      "A": "A primary source or primary interview and an independent reliable source on another domain support the same material claim.",
+      "B": "At least two agreeing reliable secondary sources support the claim.",
+      "C": "One, indirect, stale, or unauditable source supports the claim."
+    },
+    "identity_policy": "Candidates and name variants were checked against the current SQLite registry; no identity is inferred from surname or employer alone.",
+    "source_independence": "Level-A pairs use different domains and exclude obvious reposts or secondary pages that merely reproduce the cited primary item.",
+    "temporal_policy": "Roles are stated for the dated or otherwise documented period only; no unverified current employment is asserted.",
+    "relation_policy": "Company relations are included only for companies already present in the registry; otherwise the evidence remains in the person claims.",
+    "privacy": "No contacts, residential addresses, data-broker records, leaks, guessed contacts, or search-result-only evidence are included. Contact fields visible in public CVs were deliberately not extracted.",
+    "exclusions": "BYRIL prospects were not included because no candidate found had both a primary source and a sufficiently reliable independent source for both required claims."
+  },
+  "candidates": [
+    {
+      "canonical_name": "Aleksandr Zezulin",
+      "name_variants": [
+        "Alexander Zezulin",
+        "Alexsandr Zezulin",
+        "Александр Зезюлин"
+      ],
+      "public_role": "Former Wargaming R&D operations director and production leader",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "R&D operations director and production leader",
+          "period": "documented during his three-year Minsk period and in the cited Wargaming interview",
+          "claim_ids": [
+            "aleksandr-zezulin-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "aleksandr-zezulin-role",
+          "predicate": "professional_role",
+          "statement": "Aleksandr Zezulin worked as operations director for Wargaming's Research and Development department.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+              "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "I work as the Operations Director for a small department at Wargaming called Research and Development."
+            },
+            {
+              "exact_url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre",
+              "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-06-22",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Александра Зезюлина, главу R&D Wargaming и предводителя рабочей группы GameNet НТИ"
+            }
+          ]
+        },
+        {
+          "claim_id": "aleksandr-zezulin-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Zezulin spent three years working in Minsk and progressed from junior producer to production-department leader.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+              "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "I have to move to Minsk. It’s just impossible to do it all remotely anymore"
+            },
+            {
+              "exact_url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre",
+              "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-06-22",
+              "accessed_at": "2026-07-16",
+              "excerpt": "В Минске я провел 3 года, пройдя путь от младшего продюсера одной из игр до руководителя небольшого подразделения продюсирования."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves a three-year professional period in Minsk.",
+        "No current Wargaming role is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Alla Vasilyeva",
+      "name_variants": [
+        "Alla Vasileva",
+        "Алла Васильева"
+      ],
+      "public_role": "Former Wargaming Minsk development-studio general manager",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "general manager of the Minsk development studio",
+          "period": "eleven-year tenure ending before the 2018 secondary source",
+          "claim_ids": [
+            "alla-vasilyeva-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "alla-vasilyeva-role",
+          "predicate": "professional_role",
+          "statement": "Alla Vasilyeva led Wargaming's Minsk development studio as general manager.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/samsung-alla-vasileva",
+              "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2020-05-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "уходила генеральным менеджером Минской студии разработки спустя 11 лет"
+            },
+            {
+              "exact_url": "https://wnhub.io/news/other/item-14115",
+              "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-04-16",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Before leaving Wargaming, she was also the CEO of the Minsk development studio for two years."
+            }
+          ]
+        },
+        {
+          "claim_id": "alla-vasilyeva-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Vasilyeva spent eleven years managing game development in Wargaming's Minsk studio.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/samsung-alla-vasileva",
+              "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2020-05-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "все игры, которые выпускал минский центр разработки Wargaming с 2005 года, были выпущены под моим руководством"
+            },
+            {
+              "exact_url": "https://wnhub.io/news/other/item-14115",
+              "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-04-16",
+              "accessed_at": "2026-07-16",
+              "excerpt": "She was responsible for development in the Minsk office of Wargaming for more than ten years."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves long-term management work in Minsk.",
+        "No current Wargaming role is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Anton Pankov",
+      "name_variants": [
+        "Антон Панков"
+      ],
+      "public_role": "Former Wargaming global publishing producer",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "global publishing producer",
+          "period": "documented around WG Fest and World of Tanks 1.0 in 2018",
+          "claim_ids": [
+            "anton-pankov-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "anton-pankov-role",
+          "predicate": "professional_role",
+          "statement": "Anton Pankov served as Wargaming's global publishing producer.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap/",
+              "title": "WG Fest Recap Video",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Anton Pankov (Global Publishing Producer)"
+            },
+            {
+              "exact_url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997",
+              "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-03-02",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net"
+            }
+          ]
+        },
+        {
+          "claim_id": "anton-pankov-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Pankov's public employment history includes Wargaming work in Minsk, and independent media interviewed him during a Minsk development visit.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://cy.linkedin.com/in/anton-pankov-0a937672",
+              "title": "Anton Pankov - Wargaming | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Experience: Wargaming — Nicosia, Cyprus ... Minsk"
+            },
+            {
+              "exact_url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997",
+              "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-03-02",
+              "accessed_at": "2026-07-16",
+              "excerpt": "3DJuegos pudo hablar con algunos de sus desarrolladores en nuestra reciente visita a Minsk ... aseguró Anton Pankov"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://cy.linkedin.com/in/anton-pankov-0a937672",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for role-location history; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves professional activity in Minsk.",
+        "No current Wargaming role or location is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Miloš Jeřábek",
+      "name_variants": [
+        "Milos Jerabek",
+        "Милош Ерабек"
+      ],
+      "public_role": "Former World of Tanks development director at Wargaming",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "World of Tanks development director",
+          "period": "documented from his 2016 move to Wargaming Minsk",
+          "claim_ids": [
+            "milos-jerabek-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "milos-jerabek-role",
+          "predicate": "professional_role",
+          "statement": "Miloš Jeřábek served as development director for World of Tanks at Wargaming.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap/",
+              "title": "WG Fest Recap Video",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Miloš Jeřábek (World of Tanks Development Director)"
+            },
+            {
+              "exact_url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering",
+              "title": "Helsinki October Gathering with Wargaming",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-10-11",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Milos Jerabek, Development Director, World of Tanks, Minsk, Belarus"
+            }
+          ]
+        },
+        {
+          "claim_id": "milos-jerabek-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Jeřábek joined Wargaming in Minsk in 2016 as World of Tanks development director.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://pl.linkedin.com/in/milosjerabek",
+              "title": "Miloš Jeřábek – Tencent | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "World of Tanks PC ... Experience ... Minsk, Belarus"
+            },
+            {
+              "exact_url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering",
+              "title": "Helsinki October Gathering with Wargaming",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2016-10-11",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Miloš joined Wargaming in 2016 in Minsk as the Development Director for World of Tanks."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://pl.linkedin.com/in/milosjerabek",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for role-location history; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves professional activity in Minsk.",
+        "No current Wargaming role or location is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Evgeny Sidorov",
+      "name_variants": [
+        "Evgeni Sidorov",
+        "Eugene Sidorov",
+        "Евгений Сидоров"
+      ],
+      "public_role": "FreePlay founder and CEO",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "FreePlay",
+          "role": "founder and CEO",
+          "period": "documented in 2021",
+          "claim_ids": [
+            "evgeny-sidorov-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "evgeny-sidorov-role",
+          "predicate": "professional_role",
+          "statement": "Evgeny Sidorov was the founder and CEO of mobile-game studio FreePlay in 2021.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wnhub.io/news/other/item-19244",
+              "title": "“We expected to collect 20 million installations, but we collected almost 300 million,” — an interview with FreePlay",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-09-27",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Evgeny Sidorov, Founder and CEO of FreePlay"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "Hypercasual game studio FreePlay amasses more than 400M downloads with 3 big hits",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-09-10",
+              "accessed_at": "2026-07-16",
+              "excerpt": "CEO Evgeni Sidorov said in an interview with GamesBeat"
+            }
+          ]
+        },
+        {
+          "claim_id": "evgeny-sidorov-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Sidorov led FreePlay as a Minsk-based game-development business.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wnhub.io/news/other/item-19244",
+              "title": "“We expected to collect 20 million installations, but we collected almost 300 million,” — an interview with FreePlay",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2021-09-27",
+              "accessed_at": "2026-07-16",
+              "excerpt": "How easy was it to launch a development business in Minsk? Evgeny: With the advent of HTP"
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "Hypercasual game studio FreePlay amasses more than 400M downloads with 3 big hits",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-09-10",
+              "accessed_at": "2026-07-16",
+              "excerpt": "FreePlay, a Minsk, Belarus-based game studio ... CEO Evgeni Sidorov"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves leadership of a Minsk-based studio.",
+        "The current CEO role is not asserted beyond the 2021 evidence."
+      ]
+    },
+    {
+      "canonical_name": "Andrey Ugolnik",
+      "name_variants": [
+        "Andrey A. Ugolnik",
+        "Andrei Ugolnik",
+        "Andrew Ugolnik",
+        "Андрей Угольник"
+      ],
+      "public_role": "Wild Spike game developer",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wild Spike",
+          "role": "game developer",
+          "period": "documented from February 2018 in an undated public CV",
+          "claim_ids": [
+            "andrey-ugolnik-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "andrey-ugolnik-role",
+          "predicate": "professional_role",
+          "statement": "Andrey Ugolnik worked as a game developer at Wild Spike.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.ugolnik.info/Resume_EN.pdf",
+              "title": "Andrey A. Ugolnik — Resume",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Wild Spike, Belarus — Game developer"
+            },
+            {
+              "exact_url": "https://companies.devby.io/wild-spike",
+              "title": "Wild Spike в Минске, вакансии, обсуждение и отзывы об Wild Spike на dev.by",
+              "source_type": "independent_company_directory",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Andrey Ugolnik Game developer"
+            }
+          ]
+        },
+        {
+          "claim_id": "andrey-ugolnik-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Ugolnik's public CV and an independent company directory place his Wild Spike game-development work in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.ugolnik.info/Resume_EN.pdf",
+              "title": "Andrey A. Ugolnik — Resume",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Minsk, BY ... Wild Spike, Belarus — Game developer"
+            },
+            {
+              "exact_url": "https://companies.devby.io/wild-spike",
+              "title": "Wild Spike в Минске, вакансии, обсуждение и отзывы об Wild Spike на dev.by",
+              "source_type": "independent_company_directory",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Wild Spike в Минске ... Andrey Ugolnik Game developer"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.ugolnik.info/Resume_EN.pdf",
+          "type": "public_professional_profile",
+          "note": "Public professional CV; contact and address fields were deliberately not extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves work in Minsk, Belarus.",
+        "The undated CV's present-tense employment is treated only as historical evidence from February 2018 onward."
+      ]
+    },
+    {
+      "canonical_name": "Matvey Fedorenchik",
+      "name_variants": [
+        "Matvei Fedorenchik",
+        "Матвей Федоренчик"
+      ],
+      "public_role": "MintFrogs co-founder and CEO",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "matvey-fedorenchik-role",
+          "predicate": "professional_role",
+          "statement": "Matvey Fedorenchik was the co-founder and CEO of game-development startup MintFrogs.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wnhub.io/news/analytics/item-2140",
+              "title": "“We Started Working on Game Before Pokemon GO Was Released” - MintFrogs CEO on League of Arosaurs",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2016-11-15",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Matvey Fedorenchik, CEO and founder of the studio"
+            },
+            {
+              "exact_url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go",
+              "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+              "source_type": "independent_startup_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-01-09",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Сооснователь и CEO компании Матвей Федоренчик"
+            }
+          ]
+        },
+        {
+          "claim_id": "matvey-fedorenchik-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Fedorenchik led MintFrogs as a game-development startup based in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wnhub.io/news/analytics/item-2140",
+              "title": "“We Started Working on Game Before Pokemon GO Was Released” - MintFrogs CEO on League of Arosaurs",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2016-11-15",
+              "accessed_at": "2026-07-16",
+              "excerpt": "a gamedev studio MintFrogs, based in Minsk, Belarus ... Matvey Fedorenchik, CEO and founder"
+            },
+            {
+              "exact_url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go",
+              "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+              "source_type": "independent_startup_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-01-09",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Минский стартап MintFrogs ... Сооснователь и CEO компании Матвей Федоренчик"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves leadership of a Minsk-based studio.",
+        "MintFrogs is not staged as a company relation because it is absent from the current registry.",
+        "No current MintFrogs role is asserted beyond the 2016–2017 evidence."
+      ]
+    },
+    {
+      "canonical_name": "Pavel Khasanau",
+      "name_variants": [
+        "Pavel Khasanov",
+        "Pavel Hasanov",
+        "Павел Хасанов"
+      ],
+      "public_role": "Former Gismart product owner and product manager",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "product owner and product manager",
+          "period": "documented in 2017",
+          "claim_ids": [
+            "pavel-khasanau-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "pavel-khasanau-role",
+          "predicate": "professional_role",
+          "statement": "Pavel Khasanau worked as a product owner and product manager at Gismart.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://pl.linkedin.com/in/pavelhasanov",
+              "title": "Pavel Khasanau – nove8 | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Pavel has been heading Product Team ... turning Gismart from startup into multi-million company."
+            },
+            {
+              "exact_url": "https://devby.io/news/product-owner-gismart",
+              "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-12-15",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Павел Хасанов, Product Owner компании Gismart"
+            }
+          ]
+        },
+        {
+          "claim_id": "pavel-khasanau-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Khasanau's public history and an independent office profile place his Gismart product work in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://pl.linkedin.com/in/pavelhasanov",
+              "title": "Pavel Khasanau – nove8 | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Experience ... Minsk ... Minsk, Belarus"
+            },
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Минские корпорации: офис разработчиков музыкальных мобильных приложений Piano и Real Guitar",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-08-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Сходили в гости в минский офис компании Gismart ... Павел Хасанов, продакт-менеджер компании"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://pl.linkedin.com/in/pavelhasanov",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for role-location history; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves product work in Minsk.",
+        "No current Gismart role is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Lana Meisak",
+      "name_variants": [
+        "Svetlana Meisak",
+        "Светлана Мейсак"
+      ],
+      "public_role": "Former Gismart marketing and business-development executive",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "marketing, communications, and business-development leader",
+          "period": "documented from the 2017 office profile through her 2022 departure post",
+          "claim_ids": [
+            "lana-meisak-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "lana-meisak-role",
+          "predicate": "professional_role",
+          "statement": "Lana Meisak led marketing and business-development work at Gismart before leaving in 2022.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb",
+              "title": "Lana Meisak’s Post | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "This month I am wrapping up my work at Gismart ... business development ... marketing partnerships ... communications."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/industry/lana-meisak/",
+              "title": "Lana Meisak - Profile & Coverage | PocketGamer.biz",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "VP of Marketing & Business Development ... Gismart"
+            }
+          ]
+        },
+        {
+          "claim_id": "lana-meisak-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Meisak's public history and an independent office profile place her Gismart marketing work in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://ca.linkedin.com/in/lana-meisak",
+              "title": "Lana Meisak - Campaignswell | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Experience ... Minsk, Belarus"
+            },
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Минские корпорации: офис разработчиков музыкальных мобильных приложений Piano и Real Guitar",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-08-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Экскурсию по офису нам проводили Светлана Мейсак, менеджер по маркетингу и PR ... минского офиса компании"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://ca.linkedin.com/in/lana-meisak",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for role-location history; no contact data extracted."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb",
+          "type": "public_professional_profile",
+          "note": "Public first-person departure post; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves professional activity in Minsk.",
+        "No current Gismart role is asserted after the departure post."
+      ]
+    },
+    {
+      "canonical_name": "Sergey Protasovsky",
+      "name_variants": [
+        "Sergey Protasovskiy",
+        "Sergei Protasovsky",
+        "Сергей Протасовский"
+      ],
+      "public_role": "Former head of Playtika's Minsk office and R&D manager",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "sergey-protasovsky-role",
+          "predicate": "professional_role",
+          "statement": "Sergey Protasovsky led Playtika's Minsk office and worked as an R&D project manager.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd",
+              "title": "Как растёт минский офис израильской геймдев-компании, проданной за $4,4 млрд",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2016-09-22",
+              "accessed_at": "2026-07-16",
+              "excerpt": "глава минского офиса компании Сергей Протасовский ... директор минского офиса и R&D менеджер проекта"
+            },
+            {
+              "exact_url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html",
+              "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников вместе с семьями",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-06-25",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Крупный офис компании расположен в Минске. Его глава Сергей Протасовский подтвердил"
+            }
+          ]
+        },
+        {
+          "claim_id": "sergey-protasovsky-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Protasovsky's documented game-industry leadership was based in Playtika's Minsk office in Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd",
+              "title": "Как растёт минский офис израильской геймдев-компании, проданной за $4,4 млрд",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2016-09-22",
+              "accessed_at": "2026-07-16",
+              "excerpt": "В интервью dev.by глава минского офиса компании Сергей Протасовский рассказал о предназначении белорусского представительства"
+            },
+            {
+              "exact_url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html",
+              "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников вместе с семьями",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-06-25",
+              "accessed_at": "2026-07-16",
+              "excerpt": "В Беларуси у Playtika находятся 568 сотрудников ... Крупный офис компании расположен в Минске. Его глава Сергей Протасовский"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves leadership of a Minsk game-development office.",
+        "Playtika is not staged as a company relation because it is absent from the current registry.",
+        "No current Playtika role is asserted beyond the 2016–2020 evidence."
+      ]
+    },
+    {
+      "canonical_name": "Aleksandra Turabova",
+      "name_variants": [
+        "Alexandra Turabova",
+        "Александра Турабова"
+      ],
+      "public_role": "Former Gismart game and level designer",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "game and level designer",
+          "period": "documented in 2020",
+          "claim_ids": [
+            "aleksandra-turabova-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "aleksandra-turabova-role",
+          "predicate": "professional_role",
+          "statement": "Aleksandra Turabova worked as a game and level designer at Gismart in 2020.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://rb.ru/young/gamedev-job/",
+              "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+              "source_type": "official_platform_authored_article",
+              "reliability_candidate": "primary",
+              "publication_date": "2020-06-23",
+              "accessed_at": "2026-07-16",
+              "excerpt": "сейчас Александре 23 года и она работает геймдизайнером в крупной геймдев-компании Gismart"
+            },
+            {
+              "exact_url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry/",
+              "title": "Why are there so few female developers in video games industry?",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-10-02",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Minsk-based Turabova, a level designer ... at Gismart"
+            }
+          ]
+        },
+        {
+          "claim_id": "aleksandra-turabova-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Turabova lived and worked as a game designer in Minsk in 2020.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://rb.ru/young/gamedev-job/",
+              "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+              "source_type": "official_platform_authored_article",
+              "reliability_candidate": "primary",
+              "publication_date": "2020-06-23",
+              "accessed_at": "2026-07-16",
+              "excerpt": "С тех пор как я переехала в Минск, не слышала ни одной шутки про девушек в «мужской» профессии."
+            },
+            {
+              "exact_url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry/",
+              "title": "Why are there so few female developers in video games industry?",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-10-02",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Minsk-based Turabova, a level designer"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the first-person account says she moved to Minsk.",
+        "No current Gismart role or Minsk residence is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Andrey Mikhlin",
+      "name_variants": [
+        "Андрей Михлин"
+      ],
+      "public_role": "Former Gismart head of game development",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "head of game development",
+          "period": "documented in 2019–2020",
+          "claim_ids": [
+            "andrey-mikhlin-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "andrey-mikhlin-role",
+          "predicate": "professional_role",
+          "statement": "Andrey Mikhlin led Gismart's game-development direction in 2019–2020.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021/",
+              "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+              "source_type": "official_platform_authored_article",
+              "reliability_candidate": "primary",
+              "publication_date": "2020-12-28",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Andrey Mikhlin is head of Gamedev at Gismart"
+            },
+            {
+              "exact_url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html",
+              "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-12-26",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Andrey Mikhlin, the head of the game dev direction at Gismart"
+            }
+          ]
+        },
+        {
+          "claim_id": "andrey-mikhlin-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Mikhlin moved to Belarus and developed Gismart's game-development direction in Minsk.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7",
+              "title": "Andrey Mikhlin - Gismart | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Experience ... Gismart — Минск, Республика Беларусь"
+            },
+            {
+              "exact_url": "https://devby.io/news/it-company-relocate",
+              "title": "«Не хватает людей с уникальной экспертизой». Сколько человек и зачем релоцируют IT-компании",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-07-09",
+              "accessed_at": "2026-07-16",
+              "excerpt": "работать в Беларуси ... К нам переехал Андрей Михлин ... В Gismart Андрей развивает новое GameDev направление"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for role-location history; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence explicitly describes relocation to Belarus and work in Minsk.",
+        "No current Gismart role or Minsk residence is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Daniil Shek",
+      "name_variants": [
+        "Daniel Shek",
+        "Даниил Шек"
+      ],
+      "public_role": "Former Wargaming game designer and Steel Hunter developer",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "game designer and developer",
+          "period": "documented before his 2021 departure from Minsk and in a 2022 publisher page",
+          "claim_ids": [
+            "daniil-shek-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "daniil-shek-role",
+          "predicate": "professional_role",
+          "statement": "Daniil Shek worked as a Wargaming game designer and contributed as a developer to Steel Hunter.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament/",
+              "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": "2022-06-20",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Daniil Shek, a game developer who worked on Steel Hunter"
+            },
+            {
+              "exact_url": "https://devby.io/news/Techland",
+              "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2025-09-06",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Даниил Шек ... успел поработать геймдизайнером в Wargaming и польской компании Techland"
+            }
+          ]
+        },
+        {
+          "claim_id": "daniil-shek-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Shek's public education and work history includes Minsk, Belarus, where he lived until leaving in 2021.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://pl.linkedin.com/in/shekdaniels/ru",
+              "title": "Daniil Shek | LinkedIn",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Experience ... Minsk, Belarus ... Belarusian State University of Informatics and Radioelectronics"
+            },
+            {
+              "exact_url": "https://devby.io/news/Techland",
+              "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2025-09-06",
+              "accessed_at": "2026-07-16",
+              "excerpt": "В 2021-м Даниил решил уехать из Минска."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://pl.linkedin.com/in/shekdaniels/ru",
+          "type": "public_professional_profile",
+          "note": "Public professional profile used only for education and role-location history; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves education and professional activity in Minsk.",
+        "No current Wargaming role or Minsk residence is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Alexey Gerasimovich",
+      "name_variants": [
+        "Aleksey Gerasimovich",
+        "Алексей Герасимович",
+        "Vladimir Knari"
+      ],
+      "public_role": "Eschatology Entertainment chief production officer and former game programmer",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "alexey-gerasimovich-role",
+          "predicate": "professional_role",
+          "statement": "Alexey Gerasimovich served as chief production officer at Eschatology Entertainment.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://knari.by/en/about-me/",
+              "title": "About me – The Notes of Glitch the Hamster",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Currently, I hold the position of Chief Production Officer (CPO) at Eschatology Entertainment"
+            },
+            {
+              "exact_url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter",
+              "title": "Half-Life 2 art director Viktor Antonov and Wargaming veterans form new studio Eschatology Entertainment",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2022-11-17",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Other team members of Eschatology Entertainment include CPO Alexey Gerasimovich"
+            }
+          ]
+        },
+        {
+          "claim_id": "alexey-gerasimovich-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Gerasimovich describes beginning game development in Minsk, and independent credits place him on Wargaming.net's Belarus programming team.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director/",
+              "title": "Employee Spotlight: Alexey Gerasimovich, R&D Director at Wargaming Cyprus",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "When I started to work in software development, game development didn’t really exist in Minsk."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/46644/order-of-war/credits/windows/",
+              "title": "Order of War credits (Windows, 2009) - MobyGames",
+              "source_type": "independent_company_directory",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Wargaming.net Belarus Team ... Programming Team ... Alexey Gerasimovich"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://knari.by/en/about-me/",
+          "type": "public_professional_profile",
+          "note": "Public first-person professional biography; no contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves early game-development activity in Minsk and work on a Belarus programming team.",
+        "Eschatology Entertainment is not staged as a company relation because it is absent from the current registry.",
+        "No current CPO role is asserted beyond the undated public biography and 2022 secondary report."
+      ]
+    },
+    {
+      "canonical_name": "Evgeny Nagel",
+      "name_variants": [
+        "Evgeniy Nagel",
+        "Eugene Nagel",
+        "Евгений Нагель"
+      ],
+      "public_role": "Former administrative director of Gismart's Minsk office",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "administrative director of the Minsk office",
+          "period": "documented in 2017 and 2019",
+          "claim_ids": [
+            "evgeny-nagel-role"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "evgeny-nagel-role",
+          "predicate": "professional_role",
+          "statement": "Evgeny Nagel served as administrative director of Gismart's Minsk office.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly",
+              "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2019-04-15",
+              "accessed_at": "2026-07-16",
+              "excerpt": "рассказывает Евгений Нагель, административный директор минского офиса Gismart"
+            },
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Минские корпорации: офис разработчиков музыкальных мобильных приложений Piano и Real Guitar",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-08-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Экскурсию по офису Gismart нам проводили ... Евгений Нагель, административный директор минского офиса компании."
+            }
+          ]
+        },
+        {
+          "claim_id": "evgeny-nagel-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Nagel's administrative leadership of Gismart's Minsk office is directly documented in 2017 and 2019.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly",
+              "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+              "source_type": "sponsored_industry_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2019-04-15",
+              "accessed_at": "2026-07-16",
+              "excerpt": "рассказывает Евгений Нагель, административный директор минского офиса Gismart"
+            },
+            {
+              "exact_url": "https://citydog.io/post/gismart/",
+              "title": "Минские корпорации: офис разработчиков музыкальных мобильных приложений Piano и Real Guitar",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2017-08-21",
+              "accessed_at": "2026-07-16",
+              "excerpt": "Евгений Нагель, административный директор минского офиса компании"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves administrative leadership of a game developer's Minsk office.",
+        "No current Gismart role or Minsk residence is asserted beyond the 2017–2019 evidence."
+      ]
+    }
+  ]
+}

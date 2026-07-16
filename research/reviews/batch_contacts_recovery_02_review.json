@@ -1,0 +1,154 @@
+{
+  "id": "batch_contacts_recovery_02_review",
+  "source_sha256": "6559d80cd595dedd54ed8dc7714e6d98f55c70f7b1fdf6d5fa983100bef7f41f",
+  "reviewer": "codex-independent-reviewer-contacts-recovery-02-profile-research",
+  "reviewed_at": "2026-07-16T03:36:29Z",
+  "claims": [
+    {
+      "claim_id": "contact-aterdux-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://aterdux.com/"
+      ],
+      "notes": "The exact primary URL returned HTTP 406 and could not be visually verified. The claim is rejected without a verifiable primary source."
+    },
+    {
+      "claim_id": "contact-byril-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://byril.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.byril.seabattle"
+      ],
+      "notes": "BYRIL's site identifies the mobile-game company and exposes games, vacancies, and contacts. Google Play names Byril and links App support to byril.com."
+    },
+    {
+      "claim_id": "contact-belka-games-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.belka-games.com/"
+      ],
+      "notes": "The primary site was verified, but the exact Train of Hope Google Play evidence URL was not independently opened before review freeze."
+    },
+    {
+      "claim_id": "contact-easybrain-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/",
+        "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android&hl=en_US"
+      ],
+      "notes": "Easybrain's site identifies it as a mobile game developer and provides games, careers, contacts, and support routing. Google Play names Easybrain and links the same domain."
+    },
+    {
+      "claim_id": "contact-freeplay-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://play.google.com/store/apps/details?hl=en-US&id=freeplay.crowdrun.com&listing=cpp_yellow"
+      ],
+      "notes": "The domain binding is valid, but the claimed primary excerpt was not present: the current site describes Freeplay as a mobile game publisher, not with the quoted gaming-studio wording."
+    },
+    {
+      "claim_id": "contact-gismart-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://gismart.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.gismart.karaoke"
+      ],
+      "notes": "Gismart's site identifies the mobile-app developer and provides products, company, careers, and contact routes. Google Play names Gismart and links gismart.com."
+    },
+    {
+      "claim_id": "contact-guli-games-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.guli-games.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.theguligames.landsofadventure"
+      ],
+      "notes": "Guli's site identifies the independent game studio, its product, jobs, and support. Google Play names Guli Games Ltd and links guli-games.com."
+    },
+    {
+      "claim_id": "contact-halfbus-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/",
+        "https://www.indiedb.com/company/halfbus"
+      ],
+      "notes": "Halfbus.co exposes the studio's team, contacts, press kit, games, and blog. IndieDB identifies Halfbus as developer and publisher and links the exact homepage."
+    },
+    {
+      "claim_id": "contact-playgendary-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://playgendary.com/"
+      ],
+      "notes": "The exact primary URL could not be safely opened and failed direct TLS verification because its certificate did not match playgendary.com."
+    },
+    {
+      "claim_id": "contact-playrix-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://playrix.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.playrix.gardenscapes"
+      ],
+      "notes": "The Playrix domain served the official company site, while Google Play names Playrix for Gardenscapes and links App support to playrix.com."
+    },
+    {
+      "claim_id": "contact-press-fire-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://battleprime.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+      ],
+      "notes": "Battleprime.com is a public product and support site. Google Play names PRESS FIRE GAMES LIMITED and links App support to battleprime.com, making the product channel company-scoped."
+    },
+    {
+      "claim_id": "contact-sad-cat-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://playreplaced.com/",
+        "https://store.steampowered.com/app/1663850/REPLACED/"
+      ],
+      "notes": "Steam binds Sad Cat Studios to playreplaced.com, but the primary excerpt is stale: the site says REPLACED is out now, not an upcoming title."
+    },
+    {
+      "claim_id": "contact-swag-masha-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://swagmasha.org/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.swagmasha.lovespark"
+      ],
+      "notes": "Swag Masha's site identifies the international mobile-game developer and provides games, team, vacancies, and contacts. Google Play links SWAG MASHA to swagmasha.org."
+    },
+    {
+      "claim_id": "contact-vizor-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vizor-games.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=com.vizorapps.klondike"
+      ],
+      "notes": "VIZOR's site exposes company, games, jobs, contacts, and support. Google Play names VIZOR APPS LTD and links App support to vizor-games.com."
+    },
+    {
+      "claim_id": "contact-wargaming-professional-website-recovery-02-platform",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wotblitz.com/",
+        "https://play.google.com/store/apps/details?hl=en&id=net.wargaming.wot.blitz"
+      ],
+      "notes": "Wotblitz.com resolves to the official regional World of Tanks Blitz site. Google Play names Wargaming Group and links that domain as App support, so the product/support scope is honest."
+    },
+    {
+      "claim_id": "contact-wild-spike-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.wildspike.com/"
+      ],
+      "notes": "The primary Wild Spike site was verified, but the exact Google Play developer-profile evidence URL was not independently opened before review freeze."
+    },
+    {
+      "claim_id": "contact-zephyrmobile-professional-website-recovery-02-platform",
+      "decision": "rejected",
+      "checked_source_urls": [],
+      "notes": "Neither exact evidence URL was independently verified before review freeze; the claim is conservatively rejected."
+    }
+  ]
+}

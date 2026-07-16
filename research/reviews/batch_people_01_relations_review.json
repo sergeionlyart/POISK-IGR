@@ -1,0 +1,233 @@
+{
+  "id": "batch_people_01_relations_review",
+  "source_sha256": "66bd33c78e3dde3c4be1f4390a01f014b90f7048a501a50467fdcea775b1e353",
+  "reviewer": "codex-independent-reviewer-people-relations-01",
+  "reviewed_at": "2026-07-16T03:17:55+02:00",
+  "claims": [
+    {
+      "claim_id": "claim_0567da64f3c80827",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.wired.com/2016/05/this-is-the-police-preview",
+        "https://www.vice.com/en/article/this-is-the-police-is-a-timely-video-game-about-police-corruption"
+      ],
+      "notes": "Wired and Vice link Yanovich to This Is the Police and Weappy, but both are secondary. Raw confidence is B and no primary source verifies the exact director/developer relation."
+    },
+    {
+      "claim_id": "claim_06018537be76705e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.wired.com/2016/05/this-is-the-police-preview",
+        "https://www.vice.com/en/article/this-is-the-police-is-a-timely-video-game-about-police-corruption"
+      ],
+      "notes": "Vice identifies Yanovich as a Weappy co-founder and Wired as its director, but the evidence is secondary-only and the derived claim has raw B confidence."
+    },
+    {
+      "claim_id": "claim_08d286da604a5c86",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/employee-spotlight-thaine-lyman",
+        "https://80.lv/articles/how-wargaming-ported-world-of-tanks-to-nintendo-switch"
+      ],
+      "notes": "Wargaming directly names Lyman General Manager of Wargaming Mobile Minsk; 80 Level independently corroborates the same Wargaming Mobile/MS-1 management role."
+    },
+    {
+      "claim_id": "claim_139dffaf8f7fb022",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://say.games/about",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel"
+      ],
+      "notes": "GamesBeat identifies Sokal as SayGames co-founder and CTO, but the current exact SayGames About page no longer names founders. The primary half of the A mix cannot be verified."
+    },
+    {
+      "claim_id": "claim_1ae6d3118fd59977",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Belka Games' public company post directly names Khusainau as co-founder; Gaming.net independently reports that Khusainau and Mazanik started the studio."
+    },
+    {
+      "claim_id": "claim_22849391a3dfa9c1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html",
+        "https://ain.ua/ru/2020/08/19/blitz-gismart"
+      ],
+      "notes": "The Gismart-issued PR Newswire release names Lipnitsky CEO and co-founder; AIN independently confirms both the person and the Gismart co-founder/CEO relation."
+    },
+    {
+      "claim_id": "claim_23424b335a77dd44",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual",
+        "https://startupjedi.vc/content/acquisition-belarusian-mamboo-games-there-future-hyper-casual-games-and-why-mailru-needs-it"
+      ],
+      "notes": "PocketGamer supports Leshkevich's CEO role, while the accessible Startup Jedi article does not name him. The co-founder part is unverified and raw confidence remains B."
+    },
+    {
+      "claim_id": "claim_27ef2e88373d16c2",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://identity-guide.awem.com/identity-guide-secret",
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem"
+      ],
+      "notes": "PocketGamer directly identifies Rogovenko as Awem founder and CEO, but the current exact Awem identity-guide URL returns a not-found page. The primary A evidence is unavailable."
+    },
+    {
+      "claim_id": "claim_3f2a52866c46f7a1",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://dtf.ru/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii",
+        "https://nashaniva.com/en/297567"
+      ],
+      "notes": "DTF and Nasha Niva support Yaroshuk's VIZOR founder relation, but both are secondary and the derived claim has raw B confidence. A primary source is still required."
+    },
+    {
+      "claim_id": "claim_6d9b5a200103c546",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://wnhub.io/news/other/item-14827",
+        "https://devby.io/news/kak-rabotaet-komanda-playgendary"
+      ],
+      "notes": "WN Hub and dev.by identify Shelengovskiy as Playgendary founder/CEO, but the relation is secondary-only and raw B. It cannot be promoted without primary corroboration."
+    },
+    {
+      "claim_id": "claim_7e218958e461e628",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html",
+        "https://nashaniva.com/297567?lang=ru"
+      ],
+      "notes": "App2Top and Nasha Niva support Minets's Gismart co-founder relation, but the sources are secondary and the claim's raw confidence is B. A direct primary source is missing."
+    },
+    {
+      "claim_id": "claim_894fd0f863b0bb38",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://modernarmor.worldoftanks.com/cms/news/wg-25-anniversary-week-1",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+      ],
+      "notes": "Wargaming's anniversary page directly states that Victor Kislyi founded the company in 1998; GamesBeat independently confirms the same founder relation."
+    },
+    {
+      "claim_id": "claim_951e55e6140efe8e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2026/04/14/replaced-combat",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+      ],
+      "notes": "The Xbox article is authored by Zhdanovich as Creative and Game Director of REPLACED; Escapist independently identifies him as the game's director."
+    },
+    {
+      "claim_id": "claim_97ced68e25e5651a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/news/easybrain-sponsored-two-stem-centres-in-primary-schools-in-belarus",
+        "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7"
+      ],
+      "notes": "Easybrain directly identifies Grushevich as co-founder and CEO; the independent Belmarket biography corroborates his founder identity and Easybrain relation."
+    },
+    {
+      "claim_id": "claim_9fcc34d7d01846ea",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Belka Games' public company post directly names Mazanik as co-founder; Gaming.net independently reports that Mazanik and Khusainau started the studio."
+    },
+    {
+      "claim_id": "claim_9ff95a9ff44a754a",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2022/12/08/replaced-launches-with-xbox-game-pass-in-2023",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+      ],
+      "notes": "The live Xbox page credits Gritsay only for the named tracks Rust and Void, not the full REPLACED score asserted by the claim. Escapist does not supply the missing score credit."
+    },
+    {
+      "claim_id": "claim_af6c55e91cf26a80",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://say.games/about",
+        "https://gamesbeat.com/saygames-hits-4b-downloads-hits-no-1-mobile-hit-with-my-perfect-hotel"
+      ],
+      "notes": "GamesBeat identifies Vaikhanski as SayGames co-founder and CEO, but the current exact SayGames About page no longer names founders. The primary half of the A mix is absent."
+    },
+    {
+      "claim_id": "claim_b3f89d035c3d725f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2022/12/08/replaced-launches-with-xbox-game-pass-in-2023",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+      ],
+      "notes": "Escapist directly identifies Gritsay as Sad Cat Studios co-founder; Xbox only places him at the studio and does not verify the co-founder role. The exact primary-plus-secondary A mix is incomplete."
+    },
+    {
+      "claim_id": "claim_c99f6b5afffe2ef3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+      ],
+      "notes": "Nikiforov's first-person dev.by interview identifies him as a SWAG MASHA co-founder; PocketGamer independently confirms the same person-company relation."
+    },
+    {
+      "claim_id": "claim_cb4b7749da05caf7",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://devby.io/ru/news/osnovatel-melsoft-o-prodazhe-studii",
+        "https://devby.io/news/total-games"
+      ],
+      "notes": "Both dev.by pages support Meleshkevich's founder/former-head relation, but they share one domain and the claim has raw B confidence. Independent primary corroboration is needed."
+    },
+    {
+      "claim_id": "claim_d7890f57595c0f99",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/news/100-million-downloads",
+        "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3"
+      ],
+      "notes": "Easybrain places Skoromnyi in the founding management team; the independent Belmarket biography identifies him among Easybrain's three founders."
+    },
+    {
+      "claim_id": "claim_d880f5555ae5ab46",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+      ],
+      "notes": "The first-person dev.by interview identifies Korneev as co-founder and CEO; PocketGamer independently identifies him as SWAG MASHA Managing Director."
+    },
+    {
+      "claim_id": "claim_daba842cce4b06c0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://news.xbox.com/en-us/2026/04/14/replaced-combat",
+        "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+      ],
+      "notes": "Zhdanovich's Xbox-authored article identifies his creative/game-director role in a Sad Cat Studios feature; Escapist independently names him studio founder and game director."
+    },
+    {
+      "claim_id": "claim_eebc9be5a1e1ad81",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game",
+        "https://companies.devby.io/openmygame"
+      ],
+      "notes": "Defold directly supports Timoshkov's CEO role and a three-person start; dev.by lists him as director. Neither exact page explicitly identifies him as co-founder, and raw confidence is B."
+    },
+    {
+      "claim_id": "claim_f6d8434034142feb",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://devby.io/news/vizor-ufl",
+        "https://devby.io/be/news/odin-iz-samyh-yarkih-itogi-2016-goda-ot-topov-belorusskogo-it"
+      ],
+      "notes": "Both dev.by pages support Bruy's VIZOR co-founder/managing-director relation, but they share one secondary domain and the derived claim has raw B confidence."
+    }
+  ]
+}

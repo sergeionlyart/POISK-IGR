@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "bytes": 177959,
+      "name": "by-gamedev-registry-report.pdf",
+      "sha256": "afd62cbda59d034f43f88ff32e8920aa53a087101a46557d935310b56f531221"
+    },
+    {
+      "bytes": 2666496,
+      "name": "by-gamedev-registry.sqlite",
+      "sha256": "5252665616d85f6aad8d8cc274551041ae7196fd7d6c38b4e0472ac576f34ea1"
+    },
+    {
+      "bytes": 162481,
+      "name": "by-gamedev-registry.xlsx",
+      "sha256": "ef7af4dc9f2614488b9c9913b6d41fd182a060b67c4060d5fd468650b4ebc564"
+    }
+  ],
+  "generated_at": "2026-07-16T05:29:09+00:00",
+  "provenance": "Built locally from exports/verified (confidence A only)"
+}

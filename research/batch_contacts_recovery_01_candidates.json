@@ -1,0 +1,142 @@
+{
+  "batch_id": "batch_contacts_recovery_01",
+  "accessed_at": "2026-07-16",
+  "contacts": [
+    {
+      "company": "Melsoft Games",
+      "channel_type": "professional_website",
+      "value": "https://melsoft-games.com/",
+      "business_purpose": "Public parent-company and corporate information.",
+      "claims": [
+        {
+          "claim_id": "contact-melsoft-games-professional-website-recovery-01",
+          "predicate": "contact_publication",
+          "statement": "Melsoft Games maintains a public professional domain that routes visitors to its parent Moon Active's corporate website.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://melsoft-games.com/",
+              "title": "melsoft-games.com",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "<meta http-equiv=\"refresh\" content=\"0; url='https://www.moonactive.com'\" />"
+            },
+            {
+              "exact_url": "https://www.cbinsights.com/company/melsoft-games",
+              "title": "Melsoft Games — CB Insights",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Melsoft Games — melsoft-games.com. On December 23rd, 2020, Melsoft Games was acquired by Moon Active."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Pozirk Games",
+      "channel_type": "professional_website",
+      "value": "https://www.pozirk.com/",
+      "business_purpose": "Public company, product, and support information.",
+      "claims": [
+        {
+          "claim_id": "contact-pozirk-games-professional-website-recovery-01",
+          "predicate": "contact_publication",
+          "statement": "Pozirk Games publishes a public professional website for company, product, and support information.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pozirk.com/about/",
+              "title": "About — Pozirk Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Pozirk Games is a Canadian indie game development company founded on Wednesday, August 24, 2005."
+            },
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+              "title": "Pozirk Games Inc. — Google for Publishers",
+              "source_type": "independent_platform_case_study",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Pozirk Games Inc. ... So, if you visit Pozirk.com today, that’s exactly what you’ll find."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Weappy",
+      "channel_type": "professional_website",
+      "value": "https://weappy-studio.com/home/",
+      "business_purpose": "Public company and product information.",
+      "claims": [
+        {
+          "claim_id": "contact-weappy-professional-website-recovery-01",
+          "predicate": "contact_publication",
+          "statement": "Weappy publishes a public professional website for company and product information.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://weappy-studio.com/home/",
+              "title": "Weappy — Games developed by Weappy",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Weappy is a game developer for PC and consoles, founded in 2015."
+            },
+            {
+              "exact_url": "https://www.4gamer.net/developer/030/D03059/",
+              "title": "Weappy Studio — 4Gamer.net",
+              "source_type": "independent_industry_media",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Weappy Studio — 関連サイト：http://weappy-studio.com/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "company": "neltile",
+      "channel_type": "professional_website",
+      "value": "https://neltile.com/",
+      "business_purpose": "Public studio, product, and business information.",
+      "claims": [
+        {
+          "claim_id": "contact-neltile-professional-website-recovery-01",
+          "predicate": "contact_publication",
+          "statement": "neltile publishes a public professional website for studio, product, and business information.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://neltile.com/",
+              "title": "neltile",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Neltile is a game development studio based in Minsk, Belarus, was founded in 2021."
+            },
+            {
+              "exact_url": "https://store.steampowered.com/publisher/neltile",
+              "title": "Steam Publisher: Neltile",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-16",
+              "excerpt": "Neltile — neltile.com — crafting worlds with pixel-perfect precision."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

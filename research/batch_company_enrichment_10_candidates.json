@@ -1,0 +1,95 @@
+[
+  {
+    "canonical_name": "neltile",
+    "aliases": [
+      "Neltile",
+      "neltile LLC"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_team",
+    "status": "unknown",
+    "official_url": "https://neltile.com/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "As of 2026-07-16, neltile's exact current operating status is unknown: its site remains public, while its latest independently dated activity found is a September 2025 GameExpo Minsk appearance.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://neltile.com/",
+            "title": "neltile",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T01:08:17Z",
+            "excerpt": "The public studio site presents neltile, Tiny Kingdom, its other games, and support and business channels."
+          },
+          {
+            "exact_url": "https://t.me/gameexpominsk/2460",
+            "title": "Tiny Kingdom in the GameExpo Minsk indie program",
+            "source_type": "industry_organization",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-09-05",
+            "accessed_at": "2026-07-16T01:08:17Z",
+            "excerpt": "The organizer features Tiny Kingdom, links neltile.com and the Steam page, and invites visitors to the September 2025 Minsk event."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Flying Bears",
+    "aliases": [
+      "Flying Bears Studio"
+    ],
+    "connection_category": "BY-based",
+    "company_type": "indie_game_developer",
+    "status": "active",
+    "official_url": "https://flyingbears.studio/",
+    "geography_current": [
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Flying Bears identifies Minsk as its studio location; AppBrain independently records the same Flying Bears developer in Minsk, Republic of Belarus.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://flyingbears.studio/",
+            "title": "Flying Bears — Game Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T01:08:17Z",
+            "excerpt": "CONTACTS. INFO@FLYINGBEARS.BY. MINSK."
+          },
+          {
+            "exact_url": "https://www.appbrain.com/app/idle-graffiti/com.flyingbears.idlegraffiti",
+            "title": "Idle Graffiti — Flying Bears developer information",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": "2021-09-26",
+            "accessed_at": "2026-07-16T01:08:17Z",
+            "excerpt": "Developer information for Flying Bears: Republic of Belarus, Minsk."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

@@ -1,0 +1,1045 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Art Puzzle - Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a23e19c427986bdb",
+          "source_type": "official_store",
+          "title": "Art Puzzle - Puzzle Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Art Puzzle - Puzzle Games is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_72a1d6f43c048cd1",
+          "source_type": "industry_database",
+          "title": "Art Puzzle - Puzzle Games - AppBrain",
+          "url": "https://www.appbrain.com/app/art-puzzle-jigsaw-art-games/com.easybrain.art.puzzle"
+        }
+      ],
+      "id": "game-b04-001-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain developed Art Puzzle - Puzzle Games.",
+      "status": "pending",
+      "subject_id": "relation_f07e988f238f577e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Art Puzzle - Puzzle Games by Easybrain as an Android puzzle game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a23e19c427986bdb",
+          "source_type": "official_store",
+          "title": "Art Puzzle - Puzzle Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Art Puzzle - Puzzle Games as a puzzle app developed by Easybrain and available on Google Play since September 2020.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_72a1d6f43c048cd1",
+          "source_type": "industry_database",
+          "title": "Art Puzzle - Puzzle Games - AppBrain",
+          "url": "https://www.appbrain.com/app/art-puzzle-jigsaw-art-games/com.easybrain.art.puzzle"
+        }
+      ],
+      "id": "game-b04-001-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Art Puzzle - Puzzle Games is a released Android puzzle game.",
+      "status": "pending",
+      "subject_id": "game_876cb95a3a8ab71b",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Killer Sudoku by Sudoku.com.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d7063dd3bc4b5433",
+          "source_type": "official_store",
+          "title": "Killer Sudoku by Sudoku.com - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Killer Sudoku by Sudoku.com is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e5b88a8c8271d474",
+          "source_type": "industry_database",
+          "title": "Killer Sudoku by Sudoku.com - AppBrain",
+          "url": "https://www.appbrain.com/app/killer-sudoku-by-sudoku-com/com.easybrain.killer.sudoku.free"
+        }
+      ],
+      "id": "game-b04-002-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Killer Sudoku by Sudoku.com.",
+      "status": "verified",
+      "subject_id": "relation_3c91327e698a0763",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Killer Sudoku by Sudoku.com by Easybrain as an Android puzzle game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d7063dd3bc4b5433",
+          "source_type": "official_store",
+          "title": "Killer Sudoku by Sudoku.com - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Killer Sudoku by Sudoku.com as a puzzle app developed by Easybrain and available on Google Play since November 2020.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e5b88a8c8271d474",
+          "source_type": "industry_database",
+          "title": "Killer Sudoku by Sudoku.com - AppBrain",
+          "url": "https://www.appbrain.com/app/killer-sudoku-by-sudoku-com/com.easybrain.killer.sudoku.free"
+        }
+      ],
+      "id": "game-b04-002-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Killer Sudoku by Sudoku.com is a released Android puzzle game.",
+      "status": "verified",
+      "subject_id": "game_7b0a79ce4dea67a5",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Number Sums - Numbers Game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9347545881a38597",
+          "source_type": "official_store",
+          "title": "Number Sums - Numbers Game - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Number Sums - Numbers Game is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c79fd2d9309d6d22",
+          "source_type": "industry_database",
+          "title": "Number Sums - Numbers Game - AppBrain",
+          "url": "https://www.appbrain.com/app/number-sums-numbers-game/com.easybrain.number.sums.puzzle"
+        }
+      ],
+      "id": "game-b04-003-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Number Sums - Numbers Game.",
+      "status": "verified",
+      "subject_id": "relation_a4faf828dc78c77b",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Number Sums - Numbers Game by Easybrain as an Android puzzle game, updated June 29, 2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9347545881a38597",
+          "source_type": "official_store",
+          "title": "Number Sums - Numbers Game - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Number Sums - Numbers Game as a puzzle app developed by Easybrain and available on Google Play since March 2023.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c79fd2d9309d6d22",
+          "source_type": "industry_database",
+          "title": "Number Sums - Numbers Game - AppBrain",
+          "url": "https://www.appbrain.com/app/number-sums-numbers-game/com.easybrain.number.sums.puzzle"
+        }
+      ],
+      "id": "game-b04-003-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Number Sums - Numbers Game is a released Android puzzle game.",
+      "status": "verified",
+      "subject_id": "game_0274979d472cc2e7",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Easy Words - Word Puzzle Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9e7c7b4a41041a92",
+          "source_type": "official_store",
+          "title": "Easy Words - Word Puzzle Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Easy Words - Word Puzzle Games is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_71409b92e730dc46",
+          "source_type": "industry_database",
+          "title": "Easy Words - Word Puzzle Games - AppBrain",
+          "url": "https://www.appbrain.com/app/easy-words-word-puzzle-games/com.easybrain.word.puzzle.game"
+        }
+      ],
+      "id": "game-b04-004-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Easy Words - Word Puzzle Games.",
+      "status": "verified",
+      "subject_id": "relation_a33b6dfae08b4349",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Easy Words - Word Puzzle Games by Easybrain as an Android word game, updated July 7, 2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9e7c7b4a41041a92",
+          "source_type": "official_store",
+          "title": "Easy Words - Word Puzzle Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Easy Words - Word Puzzle Games as a word app developed by Easybrain and available on Google Play since October 2023.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_71409b92e730dc46",
+          "source_type": "industry_database",
+          "title": "Easy Words - Word Puzzle Games - AppBrain",
+          "url": "https://www.appbrain.com/app/easy-words-word-puzzle-games/com.easybrain.word.puzzle.game"
+        }
+      ],
+      "id": "game-b04-004-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easy Words - Word Puzzle Games is a released Android word game.",
+      "status": "verified",
+      "subject_id": "game_4a36802f8cd4aa42",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Number Tiles - Number Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_635e64b3ab55526d",
+          "source_type": "official_store",
+          "title": "Number Tiles - Number Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Number Tiles - Number Games is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9099ce953e3d44d8",
+          "source_type": "industry_database",
+          "title": "Number Tiles - Number Games - AppBrain",
+          "url": "https://www.appbrain.com/app/number-tiles-number-games/com.easybrain.number.tiles.games"
+        }
+      ],
+      "id": "game-b04-005-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Number Tiles - Number Games.",
+      "status": "verified",
+      "subject_id": "relation_c4823a53cf177488",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Number Tiles - Number Games by Easybrain as an Android puzzle game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_635e64b3ab55526d",
+          "source_type": "official_store",
+          "title": "Number Tiles - Number Games - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Number Tiles - Number Games as a puzzle app developed by Easybrain and available on Google Play since March 2025.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9099ce953e3d44d8",
+          "source_type": "industry_database",
+          "title": "Number Tiles - Number Games - AppBrain",
+          "url": "https://www.appbrain.com/app/number-tiles-number-games/com.easybrain.number.tiles.games"
+        }
+      ],
+      "id": "game-b04-005-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Number Tiles - Number Games is a released Android puzzle game.",
+      "status": "verified",
+      "subject_id": "game_97fc8e5efe462fb7",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Nonogram Color - Logic Puzzle.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b1d4eb6c90387a64",
+          "source_type": "official_store",
+          "title": "Nonogram Color - Logic Puzzle - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Nonogram Color - Logic Puzzle is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_df67f7791d80ee71",
+          "source_type": "industry_database",
+          "title": "Nonogram Color - Logic Puzzle - AppBrain",
+          "url": "https://www.appbrain.com/app/nonogram-color-logic-puzzle/com.easybrain.nonogram.color"
+        }
+      ],
+      "id": "game-b04-006-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Nonogram Color - Logic Puzzle.",
+      "status": "verified",
+      "subject_id": "relation_cfb8f8c5a380d7e8",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Nonogram Color - Logic Puzzle by Easybrain as an Android puzzle game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b1d4eb6c90387a64",
+          "source_type": "official_store",
+          "title": "Nonogram Color - Logic Puzzle - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Nonogram Color - Logic Puzzle as a puzzle app developed by Easybrain and available on Google Play since November 2020.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_df67f7791d80ee71",
+          "source_type": "industry_database",
+          "title": "Nonogram Color - Logic Puzzle - AppBrain",
+          "url": "https://www.appbrain.com/app/nonogram-color-logic-puzzle/com.easybrain.nonogram.color"
+        }
+      ],
+      "id": "game-b04-006-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Nonogram Color - Logic Puzzle is a released Android puzzle game.",
+      "status": "verified",
+      "subject_id": "game_e40b7c2f7e525448",
+      "subject_type": "game"
+    },
+    {
+      "asserted_value": {
+        "company": "Easybrain",
+        "raw_confidence": "A"
+      },
+      "claim_type": "authorship",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Google Play title block names Easybrain for Logic Puzzles - Brain Riddles.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8b8a10c8d120d02a",
+          "source_type": "official_store",
+          "title": "Logic Puzzles - Brain Riddles - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain states that Logic Puzzles - Brain Riddles is developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e76d96b49384e61d",
+          "source_type": "industry_database",
+          "title": "Logic Puzzles - Brain Riddles - AppBrain",
+          "url": "https://www.appbrain.com/app/logic-puzzles-brain-riddles/com.easybrain.cross.logic.puzzle"
+        }
+      ],
+      "id": "game-b04-007-company-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "company_game_role",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Easybrain developed Logic Puzzles - Brain Riddles.",
+      "status": "verified",
+      "subject_id": "relation_5e6baccfa2fbf1a9",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": null,
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Logic Puzzles - Brain Riddles by Easybrain as an Android puzzle game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8b8a10c8d120d02a",
+          "source_type": "official_store",
+          "title": "Logic Puzzles - Brain Riddles - Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Logic Puzzles - Brain Riddles as a puzzle app developed by Easybrain.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e76d96b49384e61d",
+          "source_type": "industry_database",
+          "title": "Logic Puzzles - Brain Riddles - AppBrain",
+          "url": "https://www.appbrain.com/app/logic-puzzles-brain-riddles/com.easybrain.cross.logic.puzzle"
+        }
+      ],
+      "id": "game-b04-007-identity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_identity",
+      "reviewed_at": "2026-07-15T22:51:53Z",
+      "reviewed_by": "codex-independent-review-games-04",
+      "statement": "Logic Puzzles - Brain Riddles is a released Android puzzle game.",
+      "status": "verified",
+      "subject_id": "game_5ce20563722e8138",
+      "subject_type": "game"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [
+    {
+      "aliases": [
+        "Number Sums"
+      ],
+      "claim_ids": [
+        "game-b04-003-identity"
+      ],
+      "confidence": "A",
+      "id": "game_0274979d472cc2e7",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.number.sums.puzzle"
+      },
+      "title": "Number Sums - Numbers Game"
+    },
+    {
+      "aliases": [
+        "Easy Words"
+      ],
+      "claim_ids": [
+        "game-b04-004-identity"
+      ],
+      "confidence": "A",
+      "id": "game_4a36802f8cd4aa42",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.word.puzzle.game"
+      },
+      "title": "Easy Words - Word Puzzle Games"
+    },
+    {
+      "aliases": [
+        "Logic Puzzles"
+      ],
+      "claim_ids": [
+        "game-b04-007-identity"
+      ],
+      "confidence": "A",
+      "id": "game_5ce20563722e8138",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.cross.logic.puzzle"
+      },
+      "title": "Logic Puzzles - Brain Riddles"
+    },
+    {
+      "aliases": [
+        "Killer Sudoku"
+      ],
+      "claim_ids": [
+        "game-b04-002-identity"
+      ],
+      "confidence": "A",
+      "id": "game_7b0a79ce4dea67a5",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.killer.sudoku.free"
+      },
+      "title": "Killer Sudoku by Sudoku.com"
+    },
+    {
+      "aliases": [
+        "Art Puzzle"
+      ],
+      "claim_ids": [
+        "game-b04-001-identity"
+      ],
+      "confidence": "C",
+      "id": "game_876cb95a3a8ab71b",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.art.puzzle"
+      },
+      "title": "Art Puzzle - Puzzle Games"
+    },
+    {
+      "aliases": [
+        "Number Tiles"
+      ],
+      "claim_ids": [
+        "game-b04-005-identity"
+      ],
+      "confidence": "A",
+      "id": "game_97fc8e5efe462fb7",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.number.tiles.games"
+      },
+      "title": "Number Tiles - Number Games"
+    },
+    {
+      "aliases": [
+        "Nonogram Color"
+      ],
+      "claim_ids": [
+        "game-b04-006-identity"
+      ],
+      "confidence": "A",
+      "id": "game_e40b7c2f7e525448",
+      "official_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color",
+      "platforms": [
+        "Android"
+      ],
+      "release_at": null,
+      "release_status": "released",
+      "store_ids": {
+        "google_play": "com.easybrain.nonogram.color"
+      },
+      "title": "Nonogram Color - Logic Puzzle"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [
+    {
+      "claim_ids": [
+        "game-b04-002-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_7b0a79ce4dea67a5",
+      "id": "relation_3c91327e698a0763",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-007-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_5ce20563722e8138",
+      "id": "relation_5e6baccfa2fbf1a9",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-004-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_4a36802f8cd4aa42",
+      "id": "relation_a33b6dfae08b4349",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-003-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_0274979d472cc2e7",
+      "id": "relation_a4faf828dc78c77b",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-005-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_97fc8e5efe462fb7",
+      "id": "relation_c4823a53cf177488",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-006-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": "game_e40b7c2f7e525448",
+      "id": "relation_cfb8f8c5a380d7e8",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "game-b04-001-company-role"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_876cb95a3a8ab71b",
+      "id": "relation_f07e988f238f577e",
+      "person_id": null,
+      "related_company_id": null,
+      "relation_type": "company_game",
+      "role": "developer",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_635e64b3ab55526d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Number Tiles - Number Games - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71409b92e730dc46",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Easy Words - Word Puzzle Games - AppBrain",
+      "url": "https://www.appbrain.com/app/easy-words-word-puzzle-games/com.easybrain.word.puzzle.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_72a1d6f43c048cd1",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Art Puzzle - Puzzle Games - AppBrain",
+      "url": "https://www.appbrain.com/app/art-puzzle-jigsaw-art-games/com.easybrain.art.puzzle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8b8a10c8d120d02a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Logic Puzzles - Brain Riddles - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9099ce953e3d44d8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Number Tiles - Number Games - AppBrain",
+      "url": "https://www.appbrain.com/app/number-tiles-number-games/com.easybrain.number.tiles.games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9347545881a38597",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Number Sums - Numbers Game - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9e7c7b4a41041a92",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Easy Words - Word Puzzle Games - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a23e19c427986bdb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Art Puzzle - Puzzle Games - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b1d4eb6c90387a64",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Nonogram Color - Logic Puzzle - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c79fd2d9309d6d22",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Number Sums - Numbers Game - AppBrain",
+      "url": "https://www.appbrain.com/app/number-sums-numbers-game/com.easybrain.number.sums.puzzle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d7063dd3bc4b5433",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Killer Sudoku by Sudoku.com - Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_df67f7791d80ee71",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Nonogram Color - Logic Puzzle - AppBrain",
+      "url": "https://www.appbrain.com/app/nonogram-color-logic-puzzle/com.easybrain.nonogram.color"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e5b88a8c8271d474",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Killer Sudoku by Sudoku.com - AppBrain",
+      "url": "https://www.appbrain.com/app/killer-sudoku-by-sudoku-com/com.easybrain.killer.sudoku.free"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e76d96b49384e61d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Logic Puzzles - Brain Riddles - AppBrain",
+      "url": "https://www.appbrain.com/app/logic-puzzles-brain-riddles/com.easybrain.cross.logic.puzzle"
+    }
+  ]
+}

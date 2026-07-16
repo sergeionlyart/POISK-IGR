@@ -1,0 +1,273 @@
+{
+  "id": "review-people-11-frozen",
+  "source_sha256": "4cfae082309c7a278083b694f9cb8dea9500884c6d1ed26b9cb47f9b01c4a321",
+  "reviewer": "codex-independent-reviewer-people-11c",
+  "reviewed_at": "2026-07-16T02:50:56Z",
+  "claims": [
+    {
+      "person": "Alexander Danilov",
+      "claim_id": "alexander-danilov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://render.ru/ru/articles/post/16321",
+        "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+      ],
+      "notes": "Danilov directly says he joined Playgendary as art director; App2Top independently identifies him as Playgendary art director."
+    },
+    {
+      "person": "Alexander Danilov",
+      "claim_id": "alexander-danilov-belarus-connection-11",
+      "decision": "rejected",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://render.ru/ru/articles/post/16321",
+        "https://dtf.ru/promo/34854-making-visual-style"
+      ],
+      "notes": "Render says Danilov worked in Minsk at some point but does not tie that period to Playgendary; DTF only says the company relocates hires to Minsk. The claimed overlap is an inference, not directly documented."
+    },
+    {
+      "person": "Kirill Nadezhdin",
+      "claim_id": "kirill-nadezhdin-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+        "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha/"
+      ],
+      "notes": "PocketGamer identifies Nadezhdin as co-founder; MCV identifies him as the founding team's lead developer."
+    },
+    {
+      "person": "Kirill Nadezhdin",
+      "claim_id": "kirill-nadezhdin-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames/",
+        "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha/"
+      ],
+      "notes": "PocketGamer places co-founder Nadezhdin at the Belarus-based studio; MCV places lead developer Nadezhdin at the Minsk-based studio in Belarus."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://lenta.ru/articles/2014/08/06/wot/",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "Lenta identifies Pankov as executive producer of Wargaming's tank line; 3DJuegos independently identifies him as Wargaming publishing director."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-belarus-activity-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://lenta.ru/articles/2014/08/06/wot/",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "Lenta documents its 2014 Minsk reporting trip and Pankov interview; 3DJuegos independently documents its 2018 Minsk visit and quotes Pankov."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?l=english",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "The developer-authored Steam roadmap assigns game design and scripting to Goncharov; RPG Codex independently identifies him as a member of the Legends of Eisenwald team."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Developer-authored Steam pages identify Goncharov as the team's art director and the team as Minsk-based; RPG Codex identifies Aterdux in Belarus and his earlier Wargaming lead-animation work."
+    },
+    {
+      "person": "David Dedovec",
+      "claim_id": "david-dedovec-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "Dedovec directly states his game-design, concept, level-design, and coding duties; Zerkalo independently identifies him as concept author and ties the project to Qualestory Games."
+    },
+    {
+      "person": "David Dedovec",
+      "claim_id": "david-dedovec-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber identifies Dedovec in a four-Belarusian Qualestory team; Zerkalo identifies him as a BNTU student developing Tales of Meadows with the named team."
+    },
+    {
+      "person": "Uladzislau Tsinavets",
+      "claim_id": "uladzislau-tsinavets-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber records Vlad's programming and Belarusian-localization duties; Zerkalo supplies the full Vladislav Tinovets identity in the same four-person Qualestory team."
+    },
+    {
+      "person": "Uladzislau Tsinavets",
+      "claim_id": "uladzislau-tsinavets-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber identifies all four developers as Belarusians and names Vlad's work; Zerkalo independently names Vladislav Tinovets among the four developers active from 2023."
+    },
+    {
+      "person": "Vyacheslav Sukhovalo",
+      "claim_id": "vyacheslav-sukhovalo-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber assigns product management, social media, and promotion to Slava; Zerkalo supplies the full Vyacheslav Sukhovalo identity in the same four-person team."
+    },
+    {
+      "person": "Vyacheslav Sukhovalo",
+      "claim_id": "vyacheslav-sukhovalo-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber identifies the four developers as Belarusians and names Slava's work; Zerkalo independently names Vyacheslav Sukhovalo among the developers active from 2023."
+    },
+    {
+      "person": "Bogdan Ipatov",
+      "claim_id": "bogdan-ipatov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber assigns creative production and 2D art to Bogdan; Zerkalo supplies the full Bogdan Ipatov identity in the same four-person Qualestory team."
+    },
+    {
+      "person": "Bogdan Ipatov",
+      "claim_id": "bogdan-ipatov-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows/?amp=1",
+        "https://news.zerkalo.io/cellar/58028.html"
+      ],
+      "notes": "ProCyber identifies the four developers as Belarusians and names Bogdan's work; Zerkalo independently names Bogdan Ipatov among the developers active from 2023."
+    },
+    {
+      "person": "Denis Ishmukhametov",
+      "claim_id": "denis-ishmukhametov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337/"
+      ],
+      "notes": "The GDC presentation lists Ishmukhametov as Wargaming rendering engineer for World of Tanks; PC Games Hardware independently interviews him as its graphics-engine developer."
+    },
+    {
+      "person": "Denis Ishmukhametov",
+      "claim_id": "denis-ishmukhametov-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "The GDC presentation explicitly places Ishmukhametov's World of Tanks rendering-engine work in Minsk; 3DJuegos independently quotes him during its Minsk development-office visit."
+    },
+    {
+      "person": "Bronislav Sviglo",
+      "claim_id": "bronislav-sviglo-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337/"
+      ],
+      "notes": "The GDC presentation and PC Games Hardware interview both identify Sviglo as World of Tanks rendering team lead."
+    },
+    {
+      "person": "Bronislav Sviglo",
+      "claim_id": "bronislav-sviglo-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf",
+        "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337/"
+      ],
+      "notes": "The authored GDC presentation explicitly places Sviglo's rendering-team leadership in Minsk; PC Games Hardware independently confirms the same person, World of Tanks project, and team-lead role."
+    },
+    {
+      "person": "Mahdi Jeddi",
+      "claim_id": "mahdi-jeddi-role-11",
+      "decision": "rejected",
+      "final_confidence": "C",
+      "checked_source_urls": [
+        "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police",
+        "https://stopgame.ru/blogs/topic/112867/this_is_the_police_zatyagivayuschaya_no_zatyanutaya"
+      ],
+      "notes": "DTF directly supports the programmer role, but the only purported independent corroboration is a user-authored StopGame blog post, not reliable editorial industry reporting. This evidence package does not justify level A."
+    },
+    {
+      "person": "Mahdi Jeddi",
+      "claim_id": "mahdi-jeddi-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police",
+        "https://nashaniva.com/153097"
+      ],
+      "notes": "DTF says Jeddi came from Iran to Minsk and made games there; Nasha Niva independently documents his move to Belarus and sustained programming work."
+    },
+    {
+      "person": "Vitaly Simonov",
+      "claim_id": "vitaly-simonov-role-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways/",
+        "https://www.metacritic.com/game/this-is-the-police/details/"
+      ],
+      "notes": "CBN identifies Simonov as Weappy co-founder and interviews him about This Is the Police; Metacritic independently credits him as producer and game designer."
+    },
+    {
+      "person": "Vitaly Simonov",
+      "claim_id": "vitaly-simonov-belarus-connection-11",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways/",
+        "https://www.pcgamer.com/this-is-the-police-is-a-stylish-risky-crooked-cop-sim/"
+      ],
+      "notes": "CBN identifies Simonov as co-founder and directly records his account of the debut project; PC Gamer independently identifies This Is the Police as the first game of Minsk-based Weappy."
+    }
+  ]
+}

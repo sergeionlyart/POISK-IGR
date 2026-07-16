@@ -1,0 +1,338 @@
+{
+  "id": "batch_people_04_review",
+  "source_sha256": "019a6f3fa33905d0128e5d1959af0e9cd185821ad29b890cde32d8cecb53cc30",
+  "reviewer": "codex-independent-reviewer-people-04-reattestation",
+  "reviewed_at": "2026-07-16T00:11:59Z",
+  "claims": [
+    {
+      "person": "Aleksandr Zezulin",
+      "claim_id": "aleksandr-zezulin-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+        "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+      ],
+      "notes": "Официальное интервью Wargaming прямо называет Александра Зезюлина Operations Director подразделения R&D; независимое интервью vc.ru идентифицирует того же человека как главу R&D Wargaming. Имя, компания и историческая роль совпадают."
+    },
+    {
+      "person": "Aleksandr Zezulin",
+      "claim_id": "aleksandr-zezulin-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+        "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+      ],
+      "notes": "В официальном интервью Зезюлин от первого лица описывает переезд в Минск и работу продюсером Wargaming; в независимом интервью он прямо сообщает о трёх годах в Минске и росте до руководителя подразделения продюсирования. Связь персональная, происхождение не выводится."
+    },
+    {
+      "person": "Alla Vasilyeva",
+      "claim_id": "alla-vasilyeva-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/samsung-alla-vasileva",
+        "https://wnhub.io/news/other/item-14115"
+      ],
+      "notes": "Интервью dev.by прямо указывает, что Алла Васильева ушла с должности генерального менеджера Минской студии разработки Wargaming; WN Hub независимо подтверждает руководство этой студией. Исторический характер роли соблюдён."
+    },
+    {
+      "person": "Alla Vasilyeva",
+      "claim_id": "alla-vasilyeva-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/samsung-alla-vasileva",
+        "https://wnhub.io/news/other/item-14115"
+      ],
+      "notes": "Васильева от первого лица связывает своё руководство с играми минского центра Wargaming с 2005 года; WN Hub независимо сообщает о более чем десяти годах её ответственности за разработку в минском офисе. Это персональная профессиональная связь с Беларусью."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/en/news/general-news/wg-fest-recap/",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "Официальная страница World of Tanks называет Антона Панкова Global Publishing Producer; 3DJuegos независимо идентифицирует его как директора по публикациям Wargaming.net. Роль и личность подтверждены на разных доменах."
+    },
+    {
+      "person": "Anton Pankov",
+      "claim_id": "anton-pankov-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/anton-pankov-0a937672",
+        "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+      ],
+      "notes": "Публичная гостевая версия LinkedIn подтверждает профиль Антона Панкова и Wargaming, но минская запись в структурированных данных относится к скрытому работодателю и не связывается явно с Wargaming. 3DJuegos цитирует Панкова в материале о визите в минский офис, однако сам визит не доказывает его работу именно в Минске. Для A нужна явная person-specific запись."
+    },
+    {
+      "person": "Miloš Jeřábek",
+      "claim_id": "milos-jerabek-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/en/news/general-news/wg-fest-recap/",
+        "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+      ],
+      "notes": "Официальная страница World of Tanks называет Miloš Jeřábek Development Director игры; независимая страница мероприятия IGDA Finland повторяет имя, должность и проект. Совпадение личности и роли однозначно."
+    },
+    {
+      "person": "Miloš Jeřábek",
+      "claim_id": "milos-jerabek-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/milosjerabek",
+        "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+      ],
+      "notes": "Гостевая версия именного LinkedIn-профиля реально открыта и показывает историю опыта с локацией Minsk, Belarus и проект World of Tanks PC. IGDA Finland независимо и прямо сообщает, что Jeřábek присоединился к Wargaming в Минске в 2016 году как Development Director World of Tanks."
+    },
+    {
+      "person": "Evgeny Sidorov",
+      "claim_id": "evgeny-sidorov-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wnhub.io/news/other/item-19244",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "Интервью WN Hub представляет Евгения Сидорова как Founder and CEO FreePlay; GamesBeat независимо называет его CEO и описывает основание студии им и коллегами-разработчиками. Имя и роль согласуются."
+    },
+    {
+      "person": "Evgeny Sidorov",
+      "claim_id": "evgeny-sidorov-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wnhub.io/news/other/item-19244",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "Сидоров в интервью описывает запуск бизнеса разработки в Минске и две минские студии FreePlay; GamesBeat независимо связывает именно CEO Evgeni Sidorov с Minsk, Belarus-based game studio и командами в Беларуси. Связь персональная и профессиональная."
+    },
+    {
+      "person": "Andrey Ugolnik",
+      "claim_id": "andrey-ugolnik-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.ugolnik.info/Resume_EN.pdf",
+        "https://companies.devby.io/wild-spike"
+      ],
+      "notes": "Публичное профессиональное резюме прямо указывает Wild Spike — Game developer. На dev.by Угольник указан в разделе «Официальные представители» Wild Spike, поэтому это управляемая представителем запись, а не независимая редакционная проверка. Детерминированная независимость A не доказана; опубликованные в CV контакты в review не перенесены."
+    },
+    {
+      "person": "Andrey Ugolnik",
+      "claim_id": "andrey-ugolnik-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.ugolnik.info/Resume_EN.pdf",
+        "https://companies.devby.io/wild-spike"
+      ],
+      "notes": "Резюме Угольника прямо содержит Minsk, BY и Wild Spike, Belarus, а dev.by связывает его с минской карточкой студии. Но запись dev.by является карточкой официального представителя и не даёт независимого редакционного подтверждения person-specific локации. Для A нужен независимый источник; личные контакты из PDF не извлекались."
+    },
+    {
+      "person": "Matvey Fedorenchik",
+      "claim_id": "matvey-fedorenchik-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wnhub.io/news/analytics/item-2140",
+        "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+      ],
+      "notes": "WN Hub интервьюирует Матвея Федоренчика как CEO и founder MintFrogs; dev.by независимо называет его сооснователем и CEO. Оба материала относятся к той же игровой студии и периоду."
+    },
+    {
+      "person": "Matvey Fedorenchik",
+      "claim_id": "matvey-fedorenchik-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wnhub.io/news/analytics/item-2140",
+        "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+      ],
+      "notes": "WN Hub прямо называет MintFrogs минской белорусской gamedev-студией и идентифицирует Федоренчика как её основателя и CEO. dev.by независимо описывает MintFrogs как минский стартап и называет Федоренчика сооснователем и CEO."
+    },
+    {
+      "person": "Pavel Khasanau",
+      "claim_id": "pavel-khasanau-role",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavelhasanov",
+        "https://devby.io/news/product-owner-gismart"
+      ],
+      "notes": "dev.by прямо называет Павла Хасанова Product Owner, а в самом интервью он говорит, что его позиция называлась Product Manager. Однако второй URL LinkedIn содержит лишь рекомендацию о руководстве Product Team в Gismart и не даёт независимого редакционного подтверждения точных должностей. Поэтому составной тезис остаётся B до отдельного независимого источника."
+    },
+    {
+      "person": "Pavel Khasanau",
+      "claim_id": "pavel-khasanau-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavelhasanov",
+        "https://citydog.io/post/gismart/"
+      ],
+      "notes": "Гостевая версия именного LinkedIn-профиля показывает исторические рабочие локации Minsk и Minsk, Belarus и контекст Gismart. CityDog независимо описывает посещение минского офиса Gismart и цитирует Павла Хасанова как продакт-менеджера, участвовавшего в создании продукта. Это person-specific подтверждение, не вывод из одного адреса работодателя."
+    },
+    {
+      "person": "Lana Meisak",
+      "claim_id": "lana-meisak-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb",
+        "https://www.pocketgamer.biz/industry/lana-meisak/"
+      ],
+      "notes": "В собственном публичном посте Lana Meisak сообщает о завершении работы в Gismart и перечисляет business development, marketing partnerships и communications. PocketGamer.biz независимо называет её VP of Marketing & Business Development в Gismart. Историческая формулировка роли корректна."
+    },
+    {
+      "person": "Lana Meisak",
+      "claim_id": "lana-meisak-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://ca.linkedin.com/in/lana-meisak",
+        "https://citydog.io/post/gismart/"
+      ],
+      "notes": "Гостевая версия именного LinkedIn-профиля реально открыта прямым запросом и содержит несколько исторических рабочих записей Minsk, Belarus. CityDog независимо называет вариант имени Светлана Мейсак и сообщает, что она как marketing/PR manager проводила экскурсию по минскому офису Gismart. Связь персональная."
+    },
+    {
+      "person": "Sergey Protasovsky",
+      "claim_id": "sergey-protasovsky-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd",
+        "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+      ],
+      "notes": "Прямое интервью dev.by представляет Сергея Протасовского как директора минского офиса и R&D-менеджера проекта; App2Top независимо называет его главой крупного минского офиса Playtika. Личность и руководящая игровая роль подтверждены."
+    },
+    {
+      "person": "Sergey Protasovsky",
+      "claim_id": "sergey-protasovsky-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd",
+        "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+      ],
+      "notes": "dev.by прямо интервьюирует Протасовского как главу белорусского представительства Playtika и подробно описывает его минскую разработку. App2Top независимо связывает того же руководителя с офисом Playtika в Минске и сотрудниками в Беларуси."
+    },
+    {
+      "person": "Aleksandra Turabova",
+      "claim_id": "aleksandra-turabova-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://rb.ru/young/gamedev-job/",
+        "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry/"
+      ],
+      "notes": "Авторский материал RB.ru называет Александру Турабову геймдизайнером Gismart; BusinessCloud независимо интервьюирует Aleksandra Turabova как level designer в Gismart. Вариант роли game/level designer и личность совпадают."
+    },
+    {
+      "person": "Aleksandra Turabova",
+      "claim_id": "aleksandra-turabova-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://rb.ru/young/gamedev-job/",
+        "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry/"
+      ],
+      "notes": "В материале RB.ru Турабова от первого лица говорит о переезде в Минск и текущей на тот момент работе в Gismart; BusinessCloud независимо называет её Minsk-based level designer. Это прямое person-specific подтверждение профессиональной деятельности в Беларуси."
+    },
+    {
+      "person": "Andrey Mikhlin",
+      "claim_id": "andrey-mikhlin-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021/",
+        "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+      ],
+      "notes": "Авторский материал PocketGamer.biz прямо представляет Андрея Михлина как head of Gamedev at Gismart; независимое интервью App2Top называет его главой game-dev направления Gismart. Роль подтверждена в 2019–2020 годах без утверждения текущей занятости."
+    },
+    {
+      "person": "Andrey Mikhlin",
+      "claim_id": "andrey-mikhlin-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7",
+        "https://devby.io/news/it-company-relocate"
+      ],
+      "notes": "dev.by прямо сообщает, что Андрей Михлин переехал работать в Беларусь и развивал в Gismart новое GameDev-направление. Exact LinkedIn URL при повторной проверке вернул HTTP 999 и не открыл заявленную запись «Минск, Республика Беларусь», поэтому первичная половина A не проверена."
+    },
+    {
+      "person": "Daniil Shek",
+      "claim_id": "daniil-shek-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament/",
+        "https://devby.io/news/Techland"
+      ],
+      "notes": "Официальная страница World of Tanks называет Daniil Shek разработчиком, работавшим над Steel Hunter; независимое интервью dev.by называет Даниила Шека бывшим геймдизайнером Wargaming. Имя, компания и профессиональная игровая работа согласуются."
+    },
+    {
+      "person": "Daniil Shek",
+      "claim_id": "daniil-shek-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/shekdaniels/ru",
+        "https://devby.io/news/Techland"
+      ],
+      "notes": "Интервью dev.by person-specific подтверждает учёбу Даниила Шека в БГУИР и отъезд из Минска в 2021 году. Exact LinkedIn URL вернул HTTP 999 и не позволил проверить заявленные поля Minsk/BSUIR, поэтому требуемая первичная плюс независимая пара для A не завершена."
+    },
+    {
+      "person": "Alexey Gerasimovich",
+      "claim_id": "alexey-gerasimovich-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://knari.by/en/about-me/",
+        "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+      ],
+      "notes": "На персональном профессиональном сайте Алексей Герасимович прямо указывает должность CPO Eschatology Entertainment; Game World Observer независимо называет Alexey Gerasimovich CPO той же студии. Личность и роль подтверждены."
+    },
+    {
+      "person": "Alexey Gerasimovich",
+      "claim_id": "alexey-gerasimovich-belarus-activity",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director/",
+        "https://www.mobygames.com/game/46644/order-of-war/credits/windows/"
+      ],
+      "notes": "Официальное интервью Wargaming person-specific описывает начало его программной и игровой разработки в Минске. Exact страница MobyGames с заявленным кредитом Wargaming.net Belarus Team при повторной проверке вернула HTTP 403, поэтому независимое подтверждение нельзя считать реально проверенным для A."
+    },
+    {
+      "person": "Evgeny Nagel",
+      "claim_id": "evgeny-nagel-role",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly",
+        "https://citydog.io/post/gismart/"
+      ],
+      "notes": "Материал «Образование для будущего» содержит прямую цитату Евгения Нагеля и называет его административным директором минского офиса Gismart; CityDog независимо приводит то же имя и должность при посещении офиса."
+    },
+    {
+      "person": "Evgeny Nagel",
+      "claim_id": "evgeny-nagel-belarus-activity",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly",
+        "https://citydog.io/post/gismart/"
+      ],
+      "notes": "Оба источника person-specific называют Евгения Нагеля административным директором именно минского офиса Gismart в 2019 и 2017 годах. Связь с Беларусью подтверждена длительной профессиональной деятельностью, а не предполагаемым происхождением."
+    }
+  ]
+}

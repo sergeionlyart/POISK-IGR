@@ -1,0 +1,46 @@
+{
+  "imported": {
+    "claims": 428,
+    "companies": 44,
+    "contacts": 29,
+    "games": 135,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 42,
+    "relations": 217,
+    "search_log": 0,
+    "sources": 345
+  },
+  "ingest": {
+    "claims": 42,
+    "companies": 15,
+    "companies_missing_required_claims": 2,
+    "contacts": 0,
+    "downgraded_claims": 42,
+    "games": 0,
+    "ignored_people": 0,
+    "relations": 0,
+    "reviewable_level_a_claims": 36,
+    "source_mix_blocked_claims": 0,
+    "sources": 57,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 428,
+    "companies": 44,
+    "contacts": 29,
+    "games": 135,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 42,
+    "relations": 217,
+    "search_log": 0,
+    "sources": 345
+  },
+  "promoted_claims": 35,
+  "promoted_companies": 9,
+  "review_id": "review-company-enrichment-01",
+  "reviewer": "independent-evidence-reviewer-01",
+  "total_level_a_companies": 9
+}

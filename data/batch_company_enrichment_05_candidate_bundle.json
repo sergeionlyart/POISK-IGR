@@ -1,0 +1,1323 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BYRIL describes itself as an independent company that develops and publishes mobile games for various platforms.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_befffb91e71c4044",
+          "source_type": "official_website",
+          "title": "BYRIL",
+          "url": "https://byril.com/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Byril as an Android game developer whose current portfolio contains 12 games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_91f5d4722a474f83",
+          "source_type": "industry_database",
+          "title": "Byril - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Byril"
+        }
+      ],
+      "id": "claim_033fe322136b99e1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "BYRIL develops and publishes mobile games.",
+      "status": "pending",
+      "subject_id": "company_32dafb7189ef112f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Managing director Kirill Polyakov said that BlitzTeam changed its name to Press Fire Games.",
+          "is_primary": true,
+          "published_at": "2020-07-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a046fdd0e831680f",
+          "source_type": "founder_interview",
+          "title": "BlitzTeam changed its name to Press Fire Games",
+          "url": "https://devby.io/news/wargaming-vs-blitzteam-july2020"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "MMOBomb reports that BlitzTeam changed its name to Press Fire Games and that both companies were based in Belarus.",
+          "is_primary": false,
+          "published_at": "2021-01-27T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_be8a206fa71c45be",
+          "source_type": "industry_media",
+          "title": "U.S. Court Dismisses Wargaming's Claims Against Former World of Tanks: Blitz Developers",
+          "url": "https://www.mmobomb.com/news/u-s-court-dismisses-wargamings-claims-former-world-tanks-blitz-developers"
+        }
+      ],
+      "id": "claim_06fa8b4481eab672",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Press Fire Games is the renamed Belarus-based BlitzTeam game studio.",
+      "status": "pending",
+      "subject_id": "company_6cfe73874a0c6b5b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Homescapes by Playrix as updated July 10, 2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3636b91cd7989e62",
+          "source_type": "official_store",
+          "title": "Homescapes on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.playrix.homescapes"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain records July 2026 updates for Homescapes, Gardenscapes and Aqua Match.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2432b9c249238e0",
+          "source_type": "industry_database",
+          "title": "Playrix - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Playrix"
+        }
+      ],
+      "id": "claim_1bb1ffd72671de7d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playrix remained active in July 2026 with maintained mobile games.",
+      "status": "pending",
+      "subject_id": "company_c063d1d684ec2705",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "ZephyrMobile lists its games and says it works through the full development cycle, including game development.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3a1a7bd08dfe5eef",
+          "source_type": "official_website",
+          "title": "ZephyrMobile - Tap Your Way to De-stress",
+          "url": "https://zephyrmobile.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "PocketGamer.biz identifies Zephyr Mobile as Get Color's developer and links it to Hey Colour and Math Crossword.",
+          "is_primary": false,
+          "published_at": "2024-06-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0db1aa95e06debed",
+          "source_type": "industry_media",
+          "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+          "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+        }
+      ],
+      "id": "claim_2cb4b38b38c7ee1d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "ZephyrMobile develops casual mobile games.",
+      "status": "pending",
+      "subject_id": "company_4fd59d2d111372c5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Aterdux Entertainment is described as a small indie studio located in Belarus; CEO Alexander Dergay answered the interview.",
+          "is_primary": true,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Aterdux is an independent Belarusian development studio founded in 2002, with headquarters in Minsk.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a068eb8dc8c57e41",
+          "source_type": "industry_media",
+          "title": "Aterdux Entertainment | Producent gier | Wydawca gier",
+          "url": "https://www.gry-online.pl/firmy/aterdux-entertainment/zc172b"
+        }
+      ],
+      "id": "claim_4be8f7714cd7722a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aterdux Entertainment is a Belarusian game-development studio founded in 2002 and based in Minsk.",
+      "status": "pending",
+      "subject_id": "company_5f0be9e756b0e885",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SWAG MASHA lists Love Sick, Dream Zone and Love Sparks and identifies itself as part of the MY.GAMES company group.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9d53f653ef8ef1c9",
+          "source_type": "official_website",
+          "title": "SWAG MASHA",
+          "url": "https://swagmasha.org/index_en.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppAgg lists six SWAG MASHA games, including Love Sparks updated December 19, 2025.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2d803d8dc0459cf2",
+          "source_type": "industry_database",
+          "title": "SWAG MASHA | Developer on AppAgg",
+          "url": "https://appagg.com/developer/swag-masha?hl=en"
+        }
+      ],
+      "id": "claim_4f910668e8cbaa92",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "The SWAG MASHA mobile-game catalog remained maintained through December 2025.",
+      "status": "pending",
+      "subject_id": "company_e313a591a726d08b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BYRIL's official site presents its active mobile-game catalog and links games to current stores.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_befffb91e71c4044",
+          "source_type": "official_website",
+          "title": "BYRIL",
+          "url": "https://byril.com/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain records July 2026 updates for Archers Online and Sea Battle 2.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_91f5d4722a474f83",
+          "source_type": "industry_database",
+          "title": "Byril - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Byril"
+        }
+      ],
+      "id": "claim_6947c2b81d4e7942",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "BYRIL remained active in July 2026 with maintained mobile games.",
+      "status": "pending",
+      "subject_id": "company_32dafb7189ef112f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The official Steam developer page lists the Tales of Meadows demo with a February 19, 2026 release date.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8a86e74a42d915f2",
+          "source_type": "official_store",
+          "title": "Steam Developer: Qualestory Games",
+          "url": "https://store.steampowered.com/developer/qualestory"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Tales of Meadows demo released February 20, 2026; developers promised updates and gameplay improvements.",
+          "is_primary": false,
+          "published_at": "2026-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8ed6fd8623d7a403",
+          "source_type": "industry_media",
+          "title": "Demo version of Tales of Meadows released on Steam",
+          "url": "https://nashaniva.com/en/388755"
+        }
+      ],
+      "id": "claim_6fe72a691cb0af7e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Qualestory Games actively released the Tales of Meadows demo in February 2026.",
+      "status": "pending",
+      "subject_id": "company_b98fe15e6d8e36d8",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Battle Prime by Press Fire Games Limited as updated July 3, 2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_65e9e9549b609097",
+          "source_type": "official_store",
+          "title": "Battle Prime on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain lists Battle Prime version 14.1.6 by Press Fire Games Limited, updated July 8, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c84d58dce09f4fde",
+          "source_type": "industry_database",
+          "title": "Battle Prime: Modern War Game on AppBrain",
+          "url": "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149"
+        }
+      ],
+      "id": "claim_723f622a79667b5c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Press Fire Games remained active in July 2026 with maintained Battle Prime releases.",
+      "status": "pending",
+      "subject_id": "company_6cfe73874a0c6b5b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playrix announced closing all company offices and shutting down all studio operations in Belarus.",
+          "is_primary": true,
+          "published_at": "2022-10-11T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_66ed762413555cb0",
+          "source_type": "official_website",
+          "title": "Playrix to End Operations in Russia and Belarus",
+          "url": "https://www.prnewswire.co.uk/news-releases/playrix-to-end-operations-in-russia-and-belarus-301645588.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Game Developer reported Playrix would close all offices and shut down all operations in Belarus.",
+          "is_primary": false,
+          "published_at": "2022-10-11T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_cabb45e35d743875",
+          "source_type": "industry_media",
+          "title": "Mobile studio Playrix shutting down operations in Russia and Belarus",
+          "url": "https://www.gamedeveloper.com/game-platforms/mobile-studio-playrix-shutting-down-operations-in-russia-and-belarus"
+        }
+      ],
+      "id": "claim_7307be137daac3a0",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playrix historically operated company offices and game studios in Belarus before closing them in 2022.",
+      "status": "pending",
+      "subject_id": "company_c063d1d684ec2705",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam describes Tales of Meadows as created from historical data by the small Belarusian team Qualestory Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9eb53ec4114c063c",
+          "source_type": "official_store",
+          "title": "Tales of Meadows on Steam",
+          "url": "https://store.steampowered.com/app/2145170/Tales_of_Meadows?l=ukrainian"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The game is being developed by Belarusian students who formed the Qualestory Games studio.",
+          "is_primary": false,
+          "published_at": "2026-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8ed6fd8623d7a403",
+          "source_type": "industry_media",
+          "title": "Demo version of Tales of Meadows released on Steam",
+          "url": "https://nashaniva.com/en/388755"
+        }
+      ],
+      "id": "claim_7e90eb6e1ea6a634",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Qualestory Games is a Belarusian indie game-development team.",
+      "status": "pending",
+      "subject_id": "company_b98fe15e6d8e36d8",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames works with developer partners, shapes game strategy, and helps developers release games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames and Doors Studio partnered to launch BagMaster Isekai globally on iOS and Android.",
+          "is_primary": false,
+          "published_at": "2026-04-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e023eb490ff774b",
+          "source_type": "industry_media",
+          "title": "SayGames expands into Vietnam with BagMaster Isekai",
+          "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+        }
+      ],
+      "id": "claim_8ac381daf4b8f278",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames publishes and launches mobile games with developer partners.",
+      "status": "pending",
+      "subject_id": "company_9d0d1e25328a5c8b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Steam lists Qualestory Games as both developer and publisher of Tales of Meadows.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9eb53ec4114c063c",
+          "source_type": "official_store",
+          "title": "Tales of Meadows on Steam",
+          "url": "https://store.steampowered.com/app/2145170/Tales_of_Meadows?l=ukrainian"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Nasha Niva reports that Qualestory Games is developing Tales of Meadows.",
+          "is_primary": false,
+          "published_at": "2026-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8ed6fd8623d7a403",
+          "source_type": "industry_media",
+          "title": "Demo version of Tales of Meadows released on Steam",
+          "url": "https://nashaniva.com/en/388755"
+        }
+      ],
+      "id": "claim_8cde3e9aab4b7b63",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Qualestory Games develops and publishes Tales of Meadows.",
+      "status": "pending",
+      "subject_id": "company_b98fe15e6d8e36d8",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Press Fire Games describes itself as a game-development studio and says Battle Prime is its first project.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8d355a9a4209dec1",
+          "source_type": "official_website",
+          "title": "Press Fire Games",
+          "url": "https://www.pressfire.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Battle Prime as a multiplayer shooter developed by Press Fire Games Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c84d58dce09f4fde",
+          "source_type": "industry_database",
+          "title": "Battle Prime: Modern War Game on AppBrain",
+          "url": "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149"
+        }
+      ],
+      "id": "claim_90a4ac9e85703a76",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Press Fire Games develops the mobile multiplayer shooter Battle Prime.",
+      "status": "pending",
+      "subject_id": "company_6cfe73874a0c6b5b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playrix is the team behind Gardenscapes, Homescapes, Township and Fishdom among other games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5108c6aa208a80df",
+          "source_type": "official_store",
+          "title": "Android Apps by Playrix on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6598096594674427568"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain identifies Playrix as an Android game developer with a current portfolio of 12 games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b2432b9c249238e0",
+          "source_type": "industry_database",
+          "title": "Playrix - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Playrix"
+        }
+      ],
+      "id": "claim_b7cc06e74b54da77",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playrix develops and publishes mobile games including Gardenscapes, Homescapes, Township and Fishdom.",
+      "status": "pending",
+      "subject_id": "company_c063d1d684ec2705",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "DELTAMEDIA does business as Aliasworlds and provides the Cooking Stars mobile application; the notice was updated May 9, 2025.",
+          "is_primary": true,
+          "published_at": "2025-05-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4c92b830dd59260c",
+          "source_type": "official_website",
+          "title": "Aliasworlds Privacy Policy",
+          "url": "https://aliasworlds.com/about/privacy.php"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Cooking Stars version 2026.2.6326 is listed under DELTAMEDIA; the page was last updated July 6, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f4a685e1d39aae3d",
+          "source_type": "industry_database",
+          "title": "Cooking Stars: Restaurant Game on AppBrain",
+          "url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+        }
+      ],
+      "id": "claim_cc042c1998762524",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aliasworlds remains operational through DELTAMEDIA, whose Cooking Stars game had a maintained 2026 release.",
+      "status": "pending",
+      "subject_id": "company_d0006518c2df50a9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "GameTech is categorized as Games and lists approximately 650 employees, including approximately 600 technical specialists in Belarus.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6c832a84fe767bfb",
+          "source_type": "official_website",
+          "title": "GameTech в Минске",
+          "url": "https://companies.devby.io/gametech"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Minsk office of Vizor Games has operated under the name GameTek since April 2024.",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_d682d5a995330c7b",
+          "source_type": "industry_media",
+          "title": "Minsk-based company Vizor continues to lay off employees",
+          "url": "https://nashaniva.com/en/382616"
+        }
+      ],
+      "id": "claim_e20da72e59f44ee6",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR has a documented Minsk development operation that has operated under the GameTech or GameTek name.",
+      "status": "pending",
+      "subject_id": "company_2260e4a1bf2e9c99",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Vizor Games",
+        "Vizor Interactive",
+        "GameTech",
+        "GameTek"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_e20da72e59f44ee6"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2260e4a1bf2e9c99",
+      "name": "VIZOR",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://vizor-games.com/"
+    },
+    {
+      "aliases": [
+        "Byril",
+        "BYRIL OOO"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_033fe322136b99e1",
+        "claim_6947c2b81d4e7942"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_32dafb7189ef112f",
+      "name": "BYRIL",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://byril.com/"
+    },
+    {
+      "aliases": [
+        "Zephyr Mobile",
+        "Zephyr Development"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_2cb4b38b38c7ee1d"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_4fd59d2d111372c5",
+      "name": "ZephyrMobile",
+      "status": "acquired",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://zephyrmobile.com/"
+    },
+    {
+      "aliases": [
+        "Aterdux"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_4be8f7714cd7722a"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5f0be9e756b0e885",
+      "name": "Aterdux Entertainment",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://aterdux.com/"
+    },
+    {
+      "aliases": [
+        "Blitz Team",
+        "BlitzTeam",
+        "Press Fire Games Limited"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_06fa8b4481eab672",
+        "claim_90a4ac9e85703a76",
+        "claim_723f622a79667b5c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_6cfe73874a0c6b5b",
+      "name": "Press Fire Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.pressfire.com/"
+    },
+    {
+      "aliases": [
+        "SayGames Ltd",
+        "SayGames LLC"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_8ac381daf4b8f278"
+      ],
+      "closed_at": null,
+      "company_type": "publisher",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_9d0d1e25328a5c8b",
+      "name": "SayGames",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://say.games/"
+    },
+    {
+      "aliases": [],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_7e90eb6e1ea6a634",
+        "claim_8cde3e9aab4b7b63",
+        "claim_6fe72a691cb0af7e"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_b98fe15e6d8e36d8",
+      "name": "Qualestory Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://store.steampowered.com/developer/qualestory"
+    },
+    {
+      "aliases": [
+        "Playrix Holding Ltd"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_7307be137daac3a0",
+        "claim_b7cc06e74b54da77",
+        "claim_1bb1ffd72671de7d"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c063d1d684ec2705",
+      "name": "Playrix",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://playrix.com/"
+    },
+    {
+      "aliases": [
+        "AliasWorlds",
+        "Aliasworlds Entertainment",
+        "Deltamedia"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_cc042c1998762524"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_d0006518c2df50a9",
+      "name": "Aliasworlds",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.aliasworlds.com/"
+    },
+    {
+      "aliases": [
+        "Swag Masha",
+        "SWAG MASHA LLC"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_4f910668e8cbaa92"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_e313a591a726d08b",
+      "name": "SWAG MASHA",
+      "status": "acquired",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://swagmasha.org/index_en.html"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0db1aa95e06debed",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-06-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+      "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_23068ce4b8a2c282",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "RPG Codex Interview: Legends of Eisenwald",
+      "url": "https://rpgcodex.net/content.php?id=8126"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2d803d8dc0459cf2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "SWAG MASHA | Developer on AppAgg",
+      "url": "https://appagg.com/developer/swag-masha?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e023eb490ff774b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SayGames expands into Vietnam with BagMaster Isekai",
+      "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_346ddf83335ba37f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About SayGames",
+      "url": "https://say.games/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3636b91cd7989e62",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Homescapes on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.playrix.homescapes"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3a1a7bd08dfe5eef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "ZephyrMobile - Tap Your Way to De-stress",
+      "url": "https://zephyrmobile.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4c92b830dd59260c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-05-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Aliasworlds Privacy Policy",
+      "url": "https://aliasworlds.com/about/privacy.php"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5108c6aa208a80df",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Playrix on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6598096594674427568"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_65e9e9549b609097",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Battle Prime on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_66ed762413555cb0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-10-11T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Playrix to End Operations in Russia and Belarus",
+      "url": "https://www.prnewswire.co.uk/news-releases/playrix-to-end-operations-in-russia-and-belarus-301645588.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6c832a84fe767bfb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "GameTech в Минске",
+      "url": "https://companies.devby.io/gametech"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8a86e74a42d915f2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Steam Developer: Qualestory Games",
+      "url": "https://store.steampowered.com/developer/qualestory"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8d355a9a4209dec1",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Press Fire Games",
+      "url": "https://www.pressfire.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8ed6fd8623d7a403",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Demo version of Tales of Meadows released on Steam",
+      "url": "https://nashaniva.com/en/388755"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_91f5d4722a474f83",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Byril - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Byril"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9d53f653ef8ef1c9",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "SWAG MASHA",
+      "url": "https://swagmasha.org/index_en.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9eb53ec4114c063c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Tales of Meadows on Steam",
+      "url": "https://store.steampowered.com/app/2145170/Tales_of_Meadows?l=ukrainian"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a046fdd0e831680f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-07-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "BlitzTeam changed its name to Press Fire Games",
+      "url": "https://devby.io/news/wargaming-vs-blitzteam-july2020"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a068eb8dc8c57e41",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Aterdux Entertainment | Producent gier | Wydawca gier",
+      "url": "https://www.gry-online.pl/firmy/aterdux-entertainment/zc172b"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b2432b9c249238e0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Playrix - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Playrix"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_be8a206fa71c45be",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-01-27T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "U.S. Court Dismisses Wargaming's Claims Against Former World of Tanks: Blitz Developers",
+      "url": "https://www.mmobomb.com/news/u-s-court-dismisses-wargamings-claims-former-world-tanks-blitz-developers"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_befffb91e71c4044",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "BYRIL",
+      "url": "https://byril.com/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c84d58dce09f4fde",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Battle Prime: Modern War Game on AppBrain",
+      "url": "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cabb45e35d743875",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-10-11T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mobile studio Playrix shutting down operations in Russia and Belarus",
+      "url": "https://www.gamedeveloper.com/game-platforms/mobile-studio-playrix-shutting-down-operations-in-russia-and-belarus"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d682d5a995330c7b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-12-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Minsk-based company Vizor continues to lay off employees",
+      "url": "https://nashaniva.com/en/382616"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f4a685e1d39aae3d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Cooking Stars: Restaurant Game on AppBrain",
+      "url": "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+    }
+  ]
+}

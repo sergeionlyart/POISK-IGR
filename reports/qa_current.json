@@ -1,0 +1,94 @@
+{
+  "issues": [],
+  "metrics": [
+    {
+      "denominator": 1,
+      "name": "level_a_companies",
+      "numerator": 16,
+      "passed": false,
+      "threshold": "40..50",
+      "value": 16.0
+    },
+    {
+      "denominator": 1,
+      "name": "level_a_games",
+      "numerator": 75,
+      "passed": true,
+      "threshold": ">=75",
+      "value": 75.0
+    },
+    {
+      "denominator": 1,
+      "name": "level_a_people",
+      "numerator": 6,
+      "passed": false,
+      "threshold": ">=75",
+      "value": 6.0
+    },
+    {
+      "denominator": 22,
+      "name": "belarus_claim_coverage",
+      "numerator": 22,
+      "passed": true,
+      "threshold": ">=100.00%",
+      "value": 1.0
+    },
+    {
+      "denominator": 168,
+      "name": "key_field_evidence_coverage",
+      "numerator": 168,
+      "passed": true,
+      "threshold": ">=90.00%",
+      "value": 1.0
+    },
+    {
+      "denominator": 15,
+      "name": "priority_company_contact_coverage",
+      "numerator": 0,
+      "passed": false,
+      "threshold": ">=60.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 130,
+      "name": "independent_rereview_coverage",
+      "numerator": 0,
+      "passed": false,
+      "threshold": ">=10.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 0,
+      "name": "manual_level_a_sample_precision",
+      "numerator": 0,
+      "passed": false,
+      "threshold": ">=95.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 97,
+      "name": "possible_duplicate_rate",
+      "numerator": 0,
+      "passed": true,
+      "threshold": "<3.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 566,
+      "name": "privacy_policy_compliance",
+      "numerator": 566,
+      "passed": true,
+      "threshold": "100%",
+      "value": 1.0
+    },
+    {
+      "denominator": 0,
+      "name": "contradiction_rereview_coverage",
+      "numerator": 0,
+      "passed": true,
+      "threshold": "100% when contradictions exist",
+      "value": 1.0
+    }
+  ],
+  "passed": false
+}

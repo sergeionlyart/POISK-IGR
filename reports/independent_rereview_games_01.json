@@ -1,0 +1,35 @@
+{
+  "imported": {
+    "claims": 814,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 80,
+    "relations": 284,
+    "search_log": 0,
+    "sources": 586
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 814,
+    "companies": 58,
+    "contacts": 29,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 80,
+    "relations": 284,
+    "search_log": 0,
+    "sources": 586
+  },
+  "review": {
+    "approved": 10,
+    "needs_more_evidence": 0,
+    "rejected": 0,
+    "updated_claims": 10
+  },
+  "review_id": "independent-rereview-games-01",
+  "reviewer": "codex-independent-rereviewer-games-01-root"
+}

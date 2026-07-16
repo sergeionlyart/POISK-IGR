@@ -1,0 +1,228 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former art director at Playgendary",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T02:54:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "Удалось поработать в Минске, Москве и Хельсинки",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "Минск ... Спикер: Александр Данилов, арт-директор Playgendary",
+          "is_primary": false,
+          "published_at": "2018-10-23T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8d7c93296a7c9844",
+          "source_type": "industry_media",
+          "title": "Встреча «2D-художник в мобильном геймдеве»",
+          "url": "https://events.devby.io/vstrecha-2d-hudozhnik-v-mobilnom-geymdeve-ot-ctazhera-do-art-direktora"
+        }
+      ],
+      "id": "alexander-danilov-belarus-connection-recovery-02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T02:57:12Z",
+      "reviewed_by": "codex-independent-reviewer-people-recovery-02-people09",
+      "statement": "Alexander Danilov had documented game-industry professional activity in Minsk.",
+      "status": "verified",
+      "subject_id": "person_eed58865377966a3",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former art director at Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:54:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "В Playgendary пришел три года назад сразу на роль арт-директора — строить и растить команду",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "Art Director of Playgendary Alexander Danilov shared ... the features of UI development for mobile games",
+          "is_primary": false,
+          "published_at": "2019-04-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c61710c7dd1efb40",
+          "source_type": "industry_media",
+          "title": "Playgendary: a story about UI design as a game design tool",
+          "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+        }
+      ],
+      "id": "alexander-danilov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Danilov served as Playgendary's art director.",
+      "status": "pending",
+      "subject_id": "person_eed58865377966a3",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "origin_claim_id": "alexander-danilov-role-11",
+        "period": "documented in 2018–2021",
+        "raw_confidence": "A",
+        "role": "art director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:54:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "В Playgendary пришел три года назад сразу на роль арт-директора — строить и растить команду",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T02:54:00Z",
+          "excerpt": "Art Director of Playgendary Alexander Danilov shared ... the features of UI development for mobile games",
+          "is_primary": false,
+          "published_at": "2019-04-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c61710c7dd1efb40",
+          "source_type": "industry_media",
+          "title": "Playgendary: a story about UI design as a game design tool",
+          "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+        }
+      ],
+      "id": "claim_14a7c9b01931f53a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Danilov served as Playgendary's art director.",
+      "status": "pending",
+      "subject_id": "relation_3a59df00e204388b",
+      "subject_type": "relation"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-danilov-role-11",
+        "alexander-danilov-belarus-connection-recovery-02"
+      ],
+      "confidence": "C",
+      "display_name": "Alexander Danilov",
+      "id": "person_eed58865377966a3",
+      "name_variants": [
+        "Aleksander Danilov",
+        "Александр Данилов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://render.ru/ru/articles/post/16321"
+        }
+      ],
+      "public_role": "Former art director at Playgendary",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_14a7c9b01931f53a"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3a59df00e204388b",
+      "person_id": "person_eed58865377966a3",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "art director",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T02:54:00Z",
+      "archived_url": null,
+      "id": "source_8d7c93296a7c9844",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-10-23T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Встреча «2D-художник в мобильном геймдеве»",
+      "url": "https://events.devby.io/vstrecha-2d-hudozhnik-v-mobilnom-geymdeve-ot-ctazhera-do-art-direktora"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b482e528220a2038",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Интервью с представителем Playgendary — Александром Даниловым",
+      "url": "https://render.ru/ru/articles/post/16321"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c61710c7dd1efb40",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-04-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Playgendary: a story about UI design as a game design tool",
+      "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "company": "Neskin Games",
+        "origin_claim_id": "valentin-merzlikin-role-recovery-01",
+        "period": "since 2011 in the cited historical sources",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T02:41:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "У Neskin Games два фаундера (Сергей Нескин и Валентин Мерзликин)",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "Neskin is a small indie team founded in 2011 by Sergey Neskin and Valentin Merzlikin.",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2260aa1ba50e9fb2",
+          "source_type": "industry_media",
+          "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+          "url": "https://wnhub.io/news/other/item-17547"
+        }
+      ],
+      "id": "claim_c582a83652f8e78c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:43:52Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-recovery-01c",
+      "statement": "Valentin Merzlikin co-founded Neskin Games.",
+      "status": "verified",
+      "subject_id": "relation_d9f528bd95d5885f",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Neskin Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:41:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "Откуда Минск, Минская обл., Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_11463306b9f96477",
+          "source_type": "professional_profile",
+          "title": "Валентин Мерзликин aka woobinda",
+          "url": "https://habr.com/ru/users/woobinda"
+        },
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "originally from Moscow, has made the strange decision to move to Belarus",
+          "is_primary": false,
+          "published_at": "2014-03-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_75fa9f3d9763a49f",
+          "source_type": "industry_media",
+          "title": "Demokratia: mocking Russian politics through a videogame",
+          "url": "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+        }
+      ],
+      "id": "valentin-merzlikin-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Merzlikin moved from Moscow to Belarus and publicly listed Minsk as his location.",
+      "status": "pending",
+      "subject_id": "person_fe3d0c4d6bcfd458",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Neskin Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T02:41:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "У Neskin Games два фаундера (Сергей Нескин и Валентин Мерзликин)",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T02:41:00Z",
+          "excerpt": "Neskin is a small indie team founded in 2011 by Sergey Neskin and Valentin Merzlikin.",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2260aa1ba50e9fb2",
+          "source_type": "industry_media",
+          "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+          "url": "https://wnhub.io/news/other/item-17547"
+        }
+      ],
+      "id": "valentin-merzlikin-role-recovery-01",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Valentin Merzlikin co-founded Neskin Games.",
+      "status": "pending",
+      "subject_id": "person_fe3d0c4d6bcfd458",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "valentin-merzlikin-role-recovery-01",
+        "valentin-merzlikin-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Valentin Merzlikin",
+      "id": "person_fe3d0c4d6bcfd458",
+      "name_variants": [
+        "Валентин Мерзликин",
+        "woobinda"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://habr.com/ru/users/woobinda"
+        }
+      ],
+      "public_role": "Co-founder of Neskin Games",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_c582a83652f8e78c"
+      ],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_d9f528bd95d5885f",
+      "person_id": "person_fe3d0c4d6bcfd458",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_11463306b9f96477",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Валентин Мерзликин aka woobinda",
+      "url": "https://habr.com/ru/users/woobinda"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2260aa1ba50e9fb2",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+      "url": "https://wnhub.io/news/other/item-17547"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71a0df46a198b62a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-04-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Интервью с CEO Neskin Games",
+      "url": "https://devby.io/news/neskin-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_75fa9f3d9763a49f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-03-05T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Demokratia: mocking Russian politics through a videogame",
+      "url": "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+    }
+  ]
+}

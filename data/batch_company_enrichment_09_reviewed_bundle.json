@@ -1,0 +1,1127 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "PsyPro. Developer: Sector13Studio. Publisher: Sector13Studio. Download PSYPRO Demo.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de379fe976ff8d10",
+          "source_type": "official_store",
+          "title": "PsyPro on Steam",
+          "url": "https://store.steampowered.com/app/3999100/PsyPro"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "PSYPRO Demo; developer and publisher Sector13Studio; release date 22 February 2026; release state released.",
+          "is_primary": false,
+          "published_at": "2026-02-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5ec47b8a9377b492",
+          "source_type": "industry_database",
+          "title": "PSYPRO Demo (App 4400740) — SteamDB",
+          "url": "https://steamdb.info/app/4400740"
+        }
+      ],
+      "id": "claim_01a80ecc28930e30",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Sector 13 Studio remained operational through 22 February 2026, when its separately packaged PSYPRO Demo was released on Steam.",
+      "status": "verified",
+      "subject_id": "company_ca421aeb2f891950",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "HiddenLight is an adventure platformer.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Разработчик: Flying Bears. Издатель: Flying Bears.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1351abd0200ccd8e",
+          "source_type": "industry_media",
+          "title": "HiddenLight — game overview",
+          "url": "https://mmo13.ru/games/114986_hiddenlight"
+        }
+      ],
+      "id": "claim_04a986b2c225a15e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Flying Bears develops and publishes the adventure platformer HiddenLight.",
+      "status": "verified",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "APM2.Studio — Game Development Studio.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3c43e62a0cc32121",
+          "source_type": "official_website",
+          "title": "APM2.Studio — Game Development Studio",
+          "url": "https://apm2.studio/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "APM2 Studio (ООО «АПМ2 Студио»): занимается разработкой игр и мобильных приложений.",
+          "is_primary": false,
+          "published_at": "2019-04-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c3d599b1ab9a9be8",
+          "source_type": "industry_media",
+          "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+          "url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+        }
+      ],
+      "id": "claim_47516cebb237ca9a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "APM2 Studio is a game-development studio; its official site identifies that role and dev.by independently reports that the named LLC develops games and mobile applications.",
+      "status": "verified",
+      "subject_id": "company_467e241fb829caa5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "ООО \"АПМ2 Студио\"; УНП 192817913; статус \"Действующий\"; дата ликвидации не указана.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2678ec0d5a5a43c0",
+          "source_type": "government_registry",
+          "title": "ООО «АПМ2 Студио» (UNP 192817913) — State Register of Payers",
+          "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=192817913&charset=UTF-8&type=json"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Наша компания APM2 Studio в поисках 3D-художника; активно развиваемся и пополняем команду.",
+          "is_primary": true,
+          "published_at": "2026-02-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_98168cf5e611208b",
+          "source_type": "official_website",
+          "title": "3D artist at APM2 Studio",
+          "url": "https://www.behance.net/joblist/217323/3D-artist"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Дата обновления: 25 октября 2025 г.; разработчик: APM2 Studio OOO.",
+          "is_primary": false,
+          "published_at": "2025-10-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_6d35ebd4e34c20ef",
+          "source_type": "industry_database",
+          "title": "A4 Vlogger: idle simulator for iPhone",
+          "url": "https://a4-vlogger-idle-simulator.softonic.ru/iphone"
+        }
+      ],
+      "id": "claim_50eba7682dc08a06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "APM2 Studio remained operational through February 2026: its Belarus LLC is active, the studio recruited a game artist, and Softonic independently records a 2025 game update by APM2 Studio OOO.",
+      "status": "pending",
+      "subject_id": "company_467e241fb829caa5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Game Development and Co-Dev Studio, specializing in Engineering, Tech Art pipelines, and Porting for UE5 and Unity.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cfbe3d1af0181f1d",
+          "source_type": "official_website",
+          "title": "StoryMode — Game Development and Co-Dev Studio",
+          "url": "https://www.storymode.pro/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Storymode LLC is credited on Crime Boss: Rockay City.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7a5a7ab4ebfaea73",
+          "source_type": "industry_database",
+          "title": "Storymode LLC — MobyGames",
+          "url": "https://www.mobygames.com/company/53772/storymode-llc"
+        }
+      ],
+      "id": "claim_59d2506b9ba1fbf3",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "StoryMode provides game-development and co-development services and has a distinct game credit.",
+      "status": "verified",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "ООО \"СториМод\"; УНП 193022562; адрес: Республика Беларусь, г. Минск; дата регистрации 2018-01-19.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_19cb5483f6a3cc1a",
+          "source_type": "government_registry",
+          "title": "ООО «СториМод» (UNP 193022562) — State Register of Payers",
+          "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=193022562&charset=UTF-8&type=json"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "StoryMode (ООО «СториМод»): разрабатывают игры и приложения в Unity 3D и Unreal Engine 4.",
+          "is_primary": false,
+          "published_at": "2018-09-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_df11f7ca36b541b4",
+          "source_type": "industry_media",
+          "title": "What 96 new Belarus HTP residents develop",
+          "url": "https://devby.io/news/what-do-new-htp-residents-do"
+        }
+      ],
+      "id": "claim_600aef5c4c0f1f3a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "StoryMode's Belarus connection is the named Minsk entity ООО «СториМод» (UNP 193022562), independently documented by dev.by as the StoryMode company admitted to the Belarus HTP in 2018.",
+      "status": "verified",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "MINDATEQ SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ operates the website storymode.pro. KRS: 0000911142.",
+          "is_primary": true,
+          "published_at": "2026-02-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7d509879594afed5",
+          "source_type": "government_registry",
+          "title": "Privacy policy | Storymode",
+          "url": "https://www.storymode.pro/privacy-policy"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Dane aktualne, po dokonaniu wpisu nr 15, obowiązujące od 1 czerwca 2026 r.",
+          "is_primary": false,
+          "published_at": "2026-06-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0d10b08027e55e8a",
+          "source_type": "industry_database",
+          "title": "MINDATEQ | Rejestr.io",
+          "url": "https://rejestr.io/krs/911142/mindateq"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Status działalności aktywna.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_20c918ac57e94468",
+          "source_type": "industry_database",
+          "title": "MINDATEQ SP. Z O.O. — Internetowy Monitor Sądowy i Gospodarczy",
+          "url": "https://www.imsig.pl/krs/0000911142"
+        }
+      ],
+      "id": "claim_66df923115042543",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "StoryMode remains active through its current Warsaw operator MINDATEQ: the official 2026 policy maps storymode.pro to that entity; one registry has June 2026 data and another explicitly lists it active.",
+      "status": "verified",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_office_and_legal_presence",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "We did all kinds of games: video games, PC games. The last couple of years we switched over to mobile development.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Здесь разрабатываются игры для PC, PlayStation 3, Xbox 360, Nintendo Wii, PlayStation 2.",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "claim_a0ea52e2307b472b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Steel Monkeys developed PC, console, and mobile games, including the full-development-cycle title I, Gladiator.",
+      "status": "verified",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Мы 13 — инди-команда из Беларуси. Сегодня в команде 18 человек.",
+          "is_primary": true,
+          "published_at": "2025-11-07T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_cbaa5be7a8f8bb78",
+          "source_type": "official_website",
+          "title": "We are Sector 13 — an indie team from Belarus",
+          "url": "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Беларусская геймдев-студия Sector13 рассказала о работе над игрой Losted.",
+          "is_primary": false,
+          "published_at": "2022-11-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c57c37bcd63c927b",
+          "source_type": "industry_media",
+          "title": "Belarusians are developing a game about medieval Polotsk",
+          "url": "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+        }
+      ],
+      "id": "claim_aaa02fbd2a1f5284",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Sector 13 Studio publicly identifies as an indie team from Belarus; dev.by independently describes Sector13 as a Belarusian game-development studio.",
+      "status": "verified",
+      "subject_id": "company_ca421aeb2f891950",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_office_and_legal_presence",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "We didn't really have any game development in Belarus as such. I started the company and we slowly grew.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Офис, который мы посетили, располагается по адресу: Минск, улица Корженевского, 18.",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "claim_c9568b2e8a7e13e2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Steel Monkeys operated a game-development studio in Minsk, Belarus, after moving its office from the United Kingdom.",
+      "status": "verified",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "historical_office_and_legal_presence",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "СООО \"Стил Манкиз Компани\"; УНП 190656273; статус \"Ликвидирован\"; дата ликвидации 2024-07-18.",
+          "is_primary": true,
+          "published_at": "2024-07-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_bb8f3da2b8343568",
+          "source_type": "government_registry",
+          "title": "СООО «Стил Манкиз Компани» (UNP 190656273) — State Register of Payers",
+          "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=190656273&charset=UTF-8&type=json"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Юрлицо Steel Monkeys («Стил Манкиз Компани») было ликвидировано летом 2024 года.",
+          "is_primary": false,
+          "published_at": "2025-01-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_64b4570f6e7d36a1",
+          "source_type": "industry_media",
+          "title": "Game over! In 2024 Belarus lost a game-industry veteran",
+          "url": "https://belmarket.by/index.php/news/a97aeb36-2764-4f7d-a035-b77dabea8eff"
+        }
+      ],
+      "id": "claim_d084c40d52beed93",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "The Belarus legal entity behind Steel Monkeys, СООО «Стил Манкиз Компани» (UNP 190656273), was dissolved on 18 July 2024.",
+      "status": "verified",
+      "subject_id": "company_5720bd185d4bcbb4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "PsyPro. Developer: Sector13Studio. Publisher: Sector13Studio. Download PSYPRO Demo.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de379fe976ff8d10",
+          "source_type": "official_store",
+          "title": "PsyPro on Steam",
+          "url": "https://store.steampowered.com/app/3999100/PsyPro"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "App 3999100 PsyPro; developer and publisher Sector13Studio; Windows game.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_59381b64a4a4736d",
+          "source_type": "industry_database",
+          "title": "PsyPro — SteamDB",
+          "url": "https://steamdb.info/app/3999100/info"
+        }
+      ],
+      "id": "claim_d7a98109175bf2c2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-16T01:03:33Z",
+      "reviewed_by": "codex-independent-evidence-reviewer-company-09",
+      "statement": "Sector13Studio develops and publishes PsyPro, a first-person psychological horror game with a public Steam demo.",
+      "status": "verified",
+      "subject_id": "company_ca421aeb2f891950",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "CONTACTS. INFO@FLYINGBEARS.BY. MINSK.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "HiddenLight от Flying Bears — покажем демку; 12–14 сентября 2025 года, Минск, проспект Победителей, 20/2.",
+          "is_primary": false,
+          "published_at": "2025-09-08T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_deb3c45208295e70",
+          "source_type": "conference",
+          "title": "HiddenLight by Flying Bears at GameExpo Minsk 2025",
+          "url": "https://t.me/s/gameexpominsk?before=2546"
+        }
+      ],
+      "id": "claim_db5677bdb3b6d2e9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Bears identifies Minsk as its studio location; GameExpo Minsk independently announced HiddenLight by Flying Bears for its September 2025 Minsk program.",
+      "status": "pending",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "HiddenLight is an adventure platformer. The Secret Project is still in development. Follow the news!",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_7661e80f9dfbf901",
+          "source_type": "official_website",
+          "title": "Flying Bears — Game Dev Studio",
+          "url": "https://flyingbears.studio/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "Стадия: в разработке. Разработчик: Flying Bears. Издатель: Flying Bears.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1351abd0200ccd8e",
+          "source_type": "industry_media",
+          "title": "HiddenLight — game overview",
+          "url": "https://mmo13.ru/games/114986_hiddenlight"
+        }
+      ],
+      "id": "claim_e4ab4c552b3fa0e0",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Flying Bears remains active: its site presents current projects and MMO13 independently lists HiddenLight as in development by the studio.",
+      "status": "pending",
+      "subject_id": "company_1c95f17db4888427",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "belarus_based_studio",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "ООО \"АПМ2 Студио\"; УНП 192817913; адрес: г. Минск, ул. Кульман, 9; статус: \"Действующий\".",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2678ec0d5a5a43c0",
+          "source_type": "government_registry",
+          "title": "ООО «АПМ2 Студио» (UNP 192817913) — State Register of Payers",
+          "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=192817913&charset=UTF-8&type=json"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "APM2 Studio — Minsk, Belarus. Мы — гейм-студия; активно развиваемся и пополняем команду.",
+          "is_primary": true,
+          "published_at": "2026-02-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_98168cf5e611208b",
+          "source_type": "official_website",
+          "title": "3D artist at APM2 Studio",
+          "url": "https://www.behance.net/joblist/217323/3D-artist"
+        },
+        {
+          "accessed_at": "2026-07-16T00:51:03Z",
+          "excerpt": "APM2 Studio (ООО «АПМ2 Студио»): занимается разработкой игр и мобильных приложений.",
+          "is_primary": false,
+          "published_at": "2019-04-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c3d599b1ab9a9be8",
+          "source_type": "industry_media",
+          "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+          "url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+        }
+      ],
+      "id": "claim_ffbb19b7bdabe3f1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "APM2 Studio is the Minsk company ООО «АПМ2 Студио» (UNP 192817913); a February 2026 studio job post and dev.by independently corroborate Minsk and the Belarus HTP link.",
+      "status": "pending",
+      "subject_id": "company_467e241fb829caa5",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Flying Bears Studio"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_db5677bdb3b6d2e9",
+        "claim_04a986b2c225a15e",
+        "claim_e4ab4c552b3fa0e0"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1c95f17db4888427",
+      "name": "Flying Bears",
+      "status": "active",
+      "updated_at": "2026-07-16T00:51:03Z",
+      "website": "https://flyingbears.studio/"
+    },
+    {
+      "aliases": [
+        "Storymode",
+        "Storymode LLC",
+        "ООО «СториМод»",
+        "MINDATEQ sp. z o.o."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_600aef5c4c0f1f3a",
+        "claim_59d2506b9ba1fbf3",
+        "claim_66df923115042543"
+      ],
+      "closed_at": null,
+      "company_type": "co_development",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2cc7271adc45a174",
+      "name": "StoryMode",
+      "status": "active",
+      "updated_at": "2026-07-16T00:51:03Z",
+      "website": "https://www.storymode.pro/"
+    },
+    {
+      "aliases": [
+        "APM2",
+        "ООО «АПМ2 Студио»"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_ffbb19b7bdabe3f1",
+        "claim_47516cebb237ca9a",
+        "claim_50eba7682dc08a06"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:51:03Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_467e241fb829caa5",
+      "name": "APM2 Studio",
+      "status": "active",
+      "updated_at": "2026-07-16T00:51:03Z",
+      "website": "https://apm2.studio/"
+    },
+    {
+      "aliases": [
+        "Steel Monkeys Ltd.",
+        "СООО «Стил Манкиз Компани»"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_c9568b2e8a7e13e2",
+        "claim_a0ea52e2307b472b",
+        "claim_d084c40d52beed93"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5720bd185d4bcbb4",
+      "name": "Steel Monkeys",
+      "status": "dissolved",
+      "updated_at": "2026-07-16T00:51:03Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Sector13",
+        "Sector13Studio",
+        "SECTOR 13"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_aaa02fbd2a1f5284",
+        "claim_d7a98109175bf2c2",
+        "claim_01a80ecc28930e30"
+      ],
+      "closed_at": null,
+      "company_type": "indie_team",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:51:03Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ca421aeb2f891950",
+      "name": "Sector 13 Studio",
+      "status": "active",
+      "updated_at": "2026-07-16T00:51:03Z",
+      "website": "https://sector13studio.com/en"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_0d10b08027e55e8a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-06-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "MINDATEQ | Rejestr.io",
+      "url": "https://rejestr.io/krs/911142/mindateq"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_1351abd0200ccd8e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "HiddenLight — game overview",
+      "url": "https://mmo13.ru/games/114986_hiddenlight"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_19cb5483f6a3cc1a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "ООО «СториМод» (UNP 193022562) — State Register of Payers",
+      "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=193022562&charset=UTF-8&type=json"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_20c918ac57e94468",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "MINDATEQ SP. Z O.O. — Internetowy Monitor Sądowy i Gospodarczy",
+      "url": "https://www.imsig.pl/krs/0000911142"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_2678ec0d5a5a43c0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "ООО «АПМ2 Студио» (UNP 192817913) — State Register of Payers",
+      "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=192817913&charset=UTF-8&type=json"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_3c43e62a0cc32121",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "APM2.Studio — Game Development Studio",
+      "url": "https://apm2.studio/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_3f0ac5b1fec714c6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+      "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_59381b64a4a4736d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "PsyPro — SteamDB",
+      "url": "https://steamdb.info/app/3999100/info"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_5ec47b8a9377b492",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "PSYPRO Demo (App 4400740) — SteamDB",
+      "url": "https://steamdb.info/app/4400740"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_64b4570f6e7d36a1",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-01-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Game over! In 2024 Belarus lost a game-industry veteran",
+      "url": "https://belmarket.by/index.php/news/a97aeb36-2764-4f7d-a035-b77dabea8eff"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_6d35ebd4e34c20ef",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-10-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "A4 Vlogger: idle simulator for iPhone",
+      "url": "https://a4-vlogger-idle-simulator.softonic.ru/iphone"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_7661e80f9dfbf901",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Flying Bears — Game Dev Studio",
+      "url": "https://flyingbears.studio/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_7a5a7ab4ebfaea73",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Storymode LLC — MobyGames",
+      "url": "https://www.mobygames.com/company/53772/storymode-llc"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_7d509879594afed5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "Privacy policy | Storymode",
+      "url": "https://www.storymode.pro/privacy-policy"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_98168cf5e611208b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-02-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "3D artist at APM2 Studio",
+      "url": "https://www.behance.net/joblist/217323/3D-artist"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_bb8f3da2b8343568",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-07-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "СООО «Стил Манкиз Компани» (UNP 190656273) — State Register of Payers",
+      "url": "https://grp.nalog.gov.by/api/grp-public/data?unp=190656273&charset=UTF-8&type=json"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_c3d599b1ab9a9be8",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-04-30T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Чем занимаются 56 компаний-новичков в ПВТ",
+      "url": "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_c57c37bcd63c927b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-11-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Belarusians are developing a game about medieval Polotsk",
+      "url": "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_cbaa5be7a8f8bb78",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "We are Sector 13 — an indie team from Belarus",
+      "url": "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_cfbe3d1af0181f1d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "StoryMode — Game Development and Co-Dev Studio",
+      "url": "https://www.storymode.pro/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_de379fe976ff8d10",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "PsyPro on Steam",
+      "url": "https://store.steampowered.com/app/3999100/PsyPro"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_deb3c45208295e70",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-08T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "conference",
+      "title": "HiddenLight by Flying Bears at GameExpo Minsk 2025",
+      "url": "https://t.me/s/gameexpominsk?before=2546"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_df11f7ca36b541b4",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-09-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "What 96 new Belarus HTP residents develop",
+      "url": "https://devby.io/news/what-do-new-htp-residents-do"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_fcddf0ea8d1b8035",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-06-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Steel Monkeys — душевный геймдев",
+      "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+    }
+  ]
+}

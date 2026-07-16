@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Проверяемый OSINT-каталог игр, компаний и специалистов с подтверждённой связью с Беларусью.">
+    <title>BY GameDev Registry — проверяемый OSINT-каталог</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">К каталогу</a>
+    <header class="masthead">
+      <nav class="nav shell" aria-label="Основная навигация">
+        <a class="brand" href="#top" aria-label="BY GameDev Registry">
+          <span class="brand-mark">BY</span>
+          <span>GameDev Registry</span>
+        </a>
+        <div class="nav-links">
+          <a href="#catalog">Каталог</a>
+          <a href="#methodology">Методология</a>
+          <a href="#downloads">Скачать</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero shell">
+        <div class="hero-copy">
+          <p class="eyebrow">OSINT-исследование · уровень доказательности A</p>
+          <h1>Белорусские корни<br>в игровой индустрии</h1>
+          <p class="lead">
+            Компании, игры и специалисты, чья связь с Беларусью подтверждена
+            публичными источниками и независимой проверкой.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalog">Открыть каталог</a>
+            <a class="button" href="./downloads/by-gamedev-registry-report.pdf">PDF-отчёт</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Состав подтверждённого каталога">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="core">
+            <span class="core-value" id="hero-total">190</span>
+            <span class="core-label">записей A</span>
+          </div>
+          <span class="satellite satellite-company">компании</span>
+          <span class="satellite satellite-game">игры</span>
+          <span class="satellite satellite-person">люди</span>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Ключевые показатели">
+        <div class="shell stats" id="summary-stats">
+          <div><strong>40</strong><span>компаний</span></div>
+          <div><strong>75</strong><span>игр</span></div>
+          <div><strong>75</strong><span>специалистов</span></div>
+          <div><strong>447</strong><span>источников</span></div>
+        </div>
+      </section>
+
+      <section class="catalog-section shell" id="catalog">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Проверенный набор</p>
+            <h2>Каталог</h2>
+          </div>
+          <p>
+            По умолчанию показаны только записи уровня A. Каждая карточка ведёт
+            к первичным или надёжным независимым источникам.
+          </p>
+        </div>
+
+        <div class="catalog-controls" aria-label="Фильтры каталога">
+          <div class="tabs" role="tablist" aria-label="Тип записи">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-view="companies">Компании</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-view="games">Игры</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-view="people">Специалисты</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-view="audit">Аудит</button>
+          </div>
+          <label class="search-field" for="catalog-search">
+            <span class="sr-only">Поиск</span>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.3-4.3m2.3-5.2A7.5 7.5 0 1 1 4 11.5a7.5 7.5 0 0 1 15 0Z"/></svg>
+            <input id="catalog-search" type="search" placeholder="Название, роль, платформа…" autocomplete="off">
+          </label>
+          <label class="select-field" for="connection-filter">
+            <span class="sr-only">Связь с Беларусью</span>
+            <select id="connection-filter">
+              <option value="all">Все типы связи</option>
+              <option value="BY-based">BY-based</option>
+              <option value="BY-origin">BY-origin</option>
+              <option value="BY-founded-abroad">BY-founded-abroad</option>
+              <option value="BY-connected">BY-connected</option>
+              <option value="confirmed">confirmed</option>
+              <option value="strong_connection">strong connection</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="results-meta">
+          <p id="results-count" aria-live="polite">Загрузка данных…</p>
+          <p class="legend"><span></span>A · verified</p>
+        </div>
+        <div class="catalog-grid" id="catalog-grid" aria-live="polite"></div>
+        <button class="button load-more" id="load-more" type="button" hidden>Показать ещё</button>
+      </section>
+
+      <section class="method-section" id="methodology">
+        <div class="shell method-grid">
+          <div>
+            <p class="eyebrow">Как читать результат</p>
+            <h2>Доказательство раньше вывода</h2>
+          </div>
+          <ol class="method-steps">
+            <li><span>01</span><div><h3>Публичный след</h3><p>Официальные сайты, магазины, интервью и отраслевые базы.</p></div></li>
+            <li><span>02</span><div><h3>Атомарный тезис</h3><p>Каждое утверждение хранится отдельно с URL и фрагментом.</p></div></li>
+            <li><span>03</span><div><h3>Независимое ревью</h3><p>Связь с Беларусью и авторство проверяются повторно.</p></div></li>
+            <li><span>04</span><div><h3>Публикация уровня A</h3><p>В витрину попадают только подтверждённые записи.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="downloads shell" id="downloads">
+        <div class="section-heading">
+          <div><p class="eyebrow">Передаваемый результат</p><h2>Скачать данные</h2></div>
+          <p>Три человекочитаемых формата и технический снимок для повторного анализа.</p>
+        </div>
+        <div class="download-grid">
+          <a class="download-card" href="./downloads/by-gamedev-registry.xlsx"><span>01</span><div><h3>Excel-книга</h3><p>Таблицы, фильтры, метрики и ссылки на источники.</p></div><b>↓ .xlsx</b></a>
+          <a class="download-card" href="./downloads/by-gamedev-registry-report.pdf"><span>02</span><div><h3>PDF-отчёт</h3><p>Краткая методология и полный подтверждённый каталог.</p></div><b>↓ .pdf</b></a>
+          <a class="download-card" href="./downloads/by-gamedev-registry.sqlite"><span>03</span><div><h3>SQLite-снимок</h3><p>Уровень A, claims и источники в запросном формате.</p></div><b>↓ .sqlite</b></a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="shell footer-inner">
+        <p>BY GameDev Registry · исследовательский OSINT-проект</p>
+        <p id="updated-at">Локальная сборка без API-запросов</p>
+      </div>
+    </footer>
+  </body>
+</html>

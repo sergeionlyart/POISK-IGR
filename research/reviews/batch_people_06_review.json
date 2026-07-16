@@ -1,0 +1,260 @@
+{
+  "id": "batch_people_06_review",
+  "source_sha256": "d9e4cd6efc50ea08f1b87f015b82237de26b86c4287751833727a033391cccc6",
+  "reviewer": "codex-independent-reviewer-people-06",
+  "reviewed_at": "2026-07-16T00:02:03Z",
+  "claims": [
+    {
+      "person": "Kiryl Krayushkin",
+      "claim_id": "kiryl-krayushkin-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://www.mobygames.com/game/129489/rival-wheels/credits/android/"
+      ],
+      "notes": "Официальное интервью Gameloft прямо описывает работу Kiryl Krayushkin геймдизайнером в Gameloft Minsk, а независимые титры MobyGames указывают вариант имени Kirill Krayushkin как Lead Game Designer Rival Wheels. Историческая формулировка соблюдена."
+    },
+    {
+      "person": "Kiryl Krayushkin",
+      "claim_id": "kiryl-krayushkin-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://www.mobygames.com/game/129489/rival-wheels/credits/android/"
+      ],
+      "notes": "Краюшкин от первого лица сообщает, что родился и вырос в Беларуси; Gameloft также связывает его с минской студией. MobyGames независимо помещает его кредит Lead Game Designer в секцию Gameloft Minsk, подтверждая person-specific профессиональную связь."
+    },
+    {
+      "person": "Nikolay Armonik",
+      "claim_id": "nikolay-armonik-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Авторский дневник Aterdux на Steam называет Николая Армоника техническим директором и разработчиком движка; MobyGames независимо подтверждает Technical Direction, Engine и Utilities Programming в титрах Legends of Eisenwald."
+    },
+    {
+      "person": "Nikolay Armonik",
+      "claim_id": "nikolay-armonik-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Steam-дневник и MobyGames независимо связывают Армоника с командой Aterdux, а ответ разработчика Steam прямо фиксирует Minsk, Belarus. RPG Codex подтверждает основание студии Армоником и белорусскую базу, но интервью не использовано одновременно как независимый secondary: независимую роль подтверждает MobyGames."
+    },
+    {
+      "person": "Denis Lomako",
+      "claim_id": "denis-lomako-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?fp=2&l=schinese",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Авторская дорожная карта Aterdux на Steam называет Дениса Ломако AI programmer; независимые титры MobyGames уточняют AI and Scenario Editor Programming. Личность и историческая роль совпадают."
+    },
+    {
+      "person": "Denis Lomako",
+      "claim_id": "denis-lomako-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?fp=2&l=schinese",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Steam и MobyGames person-specific связывают Ломако с командой Aterdux, а официальный ответ разработчика указывает Minsk, Belarus. RPG Codex подтверждает его соосновательство и белорусскую студию, но интервью трактуется как прямой источник, а независимую роль подтверждает MobyGames."
+    },
+    {
+      "person": "Ressa Schwarzwald",
+      "claim_id": "ressa-schwarzwald-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Дневник Aterdux прямо называет Ressa композитором и sound designer; MobyGames независимо подтверждает Sound Design, Sound Direction и Music в титрах Legends of Eisenwald."
+    },
+    {
+      "person": "Ressa Schwarzwald",
+      "claim_id": "ressa-schwarzwald-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Steam и MobyGames связывают Schwarzwald с командой Aterdux, а официальный ответ разработчика фиксирует базу команды в Минске. RPG Codex дополнительно называет её членом белорусской команды, но не считается одновременно независимым secondary; эту функцию выполняют титры MobyGames."
+    },
+    {
+      "person": "Victor Armonik",
+      "claim_id": "victor-armonik-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?fp=2&l=schinese",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Авторская дорожная карта Aterdux называет Victor Armonik писателем, а независимые титры MobyGames подтверждают Writing в Legends of Eisenwald."
+    },
+    {
+      "person": "Victor Armonik",
+      "claim_id": "victor-armonik-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710/?fp=2&l=schinese",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Steam и MobyGames person-specific помещают Армоника в команду Aterdux, а официальный ответ студии указывает Minsk, Belarus. RPG Codex подтверждает состав команды и белорусскую базу как прямое интервью; независимую проверку роли даёт MobyGames."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Авторский дневник Aterdux прямо называет Гончарова art director, а MobyGames независимо подтверждает Art Direction и Animation в титрах Legends of Eisenwald."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-belarus-connection-06",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Работа Гончарова в Aterdux и минская база команды хорошо подтверждены Steam и MobyGames. Однако составная часть о прежней должности lead animator в Wargaming присутствует только в прямом интервью CEO Aterdux на RPG Codex; независимого подтверждения этой части нет, поэтому полный тезис нельзя оставить на A."
+    },
+    {
+      "person": "Dmitry Byr",
+      "claim_id": "dmitry-byr-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "DTF прямо интервьюирует Дмитрия Быра как сооснователя Byril и описывает его разработку Sea Battle; независимый репортаж dev.by называет Быра одним из создателей студии и перечисляет созданные ими игры."
+    },
+    {
+      "person": "Dmitry Byr",
+      "claim_id": "dmitry-byr-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "В интервью DTF Быр описывает учёбу в БГУИР в Минске, возвращение в родной Дрогичин и последующую разработку игр; dev.by независимо указывает рождение в Дрогичине, учёбу и офис Byril в Минске. Все части исторического тезиса согласуются."
+    },
+    {
+      "person": "Denis Ilyushenko",
+      "claim_id": "denis-ilyushenko-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "DTF интервьюирует Дениса Ильюшенко как сооснователя Byril и участника разработки Sea Battle; dev.by независимо называет его одним из создателей студии и описывает совместное создание более десятка игр."
+    },
+    {
+      "person": "Denis Ilyushenko",
+      "claim_id": "denis-ilyushenko-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "Ильюшенко от первого лица описывает учёбу в Гомеле и последующую игровую работу в Минске; dev.by независимо указывает рождение в деревне Отор Гомельской области и офис Byril в Минске. Связь person-specific и исторически ограничена."
+    },
+    {
+      "person": "Ekaterina Pashkel",
+      "claim_id": "ekaterina-pashkel-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V",
+        "https://devby.io/news/igra-1917"
+      ],
+      "notes": "В интервью GoHa Пашкель прямо сообщает о соучредительстве Payara Games и работе геймдизайнером; dev.by независимо называет её автором и основательницей проекта 1917 студии «Пайара Геймз»."
+    },
+    {
+      "person": "Ekaterina Pashkel",
+      "claim_id": "ekaterina-pashkel-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V",
+        "https://devby.io/news/igra-1917"
+      ],
+      "notes": "GoHa представляет Payara Games как белорусскую геймдев-студию и person-specific связывает с ней Пашкель; dev.by независимо называет Екатерину белоруской, автором и основательницей проекта этой студии."
+    },
+    {
+      "person": "Alexander Bogdanov",
+      "claim_id": "alexander-bogdanov-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "App2Top прямо сообщает, что Александр Богданов возглавил Belka Games, а независимый материал dev.by называет его CEO той же студии. Даты 2018–2019 поддерживают строго историческую формулировку."
+    },
+    {
+      "person": "Alexander Bogdanov",
+      "claim_id": "alexander-bogdanov-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "Богданов от первого лица связывает свою руководящую работу в Belka с Минском; dev.by независимо идентифицирует Belka Games как белорусскую геймдев-студию и Богданова как CEO. Происхождение из этого не выводится."
+    },
+    {
+      "person": "Yuri Krasilnikov",
+      "claim_id": "yuri-krasilnikov-role-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "App2Top представляет Yuri Krasilnikov как Business Development Director Belka Games; dev.by независимо называет Юрия Красильникова VP по развитию бизнеса и директором по развитию. Исторический период 2017–2019 соблюдён."
+    },
+    {
+      "person": "Yuri Krasilnikov",
+      "claim_id": "yuri-krasilnikov-belarus-connection-06",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "App2Top person-specific связывает Красильникова с Belka Games и называет Минск исходной базой студии; dev.by независимо связывает его руководящую роль с белорусской геймдев-студией. Тезис не утверждает белорусское происхождение или текущую роль."
+    }
+  ]
+}

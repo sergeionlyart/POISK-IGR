@@ -1,0 +1,89 @@
+{
+  "id": "review-company-enrichment-06",
+  "source_sha256": "885a4767d995d4ffa8b60fe54200b15ca2370b70630c9d4cd07d6148eaaedfdc",
+  "reviewer": "independent-evidence-reviewer-06",
+  "reviewed_at": "2026-07-15T23:57:10Z",
+  "claims": [
+    {
+      "claim_id": "claim_82327ef482c9295a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?enddate=1771540472&feed=steam_community_announcements",
+        "https://nashaniva.com/en/388755"
+      ],
+      "notes": "Steam directly shows the public Tales of Meadows demo announcement on 19 February; Nasha Niva independently reports its February 2026 release and first-day use. The month-level operational-status statement is supported despite the sources differing by one day."
+    },
+    {
+      "claim_id": "claim_44d272d6cd7dd012",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945",
+        "https://www.crazygames.com/game/worm-hunt"
+      ],
+      "notes": "Google Play identifies Wild Spike as a multi-platform game developer and lists Worm Hunt. CrazyGames' article body credits Wild Spike, but the same live page and structured data identify Peaky Muzzle as developer; this unresolved attribution conflict blocks A."
+    },
+    {
+      "claim_id": "claim_cba40a6048b19b35",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en&id=neoviso",
+        "https://www.appbrain.com/appstore/vg-ar/ios-6738911898"
+      ],
+      "notes": "The official Google Play profile directly identifies neoviso as an application developer. AppBrain independently attributes VG AR to neoviso and records version 1.0.6 with a 13 March 2026 update, supporting operation through that date."
+    },
+    {
+      "claim_id": "claim_b87bbb64b4431e01",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://www.appbrain.com/app/idle-graffiti/com.flyingbears.idlegraffiti"
+      ],
+      "notes": "The official site reproduces MINSK and the .BY business email. The exact AppBrain page currently shows the developer name but leaves the Address field blank; the claimed Belarus address and excerpt cannot be reproduced, so independent geographic corroboration is incomplete."
+    },
+    {
+      "claim_id": "claim_234febad7f2a5382",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf",
+        "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+      ],
+      "notes": "Gameloft's reference document directly records creation of Gameloft LLC in Minsk, Belarus during 2015. The independent EY/EU4Business report identifies Gameloft in Minsk as an iOS/Android production studio."
+    },
+    {
+      "claim_id": "claim_b4ec7b33774ccb83",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://old.eu4business.eu/files/medias/ey_-_it_industry_in_belarus_2017_report.pdf"
+      ],
+      "notes": "EY/EU4Business proves a Minsk production studio using iOS and Android. Gameloft says Krayushkin joined Minsk as a game designer and later held roles up to studio creative director, but does not locate that leadership role in Minsk; the composite statement overstates the evidence."
+    },
+    {
+      "claim_id": "claim_269680d81b65f02d",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://app2top.ru/industry/gameloft-zakry-la-svoj-ofis-v-minske-poka-ne-podtverzhdeno-136644.html"
+      ],
+      "notes": "App2Top directly reports that Gameloft confirmed the Minsk-office closure in 2019. The official Gameloft article only says one employee moved from Minsk to Paris in 2019 and does not confirm closure or continuing inactivity, so the primary-plus-independent A pair is incomplete."
+    },
+    {
+      "claim_id": "claim_c9568b2e8a7e13e2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Founder Tim Dvoskin directly describes starting Steel Monkeys in the Belarus game-development context. KV.by independently reports visiting its Minsk office and directly records the company's move there from the United Kingdom."
+    },
+    {
+      "claim_id": "claim_c801bf1dfadeb0c4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Dvoskin directly confirms PC and mobile work and calls I, Gladiator the studio's first full-development-cycle title. KV.by independently describes Steel Monkeys' PC and console game development, completing the exact platform statement."
+    }
+  ]
+}

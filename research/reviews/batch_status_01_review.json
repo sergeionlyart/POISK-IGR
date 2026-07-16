@@ -1,0 +1,210 @@
+{
+  "id": "batch-status-01-independent-review-2026-07-15",
+  "source_sha256": "79a1100dd053c613be302a36184c9eb301689effc6eb5a7e4cd383918482f010",
+  "reviewer": "codex-independent-review-status-01",
+  "reviewed_at": "2026-07-15T21:17:49Z",
+  "claims": [
+    {
+      "claim_id": "claim_a23dd4b52ebc33bc",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and the only evidence is one undated official page; no independent reliable secondary source directly confirms current status."
+    },
+    {
+      "claim_id": "claim_10474b23e09e915f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and only one undated official source is supplied; an independent reliable secondary source is required for level A."
+    },
+    {
+      "claim_id": "claim_5d027a2b2e289789",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and the single official page does not establish a dated current status with an independent secondary source."
+    },
+    {
+      "claim_id": "claim_b30c95f81725f790",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; the sole supplementary company-social source cannot satisfy the required primary plus independent reliable-secondary mix."
+    },
+    {
+      "claim_id": "claim_e0f89b582cda4e74",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; one 2014 secondary article supports historical activity only and cannot establish status on 2026-07-15."
+    },
+    {
+      "claim_id": "claim_7cae27fb5ea336d4",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and only one undated official source is supplied; no independent current-status confirmation is present."
+    },
+    {
+      "claim_id": "claim_56b842e1a8fcf797",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/about/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "The official About page presents a continuing company and team; Google's dated 2026 publisher story independently describes current games and operations. Both exact evidence URLs were opened."
+    },
+    {
+      "claim_id": "claim_52cf002b6d4988d6",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.door407.com/eula",
+        "https://ixbt.games/news/2026/05/02/pervyi-million-i-dlinnoe-obnovlenie-avtory-rossiiskoi-rts-diplomacy-is-not-an-option-raskryli-prodazhi-i-pokazali-novyi-tizer.html"
+      ],
+      "notes": "Door 407's official EULA identifies its operating company and services; the independent May 2026 article directly reports the team's million sales and an upcoming update."
+    },
+    {
+      "claim_id": "claim_2625b76f2ed5f952",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; a Steam product page alone does not directly prove the developer's current organizational status or provide the required source mix."
+    },
+    {
+      "claim_id": "claim_9cd41def068a1054",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence B; two secondary reports are supplied but no primary source directly confirms dissolution, so level A cannot be assigned."
+    },
+    {
+      "claim_id": "claim_a3412e4c3ca50d7c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; a historical acquisition release does not establish the scoped Belarus entity's status on 2026-07-15."
+    },
+    {
+      "claim_id": "claim_9acbafdf1a776fa4",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; one industry-database page is insufficient and no primary current-status evidence is supplied."
+    },
+    {
+      "claim_id": "claim_8eb3e856acb0afbb",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and only one undated official page is supplied; an independent current-status source is missing."
+    },
+    {
+      "claim_id": "claim_b45d6cd0fc8d60db",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; the sole 2014 secondary article is historical and cannot establish current status in 2026."
+    },
+    {
+      "claim_id": "claim_2f23763bb3e80c00",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; a single job-board listing is supplementary evidence and lacks both a primary source and an independent reliable secondary confirmation."
+    },
+    {
+      "claim_id": "claim_905fb2e52bbe57bb",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349",
+        "https://news.zerkalo.io/amp/economics/100849.html"
+      ],
+      "notes": "The exact official URL now only states that the vacancy is closed, while the independent article dates to June 2025. No source directly confirms active status on 2026-07-15."
+    },
+    {
+      "claim_id": "claim_c9ef6e388ae322b0",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; the supplied secondary reports concern the 2019 closure rumor and lack primary evidence confirming the final legal or operational status."
+    },
+    {
+      "claim_id": "claim_4d8fa22db96946fe",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; one historical secondary article cannot establish the Minsk entity's current 2026 status."
+    },
+    {
+      "claim_id": "claim_dc97e8d2b7d3a9d4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://www.pocketgamer.biz/freeplay-talks-2bn-downloads-and-hybridcasuals-rapid-growth/"
+      ],
+      "notes": "FreePlay's official site is current through 2026 and presents active publishing, games, and hiring; PocketGamer independently reports active titles and a steady project stream."
+    },
+    {
+      "claim_id": "claim_430a28fc021d6497",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; the only evidence is an old interview and cannot prove current status on the review date."
+    },
+    {
+      "claim_id": "claim_d675d6692a252005",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; one undated official privacy page is not enough without an independent reliable current-status source."
+    },
+    {
+      "claim_id": "claim_cd87ba8698ee84a7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.guli-games.com/home",
+        "https://b2bhint.com/en/company/cy/guli-games-ltd--%CE%97%CE%95%20433833"
+      ],
+      "notes": "The official page presents ongoing development, a current team, jobs, and a scaling game; B2BHint independently lists GULI GAMES LTD as Active and not in liquidation on July 1, 2026."
+    },
+    {
+      "claim_id": "claim_1ae03de48b4b2465",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; a single company-social page is supplementary and does not meet the primary plus independent reliable-secondary requirement."
+    },
+    {
+      "claim_id": "claim_0f1f5de79e81d978",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.neskin.games/privacy-policy",
+        "https://companiesregistry.cy/company-details/neskin-games-cy-ltd-440784/"
+      ],
+      "notes": "The official policy directly identifies Neskin Games CY LTD as providing games and services; the independent registry page, updated July 12, 2026, explicitly states Active status."
+    },
+    {
+      "claim_id": "claim_d3ad3ac08ac408b0",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; one product-database page cannot directly establish the team's current organizational status or satisfy the source-mix requirement."
+    },
+    {
+      "claim_id": "claim_cd97601395d3369e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/about",
+        "https://rejestr.io/krs/911142/mindateq",
+        "https://www.imsig.pl/krs/0000911142",
+        "https://www.storymode.pro/privacy-policy"
+      ],
+      "notes": "Storymode's current site presents active services; its 2026 privacy policy maps storymode.pro to MINDATEQ. Current registry data and IMSIG directly state that MINDATEQ is active."
+    },
+    {
+      "claim_id": "claim_ac1829d8114e6f95",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C; the single partner press release is historical and cannot establish the studio's current status on 2026-07-15."
+    },
+    {
+      "claim_id": "claim_a15d1574e8e42d09",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingwhalegames.com/terms-of-use",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw",
+        "https://rejestr.io/krs/936630/flying-whale-games",
+        "https://lei.bloomberg.com/leis/view/894500UFZ2ZI2LPMDL84"
+      ],
+      "notes": "Official terms identify the legal entity; dev.by reports operations, Rejestr has current June 2026 data, and Bloomberg's fully corroborated LEI record explicitly lists the entity as ACTIVE."
+    },
+    {
+      "claim_id": "claim_a984cece027ed315",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw confidence C and only one undated official page is supplied; independent reliable current-status evidence is absent."
+    }
+  ]
+}

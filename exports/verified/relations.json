@@ -1,0 +1,1639 @@
+[
+  {
+    "claim_ids": [
+      "claim_fac5b1c5c32cb315"
+    ],
+    "company_id": "company_e313a591a726d08b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_023f91f16204a002",
+    "person_id": "person_1765ad07a7ba3601",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "CEO and managing director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-016-company-role"
+    ],
+    "company_id": "company_2d6d1fe5c4751f00",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_88f0f8619047e1a0",
+    "id": "relation_055290fa194c37df",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-023-company-role"
+    ],
+    "company_id": "company_bb3cbc2955dfa176",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_c4187ec1bb97250d",
+    "id": "relation_068710f6d5bd61de",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-017-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_d7e00446cb38e419",
+    "id": "relation_0d1cd23cc98223d7",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_3bb6cc55848ed097"
+    ],
+    "company_id": "company_915654d8b75509d1",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_0ffc55294a1386e3",
+    "person_id": "person_6d38e1839005290e",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "game designer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-013-company-role"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_8e01ff10892e386c",
+    "id": "relation_104e15631692382e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-012-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_d8f28c753045a82f",
+    "id": "relation_121d557e7334f237",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-007-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_c7e3fc2c075c3bf6",
+    "id": "relation_12b56d9eb468e7e7",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-027-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e152ee32777828fe",
+    "id": "relation_1641858cfd5264c9",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_0b99d4ff6a2f9703"
+    ],
+    "company_id": "company_26b9b5fae82f1e9f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_18784f8135609bdc",
+    "person_id": "person_dd16c524e940e517",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "developer, studio co-founder, programmer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-020-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_2f678d55e2c439d6",
+    "id": "relation_18f03177493bb975",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-006-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_833b98cb9d40224f",
+    "id": "relation_194850c4bebb9074",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-032-company-role"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e9edffd51f4fb5c4",
+    "id": "relation_1b47c47c5582bbd8",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-007-company-role"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_a253a2fa6e95a326",
+    "id": "relation_1b7548dc1c99867e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-014-company-role"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_c0e29cf09959d0aa",
+    "id": "relation_23e56d6ba1c37a70",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-004-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_868de90451b1f481",
+    "id": "relation_2414be094c596570",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-035-company-role"
+    ],
+    "company_id": "company_50eb4f2039ff7055",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_9628181f34504379",
+    "id": "relation_2723e308d023bb73",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-017-company-role"
+    ],
+    "company_id": "company_2d6d1fe5c4751f00",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_68c56abce0b3141a",
+    "id": "relation_28093bccd964e3d2",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_22849391a3dfa9c1"
+    ],
+    "company_id": "company_ab65a29871af7da7",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_296991c60fad765d",
+    "person_id": "person_96942610f9b58504",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and CEO",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-015-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_98e0ea5b9f2a7968",
+    "id": "relation_29fd4d7d6d0a89df",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-005-company-role"
+    ],
+    "company_id": "company_5e76350248f56108",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_3bcb3f927aa11e8c",
+    "id": "relation_2f0d0f354a916f12",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-009-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_39235ac5ee92be58",
+    "id": "relation_321b0f8e7206e6d5",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-008-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_58af33e642b7000f",
+    "id": "relation_34d796a5f8823ba6",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-019-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_727187a273375b5e",
+    "id": "relation_370415aff75dc756",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_1ae6d3118fd59977",
+      "claim_cd63d258ee24d48c"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_38c979a09c10e795",
+    "person_id": "person_f154f1302631804f",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_d7890f57595c0f99"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_391991c021bfc522",
+    "person_id": "person_bc2613bcaa0368c2",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and management-team member",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_14a7c9b01931f53a"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_3a59df00e204388b",
+    "person_id": "person_eed58865377966a3",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "art director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-022-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_2e389c4f2b2bdddb",
+    "id": "relation_3bab24b9775c7c84",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_5ab0853fc2bc9d99"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_3bcdc856909eed7e",
+    "person_id": "person_4e08ff8f134a6433",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "business-development director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-002-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_7b0a79ce4dea67a5",
+    "id": "relation_3c91327e698a0763",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_0b3b340e34a2be28"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_3ca14b3d8d6b6a34",
+    "person_id": "person_c00f6e43458a9891",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "CEO",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-037-company-role"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_4300952aa245e453",
+    "id": "relation_3ea60b2fd58376b6",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_4adad44e10acc4b5"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_3f3dc5b94682c8c9",
+    "person_id": "person_ba2e140efb044d34",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "technical director and engine programmer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_0cf1d4699ca1eae6"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_405acf012bd42ee8",
+    "person_id": "person_ff6f697c6884eba4",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "producer and lead producer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-001-company-role"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_207b13a62e33b798",
+    "id": "relation_4125673f5b9754f4",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_591ee04ba80fb613"
+    ],
+    "company_id": "company_b98fe15e6d8e36d8",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_44f29d70b69f52b1",
+    "person_id": "person_7b6eaa152d9a4165",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "game designer, idea author and level designer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-025-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_52096b0ddaa6f6e7",
+    "id": "relation_457ab18578b7a4df",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b03-006-company-role"
+    ],
+    "company_id": "company_50eb4f2039ff7055",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_0df450206b8b3dc6",
+    "id": "relation_49a5878951ad2036",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-030-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_ec6c9f9cb6e39486",
+    "id": "relation_4a3c16afeeaf8d95",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_684a75d47f9c0c08"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_4da5e386436561f3",
+    "person_id": "person_19f13505e489c80e",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "Chief Business Development Officer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_71cbaebb80b75741"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_5045e56e9635f1ad",
+    "person_id": "person_a4fe712adc85918a",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "World of Tanks rendering engineer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-028-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_9435969a1abee937",
+    "id": "relation_50eba3ea6f898af6",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-024-company-role"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_df7530dc00628574",
+    "id": "relation_5180605afc7fab1c",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_8653386506cf172c"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_52c04f5338c464d7",
+    "person_id": "person_e1f98a44bf73ad66",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "writer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_7e72a21f1a11d800"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_57c40309e1bbc7aa",
+    "person_id": "person_4de069c820a11b43",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "3D modeling and texturing artist",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-004-company-role"
+    ],
+    "company_id": "company_5e76350248f56108",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_c7aa7094e68a444c",
+    "id": "relation_58b474e13d595a3c",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-034-company-role"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_f65c65c96ff543be",
+    "id": "relation_5a516ad6a6965e1a",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-039-company-role"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_601df2de9270b5a9",
+    "id": "relation_5d6e326e468e1e2e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-007-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_5ce20563722e8138",
+    "id": "relation_5e6baccfa2fbf1a9",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-018-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_279a345cd549fc6b",
+    "id": "relation_5e713a9aa5ef6f2e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_4b8e2eb621a6d7c3"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_64c00014f3de5494",
+    "person_id": "person_6ca2630921aef42d",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "World of Tanks rendering team lead",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-014-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_66566ab1f8691e49",
+    "id": "relation_68b67e2a9ca36523",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-010-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e0dfaa1966f4b656",
+    "id": "relation_68d80339ac7541b6",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-018-company-role"
+    ],
+    "company_id": "company_26b9b5fae82f1e9f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_7cb33451fb4b85db",
+    "id": "relation_6bed8c187dc8d432",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_b7c8d5d8a82753f3"
+    ],
+    "company_id": "company_26b9b5fae82f1e9f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_7177d5572b3488c0",
+    "person_id": "person_309fccd50bf0b255",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder, lead developer, programmer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_09d40b90346c544c"
+    ],
+    "company_id": "company_32dafb7189ef112f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_744cb390d9b944ed",
+    "person_id": "person_3aae82f984a9628f",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and mobile-game developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_1fae334a87da131c"
+    ],
+    "company_id": "company_b98fe15e6d8e36d8",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_74e8a38a43647e56",
+    "person_id": "person_35df16dabef4a921",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "programmer and Belarusian-localization contributor",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_1518ef41fa14bb60"
+    ],
+    "company_id": "company_b98fe15e6d8e36d8",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_76174337cce2c477",
+    "person_id": "person_a1b4d4e0693529d7",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "creative producer and 2D artist",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_cddb8b5cd4c73eb7"
+    ],
+    "company_id": "company_4fa06bf6f4b83592",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_78d30a2fd25f9fcf",
+    "person_id": "person_8104c3feaa4f39c9",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder, producer, and game designer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-016-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_4b93ad057109f74d",
+    "id": "relation_7cdcd6f6b9531748",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_2c4e260340f3da0e"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_831149bac8ee648b",
+    "person_id": "person_51056402dd399814",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_c99f6b5afffe2ef3"
+    ],
+    "company_id": "company_e313a591a726d08b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_84a11e571ff69ae1",
+    "person_id": "person_d7916fc2426663b2",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-005-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e15eef7d8349aa2b",
+    "id": "relation_85c7d9e97d25c989",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_daba842cce4b06c0"
+    ],
+    "company_id": "company_627a47e43984b906",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_8b7e4d843f5219ac",
+    "person_id": "person_258a985249682c4f",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and game director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-011-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_a7accfa88ea4df07",
+    "id": "relation_93a5cb0f19b5a28e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_08d286da604a5c86"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_948ff8810073681f",
+    "person_id": "person_580d6340ff0c3dec",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "general manager, Wargaming Mobile Minsk",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-036-company-role"
+    ],
+    "company_id": "company_5720bd185d4bcbb4",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e9572110cac9ac1d",
+    "id": "relation_9608ae904a123ac6",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-013-company-role"
+    ],
+    "company_id": "company_9d0d1e25328a5c8b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_b4d410a02247f9fc",
+    "id": "relation_962d151ab58f02c4",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_badd2b02abeb89da"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_9977b9cc9ee229b2",
+    "person_id": "person_8172153cafa6bd01",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "AI and scenario-editor programmer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-023-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_8f256463f8f766a9",
+    "id": "relation_9acdf76113a9e47e",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_9fcc34d7d01846ea",
+      "claim_f6805f180da1c4b3"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_a0ceb243ca3fd3d6",
+    "person_id": "person_49e8ebddc952eb94",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-004-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_4a36802f8cd4aa42",
+    "id": "relation_a33b6dfae08b4349",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-031-company-role"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_7c6806d2d32d3cca",
+    "id": "relation_a356d200c0add86c",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_335626321ccf17ef"
+    ],
+    "company_id": "company_5e76350248f56108",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_a38525209d6cc4aa",
+    "person_id": "person_dae23355a2e87f17",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "CEO and studio leader",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-029-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_538af9391de89e6d",
+    "id": "relation_a4d0be3ad08e37f4",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-003-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_0274979d472cc2e7",
+    "id": "relation_a4faf828dc78c77b",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_13b0bba71cec2f40"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_a5224e9a55875cf2",
+    "person_id": "person_03060fbe0a57c277",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "mobile-products and development leader",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_894fd0f863b0bb38"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_a65fee7b617c532a",
+    "person_id": "person_3540c9f7511ebf6c",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_3110f8280cecc4aa"
+    ],
+    "company_id": "company_e313a591a726d08b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_a92927f7f6d5f900",
+    "person_id": "person_7ca4bf04089d989f",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and lead developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-021-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_b98a83eb9e9e1d49",
+    "id": "relation_ab4e40a46fa94143",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_3a39979c8948f7cb"
+    ],
+    "company_id": "company_32dafb7189ef112f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_b136772330c662fb",
+    "person_id": "person_a6e73251ddbb7897",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and mobile-game developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-002-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_cf5eba8d7c970979",
+    "id": "relation_b3c6b1a2f4b74660",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-002-company-role"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_14b2fb17aa8dacde",
+    "id": "relation_b5d4d2ad1cf90f27",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-022-company-role"
+    ],
+    "company_id": "company_bb3cbc2955dfa176",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_dc187e8d341eb9d8",
+    "id": "relation_b6c0820c72308a93",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-024-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_0b8877131e0b8002",
+    "id": "relation_ba22d0bd5970b7c9",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-001-company-role"
+    ],
+    "company_id": "company_c734009d4f0a4692",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_ba50f950cd236602",
+    "id": "relation_bd3018d42aa84223",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_bebd6d5a76d601f3"
+    ],
+    "company_id": "company_b98fe15e6d8e36d8",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_bded09609e7418cb",
+    "person_id": "person_9de80d9155854291",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "product manager and promotion contributor",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_97ced68e25e5651a"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_c346a60f65f09558",
+    "person_id": "person_563b228ef12db4db",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and CEO",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-005-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_97fc8e5efe462fb7",
+    "id": "relation_c4823a53cf177488",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_6f53ef10a38345b9"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_c985f9e62277741c",
+    "person_id": "person_2caed3341fb636b6",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "composer and sound designer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-033-company-role"
+    ],
+    "company_id": "company_2260e4a1bf2e9c99",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_05bf32639fae082c",
+    "id": "relation_cd03c98f4144b5ce",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_211d51006c040c10"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_ceeeaadfab78b7a6",
+    "person_id": "person_9e2ff63b8b3e132a",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "World of Tanks executive producer and publishing director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b04-006-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e40b7c2f7e525448",
+    "id": "relation_cfb8f8c5a380d7e8",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-015-company-role"
+    ],
+    "company_id": "company_2d6d1fe5c4751f00",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_9133e99dc0bd9673",
+    "id": "relation_d5bb1b7960cc2680",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-026-company-role"
+    ],
+    "company_id": "company_e95793b7a8beeffc",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_e81c0f5949cb8360",
+    "id": "relation_d8462fb2b7b936c3",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b03-004-company-role"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_8f30d84c298f7224",
+    "id": "relation_d8515f750a5b0ac5",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_c582a83652f8e78c"
+    ],
+    "company_id": "company_8e99d63261b891b3",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_d9f528bd95d5885f",
+    "person_id": "person_fe3d0c4d6bcfd458",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-009-company-role"
+    ],
+    "company_id": "company_4fa06bf6f4b83592",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_caf82720a75892c3",
+    "id": "relation_da7842d22a59975f",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-b02-035-company-role"
+    ],
+    "company_id": "company_5720bd185d4bcbb4",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_aaf669971bc8e087",
+    "id": "relation_db47b3ac8c4ee874",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_20a14abc0c15a07a"
+    ],
+    "company_id": "company_5f0be9e756b0e885",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_dc6234eb24ad2e6d",
+    "person_id": "person_2ce9b08f7938be73",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "game designer and scenario scripter",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_2699988267974305"
+    ],
+    "company_id": "company_d0a154b039b4a5f9",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_e4065590fdc671d5",
+    "person_id": "person_87f71f734f78a2d8",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_d880f5555ae5ab46"
+    ],
+    "company_id": "company_e313a591a726d08b",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_e7543b4ed68d28af",
+    "person_id": "person_1765ad07a7ba3601",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder and managing director",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_d2d63414286a0eed"
+    ],
+    "company_id": "company_ab65a29871af7da7",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_e7568a3a13a80725",
+    "person_id": "person_926874c62cf05110",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-010-company-role"
+    ],
+    "company_id": "company_4fa06bf6f4b83592",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_d973376eba07aa33",
+    "id": "relation_e792272fbba6fe46",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "game-006-company-role"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": "game_f233eca2347e3924",
+    "id": "relation_eb9a35f7176725ce",
+    "person_id": null,
+    "related_company_id": null,
+    "relation_type": "company_game",
+    "role": "developer_and_publisher",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_b2fe11491742aa28"
+    ],
+    "company_id": "company_b98bdd00ef176eea",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_ee4ea8cb7d555837",
+    "person_id": "person_d98d2e6af9d51ab8",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "CEO",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_b54d1e501331b712"
+    ],
+    "company_id": "company_6faa8ce48dba930f",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_f4c9f3d96e261ecb",
+    "person_id": "person_a5ba94e1dbb83943",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "CEO",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_b7cab6c93c9a8755"
+    ],
+    "company_id": "company_bb3cbc2955dfa176",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_f63c2f50b0a4ac7c",
+    "person_id": "person_14e601f876fcc43c",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "founder and indie developer",
+    "started_at": null
+  },
+  {
+    "claim_ids": [
+      "claim_2a974a6925b55271"
+    ],
+    "company_id": "company_627a47e43984b906",
+    "confidence": "A",
+    "ended_at": null,
+    "game_id": null,
+    "id": "relation_fcb73b51035c0f97",
+    "person_id": "person_18326b365284e0a7",
+    "related_company_id": null,
+    "relation_type": "person_company",
+    "role": "co-founder",
+    "started_at": null
+  }
+]

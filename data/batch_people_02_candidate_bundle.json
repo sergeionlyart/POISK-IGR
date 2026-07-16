@@ -1,0 +1,4193 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead game designer at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Minsk",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_75a86853def1c908",
+          "source_type": "professional_profile",
+          "title": "Aleksandr Shevadzutski - Guli GAMES | LinkedIn",
+          "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University of Culture and Arts",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_75a86853def1c908",
+          "source_type": "professional_profile",
+          "title": "Aleksandr Shevadzutski - Guli GAMES | LinkedIn",
+          "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+        }
+      ],
+      "id": "aleksandr-shevadzutski-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Shevadzutski worked for Guli Games in Minsk and studied at Belarusian State University of Culture and Arts.",
+      "status": "pending",
+      "subject_id": "person_688bc05c3632e11f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead game designer at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Minsk",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_75a86853def1c908",
+          "source_type": "professional_profile",
+          "title": "Aleksandr Shevadzutski - Guli GAMES | LinkedIn",
+          "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "founded in 2020 by Lead Game Designer Aleksandr (Sasha) Shevadzutski",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "aleksandr-shevadzutski-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aleksandr Shevadzutski co-founded Guli Games and served as its lead game designer.",
+      "status": "pending",
+      "subject_id": "person_688bc05c3632e11f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder and programmer; developer of Basement",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Alexander Degtyarev – Programmer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "It was the first real-world Ludum gathering in Minsk, which we organised",
+          "is_primary": false,
+          "published_at": "2015-02-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_49d3be49cc7b9ee6",
+          "source_type": "industry_media",
+          "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+          "url": "https://www.gamesradar.com/indie-game-week"
+        }
+      ],
+      "id": "alexander-degtyarev-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Degtyarev worked with the Minsk-based Halfbus team and helped organize Basement's originating Ludum gathering in Minsk.",
+      "status": "pending",
+      "subject_id": "person_dd16c524e940e517",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder and programmer; developer of Basement",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Halfbus - Developer / Studio Co-founder",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bf43c2f1e77506eb",
+          "source_type": "professional_profile",
+          "title": "Alexander Degtyarev | CV",
+          "url": "https://xdegtyarev.com/cv"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "explains programmer Alexander Degtyarev regarding the game’s origins",
+          "is_primary": false,
+          "published_at": "2015-02-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_49d3be49cc7b9ee6",
+          "source_type": "industry_media",
+          "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+          "url": "https://www.gamesradar.com/indie-game-week"
+        }
+      ],
+      "id": "alexander-degtyarev-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Degtyarev co-founded Halfbus and developed Basement as a programmer.",
+      "status": "pending",
+      "subject_id": "person_dd16c524e940e517",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Monetization designer at Guli Games working on Fablewood LiveOps",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University of Informatics and Radioelectronics 2016 - 2020",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a0c987641a45c2ab",
+          "source_type": "professional_profile",
+          "title": "Alexey Gusarov - Guli Games Ltd | LinkedIn",
+          "url": "https://pl.linkedin.com/in/alexey-gusarov-968643155/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Minsk, Belarus / Kyiv, Ukraine",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a0c987641a45c2ab",
+          "source_type": "professional_profile",
+          "title": "Alexey Gusarov - Guli Games Ltd | LinkedIn",
+          "url": "https://pl.linkedin.com/in/alexey-gusarov-968643155/en"
+        }
+      ],
+      "id": "alexey-gusarov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gusarov studied at BSUIR and lists prior professional experience in Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_1c03192a979e4034",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Monetization designer at Guli Games working on Fablewood LiveOps",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Alexey Gusarov is a Monetization Designer at Guli Games",
+          "is_primary": true,
+          "published_at": "2025-09-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_818f78879ba8b153",
+          "source_type": "founder_interview",
+          "title": "Guli Games scales LiveOps monetization and reaches 28K DAU with Balancy",
+          "url": "https://balancy.co/blog/2025/09/18/guli-games-scales-liveops-monetization-and-reaches-28k-dau-with-balancy"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Calendar offers in Fablewood",
+          "is_primary": true,
+          "published_at": "2025-09-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_818f78879ba8b153",
+          "source_type": "founder_interview",
+          "title": "Guli Games scales LiveOps monetization and reaches 28K DAU with Balancy",
+          "url": "https://balancy.co/blog/2025/09/18/guli-games-scales-liveops-monetization-and-reaches-28k-dau-with-balancy"
+        }
+      ],
+      "id": "alexey-gusarov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexey Gusarov is a monetization designer at Guli Games working on Fablewood's LiveOps.",
+      "status": "pending",
+      "subject_id": "person_1c03192a979e4034",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f4ea4916e377b09d",
+          "source_type": "professional_profile",
+          "title": "Artem Hodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belaruski Dziarzhauny Universitet 2006 - 2011",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f4ea4916e377b09d",
+          "source_type": "professional_profile",
+          "title": "Artem Hodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+        }
+      ],
+      "id": "artem-hodas-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Hodas lists Belarus as his location and studied at Belaruski Dziarzhauny Universitet from 2006 to 2011.",
+      "status": "pending",
+      "subject_id": "person_5fc6c6d66a9cb130",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f4ea4916e377b09d",
+          "source_type": "professional_profile",
+          "title": "Artem Hodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "and CEO Artem Hodas",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "artem-hodas-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Artem Hodas co-founded Guli Games and serves as its CEO.",
+      "status": "pending",
+      "subject_id": "person_5fc6c6d66a9cb130",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "StoryMode",
+        "origin_claim_id": "pavel-baslak-role",
+        "period": "current in the cited public sources",
+        "raw_confidence": "A",
+        "role": "CEO and studio leader"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Leading Storymode - Game Devlopment Studio of 42 people",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_95711bdcfc57d2eb",
+          "source_type": "professional_profile",
+          "title": "Pavel Baslak - Storymode LLC | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavel-baslak-82355966"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Pavel Baslak CEO",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e9ea106f67f4579",
+          "source_type": "industry_database",
+          "title": "Storymode в Минске",
+          "url": "https://companies.devby.io/storymode"
+        }
+      ],
+      "id": "claim_02530af7fa323271",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pavel Baslak leads Storymode and is publicly listed as its CEO.",
+      "status": "pending",
+      "subject_id": "relation_b6f5f415f6f7328b",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Halfbus",
+        "origin_claim_id": "alexander-degtyarev-role",
+        "period": "2014–2019; later maintenance mode",
+        "raw_confidence": "A",
+        "role": "developer, studio co-founder, programmer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Halfbus - Developer / Studio Co-founder",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bf43c2f1e77506eb",
+          "source_type": "professional_profile",
+          "title": "Alexander Degtyarev | CV",
+          "url": "https://xdegtyarev.com/cv"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "explains programmer Alexander Degtyarev regarding the game’s origins",
+          "is_primary": false,
+          "published_at": "2015-02-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_49d3be49cc7b9ee6",
+          "source_type": "industry_media",
+          "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+          "url": "https://www.gamesradar.com/indie-game-week"
+        }
+      ],
+      "id": "claim_0b99d4ff6a2f9703",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Degtyarev co-founded Halfbus and developed Basement as a programmer.",
+      "status": "pending",
+      "subject_id": "relation_18784f8135609bdc",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "yuliya-medvedeva-role",
+        "period": "current in the cited public profile",
+        "raw_confidence": "C",
+        "role": "3D artist"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "3D Artist with over 5 years",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        }
+      ],
+      "id": "claim_1650f055835d8e39",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yuliya Medvedeva identifies as a 3D artist and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "relation_4a91f7d3f01960c7",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "uladzislau-kachanovich-role",
+        "period": "current in the cited public profile",
+        "raw_confidence": "C",
+        "role": "Unity developer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Unity developer with 5 years of commercial experience",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        }
+      ],
+      "id": "claim_1908dbc04938aed0",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Uladzislau Kachanovich identifies as a Unity developer and lists Guli Games in his experience.",
+      "status": "pending",
+      "subject_id": "relation_16bdc7a3274c76b0",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "alexey-gusarov-role",
+        "period": "current in the 2025 cited source",
+        "raw_confidence": "C",
+        "role": "monetization designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Alexey Gusarov is a Monetization Designer at Guli Games",
+          "is_primary": true,
+          "published_at": "2025-09-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_818f78879ba8b153",
+          "source_type": "founder_interview",
+          "title": "Guli Games scales LiveOps monetization and reaches 28K DAU with Balancy",
+          "url": "https://balancy.co/blog/2025/09/18/guli-games-scales-liveops-monetization-and-reaches-28k-dau-with-balancy"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Calendar offers in Fablewood",
+          "is_primary": true,
+          "published_at": "2025-09-18T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_818f78879ba8b153",
+          "source_type": "founder_interview",
+          "title": "Guli Games scales LiveOps monetization and reaches 28K DAU with Balancy",
+          "url": "https://balancy.co/blog/2025/09/18/guli-games-scales-liveops-monetization-and-reaches-28k-dau-with-balancy"
+        }
+      ],
+      "id": "claim_1a85661b0cc4cf2c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexey Gusarov is a monetization designer at Guli Games working on Fablewood's LiveOps.",
+      "status": "pending",
+      "subject_id": "relation_cb78d692aad930b5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Halfbus",
+        "origin_claim_id": "vadim-kovtun-role",
+        "period": "2014–2019",
+        "raw_confidence": "C",
+        "role": "co-founder, creative producer, artist, game designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-founder, Creative Producer, Artist, Gamedesigner",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2dd913d8cb648e6a",
+          "source_type": "professional_profile",
+          "title": "Vadim Kovtun - Resume",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Vadim Kovtun - Artist/Game designer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        }
+      ],
+      "id": "claim_1f3cfc2b7edc5c68",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vadim Kovtun co-founded Halfbus and worked on Basement as creative producer, artist, and game designer.",
+      "status": "pending",
+      "subject_id": "relation_3c47a8893a6e34a7",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "aleksandr-shevadzutski-role",
+        "period": "since 2020 in the cited sources",
+        "raw_confidence": "C",
+        "role": "co-founder and lead game designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Minsk",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_75a86853def1c908",
+          "source_type": "professional_profile",
+          "title": "Aleksandr Shevadzutski - Guli GAMES | LinkedIn",
+          "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "founded in 2020 by Lead Game Designer Aleksandr (Sasha) Shevadzutski",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "claim_27fce1bd4d5c0836",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aleksandr Shevadzutski co-founded Guli Games and served as its lead game designer.",
+      "status": "pending",
+      "subject_id": "relation_61f6427141406fa7",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "diana-znaydyuk-role",
+        "period": "listed in the cited public profile",
+        "raw_confidence": "C",
+        "role": "narrative designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Мой опыт работы Нарративным Дизайнером включает",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        }
+      ],
+      "id": "claim_40012f1ff362a3b9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Diana Znaydyuk identifies as a narrative designer and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "relation_8d33ba0d73e28336",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Alis Games",
+        "origin_claim_id": "denis-voykhansky-role",
+        "period": "documented in 2014",
+        "raw_confidence": "C",
+        "role": "head of the Minsk studio"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_41ad7069614a886f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Denis Voykhansky led Alis Games' Minsk studio.",
+      "status": "pending",
+      "subject_id": "relation_ab9fdbde5d90f2c5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Flying Whale Games",
+        "origin_claim_id": "roman-artyomov-role",
+        "period": "current in the cited public profile",
+        "raw_confidence": "C",
+        "role": "art director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "working as an art director in Flying Whale Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5fd1fc495e88c49b",
+          "source_type": "professional_profile",
+          "title": "Roman Artyomov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+        }
+      ],
+      "id": "claim_428caf8af38cf562",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Roman Artyomov publicly identifies as an art director at Flying Whale Games and associates his work with CowLifters.",
+      "status": "pending",
+      "subject_id": "relation_1cc1dda1a7b9e271",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Flying Whale Games",
+        "origin_claim_id": "dmitri-molchanov-role",
+        "period": "current in the 2025 cited sources",
+        "raw_confidence": "A",
+        "role": "CEO and co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "CEO and Founder of Flying Whale Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8740ef974592bda6",
+          "source_type": "professional_profile",
+          "title": "Dmitri Molchanov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Molchanov is the CEO and co-founder of game development studio Flying Whale Games",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        }
+      ],
+      "id": "claim_5dcf6d5b26281d7f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitri Molchanov is the CEO and co-founder of Flying Whale Games.",
+      "status": "pending",
+      "subject_id": "relation_27935fe1c4278fdf",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "victoria-kazantseva-role",
+        "period": "current in the cited public profile",
+        "raw_confidence": "C",
+        "role": "project manager"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Project Manager with over 6 years of experience",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        }
+      ],
+      "id": "claim_656582a3803b8a5a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Victoria Kazantseva identifies as a project manager and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "relation_2285eaf72711b731",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "marina-khodas-role",
+        "period": "listed in the cited public sources",
+        "raw_confidence": "C",
+        "role": "HR and official company representative"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Официальные представители Марина Ходас HR",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2c25c440b0b3062a",
+          "source_type": "industry_database",
+          "title": "Guli GAMES в Минске",
+          "url": "https://companies.devby.io/guli-games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_20501cf468c7445c",
+          "source_type": "professional_profile",
+          "title": "Marina Khodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+        }
+      ],
+      "id": "claim_86f8e3911aa4097e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Marina Khodas is publicly listed as Guli Games' HR representative.",
+      "status": "pending",
+      "subject_id": "relation_35d91be80d590385",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "game": "Legendale",
+        "origin_claim_id": "dorzhgotov-bum-erdenehiyn-role",
+        "raw_confidence": "C",
+        "role": "art-director/co-founder relation; public profile lists the project"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Art Director / Co-Founder Guli Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9c1118ce9b594d38",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-Founder and Art Director focused on building game products",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_99d333784baffc27",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Guli GAMES | LinkedIn",
+          "url": "https://cy.linkedin.com/in/dorzhgotov-bum-erdenehiyn-0b25b951/en"
+        }
+      ],
+      "id": "claim_8cf5716d76d0d655",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "authorship",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dorzhgotov Bum-Erdenehiyn is a co-founder and art director at Guli Games.",
+      "status": "pending",
+      "subject_id": "relation_4a62529094366a49",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Neskin Games",
+        "origin_claim_id": "valentin-merzlikin-role",
+        "period": "since 2011 in the cited historical sources",
+        "raw_confidence": "B",
+        "role": "co-founder and producer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "У Neskin Games два фаундера (Сергей Нескин и Валентин Мерзликин)",
+          "is_primary": false,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "industry_media",
+          "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Neskin is a small indie team founded in 2011 by Sergey Neskin and Valentin Merzlikin",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2260aa1ba50e9fb2",
+          "source_type": "industry_media",
+          "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+          "url": "https://wnhub.io/news/other/item-17547"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Valentin Merzlikin, producer of NeskinSoft (Belarus)",
+          "is_primary": false,
+          "published_at": "2012-03-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a3c149855869432d",
+          "source_type": "industry_media",
+          "title": "Expectations from the new iPad (author of the game Democracy)",
+          "url": "https://wnhub.io/news/other/item-5176"
+        }
+      ],
+      "id": "claim_8eca664e7bf1088d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Valentin Merzlikin co-founded Neskin Games and was publicly identified as a NeskinSoft producer.",
+      "status": "pending",
+      "subject_id": "relation_3dd96a9a5a5ff11c",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "game": "CowLifters",
+        "origin_claim_id": "roman-artyomov-role",
+        "raw_confidence": "C",
+        "role": "art-director relation documented by the public profile"
+      },
+      "claim_type": "authorship",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "working as an art director in Flying Whale Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5fd1fc495e88c49b",
+          "source_type": "professional_profile",
+          "title": "Roman Artyomov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+        }
+      ],
+      "id": "claim_99a66bf504b23a67",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "authorship",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Roman Artyomov publicly identifies as an art director at Flying Whale Games and associates his work with CowLifters.",
+      "status": "pending",
+      "subject_id": "relation_cf370f7a6b036539",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "dorzhgotov-bum-erdenehiyn-role",
+        "period": "current in the cited public profiles",
+        "raw_confidence": "C",
+        "role": "co-founder and art director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Art Director / Co-Founder Guli Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9c1118ce9b594d38",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-Founder and Art Director focused on building game products",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_99d333784baffc27",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Guli GAMES | LinkedIn",
+          "url": "https://cy.linkedin.com/in/dorzhgotov-bum-erdenehiyn-0b25b951/en"
+        }
+      ],
+      "id": "claim_9c611f20e38c09e7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dorzhgotov Bum-Erdenehiyn is a co-founder and art director at Guli Games.",
+      "status": "pending",
+      "subject_id": "relation_e9d59310dce5e2e8",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Halfbus",
+        "origin_claim_id": "dmitry-minsky-role",
+        "period": "since 2013/2014 in the cited historical sources",
+        "raw_confidence": "A",
+        "role": "co-founder, lead developer, programmer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Minsky – Programmer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Дмитрий Минский, сооснователь и ведущий разработчик HalfBus Studio",
+          "is_primary": false,
+          "published_at": "2015-02-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5806e08fbf993cb",
+          "source_type": "industry_media",
+          "title": "Дмитрий Минский: «Пора сломать схему «быстренько и плохонько»",
+          "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+        }
+      ],
+      "id": "claim_b7c8d5d8a82753f3",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitry Minsky co-founded Halfbus and served as a lead developer and programmer.",
+      "status": "pending",
+      "subject_id": "relation_7177d5572b3488c0",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Pozirk Games",
+        "origin_claim_id": "igor-lukyanov-role",
+        "period": "since 2005",
+        "raw_confidence": "A",
+        "role": "founder and indie developer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The company is very small, just ~1½ people, and includes me, Igor Lukyanov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d4ad21211a96b5f4",
+          "source_type": "official_website",
+          "title": "About – Pozirk Games",
+          "url": "https://www.pozirk.com/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Igor Lukyanov, Founder",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_b7cab6c93c9a8755",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Lukyanov founded Pozirk Games and develops its casual-game portfolio.",
+      "status": "pending",
+      "subject_id": "relation_f63c2f50b0a4ac7c",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Guli Games",
+        "origin_claim_id": "artem-hodas-role",
+        "period": "since 2020 in the cited sources",
+        "raw_confidence": "C",
+        "role": "co-founder and CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f4ea4916e377b09d",
+          "source_type": "professional_profile",
+          "title": "Artem Hodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "and CEO Artem Hodas",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies — December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "claim_c220a03bda033a60",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Artem Hodas co-founded Guli Games and serves as its CEO.",
+      "status": "pending",
+      "subject_id": "relation_250d6aa00f5eed7c",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Neskin Games",
+        "origin_claim_id": "sergey-neskin-role",
+        "period": "since 2011",
+        "raw_confidence": "A",
+        "role": "co-founder and CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-founder and CEO of Neskin Games, creator of Evermerge and a product leader",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de0245602e2f8141",
+          "source_type": "professional_profile",
+          "title": "Sergey Neskin - Neskin Games | LinkedIn",
+          "url": "https://cy.linkedin.com/in/sergey-neskin-4aa85141"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "dev.by поговорил с сооснователем и CEO компании Сергеем Нескиным",
+          "is_primary": false,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "industry_media",
+          "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        }
+      ],
+      "id": "claim_c96616d91dbbd0ab",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Neskin co-founded Neskin Games and serves as its CEO and product leader.",
+      "status": "pending",
+      "subject_id": "relation_a345d61384c84b25",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Eon Games",
+        "origin_claim_id": "konstantin-mironovich-role",
+        "period": "God of Light development, 2013–2014 in the cited profile",
+        "raw_confidence": "A",
+        "role": "credited Eon Games team member"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "God of Light Apr 2013 - Jan 2014",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c47b0e204c44ef3e",
+          "source_type": "professional_profile",
+          "title": "Konstantin Mironovich - Playonika | LinkedIn",
+          "url": "https://by.linkedin.com/in/kmir"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "God of Light 2014 Eon Games Team",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1e5b74257181c30a",
+          "source_type": "industry_database",
+          "title": "Konstantin Mironovich - MobyGames",
+          "url": "https://www.mobygames.com/person/26670/konstantin-mironovich"
+        }
+      ],
+      "id": "claim_cf7a564d7c2f92ef",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Konstantin Mironovich is credited as an Eon Games team member on God of Light.",
+      "status": "pending",
+      "subject_id": "relation_d1b61784ecfbb8a1",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Head of Alis Games' Minsk studio",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "denis-voykhansky-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Voykhansky's leadership work at Alis Games was directly documented in Minsk.",
+      "status": "pending",
+      "subject_id": "person_7cf41eaff2777f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Head of Alis Games' Minsk studio",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Глава минской студии Alis Games Денис Войханский",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "denis-voykhansky-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Denis Voykhansky led Alis Games' Minsk studio.",
+      "status": "pending",
+      "subject_id": "person_7cf41eaff2777f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Narrative designer associated with Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Minsk, Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University 2007 - 2012",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        }
+      ],
+      "id": "diana-znaydyuk-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Znaydyuk lists Minsk, Belarus as her location and studied at Belarusian State University.",
+      "status": "pending",
+      "subject_id": "person_cedb16f2ce2790ca",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Narrative designer associated with Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Мой опыт работы Нарративным Дизайнером включает",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6eecfd3cc76ade69",
+          "source_type": "professional_profile",
+          "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        }
+      ],
+      "id": "diana-znaydyuk-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Diana Znaydyuk identifies as a narrative designer and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "person_cedb16f2ce2790ca",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and co-founder of Flying Whale Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "graduated from the first class of virtual environment design at the Institute of Modern Knowledge in Minsk",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Студию основали еще в Беларуси, но были вынуждены перебраться в Польшу",
+          "is_primary": false,
+          "published_at": "2025-11-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4866765e3d1f583c",
+          "source_type": "industry_media",
+          "title": "Спасти коров от инопланетян. Беларусы открыли во Вроцлаве студию «казуалок»",
+          "url": "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave"
+        }
+      ],
+      "id": "dmitri-molchanov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Molchanov graduated from a game-focused program in Minsk and co-founded Flying Whale Games in Belarus.",
+      "status": "pending",
+      "subject_id": "person_f17ee51c298fbd61",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and co-founder of Flying Whale Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "CEO and Founder of Flying Whale Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8740ef974592bda6",
+          "source_type": "professional_profile",
+          "title": "Dmitri Molchanov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Molchanov is the CEO and co-founder of game development studio Flying Whale Games",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        }
+      ],
+      "id": "dmitri-molchanov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitri Molchanov is the CEO and co-founder of Flying Whale Games.",
+      "status": "pending",
+      "subject_id": "person_f17ee51c298fbd61",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead developer at Halfbus; programmer on Basement",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer: Halfbus; Based in Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "А потом в минском коворкинге случился Ludum Dare",
+          "is_primary": false,
+          "published_at": "2015-02-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5806e08fbf993cb",
+          "source_type": "industry_media",
+          "title": "Дмитрий Минский: «Пора сломать схему «быстренько и плохонько»",
+          "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+        }
+      ],
+      "id": "dmitry-minsky-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Minsky worked with Halfbus's core team in Minsk and described the team's Minsk coworking origins.",
+      "status": "pending",
+      "subject_id": "person_309fccd50bf0b255",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead developer at Halfbus; programmer on Basement",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Minsky – Programmer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Дмитрий Минский, сооснователь и ведущий разработчик HalfBus Studio",
+          "is_primary": false,
+          "published_at": "2015-02-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5806e08fbf993cb",
+          "source_type": "industry_media",
+          "title": "Дмитрий Минский: «Пора сломать схему «быстренько и плохонько»",
+          "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+        }
+      ],
+      "id": "dmitry-minsky-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitry Minsky co-founded Halfbus and served as a lead developer and programmer.",
+      "status": "pending",
+      "subject_id": "person_309fccd50bf0b255",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and art director at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-Founder DrawCoin Creative - Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9c1118ce9b594d38",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "2D Artist Nival Networks - Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9c1118ce9b594d38",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        }
+      ],
+      "id": "dorzhgotov-bum-erdenehiyn-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Bum-Erdenehiyn co-founded a studio in Belarus and worked as a 2D artist at Nival Networks in Minsk.",
+      "status": "pending",
+      "subject_id": "person_725350ebf87aaaff",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and art director at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Art Director / Co-Founder Guli Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_9c1118ce9b594d38",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-Founder and Art Director focused on building game products",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_99d333784baffc27",
+          "source_type": "professional_profile",
+          "title": "Dorzhgotov Bum-Erdenehiyn - Guli GAMES | LinkedIn",
+          "url": "https://cy.linkedin.com/in/dorzhgotov-bum-erdenehiyn-0b25b951/en"
+        }
+      ],
+      "id": "dorzhgotov-bum-erdenehiyn-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dorzhgotov Bum-Erdenehiyn is a co-founder and art director at Guli Games.",
+      "status": "pending",
+      "subject_id": "person_725350ebf87aaaff",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and indie developer of Pozirk Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "while still studying computer science in Belarus and holding down a job, Igor struck out on his own",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "а в Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "igor-lukyanov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Lukyanov created Pozirk while studying computer science in Belarus and was later documented working from Horki.",
+      "status": "pending",
+      "subject_id": "person_14e601f876fcc43c",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and indie developer of Pozirk Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The company is very small, just ~1½ people, and includes me, Igor Lukyanov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d4ad21211a96b5f4",
+          "source_type": "official_website",
+          "title": "About – Pozirk Games",
+          "url": "https://www.pozirk.com/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Igor Lukyanov, Founder",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "other_public",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "единственный штатный сотрудник Pozirk Games Игорь Лукьянов",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски: не танками едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "igor-lukyanov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Igor Lukyanov founded Pozirk Games and develops its casual-game portfolio.",
+      "status": "pending",
+      "subject_id": "person_14e601f876fcc43c",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Game developer credited as part of the Eon Games team on God of Light",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c47b0e204c44ef3e",
+          "source_type": "professional_profile",
+          "title": "Konstantin Mironovich - Playonika | LinkedIn",
+          "url": "https://by.linkedin.com/in/kmir"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian National Technical University 2010 - 2016",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c47b0e204c44ef3e",
+          "source_type": "professional_profile",
+          "title": "Konstantin Mironovich - Playonika | LinkedIn",
+          "url": "https://by.linkedin.com/in/kmir"
+        }
+      ],
+      "id": "konstantin-mironovich-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mironovich lists Belarus as his location, multiple Minsk roles, and education at Belarusian National Technical University.",
+      "status": "pending",
+      "subject_id": "person_e9e6faf6172b6c38",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Game developer credited as part of the Eon Games team on God of Light",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "God of Light Apr 2013 - Jan 2014",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c47b0e204c44ef3e",
+          "source_type": "professional_profile",
+          "title": "Konstantin Mironovich - Playonika | LinkedIn",
+          "url": "https://by.linkedin.com/in/kmir"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "God of Light 2014 Eon Games Team",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_1e5b74257181c30a",
+          "source_type": "industry_database",
+          "title": "Konstantin Mironovich - MobyGames",
+          "url": "https://www.mobygames.com/person/26670/konstantin-mironovich"
+        }
+      ],
+      "id": "konstantin-mironovich-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Konstantin Mironovich is credited as an Eon Games team member on God of Light.",
+      "status": "pending",
+      "subject_id": "person_e9e6faf6172b6c38",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "HR representative for Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_20501cf468c7445c",
+          "source_type": "professional_profile",
+          "title": "Marina Khodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "БГУКиИ 2008 - 2010",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_20501cf468c7445c",
+          "source_type": "professional_profile",
+          "title": "Marina Khodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+        }
+      ],
+      "id": "marina-khodas-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Khodas lists Guli Games work in Minsk and education at Belarusian State University of Culture and Arts.",
+      "status": "pending",
+      "subject_id": "person_6f8420fabc8138cb",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "HR representative for Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Официальные представители Марина Ходас HR",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_2c25c440b0b3062a",
+          "source_type": "industry_database",
+          "title": "Guli GAMES в Минске",
+          "url": "https://companies.devby.io/guli-games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_20501cf468c7445c",
+          "source_type": "professional_profile",
+          "title": "Marina Khodas - Guli GAMES | LinkedIn",
+          "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+        }
+      ],
+      "id": "marina-khodas-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Marina Khodas is publicly listed as Guli Games' HR representative.",
+      "status": "pending",
+      "subject_id": "person_6f8420fabc8138cb",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and leader of Storymode",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BSU Institute of Business and Managment Technologies 2008–2012",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_95711bdcfc57d2eb",
+          "source_type": "professional_profile",
+          "title": "Pavel Baslak - Storymode LLC | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavel-baslak-82355966"
+        }
+      ],
+      "id": "pavel-baslak-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Baslak studied at the BSU Institute of Business and Management Technologies from 2008 to 2012.",
+      "status": "pending",
+      "subject_id": "person_9e4ee963659163ce",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and leader of Storymode",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Leading Storymode - Game Devlopment Studio of 42 people",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_95711bdcfc57d2eb",
+          "source_type": "professional_profile",
+          "title": "Pavel Baslak - Storymode LLC | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavel-baslak-82355966"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Pavel Baslak CEO",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e9ea106f67f4579",
+          "source_type": "industry_database",
+          "title": "Storymode в Минске",
+          "url": "https://companies.devby.io/storymode"
+        }
+      ],
+      "id": "pavel-baslak-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pavel Baslak leads Storymode and is publicly listed as its CEO.",
+      "status": "pending",
+      "subject_id": "person_9e4ee963659163ce",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Art director at Flying Whale Games; public project association with CowLifters",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Minsk, Republic of Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5fd1fc495e88c49b",
+          "source_type": "professional_profile",
+          "title": "Roman Artyomov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+        }
+      ],
+      "id": "roman-artyomov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Artyomov's public professional profile records game-industry work in Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_b9cef114aac03d3d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Art director at Flying Whale Games; public project association with CowLifters",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "working as an art director in Flying Whale Games",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5fd1fc495e88c49b",
+          "source_type": "professional_profile",
+          "title": "Roman Artyomov - Flying Whale Games | LinkedIn",
+          "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+        }
+      ],
+      "id": "roman-artyomov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Roman Artyomov publicly identifies as an art director at Flying Whale Games and associates his work with CowLifters.",
+      "status": "pending",
+      "subject_id": "person_b9cef114aac03d3d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Neskin Games; product leader associated with EverMerge",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "переехал в Минск и устроился на работу — программистом в «Белхард»",
+          "is_primary": false,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "industry_media",
+          "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "we opened a new, incredibly comfortable and photogenic office in the center of Minsk",
+          "is_primary": false,
+          "published_at": "2020-12-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e7b067c623ff0b1",
+          "source_type": "industry_media",
+          "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+          "url": "https://wnhub.io/news/other/item-18033"
+        }
+      ],
+      "id": "sergey-neskin-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Neskin studied in Lida, later moved to Minsk, and worked there as a programmer before building Neskin Games.",
+      "status": "pending",
+      "subject_id": "person_52e62073e622fa1f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and CEO of Neskin Games; product leader associated with EverMerge",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-founder and CEO of Neskin Games, creator of Evermerge and a product leader",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de0245602e2f8141",
+          "source_type": "professional_profile",
+          "title": "Sergey Neskin - Neskin Games | LinkedIn",
+          "url": "https://cy.linkedin.com/in/sergey-neskin-4aa85141"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "dev.by поговорил с сооснователем и CEO компании Сергеем Нескиным",
+          "is_primary": false,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "industry_media",
+          "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        }
+      ],
+      "id": "sergey-neskin-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sergey Neskin co-founded Neskin Games and serves as its CEO and product leader.",
+      "status": "pending",
+      "subject_id": "person_52e62073e622fa1f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Unity developer at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian National Technical University 2018 - 2022",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        }
+      ],
+      "id": "uladzislau-kachanovich-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kachanovich lists Guli Games work in Minsk and education at Belarusian National Technical University.",
+      "status": "pending",
+      "subject_id": "person_01b60ccddde6e5f2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Unity developer at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Unity developer with 5 years of commercial experience",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_128b78a9a0dbf0d5",
+          "source_type": "professional_profile",
+          "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        }
+      ],
+      "id": "uladzislau-kachanovich-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Uladzislau Kachanovich identifies as a Unity developer and lists Guli Games in his experience.",
+      "status": "pending",
+      "subject_id": "person_01b60ccddde6e5f2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-founder at Halfbus Minsk, BY January 2014 - November 2019",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2dd913d8cb648e6a",
+          "source_type": "professional_profile",
+          "title": "Vadim Kovtun - Resume",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        }
+      ],
+      "id": "vadim-kovtun-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kovtun worked as a Halfbus co-founder in Minsk from 2014 to 2019.",
+      "status": "pending",
+      "subject_id": "person_4ea4f07a2487848d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Co-founder, Creative Producer, Artist, Gamedesigner",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2dd913d8cb648e6a",
+          "source_type": "professional_profile",
+          "title": "Vadim Kovtun - Resume",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Vadim Kovtun - Artist/Game designer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813917116d2fc6d8",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/presskit"
+        }
+      ],
+      "id": "vadim-kovtun-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vadim Kovtun co-founded Halfbus and worked on Basement as creative producer, artist, and game designer.",
+      "status": "pending",
+      "subject_id": "person_4ea4f07a2487848d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Откуда Минск, Минская обл., Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_11463306b9f96477",
+          "source_type": "professional_profile",
+          "title": "Валентин Мерзликин aka woobinda",
+          "url": "https://habr.com/ru/users/woobinda"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "originally from Moscow, has made the strange decision to move to Belarus",
+          "is_primary": false,
+          "published_at": "2014-03-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_75fa9f3d9763a49f",
+          "source_type": "industry_media",
+          "title": "Demokratia: mocking Russian politics through a videogame",
+          "url": "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+        }
+      ],
+      "id": "valentin-merzlikin-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Merzlikin moved from Moscow to Belarus and publicly listed Minsk as his location.",
+      "status": "pending",
+      "subject_id": "person_fe3d0c4d6bcfd458",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+        "raw_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "У Neskin Games два фаундера (Сергей Нескин и Валентин Мерзликин)",
+          "is_primary": false,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "industry_media",
+          "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Neskin is a small indie team founded in 2011 by Sergey Neskin and Valentin Merzlikin",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2260aa1ba50e9fb2",
+          "source_type": "industry_media",
+          "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+          "url": "https://wnhub.io/news/other/item-17547"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Valentin Merzlikin, producer of NeskinSoft (Belarus)",
+          "is_primary": false,
+          "published_at": "2012-03-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a3c149855869432d",
+          "source_type": "industry_media",
+          "title": "Expectations from the new iPad (author of the game Democracy)",
+          "url": "https://wnhub.io/news/other/item-5176"
+        }
+      ],
+      "id": "valentin-merzlikin-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Valentin Merzlikin co-founded Neskin Games and was publicly identified as a NeskinSoft producer.",
+      "status": "pending",
+      "subject_id": "person_fe3d0c4d6bcfd458",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Project manager at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Minsk State College of Digital Technologies 2004 - 2008",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        }
+      ],
+      "id": "victoria-kazantseva-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kazantseva lists Guli Games work in Minsk and education at Minsk State College of Digital Technologies.",
+      "status": "pending",
+      "subject_id": "person_3e638c1cf2c5afea",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Project manager at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Project Manager with over 6 years of experience",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c65078153e8957ed",
+          "source_type": "professional_profile",
+          "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        }
+      ],
+      "id": "victoria-kazantseva-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Victoria Kazantseva identifies as a project manager and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "person_3e638c1cf2c5afea",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "3D artist at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Белорусский национальный технический университет 2017 - 2023",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        }
+      ],
+      "id": "yuliya-medvedeva-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Medvedeva lists Guli Games work in Minsk and education at Belarusian National Technical University.",
+      "status": "pending",
+      "subject_id": "person_acfff19706b3a19e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "3D artist at Guli Games",
+        "raw_confidence": "C"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "3D Artist with over 5 years",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games Ltd Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5376120f531fd76f",
+          "source_type": "professional_profile",
+          "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        }
+      ],
+      "id": "yuliya-medvedeva-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Yuliya Medvedeva identifies as a 3D artist and lists Guli Games in her experience.",
+      "status": "pending",
+      "subject_id": "person_acfff19706b3a19e",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_01ad48d269f4952c",
+      "official_url": null,
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Democracy"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_3634d326000fd189",
+      "official_url": null,
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "CowLifters"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_5a6799d2562d1ce4",
+      "official_url": null,
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Fablewood"
+    },
+    {
+      "aliases": [],
+      "claim_ids": [],
+      "confidence": "C",
+      "id": "game_a0e16f18302799d0",
+      "official_url": null,
+      "platforms": [],
+      "release_at": null,
+      "release_status": "unknown",
+      "store_ids": {},
+      "title": "Legendale"
+    }
+  ],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "uladzislau-kachanovich-role",
+        "uladzislau-kachanovich-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Uladzislau Kachanovich",
+      "id": "person_01b60ccddde6e5f2",
+      "name_variants": [
+        "Vladislav Kachanovich",
+        "Уладзіслаў Качановіч",
+        "Владислав Качанович"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/v-kachanovich"
+        }
+      ],
+      "public_role": "Unity developer at Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "igor-lukyanov-role",
+        "igor-lukyanov-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Igor Lukyanov",
+      "id": "person_14e601f876fcc43c",
+      "name_variants": [
+        "Игорь Лукьянов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.pozirk.com/about"
+        }
+      ],
+      "public_role": "Founder and indie developer of Pozirk Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexey-gusarov-role",
+        "alexey-gusarov-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Alexey Gusarov",
+      "id": "person_1c03192a979e4034",
+      "name_variants": [
+        "Aleksei Gusarov",
+        "Алексей Гусаров"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/alexey-gusarov-968643155/en"
+        }
+      ],
+      "public_role": "Monetization designer at Guli Games working on Fablewood LiveOps",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitry-minsky-role",
+        "dmitry-minsky-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitry Minsky",
+      "id": "person_309fccd50bf0b255",
+      "name_variants": [
+        "Dmitriy Minsky",
+        "Дмитрий Минский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+        }
+      ],
+      "public_role": "Co-founder and lead developer at Halfbus; programmer on Basement",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "victoria-kazantseva-role",
+        "victoria-kazantseva-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Victoria Kazantseva",
+      "id": "person_3e638c1cf2c5afea",
+      "name_variants": [
+        "Viktoria Kazantseva",
+        "Виктория Казанцева"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/vkazantseva"
+        }
+      ],
+      "public_role": "Project manager at Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vadim-kovtun-role",
+        "vadim-kovtun-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Vadim Kovtun",
+      "id": "person_4ea4f07a2487848d",
+      "name_variants": [
+        "Вадим Ковтун"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "artstation",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        }
+      ],
+      "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-neskin-role",
+        "sergey-neskin-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Sergey Neskin",
+      "id": "person_52e62073e622fa1f",
+      "name_variants": [
+        "Сергей Нескин"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/sergey-neskin-4aa85141"
+        }
+      ],
+      "public_role": "Co-founder and CEO of Neskin Games; product leader associated with EverMerge",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "artem-hodas-role",
+        "artem-hodas-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Artem Hodas",
+      "id": "person_5fc6c6d66a9cb130",
+      "name_variants": [
+        "Artsiom Hodas",
+        "Артём Ходас",
+        "Артем Ходас"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+        }
+      ],
+      "public_role": "Co-founder and CEO of Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "aleksandr-shevadzutski-role",
+        "aleksandr-shevadzutski-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Aleksandr Shevadzutski",
+      "id": "person_688bc05c3632e11f",
+      "name_variants": [
+        "Alexander Shevadzutski",
+        "Sasha Shevadzutski",
+        "Александр Шевадзуцкий"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+        }
+      ],
+      "public_role": "Co-founder and lead game designer at Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "marina-khodas-role",
+        "marina-khodas-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Marina Khodas",
+      "id": "person_6f8420fabc8138cb",
+      "name_variants": [
+        "Maryna Khodas",
+        "Марина Ходас"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+        }
+      ],
+      "public_role": "HR representative for Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dorzhgotov-bum-erdenehiyn-role",
+        "dorzhgotov-bum-erdenehiyn-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Dorzhgotov Bum-Erdenehiyn",
+      "id": "person_725350ebf87aaaff",
+      "name_variants": [
+        "Dorzhgotov Bum-Erdenehiin",
+        "Доржготов Бум-Эрдэнэ"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.behance.net/dorzhgotov/info"
+        },
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/dorzhgotov-bum-erdenehiyn-0b25b951/en"
+        }
+      ],
+      "public_role": "Co-founder and art director at Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "denis-voykhansky-role",
+        "denis-voykhansky-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Denis Voykhansky",
+      "id": "person_7cf41eaff2777f2d",
+      "name_variants": [
+        "Denis Voikhansky",
+        "Денис Войханский"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "public_role": "Head of Alis Games' Minsk studio",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "pavel-baslak-role",
+        "pavel-baslak-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Pavel Baslak",
+      "id": "person_9e4ee963659163ce",
+      "name_variants": [
+        "Павел Баслак"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/pavel-baslak-82355966"
+        }
+      ],
+      "public_role": "CEO and leader of Storymode",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "yuliya-medvedeva-role",
+        "yuliya-medvedeva-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Yuliya Medvedeva",
+      "id": "person_acfff19706b3a19e",
+      "name_variants": [
+        "Julia Medvedeva",
+        "Юлия Медведева"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+        }
+      ],
+      "public_role": "3D artist at Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "roman-artyomov-role",
+        "roman-artyomov-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Roman Artyomov",
+      "id": "person_b9cef114aac03d3d",
+      "name_variants": [
+        "Roman Artemov",
+        "Роман Артёмов",
+        "Роман Артемов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+        }
+      ],
+      "public_role": "Art director at Flying Whale Games; public project association with CowLifters",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "diana-znaydyuk-role",
+        "diana-znaydyuk-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Diana Znaydyuk",
+      "id": "person_cedb16f2ce2790ca",
+      "name_variants": [
+        "Diana Znaidyuk",
+        "Диана Знайдюк"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+        }
+      ],
+      "public_role": "Narrative designer associated with Guli Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-degtyarev-role",
+        "alexander-degtyarev-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Alexander Degtyarev",
+      "id": "person_dd16c524e940e517",
+      "name_variants": [
+        "Aleksandr Degtyarev",
+        "Александр Дегтярев"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://xdegtyarev.com/cv"
+        }
+      ],
+      "public_role": "Halfbus co-founder and programmer; developer of Basement",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "konstantin-mironovich-role",
+        "konstantin-mironovich-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Konstantin Mironovich",
+      "id": "person_e9e6faf6172b6c38",
+      "name_variants": [
+        "Kostia Mironovich",
+        "Константин Миронович",
+        "Костя Миронович"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://by.linkedin.com/in/kmir"
+        }
+      ],
+      "public_role": "Game developer credited as part of the Eon Games team on God of Light",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitri-molchanov-role",
+        "dmitri-molchanov-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitri Molchanov",
+      "id": "person_f17ee51c298fbd61",
+      "name_variants": [
+        "Dmitry Molchanov",
+        "Dzmitry Malchanau",
+        "Дмитрий Молчанов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov"
+        }
+      ],
+      "public_role": "CEO and co-founder of Flying Whale Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "valentin-merzlikin-role",
+        "valentin-merzlikin-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Valentin Merzlikin",
+      "id": "person_fe3d0c4d6bcfd458",
+      "name_variants": [
+        "Валентин Мерзликин",
+        "woobinda"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://habr.com/ru/users/woobinda"
+        }
+      ],
+      "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ea802eaada004813",
+      "id": "relation_07edad78cc2679c5",
+      "person_id": "person_688bc05c3632e11f",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "lead game designer and co-founder of the developer; public profile lists the project",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1908dbc04938aed0"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_16bdc7a3274c76b0",
+      "person_id": "person_01b60ccddde6e5f2",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "Unity developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_0b99d4ff6a2f9703"
+      ],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_18784f8135609bdc",
+      "person_id": "person_dd16c524e940e517",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "developer, studio co-founder, programmer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_428caf8af38cf562"
+      ],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_1cc1dda1a7b9e271",
+      "person_id": "person_b9cef114aac03d3d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "art director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_656582a3803b8a5a"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_2285eaf72711b731",
+      "person_id": "person_3e638c1cf2c5afea",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "project manager",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_c220a03bda033a60"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_250d6aa00f5eed7c",
+      "person_id": "person_5fc6c6d66a9cb130",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_5dcf6d5b26281d7f"
+      ],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_27935fe1c4278fdf",
+      "person_id": "person_f17ee51c298fbd61",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO and co-founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7cb33451fb4b85db",
+      "id": "relation_2e69a84f30c4b300",
+      "person_id": "person_4ea4f07a2487848d",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "co-founder, creative producer, artist, and game designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_dc187e8d341eb9d8",
+      "id": "relation_35217ce576e27ffe",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "creator and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_86f8e3911aa4097e"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_35d91be80d590385",
+      "person_id": "person_6f8420fabc8138cb",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "HR and official company representative",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1f3cfc2b7edc5c68"
+      ],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3c47a8893a6e34a7",
+      "person_id": "person_4ea4f07a2487848d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder, creative producer, artist, game designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_8eca664e7bf1088d"
+      ],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3dd96a9a5a5ff11c",
+      "person_id": "person_fe3d0c4d6bcfd458",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and producer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_8cf5716d76d0d655"
+      ],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_a0e16f18302799d0",
+      "id": "relation_4a62529094366a49",
+      "person_id": "person_725350ebf87aaaff",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "art-director/co-founder relation; public profile lists the project",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1650f055835d8e39"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_4a91f7d3f01960c7",
+      "person_id": "person_acfff19706b3a19e",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "3D artist",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ea95a8ec9d91f9f8",
+      "id": "relation_4c0b028434da6f5c",
+      "person_id": "person_e9e6faf6172b6c38",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "Eon Games Team credit",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7cb33451fb4b85db",
+      "id": "relation_4d1a59fc1f61be0f",
+      "person_id": "person_dd16c524e940e517",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "programmer and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_c4187ec1bb97250d",
+      "id": "relation_5726bb5bcba51d05",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "creator and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_27fce1bd4d5c0836"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_61f6427141406fa7",
+      "person_id": "person_688bc05c3632e11f",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and lead game designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_9ad4c09eef8fe5f0",
+      "id": "relation_652c625c33c60642",
+      "person_id": "person_7cf41eaff2777f2d",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "head of the developer studio; no individual development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_b7c8d5d8a82753f3"
+      ],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_7177d5572b3488c0",
+      "person_id": "person_309fccd50bf0b255",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder, lead developer, programmer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_ea802eaada004813",
+      "id": "relation_8c4db0f0466c54f8",
+      "person_id": "person_5fc6c6d66a9cb130",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "company CEO and co-founder; no granular development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_40012f1ff362a3b9"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_8d33ba0d73e28336",
+      "person_id": "person_cedb16f2ce2790ca",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "narrative designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_be632cf5ab5ff21f",
+      "id": "relation_9b2844f3be323059",
+      "person_id": "person_52e62073e622fa1f",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "company CEO and product leader; no granular development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_7cb33451fb4b85db",
+      "id": "relation_9d4117393ee72e33",
+      "person_id": "person_309fccd50bf0b255",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "programmer and co-founder of the developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_c96616d91dbbd0ab"
+      ],
+      "company_id": "company_8e99d63261b891b3",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a345d61384c84b25",
+      "person_id": "person_52e62073e622fa1f",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_41ad7069614a886f"
+      ],
+      "company_id": "company_76c36697bef2f9dc",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_ab9fdbde5d90f2c5",
+      "person_id": "person_7cf41eaff2777f2d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "head of the Minsk studio",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_02530af7fa323271"
+      ],
+      "company_id": "company_2cc7271adc45a174",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_b6f5f415f6f7328b",
+      "person_id": "person_9e4ee963659163ce",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO and studio leader",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1a85661b0cc4cf2c"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_cb78d692aad930b5",
+      "person_id": "person_1c03192a979e4034",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "monetization designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_99a66bf504b23a67"
+      ],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_3634d326000fd189",
+      "id": "relation_cf370f7a6b036539",
+      "person_id": "person_b9cef114aac03d3d",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "art-director relation documented by the public profile",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_cf7a564d7c2f92ef"
+      ],
+      "company_id": "company_cd0abeb430a4bcf4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_d1b61784ecfbb8a1",
+      "person_id": "person_e9e6faf6172b6c38",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "credited Eon Games team member",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_01ad48d269f4952c",
+      "id": "relation_d99334c230be816f",
+      "person_id": "person_fe3d0c4d6bcfd458",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "NeskinSoft producer and co-founder associated with the title",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_5a6799d2562d1ce4",
+      "id": "relation_e60c8425b248696e",
+      "person_id": "person_1c03192a979e4034",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "monetization designer working on LiveOps offers",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_9c611f20e38c09e7"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_e9d59310dce5e2e8",
+      "person_id": "person_725350ebf87aaaff",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and art director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [],
+      "company_id": null,
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": "game_612203fdf6de5f81",
+      "id": "relation_ea5583a3bbb2709c",
+      "person_id": "person_f17ee51c298fbd61",
+      "related_company_id": null,
+      "relation_type": "person_game",
+      "role": "studio co-founder and CEO; no granular development credit asserted",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_b7cab6c93c9a8755"
+      ],
+      "company_id": "company_bb3cbc2955dfa176",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_f63c2f50b0a4ac7c",
+      "person_id": "person_14e601f876fcc43c",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and indie developer",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_11463306b9f96477",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Валентин Мерзликин aka woobinda",
+      "url": "https://habr.com/ru/users/woobinda"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_128b78a9a0dbf0d5",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Uladzislau Kachanovich - Guli Games Ltd | LinkedIn",
+      "url": "https://by.linkedin.com/in/v-kachanovich"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1e5b74257181c30a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Konstantin Mironovich - MobyGames",
+      "url": "https://www.mobygames.com/person/26670/konstantin-mironovich"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_20501cf468c7445c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Marina Khodas - Guli GAMES | LinkedIn",
+      "url": "https://by.linkedin.com/in/marina-khodas-806a8397"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2260aa1ba50e9fb2",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The owner of Big Fish Games invested in the Belarusian studio Neskin",
+      "url": "https://wnhub.io/news/other/item-17547"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2c25c440b0b3062a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Guli GAMES в Минске",
+      "url": "https://companies.devby.io/guli-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2dd913d8cb648e6a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Vadim Kovtun - Resume",
+      "url": "https://vadimkovtun.artstation.com/resume"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e7b067c623ff0b1",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "2020 results: Sergey Neskin from Neskin Games about the main thing for the year",
+      "url": "https://wnhub.io/news/other/item-18033"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Казуалки по-белорусски: не танками едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_4512be5933a3e8da",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4866765e3d1f583c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Спасти коров от инопланетян. Беларусы открыли во Вроцлаве студию «казуалок»",
+      "url": "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_49d3be49cc7b9ee6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-02-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+      "url": "https://www.gamesradar.com/indie-game-week"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4b493f2f52fdb50c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+      "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5376120f531fd76f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Yuliya Medvedeva - Guli Games Ltd | LinkedIn",
+      "url": "https://by.linkedin.com/in/yuliya-medvedeva"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5e9ea106f67f4579",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Storymode в Минске",
+      "url": "https://companies.devby.io/storymode"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5fd1fc495e88c49b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Roman Artyomov - Flying Whale Games | LinkedIn",
+      "url": "https://pl.linkedin.com/in/roman-artyomov-gd"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6eecfd3cc76ade69",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Diana Znaydyuk - Guli Games Ltd | LinkedIn",
+      "url": "https://by.linkedin.com/in/diana-znaydyuk-a4a43822a"
+    },
+    {
+      "accessed_at": "2026-07-15T20:42:04Z",
+      "archived_url": null,
+      "id": "source_7171e1843df5df97",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-12-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mobile Games Growing Companies — December 2025",
+      "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71a0df46a198b62a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-04-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Тратить на казуалку $10 млн в месяц и не умереть. Интервью с CEO Neskin Games",
+      "url": "https://devby.io/news/neskin-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_75a86853def1c908",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Aleksandr Shevadzutski - Guli GAMES | LinkedIn",
+      "url": "https://pt.linkedin.com/in/aleksandr-shevadzutski-89090466"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_75fa9f3d9763a49f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-03-05T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Demokratia: mocking Russian politics through a videogame",
+      "url": "https://phys.org/news/2014-03-demokratia-mocking-russian-politics-videogame.html"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_813917116d2fc6d8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Halfbus",
+      "url": "https://halfbus.co/presskit"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_818f78879ba8b153",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Guli Games scales LiveOps monetization and reaches 28K DAU with Balancy",
+      "url": "https://balancy.co/blog/2025/09/18/guli-games-scales-liveops-monetization-and-reaches-28k-dau-with-balancy"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8740ef974592bda6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Dmitri Molchanov - Flying Whale Games | LinkedIn",
+      "url": "https://pl.linkedin.com/in/dmitri-molchanov"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_95711bdcfc57d2eb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Pavel Baslak - Storymode LLC | LinkedIn",
+      "url": "https://pl.linkedin.com/in/pavel-baslak-82355966"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_99d333784baffc27",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Dorzhgotov Bum-Erdenehiyn - Guli GAMES | LinkedIn",
+      "url": "https://cy.linkedin.com/in/dorzhgotov-bum-erdenehiyn-0b25b951/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9c1118ce9b594d38",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Dorzhgotov Bum-Erdenehiyn - Art Director / Co-Founder",
+      "url": "https://www.behance.net/dorzhgotov/info"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a0c987641a45c2ab",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Alexey Gusarov - Guli Games Ltd | LinkedIn",
+      "url": "https://pl.linkedin.com/in/alexey-gusarov-968643155/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a3c149855869432d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-03-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Expectations from the new iPad (author of the game Democracy)",
+      "url": "https://wnhub.io/news/other/item-5176"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bf43c2f1e77506eb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Alexander Degtyarev | CV",
+      "url": "https://xdegtyarev.com/cv"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c47b0e204c44ef3e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Konstantin Mironovich - Playonika | LinkedIn",
+      "url": "https://by.linkedin.com/in/kmir"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c65078153e8957ed",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Victoria Kazantseva - Guli Games Ltd | LinkedIn",
+      "url": "https://by.linkedin.com/in/vkazantseva"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_d4ad21211a96b5f4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About – Pozirk Games",
+      "url": "https://www.pozirk.com/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_de0245602e2f8141",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Sergey Neskin - Neskin Games | LinkedIn",
+      "url": "https://cy.linkedin.com/in/sergey-neskin-4aa85141"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f4ea4916e377b09d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Artem Hodas - Guli GAMES | LinkedIn",
+      "url": "https://by.linkedin.com/in/artem-hodas-abba5b96"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f5806e08fbf993cb",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-02-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Дмитрий Минский: «Пора сломать схему «быстренько и плохонько»",
+      "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+    }
+  ]
+}

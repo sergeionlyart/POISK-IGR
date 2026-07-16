@@ -1,0 +1,368 @@
+{
+  "id": "review-company-enrichment-01",
+  "source_sha256": "62345bfc19e61bdad35f83694836c8f50d79c01bd46ba5128c8e3703034b70bb",
+  "reviewer": "independent-evidence-reviewer-01",
+  "reviewed_at": "2026-07-15T21:56:17Z",
+  "claims": [
+    {
+      "claim_id": "claim_9075e840280acafa",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong/",
+        "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/"
+      ],
+      "notes": "Официальная ретроспектива прямо указывает основание в Минске; GamesBeat независимо подтверждает раннюю базу компании в Минске."
+    },
+    {
+      "claim_id": "claim_577a9c4921b11fd1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/wot-heat-reveals-season-one/",
+        "https://www.techradar.com/gaming/world-of-tanks-heat-wargamings-new-standalone-and-free-to-play-tactical-vehicle-shooter-officially-launches-later-this-month"
+      ],
+      "notes": "Официальный релиз и независимая публикация прямо связывают Wargaming с разработкой и запуском World of Tanks: HEAT."
+    },
+    {
+      "claim_id": "claim_0a34fc97a1ba8376",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/wot-heat-reveals-season-one/",
+        "https://www.techradar.com/gaming/world-of-tanks-heat-wargamings-new-standalone-and-free-to-play-tactical-vehicle-shooter-officially-launches-later-this-month"
+      ],
+      "notes": "Запуск игры в мае и сезона 1 июля 2026 года прямо подтверждает текущую операционную активность Wargaming."
+    },
+    {
+      "claim_id": "claim_b034a852e1bb5cfe",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw B не может быть повышен; нет первичного источника в evidence mix."
+    },
+    {
+      "claim_id": "claim_cb5f31e081c6365b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vizor-games.com/about-us",
+        "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+      ],
+      "notes": "Официальная страница прямо описывает разработку игр для social/mobile, а независимый каталог подтверждает портфель VIZOR APPS LTD."
+    },
+    {
+      "claim_id": "claim_ff2e0724bd47d4f9",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vizor-games.com/",
+        "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+      ],
+      "notes": "Действующий официальный сайт © 2026 и независимый снимок портфеля, обновлённый 20 мая 2026 года, подтверждают активность."
+    },
+    {
+      "claim_id": "claim_34ef1c4bc58fc4e6",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://saygames.by/privacy-policy-and-terms-of-use/johnnytrigger",
+        "https://devby.io/news/mobile-games-from-belarus"
+      ],
+      "notes": "Юридическая страница прямо указывает SayGames LLC в Минске, а dev.by независимо относит Say Games к белорусским геймдев-компаниям."
+    },
+    {
+      "claim_id": "claim_e51430df560bf7fe",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai/"
+      ],
+      "notes": "Источники прямо подтверждают издательство и партнёрство, но не подтверждают, что SayGames сама разрабатывает игры; формулировка шире evidence."
+    },
+    {
+      "claim_id": "claim_b9931862c27ceb5d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai/"
+      ],
+      "notes": "Официальная текущая страница и независимая публикация от 20 апреля 2026 года прямо подтверждают продолжающуюся издательскую деятельность."
+    },
+    {
+      "claim_id": "claim_715670afc28da946",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://prtimes.jp/main/html/rd/p/000000011.000019867.html",
+        "https://devby.io/news/applovin-invest-in-belka-games"
+      ],
+      "notes": "Релиз AppLovin описывает Belka как базирующегося в Минске разработчика с многолетней историей; dev.by подтверждает основание и минский офис разработки."
+    },
+    {
+      "claim_id": "claim_b82454204f666d14",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://appagg.com/developer/belka-games/?hl=en"
+      ],
+      "notes": "Официальная страница разработчика и независимый каталог прямо показывают актуальный портфель мобильных игр BELKA GAMES."
+    },
+    {
+      "claim_id": "claim_46cf29ac29dd00ba",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+        "https://appagg.com/developer/belka-games/?hl=en"
+      ],
+      "notes": "Google Play показывает действующий портфель, а AppAgg фиксирует обновления игр 13 и 15 июля 2026 года."
+    },
+    {
+      "claim_id": "claim_2d90357f8814b7ff",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/",
+        "https://devby.io/news/kto-ostalsya-v-belarusi"
+      ],
+      "notes": "Официальная страница © 2026 указывает офис Easybrain LLC в Минске; dev.by независимо подтверждает продолжающуюся работу минского офиса."
+    },
+    {
+      "claim_id": "claim_7e90ddef255c1ec1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads",
+        "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+      ],
+      "notes": "Официальный материал о портфеле и независимое интервью 2026 года прямо характеризуют Easybrain как разработчика F2P puzzle и logic games."
+    },
+    {
+      "claim_id": "claim_a3115b311fc213ff",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads",
+        "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+      ],
+      "notes": "Официальный релиз от 2 апреля и независимый материал, обновлённый 15 июля 2026 года, подтверждают текущую разработку и развитие портфеля."
+    },
+    {
+      "claim_id": "claim_2c876223278d0428",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.lw.com/en/news/latham-watkins-advises-sale-melsoft-games-moon-active",
+        "https://www.pocketgamer.biz/moon-active-snaps-up-mobile-games-dev-melsoft/"
+      ],
+      "notes": "Материал советника сделки и независимая отраслевая публикация прямо сообщают, что большинство сотрудников Melsoft в 2020 году находилось в Беларуси."
+    },
+    {
+      "claim_id": "claim_393c42242708c03c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?hl=en_US&id=5280080061020002660",
+        "https://www.appbrain.com/app/my-cafe-restaurant-game/com.melesta.coffeeshop"
+      ],
+      "notes": "Официальная страница прямо говорит о создании мобильных игр, а AppBrain связывает My Cafe с Melsoft Games Ltd."
+    },
+    {
+      "claim_id": "claim_eaa101b6bf301cad",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?hl=en_US&id=5280080061020002660",
+        "https://www.appbrain.com/app/my-cafe-restaurant-game/com.melesta.coffeeshop"
+      ],
+      "notes": "Действующая официальная страница бренда и обновление My Cafe от 10 июля 2026 года подтверждают продолжение операций под брендом Melsoft Games."
+    },
+    {
+      "claim_id": "claim_a0518e1e6f9ff6b2",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw B не может быть повышен; evidence mix не содержит первичного источника."
+    },
+    {
+      "claim_id": "claim_3446c11c1d9d9110",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+        "https://appagg.com/developer/playgendary-limited/?hl=en"
+      ],
+      "notes": "Google Play и независимый каталог прямо показывают Playgendary Limited как владельца актуального портфеля мобильных игр."
+    },
+    {
+      "claim_id": "claim_27169bf9955dc83b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited",
+        "https://appagg.com/developer/playgendary-limited/?hl=en"
+      ],
+      "notes": "Официальный портфель доступен, а AppAgg фиксирует обновления Bowmasters и Kick the Buddy 14 июля 2026 года."
+    },
+    {
+      "claim_id": "claim_39af52ff723c200a",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw B не может быть повышен; оба источника классифицированы как secondary."
+    },
+    {
+      "claim_id": "claim_10503e3f01e5d2cf",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6462287121578018300",
+        "https://www.appbrain.com/dev/Gismart/"
+      ],
+      "notes": "Официальная страница Gismart прямо указывает apps and games, а AppBrain независимо показывает действующие игровые категории и портфель."
+    },
+    {
+      "claim_id": "claim_aa886391362d1bba",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6462287121578018300",
+        "https://www.appbrain.com/dev/Gismart/"
+      ],
+      "notes": "Действующая страница Google Play и зафиксированная AppBrain активность в мае–июне 2026 года подтверждают текущую деятельность Gismart."
+    },
+    {
+      "claim_id": "claim_d37b48666f43b624",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+        "https://www.mobygames.com/company/5429/awem-games-limited/"
+      ],
+      "notes": "Интервью основателя описывает работу Awem из Могилёва, а MobyGames независимо фиксирует основание в 2002 году и первоначальную локацию в Беларуси."
+    },
+    {
+      "claim_id": "claim_e572f61b02f3a20d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://awem.com/en/",
+        "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+      ],
+      "notes": "Официальная страница прямо называет Awem независимым мобильным разработчиком, а AppBrain связывает мобильную игру с Awem Games Limited."
+    },
+    {
+      "claim_id": "claim_d8b874d736ffd1d7",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://awem.com/en/",
+        "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+      ],
+      "notes": "Официальный сайт © 2026 описывает непрерывную разработку, а AppBrain фиксирует обновление Cradle of Empires 13 июля 2026 года."
+    },
+    {
+      "claim_id": "claim_554236e389695efd",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.openmygame.com/?lang=en",
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/"
+      ],
+      "notes": "Официальная страница прямо называет студию белорусской и основанной в 2015 году; Defold независимо называет OpenMyGame белорусским разработчиком."
+    },
+    {
+      "claim_id": "claim_f98b3ffe14ea4915",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.openmygame.com/?lang=en",
+        "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game/"
+      ],
+      "notes": "Официальная страница подтверждает mobile/social игры, а кейс Defold независимо подтверждает разработку web games."
+    },
+    {
+      "claim_id": "claim_4f6482c3bce143a8",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.openmygame.com/?lang=en",
+        "https://www.appbrain.com/dev/OpenMyGame/"
+      ],
+      "notes": "Официальный релиз Solitaria датирован апрелем 2026 года, а AppBrain фиксирует новую игру ZooDoku 8 июля 2026 года."
+    },
+    {
+      "claim_id": "claim_cd8607ae0611d8eb",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://about.my.games/news/144",
+        "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+      ],
+      "notes": "Релиз владельца и независимая отраслевая статья прямо указывают штаб-квартиру и работу Mamboo Games в Минске."
+    },
+    {
+      "claim_id": "claim_a79d255586a97379",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://about.my.games/news/144",
+        "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+      ],
+      "notes": "MY.GAMES прямо сообщает, что Mamboo публикует и разрабатывает собственные игры; Game Developer независимо подтверждает mobile-studio scope."
+    },
+    {
+      "claim_id": "claim_204a5f981e8ab35a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://ent.mamboo.games/",
+        "https://www.pocketgamer.biz/mamboo-entertainment-surpasses-55m-in-lifetime-revenue/"
+      ],
+      "notes": "Официальный сайт показывает 50+ опубликованных игр и 23 текущих проекта; PocketGamer 29 января 2026 года подтверждает регулярные запуски и рост."
+    },
+    {
+      "claim_id": "claim_ddcbc975e2f80d69",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw B не может быть повышен; evidence mix состоит только из независимых secondary-источников."
+    },
+    {
+      "claim_id": "claim_7c54834566d3bec9",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://weappy-studio.com/home/",
+        "https://steamdb.info/app/2680550/"
+      ],
+      "notes": "Официальная страница прямо называет Weappy разработчиком для PC и consoles; SteamDB независимо связывает Hollywood Animal с Weappy."
+    },
+    {
+      "claim_id": "claim_b541dfbae761482f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://weappy-studio.com/home/",
+        "https://www.pocketgamer.biz/five-studios-come-together-to-form-nova-assembly/"
+      ],
+      "notes": "Официальный сайт © 2026 и независимая публикация от 10 апреля 2026 года о действующем участии Weappy в Nova Assembly подтверждают активность."
+    },
+    {
+      "claim_id": "claim_0cb0c628f342e695",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+        "https://devby.io/news/kiberpank-platformer-replaced-s-belarusskimi-kornyami-nabral-750k-vishlistov-k-relizu"
+      ],
+      "notes": "Официальная страница издателя прямо указывает основание Sad Cat Studios в Минске в 2018 году; dev.by независимо подтверждает минскую базу."
+    },
+    {
+      "claim_id": "claim_084e9877f2180d0e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/games/replaced/",
+        "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+      ],
+      "notes": "Официальная карточка игры и независимый обзор прямо указывают Sad Cat Studios разработчиком REPLACED."
+    },
+    {
+      "claim_id": "claim_f47dcb5c9d195246",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://thunderfulgames.com/games/replaced/",
+        "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+      ],
+      "notes": "Релиз REPLACED 14 апреля и независимый материал 18 мая 2026 года подтверждают недавнюю активную разработку студии."
+    },
+    {
+      "claim_id": "claim_3f61013956debe44",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wnhub.io/news/other/item-19244",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "Интервью руководителя прямо указывает две студии FreePlay в Минске, а GamesBeat независимо называет FreePlay минской белорусской игровой студией."
+    },
+    {
+      "claim_id": "claim_f4ef60945f24ff4d",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw C не может быть повышен без нового независимого evidence mix уровня A."
+    },
+    {
+      "claim_id": "claim_5d6ba92664321924",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "Raw C и формулировка об отсутствии минской команды не доказывают актуальный статус отдельной компании Game Insight Minsk."
+    }
+  ]
+}

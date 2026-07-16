@@ -1,0 +1,134 @@
+{
+  "id": "review-batch-games-04-independent",
+  "source_sha256": "c55ba663ddb96118400357b987c948217889d8eacf64e8c18da628545303690f",
+  "reviewer": "codex-independent-review-games-04",
+  "reviewed_at": "2026-07-15T22:51:53Z",
+  "claims": [
+    {
+      "claim_id": "game-b04-001-identity",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle",
+        "https://www.appbrain.com/app/art-puzzle-jigsaw-art-games/com.easybrain.art.puzzle"
+      ],
+      "notes": "Google Play прямо показывает Art Puzzle - Puzzle Games как доступную Android puzzle game, но AppBrain для того же package ID показывает другое точное название: Art Puzzle - Jigsaw Art Games. Оба источника не поддерживают атомарный тезис с одинаковым точным названием."
+    },
+    {
+      "claim_id": "game-b04-001-company-role",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.art.puzzle",
+        "https://www.appbrain.com/app/art-puzzle-jigsaw-art-games/com.easybrain.art.puzzle"
+      ],
+      "notes": "Google Play связывает Easybrain с Art Puzzle - Puzzle Games, но AppBrain атрибутирует Easybrain игре под другим точным названием: Art Puzzle - Jigsaw Art Games. Без прямого доказательства переименования тезис не подтверждён обеими страницами."
+    },
+    {
+      "claim_id": "game-b04-002-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free",
+        "https://www.appbrain.com/app/killer-sudoku-by-sudoku-com/com.easybrain.killer.sudoku.free"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Killer Sudoku by Sudoku.com, puzzle-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-002-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.killer.sudoku.free",
+        "https://www.appbrain.com/app/killer-sudoku-by-sudoku-com/com.easybrain.killer.sudoku.free"
+      ],
+      "notes": "Google Play называет Easybrain на странице Killer Sudoku by Sudoku.com, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    },
+    {
+      "claim_id": "game-b04-003-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle",
+        "https://www.appbrain.com/app/number-sums-numbers-game/com.easybrain.number.sums.puzzle"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Number Sums - Numbers Game, puzzle-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-003-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.sums.puzzle",
+        "https://www.appbrain.com/app/number-sums-numbers-game/com.easybrain.number.sums.puzzle"
+      ],
+      "notes": "Google Play называет Easybrain на странице Number Sums - Numbers Game, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    },
+    {
+      "claim_id": "game-b04-004-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game",
+        "https://www.appbrain.com/app/easy-words-word-puzzle-games/com.easybrain.word.puzzle.game"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Easy Words - Word Puzzle Games, word-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-004-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.word.puzzle.game",
+        "https://www.appbrain.com/app/easy-words-word-puzzle-games/com.easybrain.word.puzzle.game"
+      ],
+      "notes": "Google Play называет Easybrain на странице Easy Words - Word Puzzle Games, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    },
+    {
+      "claim_id": "game-b04-005-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games",
+        "https://www.appbrain.com/app/number-tiles-number-games/com.easybrain.number.tiles.games"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Number Tiles - Number Games, puzzle-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-005-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.number.tiles.games",
+        "https://www.appbrain.com/app/number-tiles-number-games/com.easybrain.number.tiles.games"
+      ],
+      "notes": "Google Play называет Easybrain на странице Number Tiles - Number Games, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    },
+    {
+      "claim_id": "game-b04-006-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color",
+        "https://www.appbrain.com/app/nonogram-color-logic-puzzle/com.easybrain.nonogram.color"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Nonogram Color - Logic Puzzle, puzzle-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-006-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.nonogram.color",
+        "https://www.appbrain.com/app/nonogram-color-logic-puzzle/com.easybrain.nonogram.color"
+      ],
+      "notes": "Google Play называет Easybrain на странице Nonogram Color - Logic Puzzle, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    },
+    {
+      "claim_id": "game-b04-007-identity",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle",
+        "https://www.appbrain.com/app/logic-puzzles-brain-riddles/com.easybrain.cross.logic.puzzle"
+      ],
+      "notes": "Google Play и AppBrain прямо подтверждают точное название Logic Puzzles - Brain Riddles, puzzle-категорию и доступность игры на Android/Google Play."
+    },
+    {
+      "claim_id": "game-b04-007-company-role",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.easybrain.cross.logic.puzzle",
+        "https://www.appbrain.com/app/logic-puzzles-brain-riddles/com.easybrain.cross.logic.puzzle"
+      ],
+      "notes": "Google Play называет Easybrain на странице Logic Puzzles - Brain Riddles, а AppBrain прямо указывает, что точно эта игра developed by Easybrain."
+    }
+  ]
+}

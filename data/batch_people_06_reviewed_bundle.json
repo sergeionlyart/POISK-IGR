@@ -1,0 +1,1611 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Belka Games CEO in the 2018–2019 evidence period",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belka в Минске, отсюда родом моя мама, у меня с этим городом и страной связаны только теплые ассоциации.",
+          "is_primary": true,
+          "published_at": "2018-05-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a62f3e6201de7f69",
+          "source_type": "founder_interview",
+          "title": "«Меня подкупило, что в Belka Games готовы шарить прибыль на команду»",
+          "url": "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "белорусская геймдев-студия Belka Games",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "CEO Belka Games Александр Богданов",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        }
+      ],
+      "id": "alexander-bogdanov-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Bogdanov led Belka Games from Minsk while independent media identified it as a Belarusian game-development studio.",
+      "status": "verified",
+      "subject_id": "person_d98d2e6af9d51ab8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Belka Games CEO in the 2018–2019 evidence period",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "С ноября прошлого года белорусскую студию Belka Games возглавляет Александр Богданов.",
+          "is_primary": true,
+          "published_at": "2018-05-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a62f3e6201de7f69",
+          "source_type": "founder_interview",
+          "title": "«Меня подкупило, что в Belka Games готовы шарить прибыль на команду»",
+          "url": "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "CEO Belka Games Александр Богданов",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        }
+      ],
+      "id": "alexander-bogdanov-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Alexander Bogdanov led Belka Games as CEO in the 2018–2019 evidence period.",
+      "status": "verified",
+      "subject_id": "person_d98d2e6af9d51ab8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Byril co-founder and mobile-game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Учиться в десятый класс я отправился в Гомельский государственный областной лицей в класс математики и информатики.",
+          "is_primary": true,
+          "published_at": "2017-07-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f32a3078fbb28ae5",
+          "source_type": "founder_interview",
+          "title": "«За всё это время мы не потратили ни копейки на продвижение»: интервью с основателями студии Byril",
+          "url": "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Денис родился в деревне Отор Чечерского района Гомельской области.",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Их нынешний офис находится в ЖК «Маяк Минска».",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        }
+      ],
+      "id": "denis-ilyushenko-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Ilyushenko was born in Otor in Belarus's Gomel region and studied in Gomel before building Byril in Minsk.",
+      "status": "verified",
+      "subject_id": "person_a6e73251ddbb7897",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Byril co-founder and mobile-game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сергей Бабаев поговорил с основателями студии Byril Дмитрием Быром и Денисом Ильюшенко.",
+          "is_primary": true,
+          "published_at": "2017-07-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f32a3078fbb28ae5",
+          "source_type": "founder_interview",
+          "title": "«За всё это время мы не потратили ни копейки на продвижение»: интервью с основателями студии Byril",
+          "url": "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дмитрий Быр и Денис Ильюшенко познакомились в БГУИР, вместе работали по найму, потом уволились, чтобы делать собственные игры",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        }
+      ],
+      "id": "denis-ilyushenko-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Denis Ilyushenko co-founded Byril and developed mobile games including Sea Battle.",
+      "status": "verified",
+      "subject_id": "person_a6e73251ddbb7897",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux AI and scenario-editor programmer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "AI programmer Denis Lomako (Ulmo)",
+          "is_primary": true,
+          "published_at": "2013-11-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a7e16c130a83e630",
+          "source_type": "official_credits",
+          "title": "Development Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "AI and Scenario Editor Programming Denis Lomako",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Aterdux Entertainment was founded by two friends – Nikolay Armonik (graphics programmer) and Denis Lomako (AI programmer).",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment, a small indie studio located in Belarus.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "denis-lomako-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Lomako co-founded and worked for Aterdux, an indie game studio located in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_8172153cafa6bd01",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux AI and scenario-editor programmer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "AI programmer Denis Lomako (Ulmo)",
+          "is_primary": true,
+          "published_at": "2013-11-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a7e16c130a83e630",
+          "source_type": "official_credits",
+          "title": "Development Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "AI and Scenario Editor Programming Denis Lomako",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "denis-lomako-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Denis Lomako worked as Aterdux's AI and scenario-editor programmer.",
+      "status": "verified",
+      "subject_id": "person_8172153cafa6bd01",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Byril co-founder and mobile-game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "я поступил в Белорусский государственный университет информатики и радиоэлектроники на факультет компьютерных систем и сетей в Минске",
+          "is_primary": true,
+          "published_at": "2017-07-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f32a3078fbb28ae5",
+          "source_type": "founder_interview",
+          "title": "«За всё это время мы не потратили ни копейки на продвижение»: интервью с основателями студии Byril",
+          "url": "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дмитрий родился в Дрогичине. Это небольшой город на Брестчине",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Их нынешний офис находится в ЖК «Маяк Минска».",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        }
+      ],
+      "id": "dmitry-byr-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Byr was born in Drogichin in Belarus's Brest region, studied in Minsk, and built Byril's game business there.",
+      "status": "verified",
+      "subject_id": "person_3aae82f984a9628f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Byril co-founder and mobile-game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сергей Бабаев поговорил с основателями студии Byril Дмитрием Быром и Денисом Ильюшенко.",
+          "is_primary": true,
+          "published_at": "2017-07-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f32a3078fbb28ae5",
+          "source_type": "founder_interview",
+          "title": "«За всё это время мы не потратили ни копейки на продвижение»: интервью с основателями студии Byril",
+          "url": "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дмитрий Быр и Денис Ильюшенко познакомились в БГУИР, вместе работали по найму, потом уволились, чтобы делать собственные игры",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        }
+      ],
+      "id": "dmitry-byr-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Dmitry Byr co-founded Byril and developed mobile games including Sea Battle.",
+      "status": "verified",
+      "subject_id": "person_3aae82f984a9628f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux art director and animator",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our art director Dmitry Goncharov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Art Direction, Animation Dmitry Goncharov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "we were joined by: Dmitry Goncharov, he used to work as a lead animator for largest Belorussian game development company – Wargaming.net.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "dmitry-goncharov-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Goncharov worked for Minsk-based Aterdux after serving as a lead animator at Belarusian game developer Wargaming.",
+      "status": "pending",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux art director and animator",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our art director Dmitry Goncharov will take over",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Art Direction, Animation Dmitry Goncharov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "dmitry-goncharov-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Dmitry Goncharov worked in art direction and animation on Legends of Eisenwald.",
+      "status": "verified",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Payara Games co-founder, 1917 author, and game designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "проект «1917: The Prologue» от белорусской геймдев-студии «Payara Games»",
+          "is_primary": true,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fb61f6635e1f621d",
+          "source_type": "founder_interview",
+          "title": "Большое интервью с белорусскими разработчиками психологического хоррора «1917: The Prologue»",
+          "url": "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Для чего белоруска создаёт игру-хоррор про революцию",
+          "is_primary": false,
+          "published_at": "2018-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_84076e6aadfd295d",
+          "source_type": "industry_media",
+          "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+          "url": "https://devby.io/news/igra-1917"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает автор проекта Екатерина Пашкель",
+          "is_primary": false,
+          "published_at": "2018-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_84076e6aadfd295d",
+          "source_type": "industry_media",
+          "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+          "url": "https://devby.io/news/igra-1917"
+        }
+      ],
+      "id": "ekaterina-pashkel-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Pashkel is publicly identified as Belarusian and co-founded Belarusian game-development studio Payara Games.",
+      "status": "verified",
+      "subject_id": "person_bde33e0b733074b2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Payara Games co-founder, 1917 author, and game designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Так мы и создали нашу небольшую геймдев-студию, где я стала соучредителем и продолжила работу в качестве геймдизайнера.",
+          "is_primary": true,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fb61f6635e1f621d",
+          "source_type": "founder_interview",
+          "title": "Большое интервью с белорусскими разработчиками психологического хоррора «1917: The Prologue»",
+          "url": "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает автор проекта Екатерина Пашкель",
+          "is_primary": false,
+          "published_at": "2018-02-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_84076e6aadfd295d",
+          "source_type": "industry_media",
+          "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+          "url": "https://devby.io/news/igra-1917"
+        }
+      ],
+      "id": "ekaterina-pashkel-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Ekaterina Pashkel co-founded Payara Games and worked as the author and game designer of 1917: The Prologue.",
+      "status": "verified",
+      "subject_id": "person_bde33e0b733074b2",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Game designer at Gameloft, including lead game design work at Gameloft Minsk",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I am Kiryl, born and raised in Belarus, and for the last 5 years I’ve been working at Gameloft",
+          "is_primary": true,
+          "published_at": "2021-10-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_ef7839dfc09af6b5",
+          "source_type": "official_website",
+          "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+          "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Gameloft Minsk",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_56acd7a71f4dc188",
+          "source_type": "industry_database",
+          "title": "Rival Wheels credits (Android, 2018)",
+          "url": "https://www.mobygames.com/game/129489/rival-wheels/credits/android"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Lead Game Designer Kirill Krayushkin",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_56acd7a71f4dc188",
+          "source_type": "industry_database",
+          "title": "Rival Wheels credits (Android, 2018)",
+          "url": "https://www.mobygames.com/game/129489/rival-wheels/credits/android"
+        }
+      ],
+      "id": "kiryl-krayushkin-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Krayushkin was born and raised in Belarus and worked in game design at Gameloft Minsk.",
+      "status": "verified",
+      "subject_id": "person_6d38e1839005290e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "confirmed",
+        "public_role": "Game designer at Gameloft, including lead game design work at Gameloft Minsk",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Kiryl Krayushkin, Senior Game Designer, joined Gameloft Minsk back in 2015 as a game designer before moving to Paris and the Game Lab in 2019.",
+          "is_primary": true,
+          "published_at": "2021-10-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_ef7839dfc09af6b5",
+          "source_type": "official_website",
+          "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+          "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Lead Game Designer Kirill Krayushkin",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_56acd7a71f4dc188",
+          "source_type": "industry_database",
+          "title": "Rival Wheels credits (Android, 2018)",
+          "url": "https://www.mobygames.com/game/129489/rival-wheels/credits/android"
+        }
+      ],
+      "id": "kiryl-krayushkin-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Kiryl Krayushkin worked in game design at Gameloft and was credited as lead game designer on Rival Wheels.",
+      "status": "verified",
+      "subject_id": "person_6d38e1839005290e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux technical director and engine programmer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our technical director Nikolay Armonik",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Technical Direction, Engine, Utilities Programming Nikolay Armonik",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Aterdux Entertainment was founded by two friends – Nikolay Armonik (graphics programmer) and Denis Lomako (AI programmer).",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment, a small indie studio located in Belarus.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "nikolay-armonik-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Armonik co-founded and worked for Aterdux, an indie game studio located in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_ba2e140efb044d34",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux technical director and engine programmer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our technical director Nikolay Armonik started working on our engine that we called Aterdux Engine 9",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Technical Direction, Engine, Utilities Programming Nikolay Armonik",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "nikolay-armonik-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Nikolay Armonik worked as Aterdux's technical director and engine programmer.",
+      "status": "verified",
+      "subject_id": "person_ba2e140efb044d34",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux composer and sound designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our composer Ressa Schwarzwald",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sound Design, Sound Direction, Music Ressa Schwarzwald",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Ressa Schwarzwald, she is a talented composer with some experience in game development",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment, a small indie studio located in Belarus.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "ressa-schwarzwald-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Schwarzwald worked for Aterdux while the game studio operated in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_2caed3341fb636b6",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux composer and sound designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Our composer and sound designer Ressa hired another person for help",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sound Design, Sound Direction, Music Ressa Schwarzwald",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "ressa-schwarzwald-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Ressa Schwarzwald worked as Aterdux's composer and sound designer on Legends of Eisenwald.",
+      "status": "verified",
+      "subject_id": "person_2caed3341fb636b6",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Writer for Aterdux and Legends of Eisenwald",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Writer Victor Armonik (Victor)",
+          "is_primary": true,
+          "published_at": "2013-11-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a7e16c130a83e630",
+          "source_type": "official_credits",
+          "title": "Development Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Writing Victor Armonik",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Victor Armonik, he is a 2D designer and writer who has some experience in casual games industry",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment, a small indie studio located in Belarus.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "victor-armonik-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Armonik worked for Aterdux while the game studio operated in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_e1f98a44bf73ad66",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Writer for Aterdux and Legends of Eisenwald",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Writer Victor Armonik (Victor)",
+          "is_primary": true,
+          "published_at": "2013-11-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a7e16c130a83e630",
+          "source_type": "official_credits",
+          "title": "Development Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Writing Victor Armonik",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "victor-armonik-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Victor Armonik worked as a writer on Legends of Eisenwald.",
+      "status": "verified",
+      "subject_id": "person_e1f98a44bf73ad66",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Belka Games business-development director in the 2017–2019 evidence period",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "recruiting employees in cities other than their native Minsk has become a new but positive experience for Belka Games",
+          "is_primary": true,
+          "published_at": "2017-12-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_57da312e7559171d",
+          "source_type": "founder_interview",
+          "title": "Results of 2017: Yuri Krasilnikov from Belka Games about the main thing for the year",
+          "url": "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "белорусская геймдев-студия Belka Games",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VP по развитию бизнеса Юрий Красильников",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        }
+      ],
+      "id": "yuri-krasilnikov-belarus-connection-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Krasilnikov worked for Belka Games in its native Minsk base while independent media identified it as a Belarusian game-development studio.",
+      "status": "verified",
+      "subject_id": "person_4e08ff8f134a6433",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Belka Games business-development director in the 2017–2019 evidence period",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Business Development Director of Belka Games studio Yuri Krasilnikov",
+          "is_primary": true,
+          "published_at": "2017-12-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_57da312e7559171d",
+          "source_type": "founder_interview",
+          "title": "Results of 2017: Yuri Krasilnikov from Belka Games about the main thing for the year",
+          "url": "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VP по развитию бизнеса Юрий Красильников",
+          "is_primary": false,
+          "published_at": "2019-12-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_690a2f047f36bbd1",
+          "source_type": "industry_media",
+          "title": "Belka Games привлекла инвестиции",
+          "url": "https://devby.io/news/belka"
+        }
+      ],
+      "id": "yuri-krasilnikov-role-06",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:02:03Z",
+      "reviewed_by": "codex-independent-reviewer-people-06",
+      "statement": "Yuri Krasilnikov served as Belka Games' business-development director in the 2017–2019 evidence period.",
+      "status": "verified",
+      "subject_id": "person_4e08ff8f134a6433",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "ressa-schwarzwald-role-06",
+        "ressa-schwarzwald-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Ressa Schwarzwald",
+      "id": "person_2caed3341fb636b6",
+      "name_variants": [],
+      "professional_profiles": [],
+      "public_role": "Aterdux composer and sound designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitry-goncharov-role-06",
+        "dmitry-goncharov-belarus-connection-06"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitry Goncharov",
+      "id": "person_2ce9b08f7938be73",
+      "name_variants": [
+        "Dmitriy Goncharov",
+        "Дмитрий Гончаров"
+      ],
+      "professional_profiles": [],
+      "public_role": "Aterdux art director and animator",
+      "specializations": []
+    },
+    {
+      "by_connection": "confirmed",
+      "claim_ids": [
+        "dmitry-byr-role-06",
+        "dmitry-byr-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Dmitry Byr",
+      "id": "person_3aae82f984a9628f",
+      "name_variants": [
+        "Дмитрий Быр"
+      ],
+      "professional_profiles": [],
+      "public_role": "Byril co-founder and mobile-game developer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "yuri-krasilnikov-role-06",
+        "yuri-krasilnikov-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Yuri Krasilnikov",
+      "id": "person_4e08ff8f134a6433",
+      "name_variants": [
+        "Yury Krasilnikov",
+        "Юрий Красильников"
+      ],
+      "professional_profiles": [],
+      "public_role": "Belka Games business-development director in the 2017–2019 evidence period",
+      "specializations": []
+    },
+    {
+      "by_connection": "confirmed",
+      "claim_ids": [
+        "kiryl-krayushkin-role-06",
+        "kiryl-krayushkin-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Kiryl Krayushkin",
+      "id": "person_6d38e1839005290e",
+      "name_variants": [
+        "Kirill Krayushkin",
+        "Кирилл Краюшкин"
+      ],
+      "professional_profiles": [],
+      "public_role": "Game designer at Gameloft, including lead game design work at Gameloft Minsk",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "denis-lomako-role-06",
+        "denis-lomako-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Denis Lomako",
+      "id": "person_8172153cafa6bd01",
+      "name_variants": [
+        "Денис Ломако"
+      ],
+      "professional_profiles": [],
+      "public_role": "Aterdux AI and scenario-editor programmer",
+      "specializations": []
+    },
+    {
+      "by_connection": "confirmed",
+      "claim_ids": [
+        "denis-ilyushenko-role-06",
+        "denis-ilyushenko-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Denis Ilyushenko",
+      "id": "person_a6e73251ddbb7897",
+      "name_variants": [
+        "Денис Ильюшенко"
+      ],
+      "professional_profiles": [],
+      "public_role": "Byril co-founder and mobile-game developer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "nikolay-armonik-role-06",
+        "nikolay-armonik-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Nikolay Armonik",
+      "id": "person_ba2e140efb044d34",
+      "name_variants": [
+        "Nikolai Armonik",
+        "Николай Армоник"
+      ],
+      "professional_profiles": [],
+      "public_role": "Aterdux technical director and engine programmer",
+      "specializations": []
+    },
+    {
+      "by_connection": "confirmed",
+      "claim_ids": [
+        "ekaterina-pashkel-role-06",
+        "ekaterina-pashkel-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Ekaterina Pashkel",
+      "id": "person_bde33e0b733074b2",
+      "name_variants": [
+        "Katsiaryna Pashkel",
+        "Katerina Pashkel",
+        "Екатерина Пашкель",
+        "Катерина Пашкель"
+      ],
+      "professional_profiles": [],
+      "public_role": "Payara Games co-founder, 1917 author, and game designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-bogdanov-role-06",
+        "alexander-bogdanov-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Alexander Bogdanov",
+      "id": "person_d98d2e6af9d51ab8",
+      "name_variants": [
+        "Alexandr Bogdanov",
+        "Александр Богданов"
+      ],
+      "professional_profiles": [],
+      "public_role": "Belka Games CEO in the 2018–2019 evidence period",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "victor-armonik-role-06",
+        "victor-armonik-belarus-connection-06"
+      ],
+      "confidence": "A",
+      "display_name": "Victor Armonik",
+      "id": "person_e1f98a44bf73ad66",
+      "name_variants": [
+        "Виктор Армоник"
+      ],
+      "professional_profiles": [],
+      "public_role": "Writer for Aterdux and Legends of Eisenwald",
+      "specializations": []
+    }
+  ],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_23068ce4b8a2c282",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "RPG Codex Interview: Legends of Eisenwald",
+      "url": "https://rpgcodex.net/content.php?id=8126"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_42fe159a73535fb6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Legends of Eisenwald credits (Windows, 2013)",
+      "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_56acd7a71f4dc188",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Rival Wheels credits (Android, 2018)",
+      "url": "https://www.mobygames.com/game/129489/rival-wheels/credits/android"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_57da312e7559171d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-12-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Results of 2017: Yuri Krasilnikov from Belka Games about the main thing for the year",
+      "url": "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_690a2f047f36bbd1",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-12-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Belka Games привлекла инвестиции",
+      "url": "https://devby.io/news/belka"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_82a6005f28ec07f7",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-03-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как белорусы создали Морской бой, в который играют миллионы",
+      "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_84076e6aadfd295d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-02-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Заставить думать». Для чего белоруска создаёт игру-хоррор про революцию",
+      "url": "https://devby.io/news/igra-1917"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_937fbbfc43b6f50a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Legends of Eisenwald developer diaries",
+      "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a62f3e6201de7f69",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-05-04T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«Меня подкупило, что в Belka Games готовы шарить прибыль на команду»",
+      "url": "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a7e16c130a83e630",
+      "is_public": true,
+      "language": null,
+      "published_at": "2013-11-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Development Roadmap :: Legends of Eisenwald General Discussions",
+      "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese"
+    },
+    {
+      "accessed_at": "2026-07-15T23:51:35Z",
+      "archived_url": null,
+      "id": "source_ef7839dfc09af6b5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-10-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Humans Behind the Game: Kiryl Krayushkin, Senior Game Designer",
+      "url": "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f32a3078fbb28ae5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-07-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«За всё это время мы не потратили ни копейки на продвижение»: интервью с основателями студии Byril",
+      "url": "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fb61f6635e1f621d",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Большое интервью с белорусскими разработчиками психологического хоррора «1917: The Prologue»",
+      "url": "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fbc591100ed11fcc",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-11-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+      "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+    }
+  ]
+}

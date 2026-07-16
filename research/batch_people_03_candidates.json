@@ -1,0 +1,807 @@
+{
+  "batch_id": "batch_people_03",
+  "accessed_at": "2026-07-15",
+  "scope": "Two new public game-industry people and nine evidence enrichments for existing people; only missing claim types are added.",
+  "methodology": {
+    "connection_levels": {
+      "confirmed": "Belarusian origin is stated by the person or a reliable biography.",
+      "strong_connection": "Education, work, or sustained professional activity in Belarus is directly documented; origin is not inferred.",
+      "candidate": "Only indirect evidence exists; not publishable as confirmed."
+    },
+    "confidence_levels": {
+      "A": "A primary source and a reliable independent source on another domain support the same material claim.",
+      "B": "At least two agreeing reliable secondary sources support the claim.",
+      "C": "One, indirect, stale, or unauditable source supports the claim."
+    },
+    "enrichment_policy": "Existing identity and connection fields are preserved; accepted claim types are not repeated, and enrichment claims use new IDs.",
+    "privacy": "No private contacts, residential addresses, data-broker records, leaks, guessed contacts, or search-result-only evidence are included."
+  },
+  "candidates": [
+    {
+      "canonical_name": "Dmitry Yudo",
+      "name_variants": [
+        "Dzmitry Yudo",
+        "Dmitry “Overlord” Yudo",
+        "Дмитрий Юдо"
+      ],
+      "public_role": "Former Wargaming producer and lead producer for World of Tanks Blitz",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "producer and lead producer",
+          "period": "2010–2015 in the cited sources",
+          "claim_ids": [
+            "dmitry-yudo-role"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "World of Tanks Blitz",
+          "role": "lead producer",
+          "claim_ids": [
+            "dmitry-yudo-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "dmitry-yudo-role",
+          "predicate": "professional_role",
+          "statement": "Dmitry Yudo served as lead producer for World of Tanks Blitz at Wargaming.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/qa_with_wotb_developers/",
+              "title": "Dmitry Yudo: Bringing World of Tanks Blitz to Android",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary",
+              "publication_date": "2014-12-04",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Dmitry Yudo, Lead Producer for World of Tanks Blitz"
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/the-making-of-world-of-tanks-blitz/",
+              "title": "Simplified, faster and more intense: The making of World of Tanks Blitz",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2014-09-17",
+              "accessed_at": "2026-07-15",
+              "excerpt": "After working on World of Warplanes as producer, Yudo was the perfect candidate to fill the producer role on Blitz."
+            }
+          ]
+        },
+        {
+          "claim_id": "dmitry-yudo-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Yudo worked for Wargaming as a producer in Minsk, Belarus.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html",
+              "title": "[ALL] Overlord? Yes, please!",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": "2012-10-31",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Overlord aka Dmitry Yudo. Producer @ Wargaming.net. Location: Minsk, Belarus"
+            },
+            {
+              "exact_url": "https://www.iphones.ru/iNotes/wot-blitz-interview",
+              "title": "Интервью с продюсером World of Tanks Blitz Дмитрием Юдо",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2014-06-26",
+              "accessed_at": "2026-07-15",
+              "excerpt": "пообщаться с продюсером мобильной игры Дмитрием Юдо в главном офисе компании в Минске"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html",
+          "type": "public_professional_profile",
+          "note": "Public first-person professional blog; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves professional activity in Minsk.",
+        "No current Wargaming role is asserted beyond the cited historical period."
+      ]
+    },
+    {
+      "canonical_name": "Alexander Dergay",
+      "name_variants": [
+        "Alexander Dergai",
+        "Александр Дергай"
+      ],
+      "public_role": "CEO of Aterdux Entertainment and producer on Legends of Eisenwald",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Aterdux Entertainment",
+          "role": "CEO",
+          "period": "documented in 2012",
+          "claim_ids": [
+            "alexander-dergay-role"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Legends of Eisenwald",
+          "role": "studio CEO; no individual development credit asserted",
+          "claim_ids": [
+            "alexander-dergay-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "alexander-dergay-role",
+          "predicate": "professional_role",
+          "statement": "Alexander Dergay served as Aterdux Entertainment CEO while the studio developed Legends of Eisenwald.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://rpgcodex.net/content.php?id=8126",
+              "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2012-04-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Legends of Eisenwald is being developed by Aterdux Entertainment ... Alexander Dergay, CEO"
+            },
+            {
+              "exact_url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1",
+              "title": "Легенды Эйзенвальда или белорусские рыцари",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2012-05-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "генеральным директором Aterdux Entertainment — Александром Дергаем ... в 2010 году начали разработку Легенд Эйзенвальда"
+            }
+          ]
+        },
+        {
+          "claim_id": "alexander-dergay-belarus-activity",
+          "predicate": "belarus_connection",
+          "statement": "Dergay led Aterdux Entertainment during its Belarus-based development of Legends of Eisenwald.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://rpgcodex.net/content.php?id=8126",
+              "title": "RPG Codex Interview: Legends of Eisenwald, Turn Based Strategy/RPG",
+              "source_type": "founder_interview_in_independent_media",
+              "reliability_candidate": "primary_interview",
+              "publication_date": "2012-04-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aterdux Entertainment, a small indie studio located in Belarus ... Alexander Dergay, CEO"
+            },
+            {
+              "exact_url": "https://gamin.me/posts/8177-legendy-eyzenvalda-ili-belorusskie-rytsari?open_comments=1",
+              "title": "Легенды Эйзенвальда или белорусские рыцари",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2012-05-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Белорусские разработчики из Aterdux Entertainment ... генеральным директором Aterdux Entertainment — Александром Дергаем"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://rpgcodex.net/content.php?id=8126",
+          "type": "public_professional_interview",
+          "note": "Public founder interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; the evidence proves professional leadership of a Belarus-based studio.",
+        "No current Aterdux operating role is asserted beyond the cited historical period."
+      ]
+    },
+    {
+      "canonical_name": "Andrei Sokal",
+      "name_variants": [
+        "Andrey Sokol",
+        "Андрей Сокол"
+      ],
+      "public_role": "Co-founder and CTO of SayGames",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SayGames",
+          "role": "co-founder and CTO",
+          "period": "since 2017",
+          "claim_ids": [
+            "andrei-sokal-role",
+            "andrei-sokal-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "My Perfect Hotel",
+          "role": "company technology executive; no individual development credit asserted",
+          "claim_ids": [
+            "andrei-sokal-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "andrei-sokal-belarus-education-02",
+          "predicate": "belarus_connection",
+          "statement": "Andrei Sokal studied at Belarusian State University.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://by.linkedin.com/in/andrei-sokal-322668169",
+              "title": "Andrei Sokal — SayGames",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Education: Belarusian State University, 2006–2011"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/aa366fda-ae16-4146-b0a7-6c7702751a71",
+              "title": "Андрей Сокол",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Образование: Белорусский государственный университет"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://by.linkedin.com/in/andrei-sokal-322668169",
+          "type": "public_professional_profile",
+          "note": "Public role and education only; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; education and professional activity establish the connection."
+      ]
+    },
+    {
+      "canonical_name": "Dmitri Lipnitsky",
+      "name_variants": [
+        "Dmitry Lipnitsky",
+        "Дмитрий Липницкий"
+      ],
+      "public_role": "Co-founder and CEO of Gismart",
+      "overall_confidence": "B",
+      "connection_level": "confirmed",
+      "company_relations": [
+        {
+          "company": "Gismart",
+          "role": "co-founder and CEO",
+          "period": "documented since at least 2016",
+          "claim_ids": [
+            "dmitri-lipnitsky-role",
+            "dmitri-lipnitsky-belarus-origin"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "dmitri-lipnitsky-belarus-activity-02",
+          "predicate": "belarus_connection",
+          "statement": "As Gismart CEO and co-founder, Lipnitsky oversaw a team operating in Minsk and decisions affecting Belarus-based employees.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.prnewswire.com/news-releases/gismart-launches-investment-program-within-its-publishing-division-300808429.html",
+              "title": "Gismart Launches Investment Program Within Its Publishing Division",
+              "source_type": "official_company_press_release",
+              "reliability_candidate": "primary",
+              "publication_date": "2019-03-07",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Dmitri Lipnitsky, CEO and Co-founder at Gismart ... over 150 employees across two offices in London and Minsk"
+            },
+            {
+              "exact_url": "https://ain.ua/ru/2020/08/19/blitz-gismart/",
+              "title": "«Все больше сотрудников хочет переехать в Киев». Gismart о ситуации в IT-секторе Беларуси",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2020-08-19",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Дмитрий Липницкий, CEO и сооснователь Gismart ... в минском офисе на данный момент работает больше 300 человек"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://ain.ua/ru/2020/08/19/blitz-gismart/",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Origin is supported by two biographies but lacks a first-person origin statement; overall confidence remains B."
+      ]
+    },
+    {
+      "canonical_name": "Igor Gritsay",
+      "name_variants": [
+        "Игорь Грицай"
+      ],
+      "public_role": "Co-founder of Sad Cat Studios and composer for REPLACED",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Sad Cat Studios",
+          "role": "co-founder",
+          "period": "since 2018",
+          "claim_ids": [
+            "igor-gritsay-role",
+            "igor-gritsay-belarus-activity",
+            "igor-gritsay-role-cofounder-02"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "REPLACED",
+          "role": "composer",
+          "claim_ids": [
+            "igor-gritsay-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "igor-gritsay-role-cofounder-02",
+          "predicate": "professional_role",
+          "statement": "Igor Gritsay co-founded Sad Cat Studios.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window/",
+              "title": "REPLACED Gets New Spring Launch Window",
+              "source_type": "official_publisher",
+              "reliability_candidate": "primary",
+              "publication_date": "2025-08-25",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Sad Cat Studios was founded in 2018 in Minsk, Belarus, by game developers and entrepreneurs Yura Zhdanovich and Igor Gritsay."
+            },
+            {
+              "exact_url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+              "title": "Replaced Injects Arkham-Style Combat into a Beautiful Retro-Futuristic Platformer",
+              "source_type": "independent_industry_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2021-07-27",
+              "accessed_at": "2026-07-15",
+              "excerpt": "we caught up with studio co-founder Igor Gritsay"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich/",
+          "type": "public_professional_interview",
+          "note": "Public interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "No claim of Belarusian origin is made."
+      ]
+    },
+    {
+      "canonical_name": "Igor Lukyanov",
+      "name_variants": [
+        "Игорь Лукьянов"
+      ],
+      "public_role": "Founder and indie developer of Pozirk Games",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Pozirk Games",
+          "role": "founder and indie developer",
+          "period": "since 2005",
+          "claim_ids": [
+            "igor-lukyanov-role",
+            "igor-lukyanov-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "All-in-One Solitaire",
+          "role": "creator and developer",
+          "claim_ids": [
+            "igor-lukyanov-role"
+          ]
+        },
+        {
+          "game": "All-in-One Mahjong",
+          "role": "creator and developer",
+          "claim_ids": [
+            "igor-lukyanov-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "igor-lukyanov-belarus-education-02",
+          "predicate": "belarus_connection",
+          "statement": "Igor Lukyanov studied computer science in Belarus and created Pozirk Games while holding a job there.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/?hl=en",
+              "title": "Pozirk Games Inc. | Google for Publishers",
+              "source_type": "technology_vendor_case_study_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "while still studying computer science in Belarus and holding down a job, Igor struck out on his own and created Pozirk Games"
+            },
+            {
+              "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+              "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+              "source_type": "independent_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2014-09-18",
+              "accessed_at": "2026-07-15",
+              "excerpt": "а в Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.pozirk.com/about/",
+          "type": "official_founder_profile",
+          "note": "Public founder biography on the official studio site; not treated as a private contact channel."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; education and work in Belarus are directly documented.",
+        "The company now identifies as Canadian, so current geography must remain separate from its Belarus history."
+      ]
+    },
+    {
+      "canonical_name": "Oleg Grushevich",
+      "name_variants": [
+        "Олег Грушевич"
+      ],
+      "public_role": "Co-founder and CEO of Easybrain",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Easybrain",
+          "role": "co-founder and CEO",
+          "period": "since 2016",
+          "claim_ids": [
+            "oleg-grushevich-role",
+            "oleg-grushevich-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "oleg-grushevich-belarus-education-02",
+          "predicate": "belarus_connection",
+          "statement": "Oleg Grushevich studied at Belarusian State Economic University.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.embracer.com/wp-content/uploads/2024/06/bolagsstyrningsrapport-2023-2024.pdf",
+              "title": "Bolagsstyrningsrapport 2023/2024",
+              "source_type": "official_company",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Oleg Grushevich har studerat redovisning i utländsk verksamhet vid Belarusian State Economic University"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/abd92054-df1d-4def-a7f8-b981f8db45f7",
+              "title": "Олег Грушевич",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Образование: Белорусский государственный экономический университет"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement",
+          "type": "public_professional_interview",
+          "note": "Public interview published 2026-07-14; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The A-level claim is sustained activity and education in Belarus; origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Peter Skoromnyi",
+      "name_variants": [
+        "Peter Skoromny",
+        "Пётр Скоромный",
+        "Петр Скоромный"
+      ],
+      "public_role": "Co-founder of Easybrain",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Easybrain",
+          "role": "co-founder and management-team member",
+          "period": "since 2016",
+          "claim_ids": [
+            "peter-skoromnyi-role",
+            "peter-skoromnyi-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "peter-skoromnyi-belarus-education-02",
+          "predicate": "belarus_connection",
+          "statement": "Peter Skoromnyi studied at Belarusian State Economic University.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://cy.linkedin.com/in/peterskoromnyi",
+              "title": "Peter Skoromnyi — professional profile",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Education: Belarusian State Economic University"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/75da94e4-3baa-4537-b26c-f25dce859dd3",
+              "title": "Петр Скоромный",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Образование: Белорусский государственный экономический университет"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://www.linkedin.com/posts/peterskoromnyi_after-co-founding-easybrain-in-2016-its-activity-7400109040971907073-NL4b",
+          "type": "public_professional_profile_post",
+          "note": "Public professional post; no contact details extracted."
+        }
+      ],
+      "verification_gaps": [
+        "The A-level claim is sustained activity and education in Belarus; origin is not asserted."
+      ]
+    },
+    {
+      "canonical_name": "Valentin Merzlikin",
+      "name_variants": [
+        "Валентин Мерзликин",
+        "woobinda"
+      ],
+      "public_role": "Co-founder of Neskin Games and producer associated with Democracy",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Neskin Games",
+          "role": "co-founder and producer",
+          "period": "since 2011 in the cited historical sources",
+          "claim_ids": [
+            "valentin-merzlikin-role",
+            "valentin-merzlikin-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "Democracy",
+          "role": "NeskinSoft producer and co-founder associated with the title",
+          "claim_ids": [
+            "valentin-merzlikin-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "valentin-merzlikin-producer-role-02",
+          "predicate": "professional_role",
+          "statement": "Valentin Merzlikin is a game producer and was identified as producer of NeskinSoft's Democracy.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.merzlikin.com/",
+              "title": "Valentin Merzlikin",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Valentin Merzlikin. Producer. BizDev. Gamer."
+            },
+            {
+              "exact_url": "https://wnhub.io/news/other/item-5176",
+              "title": "Expectations from the new iPad (author of the game Democracy)",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2012-03-16",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Valentin Merzlikin, producer of NeskinSoft (Belarus), well known for ... Democracy"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://habr.com/ru/users/woobinda/",
+          "type": "public_professional_profile",
+          "note": "Public Habr profile focused on software and game development; not treated as a private contact channel."
+        }
+      ],
+      "verification_gaps": [
+        "The current operating role at Neskin Games is not independently confirmed.",
+        "The game relation is a producer/company-founder relation; no granular development credit is asserted."
+      ]
+    },
+    {
+      "canonical_name": "Victor Kislyi",
+      "name_variants": [
+        "Viktor Kislyi",
+        "Виктор Кислый"
+      ],
+      "public_role": "Founder of Wargaming",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "founder",
+          "period": "since 1998",
+          "claim_ids": [
+            "victor-kislyi-role",
+            "victor-kislyi-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "World of Tanks",
+          "role": "founder of the developer/publisher; no individual development credit asserted",
+          "claim_ids": [
+            "victor-kislyi-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "victor-kislyi-belarus-activity-02",
+          "predicate": "belarus_connection",
+          "statement": "Victor Kislyi led Wargaming as CEO and founder during its early Minsk-based history.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+              "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+              "source_type": "official_company_interview",
+              "reliability_candidate": "primary",
+              "publication_date": "2018-11-29",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Victor Kislyi [CEO and Founder of Wargaming] ... We were a producing center for Wargaming in Minsk."
+            },
+            {
+              "exact_url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/",
+              "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2023-09-21",
+              "accessed_at": "2026-07-15",
+              "excerpt": "Victor Kislyi started Wargaming ... its early years ... the company was based in Minsk, Belarus."
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://belprauda.org/en/profile/victor-kislyi/",
+          "type": "public_business_biography",
+          "note": "Public biography; not treated as a private contact channel."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not elevated to a claim because the A-level evidence here proves professional activity in Minsk, not origin."
+      ]
+    },
+    {
+      "canonical_name": "Yegor Vaikhanski",
+      "name_variants": [
+        "Egor Voikhansky",
+        "Егор Войханский"
+      ],
+      "public_role": "Co-founder and CEO of SayGames",
+      "overall_confidence": "B",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "SayGames",
+          "role": "co-founder and CEO",
+          "period": "since 2017",
+          "claim_ids": [
+            "yegor-vaikhanski-role",
+            "yegor-vaikhanski-belarus-activity"
+          ]
+        }
+      ],
+      "game_relations": [
+        {
+          "game": "My Perfect Hotel",
+          "role": "company executive; no individual development credit asserted",
+          "claim_ids": [
+            "yegor-vaikhanski-role"
+          ]
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "yegor-vaikhanski-belarus-education-02",
+          "predicate": "belarus_connection",
+          "statement": "Yegor Vaikhanski studied at Belarusian State University.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://cy.linkedin.com/in/yegor-vaikhanski-9922a526",
+              "title": "Yegor Vaikhanski — SayGames",
+              "source_type": "public_professional_profile",
+              "reliability_candidate": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Education: Belarusian State University"
+            },
+            {
+              "exact_url": "https://belmarket.by/businessman/2d84ae33-1db4-4dfd-bd8e-81d6889e9da1",
+              "title": "Егор Войханский",
+              "source_type": "independent_business_biography",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Образование: Белорусский государственный университет"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://say.games/about/",
+          "type": "official_company_profile",
+          "note": "Public founder profile."
+        }
+      ],
+      "verification_gaps": [
+        "No primary personal source on a separate domain was located for an A-level Belarus-connection claim.",
+        "Belarusian origin is not asserted."
+      ]
+    }
+  ]
+}

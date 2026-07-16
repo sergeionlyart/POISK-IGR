@@ -1,0 +1,134 @@
+{
+  "id": "batch-03-independent-review-2026-07-15",
+  "source_sha256": "c9a304c6f00939683803912eb2eb5f6fa093241f4cdb69e8bd1c7444af1103ad",
+  "reviewer": "codex-independent-review-batch-03",
+  "reviewed_at": "2026-07-15T20:53:39Z",
+  "claims": [
+    {
+      "claim_id": "claim_fa9731e7548954bc",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349",
+        "https://news.zerkalo.io/amp/economics/100849.html"
+      ],
+      "notes": "Zerkalo directly supports the Minsk development-centre statement, but the exact official vacancy now only says that the vacancy is closed and no longer contains the cited Game Stream text."
+    },
+    {
+      "claim_id": "claim_a14f8692dbbf4c9c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://join.lesta.team/vacancy/game-designer-meta-system-stream/349",
+        "https://devby.io/news/belorusskie-tanki-po-vsemu-miru-kak-sozdayutsya-igrovye-hity-i-kak-popadayut-v-geym-development"
+      ],
+      "notes": "dev.by directly supports Game Stream's historical World of Tanks development role, but the exact official vacancy has lost its cited text and cannot support the claim's continuing-work wording."
+    },
+    {
+      "claim_id": "claim_f72decebe40910dd",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://media01.gameloft.com/web_mkt/corporateV2/pdf/en/Document_de_reference2015-EN.pdf",
+        "https://devby.io/news/razrabotchik-videoigr-gameloft-ob-yavila-ob-otkrytii-studii-v-minske"
+      ],
+      "notes": "Both pages support the 2015 Minsk entity and studio opening, but the dev.by item is explicitly labelled advertising material and reproduces corporate first-person copy, so it is not an independent reliable secondary source."
+    },
+    {
+      "claim_id": "claim_b41edc89c6dcdced",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.game-insight.com/en/about",
+        "https://devby.io/news/kazualki-po-belorusski-istoriya-vzlyota"
+      ],
+      "notes": "The current official page directly identifies Game Insight as a game developer and publisher; independent dev.by reporting traces the Minsk Reaxion team into Game Insight and directly attributes Diamonds Blaze to that team."
+    },
+    {
+      "claim_id": "claim_6b90af344d3a7d0c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://freeplay.io/",
+        "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/"
+      ],
+      "notes": "FreePlay's current official site directly presents active mobile-game publishing and titles; GamesBeat independently reports its developers, developed games, and self-published game. Domains and roles are independent."
+    },
+    {
+      "claim_id": "claim_1fe4c9a82e7ff7fe",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/terms.html",
+        "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+      ],
+      "notes": "The exact Aliasworlds terms name Deltamedia as an Aliasworlds-app provider at a Minsk address; the independent 2007 Casual Games Association report places AliasWorlds in Minsk and Brest. This proves a Belarus connection."
+    },
+    {
+      "claim_id": "claim_0ac43a949e8885be",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.aliasworlds.com/about/",
+        "https://www.org.id.tue.nl/IFIP-TC14/documents/CasualGamesMarketReport-2007.pdf"
+      ],
+      "notes": "Aliasworlds' official page directly says it has made games since 2001 and lists its releases; the independent industry report identifies its Snowy franchise. The evidence supports game-development relevance."
+    },
+    {
+      "claim_id": "claim_5b83f7098c2d8f7b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.guli-games.com/home",
+        "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+      ],
+      "notes": "The official Guli Games page directly identifies an independent game studio and Fablewood; the independent Neon River industry report identifies Guli Games and Legendale. The two domains support the stated relevance."
+    },
+    {
+      "claim_id": "claim_e54843f530b907da",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://steamdb.info/developer/Flying%2BBears/"
+      ],
+      "notes": "The official page directly presents HiddenLight and was retrievable, but the exact SteamDB evidence URL returned HTTP 403 in both browser and direct retrieval. All exact evidence could not be opened, so approval is blocked."
+    },
+    {
+      "claim_id": "claim_61b270ead9dba990",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.neskin.games/",
+        "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games/"
+      ],
+      "notes": "Both exact pages directly support mobile-game development, but Sorainen states it advised the investor in this transaction. That client-engaged deal page is primary/supplementary evidence, not an independent reliable secondary source."
+    },
+    {
+      "claim_id": "claim_15da710607becff0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Wemade's attributable partner release directly identifies AltWolf Software as a Belarus-based game developer, while independent dev.by reporting directly places Defence Effect in AltWolf's portfolio. Aliases match the same studio."
+    },
+    {
+      "claim_id": "claim_61d1bce9f0ee06bc",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingwhalegames.com/terms-of-use",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+      ],
+      "notes": "The dated official terms directly identify Flying Whale Games sp. z o.o. at a Wroclaw address; the independent 2025 interview directly describes relocation from Belarus to Poland and the Polish LLC."
+    },
+    {
+      "claim_id": "claim_754f7d8f6d3bfd1f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingwhalegames.com/",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+      ],
+      "notes": "The current official site directly states mobile-game creation and lists Car Out and GarbAge Inc.; independent dev.by reporting directly identifies the studio as a casual-game developer and names Car Out."
+    },
+    {
+      "claim_id": "claim_3bdb7994d3c44275",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://eon-games.com/",
+        "https://www.mobygames.com/game/65144/god-of-light/releases/"
+      ],
+      "notes": "Eon Games' official page directly names all three games, but the exact MobyGames evidence URL returned HTTP 403 in browser and direct retrieval. Since every exact evidence URL could not be opened, approval is blocked."
+    }
+  ]
+}

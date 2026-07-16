@@ -1,0 +1,2713 @@
+{
+  "batch_id": "batch_games_01",
+  "accessed_at": "2026-07-15T21:08:24Z",
+  "games": [
+    {
+      "title": "World of Tanks",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "PlayStation 4",
+        "Xbox One",
+        "Xbox 360"
+      ],
+      "release_status": "released",
+      "release_at": "2010-08-12T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+      "store_ids": {
+        "steam": "1407200"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-001-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "World of Tanks is a released multiplayer vehicle-combat game, first released on Windows in 2010.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+              "title": "World of Tanks on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://en.wikipedia.org/wiki/World_of_Tanks",
+              "title": "World of Tanks",
+              "source_type": "other_public",
+              "reliability": "supplementary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming; released 12 August 2010."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/52092/world-of-tanks/",
+              "title": "World of Tanks",
+              "source_type": "industry_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames lists Wargaming.net as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-001-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming developed and published World of Tanks.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1407200/World_of_Tanks/",
+              "title": "World of Tanks on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://en.wikipedia.org/wiki/World_of_Tanks",
+              "title": "World of Tanks",
+              "source_type": "other_public",
+              "reliability": "supplementary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming; released 12 August 2010."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/52092/world-of-tanks/",
+              "title": "World of Tanks",
+              "source_type": "industry_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming.net, Inc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "World of Warships",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "release_status": "released",
+      "release_at": "2015-09-17T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/552990/World_of_Warships/",
+      "store_ids": {
+        "steam": "552990"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-002-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "World of Warships is a released multiplayer naval-combat game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/552990/World_of_Warships/",
+              "title": "World of Warships on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/75491/world-of-warships/releases/",
+              "title": "World of Warships releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Windows release: September 17, 2015; developed and published by Wargaming.net."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-002-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming developed and published World of Warships.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/552990/World_of_Warships/",
+              "title": "World of Warships on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/75491/world-of-warships/releases/",
+              "title": "World of Warships releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Windows release: September 17, 2015; developed and published by Wargaming.net."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "World of Tanks Blitz",
+      "aliases": [
+        "WoT Blitz"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android",
+        "Nintendo Switch"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/",
+      "store_ids": {
+        "steam": "444200"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-003-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "World of Tanks Blitz is a released cross-platform vehicle-combat game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/",
+              "title": "World of Tanks Blitz on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/102135/world-of-tanks-blitz/",
+              "title": "World of Tanks Blitz",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "World of Tanks Blitz is credited to Wargaming.net."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-003-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming developed and published World of Tanks Blitz.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/444200/World_of_Tanks_Blitz/",
+              "title": "World of Tanks Blitz on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Wargaming Group Limited."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/102135/world-of-tanks-blitz/",
+              "title": "World of Tanks Blitz",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "World of Tanks Blitz is credited to Wargaming.net."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Family Island",
+      "aliases": [
+        "Family Island — Farming Game"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://play.google.com/store/apps/details?id=com.MelsoftGames.FamilyIslandFarm",
+      "store_ids": {
+        "google_play": "com.MelsoftGames.FamilyIslandFarm"
+      },
+      "company_relations": [
+        {
+          "company": "Melsoft Games",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-004-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Family Island is a released mobile farming and adventure game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/details?id=com.MelsoftGames.FamilyIslandFarm",
+              "title": "Family Island — Farming game",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Family Island is offered on Google Play by Melsoft Games Ltd."
+            },
+            {
+              "exact_url": "https://defold.com/2020/08/11/Melsoft-Games-partners-with-the-Defold-Foundation/",
+              "title": "Melsoft Games partners with the Defold Foundation",
+              "source_type": "industry_organization",
+              "reliability": "reliable_secondary",
+              "publication_date": "2020-08-11",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Family Island is identified as a release by Melsoft Games."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-004-company-role",
+          "predicate": "company_game_role",
+          "company": "Melsoft Games",
+          "statement": "Melsoft Games develops and publishes Family Island.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/details?id=com.MelsoftGames.FamilyIslandFarm",
+              "title": "Family Island — Farming game",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Family Island is offered on Google Play by Melsoft Games Ltd."
+            },
+            {
+              "exact_url": "https://defold.com/2020/08/11/Melsoft-Games-partners-with-the-Defold-Foundation/",
+              "title": "Melsoft Games partners with the Defold Foundation",
+              "source_type": "industry_organization",
+              "reliability": "reliable_secondary",
+              "publication_date": "2020-08-11",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Family Island is identified as a release by Melsoft Games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Cafe",
+      "aliases": [
+        "My Café",
+        "My Café: Recipes & Stories"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://mycafe.games/",
+      "store_ids": {
+        "google_play": "com.melesta.coffeeshop"
+      },
+      "company_relations": [
+        {
+          "company": "Melsoft Games",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-005-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "My Cafe is a released mobile restaurant simulation game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://mycafe.games/",
+              "title": "My Cafe official site",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The official My Cafe site links the game to Melsoft Games."
+            },
+            {
+              "exact_url": "https://apptractor.ru/info/interview/aleksey-meleshkevich-moya-kofeynya-retseptyi-i-istorii-kafeshnyiy-taykun-s-istoriyami-i-syuzhetom-dlya-lyubiteley-serialov.html",
+              "title": "Алексей Мелешкевич: «Моя кофейня»",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The interview states that Melsoft released My Café: Recipes & Stories."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-005-company-role",
+          "predicate": "company_game_role",
+          "company": "Melsoft Games",
+          "statement": "Melsoft Games developed My Cafe.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://mycafe.games/",
+              "title": "My Cafe official site",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The official My Cafe site links the game to Melsoft Games."
+            },
+            {
+              "exact_url": "https://apptractor.ru/info/interview/aleksey-meleshkevich-moya-kofeynya-retseptyi-i-istorii-kafeshnyiy-taykun-s-istoriyami-i-syuzhetom-dlya-lyubiteley-serialov.html",
+              "title": "Алексей Мелешкевич: «Моя кофейня»",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The interview states that Melsoft released My Café: Recipes & Stories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Clockmaker",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Belka Games",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-006-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Clockmaker is a released mobile match-three puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+              "title": "BELKA GAMES on Google Play",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google Play lists Clockmaker under BELKA GAMES."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/industry/belka-games/",
+              "title": "Belka Games company profile",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "PocketGamer.biz identifies Clockmaker as a game Belka Games is known for."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-006-company-role",
+          "predicate": "company_game_role",
+          "company": "Belka Games",
+          "statement": "Belka Games develops and publishes Clockmaker.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+              "title": "BELKA GAMES on Google Play",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google Play lists Clockmaker under BELKA GAMES."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/industry/belka-games/",
+              "title": "Belka Games company profile",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "PocketGamer.biz identifies Clockmaker as a game Belka Games is known for."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Solitaire Cruise",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Belka Games",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-007-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Solitaire Cruise is a released mobile solitaire game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+              "title": "BELKA GAMES on Google Play",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google Play lists Solitaire Cruise under BELKA GAMES."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/belka-games-launches-solitaire-cruise/",
+              "title": "Belka Games launches Solitaire Cruise",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "PocketGamer.biz reports Belka Games launched Solitaire Cruise."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-007-company-role",
+          "predicate": "company_game_role",
+          "company": "Belka Games",
+          "statement": "Belka Games developed and launched Solitaire Cruise.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES",
+              "title": "BELKA GAMES on Google Play",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google Play lists Solitaire Cruise under BELKA GAMES."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/belka-games-launches-solitaire-cruise/",
+              "title": "Belka Games launches Solitaire Cruise",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "PocketGamer.biz reports Belka Games launched Solitaire Cruise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "This Is the Police",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "PlayStation 4",
+        "Xbox One",
+        "Nintendo Switch",
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2016-08-02T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/443810/This_Is_the_Police/",
+      "store_ids": {
+        "steam": "443810"
+      },
+      "company_relations": [
+        {
+          "company": "Weappy",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-008-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "This Is the Police is a released narrative strategy game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/443810/This_Is_the_Police/",
+              "title": "This Is the Police on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/85904/this-is-the-police/releases/",
+              "title": "This Is the Police releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The release record credits Weappy Limited as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-008-company-role",
+          "predicate": "company_game_role",
+          "company": "Weappy",
+          "statement": "Weappy developed This Is the Police; THQ Nordic is the publisher.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/443810/This_Is_the_Police/",
+              "title": "This Is the Police on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/85904/this-is-the-police/releases/",
+              "title": "This Is the Police releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The release record credits Weappy Limited as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "This Is the Police 2",
+      "aliases": [
+        "This Is the Police II"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "PlayStation 4",
+        "Xbox One",
+        "Nintendo Switch",
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2018-07-31T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/785740/This_Is_the_Police_2/",
+      "store_ids": {
+        "steam": "785740"
+      },
+      "company_relations": [
+        {
+          "company": "Weappy",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-009-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "This Is the Police 2 is a released narrative strategy game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/785740/This_Is_the_Police_2/",
+              "title": "This Is the Police 2 on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/103999/this-is-the-police-ii/",
+              "title": "This Is the Police II",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Weappy Limited as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-009-company-role",
+          "predicate": "company_game_role",
+          "company": "Weappy",
+          "statement": "Weappy developed This Is the Police 2; THQ Nordic is the publisher.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/785740/This_Is_the_Police_2/",
+              "title": "This Is the Police 2 on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/103999/this-is-the-police-ii/",
+              "title": "This Is the Police II",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Weappy Limited as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Rebel Cops",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "PlayStation 4",
+        "Xbox One",
+        "Nintendo Switch",
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2019-09-17T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/970960/Rebel_Cops/",
+      "store_ids": {
+        "steam": "970960"
+      },
+      "company_relations": [
+        {
+          "company": "Weappy",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-010-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Rebel Cops is a released turn-based tactics game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/970960/Rebel_Cops/",
+              "title": "Rebel Cops on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/134826/rebel-cops/",
+              "title": "Rebel Cops",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Weappy Limited as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-010-company-role",
+          "predicate": "company_game_role",
+          "company": "Weappy",
+          "statement": "Weappy developed Rebel Cops; THQ Nordic is the publisher.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/970960/Rebel_Cops/",
+              "title": "Rebel Cops on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Weappy Studio; publisher: THQ Nordic."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/134826/rebel-cops/",
+              "title": "Rebel Cops",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Weappy Limited as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "REPLACED",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "Xbox Series X/S"
+      ],
+      "release_status": "released",
+      "release_at": "2026-04-14T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/1663850/REPLACED/",
+      "store_ids": {
+        "steam": "1663850"
+      },
+      "company_relations": [
+        {
+          "company": "Sad Cat Studios",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-011-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "REPLACED is a released science-fiction action-platformer.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1663850/REPLACED/",
+              "title": "REPLACED on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Sad Cat Studios; publisher: Thunderful."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/244669/replaced/",
+              "title": "REPLACED",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sad Cat Studios Limited as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-011-company-role",
+          "predicate": "company_game_role",
+          "company": "Sad Cat Studios",
+          "statement": "Sad Cat Studios developed REPLACED; Thunderful published it.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1663850/REPLACED/",
+              "title": "REPLACED on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer: Sad Cat Studios; publisher: Thunderful."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/244669/replaced/",
+              "title": "REPLACED",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sad Cat Studios Limited as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Legends of Eisenwald",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "release_status": "released",
+      "release_at": "2015-07-02T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/246760/Legends_of_Eisenwald/",
+      "store_ids": {
+        "steam": "246760"
+      },
+      "company_relations": [
+        {
+          "company": "Aterdux Entertainment",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-012-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Legends of Eisenwald is a released tactical role-playing game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/246760/Legends_of_Eisenwald/",
+              "title": "Legends of Eisenwald on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/releases/",
+              "title": "Legends of Eisenwald releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aterdux Entertainment as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-012-company-role",
+          "predicate": "company_game_role",
+          "company": "Aterdux Entertainment",
+          "statement": "Aterdux developed and published Legends of Eisenwald.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/246760/Legends_of_Eisenwald/",
+              "title": "Legends of Eisenwald on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/releases/",
+              "title": "Legends of Eisenwald releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aterdux Entertainment as developer and publisher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Eisenwald: Blood of November",
+      "aliases": [],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": "2016-11-01T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/528820/Eisenwald_Blood_of_November/",
+      "store_ids": {
+        "steam": "528820"
+      },
+      "company_relations": [
+        {
+          "company": "Aterdux Entertainment",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-013-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Eisenwald: Blood of November is a released standalone tactical role-playing game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/528820/Eisenwald_Blood_of_November/",
+              "title": "Eisenwald: Blood of November on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/85164/blood-of-november/",
+              "title": "Blood of November",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames lists Aterdux Entertainment as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-013-company-role",
+          "predicate": "company_game_role",
+          "company": "Aterdux Entertainment",
+          "statement": "Aterdux Entertainment developed and published Eisenwald: Blood of November.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/528820/Eisenwald_Blood_of_November/",
+              "title": "Eisenwald: Blood of November on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/85164/blood-of-november/",
+              "title": "Blood of November",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Bastard",
+      "aliases": [],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": "2018-05-14T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/846200/Bastard/",
+      "store_ids": {
+        "steam": "846200"
+      },
+      "company_relations": [
+        {
+          "company": "Aterdux Entertainment",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-014-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Bastard is a released tactical role-playing game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/846200/Bastard/",
+              "title": "Bastard on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/109037/bastard-its-not-free-to-be-good/",
+              "title": "Bastard: It's Not Free To Be Good",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames lists Aterdux Entertainment as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-014-company-role",
+          "predicate": "company_game_role",
+          "company": "Aterdux Entertainment",
+          "statement": "Aterdux Entertainment developed and published Bastard.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/846200/Bastard/",
+              "title": "Bastard on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/109037/bastard-its-not-free-to-be-good/",
+              "title": "Bastard: It's Not Free To Be Good",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Aterdux Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fish Eat Fish",
+      "aliases": [],
+      "platforms": [
+        "Web"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://poki.com/en/g/fish-eat-fish",
+      "store_ids": {
+        "poki_slug": "fish-eat-fish"
+      },
+      "company_relations": [
+        {
+          "company": "Indiesoft",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-015-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Fish Eat Fish is a released browser game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Fish Eat Fish among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/fish-eat-fish",
+              "title": "Fish Eat Fish",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Fish Eat Fish was created by Indiesoft."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-015-company-role",
+          "predicate": "company_game_role",
+          "company": "Indiesoft",
+          "statement": "Indiesoft created Fish Eat Fish.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Fish Eat Fish among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/fish-eat-fish",
+              "title": "Fish Eat Fish",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Fish Eat Fish was created by Indiesoft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Puffy Cat",
+      "aliases": [],
+      "platforms": [
+        "Web"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://poki.com/en/g/puffy-cat",
+      "store_ids": {
+        "poki_slug": "puffy-cat"
+      },
+      "company_relations": [
+        {
+          "company": "Indiesoft",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-016-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Puffy Cat is a released browser puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Puffy Cat among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/puffy-cat",
+              "title": "Puffy Cat",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Puffy Cat was created by Indiesoft."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-016-company-role",
+          "predicate": "company_game_role",
+          "company": "Indiesoft",
+          "statement": "Indiesoft created Puffy Cat.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Puffy Cat among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/puffy-cat",
+              "title": "Puffy Cat",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Puffy Cat was created by Indiesoft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fantasy Sandbox",
+      "aliases": [],
+      "platforms": [
+        "Web"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://poki.com/en/g/fantasy-sandbox",
+      "store_ids": {
+        "poki_slug": "fantasy-sandbox"
+      },
+      "company_relations": [
+        {
+          "company": "Indiesoft",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-017-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Fantasy Sandbox is a released browser sandbox game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Fantasy Sandbox among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/fantasy-sandbox",
+              "title": "Fantasy Sandbox",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Fantasy Sandbox was created by Indiesoft."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-017-company-role",
+          "predicate": "company_game_role",
+          "company": "Indiesoft",
+          "statement": "Indiesoft created Fantasy Sandbox.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.indiesoft.by/",
+              "title": "Indiesoft official site",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Indiesoft lists Fantasy Sandbox among its web games."
+            },
+            {
+              "exact_url": "https://poki.com/en/g/fantasy-sandbox",
+              "title": "Fantasy Sandbox",
+              "source_type": "platform_credits",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Poki states that Fantasy Sandbox was created by Indiesoft."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Basement",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "release_status": "released",
+      "release_at": "2019-11-11T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/340150/Basement/",
+      "store_ids": {
+        "steam": "340150"
+      },
+      "company_relations": [
+        {
+          "company": "Halfbus",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-018-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Basement is a released strategy and management game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://halfbus.co/presskit",
+              "title": "Halfbus press kit",
+              "source_type": "official_presskit",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The Halfbus press kit identifies Basement as its game."
+            },
+            {
+              "exact_url": "https://www.gamepressure.com/games/basement/z14238",
+              "title": "Basement",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Gamepressure lists Halfbus as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-018-company-role",
+          "predicate": "company_game_role",
+          "company": "Halfbus",
+          "statement": "Halfbus developed and published Basement.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://halfbus.co/presskit",
+              "title": "Halfbus press kit",
+              "source_type": "official_presskit",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The Halfbus press kit identifies Basement as its game."
+            },
+            {
+              "exact_url": "https://www.gamepressure.com/games/basement/z14238",
+              "title": "Basement",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Gamepressure lists Halfbus as developer and publisher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Island: Castaway",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://sampadgames.com/about",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Sampad",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-019-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "The Island: Castaway is a released adventure and simulation game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names The Island: Castaway among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on The Island: Castaway."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-019-company-role",
+          "predicate": "company_game_role",
+          "company": "Sampad",
+          "statement": "Sampad presents The Island: Castaway as one of its developed titles; the secondary credit is company-level.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names The Island: Castaway among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on The Island: Castaway."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Astro Avenger II",
+      "aliases": [
+        "Astro Avenger 2"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://sampadgames.com/about",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Sampad",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-020-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Astro Avenger II is a released scrolling shooter.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names Astro Avenger 2 among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on Astro Avenger II."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-020-company-role",
+          "predicate": "company_game_role",
+          "company": "Sampad",
+          "statement": "Sampad presents Astro Avenger II as one of its developed titles; the secondary credit is company-level.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names Astro Avenger 2 among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on Astro Avenger II."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Inca Ball",
+      "aliases": [],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://sampadgames.com/about",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Sampad",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-021-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Inca Ball is a released marble-shooter puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names Inca Ball among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on Inca Ball."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-021-company-role",
+          "predicate": "company_game_role",
+          "company": "Sampad",
+          "statement": "Sampad presents Inca Ball as one of its developed titles; the secondary credit is company-level.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://sampadgames.com/about",
+              "title": "About Sampad",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Sampad names Inca Ball among its superior titles."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/company/5738/sampad/",
+              "title": "Sampad company profile",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Sampad on Inca Ball."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "All-in-One Solitaire",
+      "aliases": [],
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "Kindle Fire",
+        "Windows",
+        "macOS"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://www.pozirk.com/all-in-one-solitaire-game/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Pozirk Games",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-022-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "All-in-One Solitaire is a released multi-variant solitaire game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pozirk.com/all-in-one-solitaire-game/",
+              "title": "All-in-One Solitaire",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pozirk's official game page presents All-in-One Solitaire."
+            },
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+              "title": "Pozirk Games publisher story",
+              "source_type": "industry_case_study",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google identifies All-in-One Solitaire as a Pozirk flagship title."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-022-company-role",
+          "predicate": "company_game_role",
+          "company": "Pozirk Games",
+          "statement": "Pozirk develops and distributes All-in-One Solitaire.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pozirk.com/all-in-one-solitaire-game/",
+              "title": "All-in-One Solitaire",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pozirk's official game page presents All-in-One Solitaire."
+            },
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+              "title": "Pozirk Games publisher story",
+              "source_type": "industry_case_study",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google identifies All-in-One Solitaire as a Pozirk flagship title."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "All-in-One Mahjong",
+      "aliases": [],
+      "platforms": [
+        "Web",
+        "Android",
+        "iOS",
+        "Kindle Fire",
+        "Windows",
+        "macOS"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://www.pozirk.com/all-in-one-mahjong-game/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Pozirk Games",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-023-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "All-in-One Mahjong is a released multi-layout mahjong solitaire game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pozirk.com/all-in-one-mahjong-game/",
+              "title": "All-in-One Mahjong",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pozirk's official game page presents All-in-One Mahjong."
+            },
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+              "title": "Pozirk Games publisher story",
+              "source_type": "industry_case_study",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google identifies All-in-One Mahjong as a Pozirk flagship title."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-023-company-role",
+          "predicate": "company_game_role",
+          "company": "Pozirk Games",
+          "statement": "Pozirk develops and distributes All-in-One Mahjong.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.pozirk.com/all-in-one-mahjong-game/",
+              "title": "All-in-One Mahjong",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pozirk's official game page presents All-in-One Mahjong."
+            },
+            {
+              "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+              "title": "Pozirk Games publisher story",
+              "source_type": "industry_case_study",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Google identifies All-in-One Mahjong as a Pozirk flagship title."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Master of Orion",
+      "aliases": [
+        "Master of Orion: Conquer the Stars"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "release_status": "released",
+      "release_at": "2016-08-25T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/298050/Master_of_Orion/",
+      "store_ids": {
+        "steam": "298050",
+        "moby": "84113"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-024-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Master of Orion is a released 4X strategy game for Windows, macOS, and Linux.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/298050/Master_of_Orion/",
+              "title": "Master of Orion on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Steam lists NGD Studios as developer and Wargaming Labs as publisher."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/84113/master-of-orion/releases/",
+              "title": "Master of Orion releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames records Wargaming.net as publisher and NGD Studios as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-024-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming published Master of Orion; NGD Studios developed it.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/298050/Master_of_Orion/",
+              "title": "Master of Orion on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Publisher: Wargaming Labs; developer: NGD Studios."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/84113/master-of-orion/releases/",
+              "title": "Master of Orion releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Published by Wargaming.net; developed by NGD Studios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diplomacy is Not an Option",
+      "aliases": [],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": "2024-10-04T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/",
+      "store_ids": {
+        "steam": "1272320"
+      },
+      "company_relations": [
+        {
+          "company": "Door 407",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-025-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Diplomacy is Not an Option is a released real-time strategy game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/",
+              "title": "Diplomacy is Not an Option on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Door 407."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/179803/diplomacy-is-not-an-option/",
+              "title": "Diplomacy is Not an Option",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Door 407 as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-025-company-role",
+          "predicate": "company_game_role",
+          "company": "Door 407",
+          "statement": "Door 407 developed and published Diplomacy is Not an Option.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/1272320/Diplomacy_is_Not_an_Option/",
+              "title": "Diplomacy is Not an Option on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Door 407."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/179803/diplomacy-is-not-an-option/",
+              "title": "Diplomacy is Not an Option",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "MobyGames credits Door 407 as developer and publisher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "URBO",
+      "aliases": [],
+      "platforms": [
+        "Windows"
+      ],
+      "release_status": "released",
+      "release_at": "2023-09-13T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/2141770/URBO/",
+      "store_ids": {
+        "steam": "2141770"
+      },
+      "company_relations": [
+        {
+          "company": "Door 407",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-026-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "URBO is a released city-building puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/2141770/URBO/",
+              "title": "URBO on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Door 407."
+            },
+            {
+              "exact_url": "https://www.metacritic.com/game/urbo/details/",
+              "title": "URBO details",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Metacritic lists Door 407 as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-026-company-role",
+          "predicate": "company_game_role",
+          "company": "Door 407",
+          "statement": "Door 407 developed and published URBO.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/2141770/URBO/",
+              "title": "URBO on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Door 407."
+            },
+            {
+              "exact_url": "https://www.metacritic.com/game/urbo/details/",
+              "title": "URBO details",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Metacritic lists Door 407 as developer and publisher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cradle",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "Linux"
+      ],
+      "release_status": "released",
+      "release_at": "2015-07-24T00:00:00Z",
+      "official_url": "https://store.steampowered.com/app/361550/Cradle/",
+      "store_ids": {
+        "steam": "361550"
+      },
+      "company_relations": [
+        {
+          "company": "Flying Cafe for Semianimals",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-027-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cradle is a released science-fiction exploration game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/361550/Cradle/",
+              "title": "Cradle on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Flying Cafe for Semianimals."
+            },
+            {
+              "exact_url": "https://www.justadventure.com/2015/08/20/cradle-review/",
+              "title": "Cradle review",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": "2015-08-20",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The review identifies Flying Café for Semianimals as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-027-company-role",
+          "predicate": "company_game_role",
+          "company": "Flying Cafe for Semianimals",
+          "statement": "Flying Cafe for Semianimals developed and published Cradle.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/361550/Cradle/",
+              "title": "Cradle on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Developer and publisher: Flying Cafe for Semianimals."
+            },
+            {
+              "exact_url": "https://www.justadventure.com/2015/08/20/cradle-review/",
+              "title": "Cradle review",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": "2015-08-20",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The review identifies Flying Café for Semianimals as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Snowy: The Bear's Adventures",
+      "aliases": [
+        "Snowy: The Bear’s Adventures"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "PlayStation 3",
+        "PSP",
+        "PlayStation Vita"
+      ],
+      "release_status": "released",
+      "release_at": "2003-12-22T00:00:00Z",
+      "official_url": "https://www.aliasworlds.com/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-028-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Snowy: The Bear's Adventures is a released platform game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.aliasworlds.com/about/",
+              "title": "About Aliasworlds",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Games we developed: Snowy: The Bear's Adventures (2003)."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/11420/snowy-the-bears-adventures/releases/",
+              "title": "Snowy: The Bear's Adventures releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aliasworlds Entertainment as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-028-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds developed Snowy: The Bear's Adventures.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.aliasworlds.com/about/",
+              "title": "About Aliasworlds",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Games we developed: Snowy: The Bear's Adventures (2003)."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/11420/snowy-the-bears-adventures/releases/",
+              "title": "Snowy: The Bear's Adventures releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aliasworlds Entertainment as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Farm Life",
+      "aliases": [],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "iPad"
+      ],
+      "release_status": "released",
+      "release_at": "2011-02-24T00:00:00Z",
+      "official_url": "https://www.aliasworlds.com/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-029-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "My Farm Life is a released time-management game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.aliasworlds.com/about/",
+              "title": "About Aliasworlds",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Games we developed: My Farm Life (2011)."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/95272/my-farm-life/releases/",
+              "title": "My Farm Life releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aliasworlds Entertainment as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-029-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds developed My Farm Life; Alawar published it.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.aliasworlds.com/about/",
+              "title": "About Aliasworlds",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Games we developed: My Farm Life (2011)."
+            },
+            {
+              "exact_url": "https://www.mobygames.com/game/95272/my-farm-life/releases/",
+              "title": "My Farm Life releases",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Release records credit Aliasworlds Entertainment as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "God of Light",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2014-02-26T00:00:00Z",
+      "official_url": "https://eon-games.com/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Eon Games",
+          "role": "co_development_contribution"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-030-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "God of Light is a released mobile puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/",
+              "title": "Eon Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Eon Games says its approach helped develop God of Light."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.com/god-of-light/youll-help-shiny-bounce-light-beams-to-save-the-world-in-upcoming-puzzler-god-of/",
+              "title": "God of Light announcement",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pocket Gamer reports Playmous and Eon Games announced God of Light."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-030-company-role",
+          "predicate": "company_game_role",
+          "company": "Eon Games",
+          "statement": "Eon Games contributed to development of God of Light; Playmous is also associated with the game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/",
+              "title": "Eon Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Eon Games says its approach helped develop God of Light."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.com/god-of-light/youll-help-shiny-bounce-light-beams-to-save-the-world-in-upcoming-puzzler-god-of/",
+              "title": "God of Light announcement",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Pocket Gamer reports Playmous and Eon Games announced God of Light."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fold the World",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2015-10-28T00:00:00Z",
+      "official_url": "https://eon-games.com/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Eon Games",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-031-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Fold the World is a released mobile puzzle game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/",
+              "title": "Eon Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Eon Games says its approach helped develop Fold the World."
+            },
+            {
+              "exact_url": "https://www.game-connection.com/game-connection-america-2016-development-awards/",
+              "title": "Game Connection America 2016 Development Awards",
+              "source_type": "industry_awards",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Game Connection lists Fold the World under EON Games."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-031-company-role",
+          "predicate": "company_game_role",
+          "company": "Eon Games",
+          "statement": "Eon Games developed Fold the World; store metadata may use the publishing brand Crazy Labs.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/",
+              "title": "Eon Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Eon Games says its approach helped develop Fold the World."
+            },
+            {
+              "exact_url": "https://www.game-connection.com/game-connection-america-2016-development-awards/",
+              "title": "Game Connection America 2016 Development Awards",
+              "source_type": "industry_awards",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Game Connection lists Fold the World under EON Games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Last Outlander",
+      "aliases": [
+        "Last Outlander: Fantasy Survival"
+      ],
+      "platforms": [
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": "2022-03-21T00:00:00Z",
+      "official_url": "https://eon-games.com/last_outlander.html",
+      "store_ids": {
+        "google_play": "com.eon.outlander"
+      },
+      "company_relations": [
+        {
+          "company": "Eon Games",
+          "role": "developer_brand"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-032-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Last Outlander is a released, later-delisted Android survival role-playing game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/last_outlander.html",
+              "title": "Last Outlander",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The official page says the game was developed in collaboration with Vizor Games."
+            },
+            {
+              "exact_url": "https://www.appbrain.com/app/last-outlander/com.eon.outlander",
+              "title": "Last Outlander",
+              "source_type": "store_archive",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "AppBrain records package com.eon.outlander and developer XTEN LIMITED."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-032-company-role",
+          "predicate": "company_game_role",
+          "company": "Eon Games",
+          "statement": "Eon Games presents Last Outlander as a collaborative development; store archives name XTEN LIMITED, creating a brand/legal-entity gap.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://eon-games.com/last_outlander.html",
+              "title": "Last Outlander",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "The official page says the game was developed in collaboration with Vizor Games."
+            },
+            {
+              "exact_url": "https://www.appbrain.com/app/last-outlander/com.eon.outlander",
+              "title": "Last Outlander",
+              "source_type": "store_archive",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "AppBrain records package com.eon.outlander and developer XTEN LIMITED."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Count Masters",
+      "aliases": [
+        "Count Masters: Crowd Runner 3D"
+      ],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://freeplay.io/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "FreePlay",
+          "role": "developer_and_publisher"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-033-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Count Masters is a released mobile crowd-running game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://freeplay.io/",
+              "title": "FreePlay",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "FreePlay presents Count Masters in its games portfolio."
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "FreePlay amasses 280M downloads with three hits",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "GamesBeat reports FreePlay self-published its hit Count Masters."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-033-company-role",
+          "predicate": "company_game_role",
+          "company": "FreePlay",
+          "statement": "FreePlay developed and self-published Count Masters.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://freeplay.io/",
+              "title": "FreePlay",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "FreePlay presents Count Masters in its games portfolio."
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "FreePlay amasses 280M downloads with three hits",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "GamesBeat reports FreePlay self-published its hit Count Masters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Fidget Toys Trading 3D",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://freeplay.io/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "FreePlay",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-034-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Fidget Toys Trading 3D is a released mobile casual game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://freeplay.io/",
+              "title": "FreePlay",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "FreePlay presents Fidget Toys Trading in its portfolio."
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "FreePlay amasses 280M downloads with three hits",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "GamesBeat identifies Fidget Toys Trading 3D among FreePlay's hits."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-034-company-role",
+          "predicate": "company_game_role",
+          "company": "FreePlay",
+          "statement": "FreePlay presents Fidget Toys Trading 3D as its game, but the secondary article does not state the precise development role.",
+          "confidence": "B",
+          "evidence": [
+            {
+              "exact_url": "https://freeplay.io/",
+              "title": "FreePlay",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "FreePlay presents Fidget Toys Trading in its portfolio."
+            },
+            {
+              "exact_url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits/",
+              "title": "FreePlay amasses 280M downloads with three hits",
+              "source_type": "trade_press",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "GamesBeat identifies Fidget Toys Trading 3D among FreePlay's hits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cradle of Empires",
+      "aliases": [],
+      "platforms": [
+        "iOS",
+        "Android",
+        "Windows",
+        "macOS"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://awem.com/en/games",
+      "store_ids": {
+        "google_play": "com.awem.cradleofempires.andr"
+      },
+      "company_relations": [
+        {
+          "company": "Awem Games",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-035-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cradle of Empires is a released match-three and city-building game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://awem.com/en/",
+              "title": "Awem Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Awem calls itself the creator of Cradle of Empires."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+              "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+              "source_type": "industry_media",
+              "reliability": "reliable_secondary",
+              "publication_date": "2013-05-20",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Awem describes Cradle of Empires as a game it was developing."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-035-company-role",
+          "predicate": "company_game_role",
+          "company": "Awem Games",
+          "statement": "Awem developed Cradle of Empires.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://awem.com/en/",
+              "title": "Awem Games",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Awem calls itself the creator of Cradle of Empires."
+            },
+            {
+              "exact_url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+              "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+              "source_type": "industry_media",
+              "reliability": "reliable_secondary",
+              "publication_date": "2013-05-20",
+              "accessed_at": "2026-07-15T21:08:24Z",
+              "excerpt": "Awem describes Cradle of Empires as a game it was developing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": "batch_people_relation_enrichment_01_review",
+  "source_sha256": "05fa729bebc2f49c93170ef07253882cf5ff1738315dbe4e7583b1abd845a513",
+  "reviewer": "codex-independent-reviewer-people-relations-enrichment-01",
+  "reviewed_at": "2026-07-16T03:27:10+02:00",
+  "claims": [
+    {
+      "claim_id": "claim_09d40b90346c544c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "DTF interviews Dmitry Byr as a Byril founder and developer; dev.by independently identifies Byr and Ilyushenko as the creators of the studio and its mobile games."
+    },
+    {
+      "claim_id": "claim_13b0bba71cec2f40",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/wotb-exclusive-interview-alex-shilyaev",
+        "https://devby.io/news/aleksandr-shilyaev-o-sdelke-wargaming-s-melesta-my-stupaem-na-novuyu-zemlyu"
+      ],
+      "notes": "Wargaming's interview records Shilyaev's first-person work on World of Tanks Blitz; dev.by independently identifies him as its mobile-products deputy head and former global mobile/meta operations director."
+    },
+    {
+      "claim_id": "claim_335626321ccf17ef",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym",
+        "https://cyprus-mail.com/2022/05/28/melsoft-games-the-successful-mobile-casual-games-developer"
+      ],
+      "notes": "DTF interviews Andrei Yarantsev as head of Melsoft in 2016; Cyprus Mail independently names Andrei Yarantsau CEO at Melsoft in 2022. The transliterations and company context match."
+    },
+    {
+      "claim_id": "claim_34ae4b15ed812afe",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd",
+        "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+      ],
+      "notes": "Both live pages identify Protasovsky as head of Playtika's Minsk office, but neither current exact page states the additional R&D project-manager role asserted by this compound claim."
+    },
+    {
+      "claim_id": "claim_3a39979c8948f7cb",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/8781-za-vse-eto-vremya-my-ne-potratili-ni-kopeiki-na-prodvizhenie-intervyu-s-osnovatelyami-studii-byril",
+        "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+      ],
+      "notes": "DTF interviews Denis Ilyushenko as a Byril founder and developer; dev.by independently identifies Ilyushenko and Byr as the creators of the studio and its mobile games."
+    },
+    {
+      "claim_id": "claim_3bb6cc55848ed097",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gameloft.com/blog/players/kiryl-krayushkin-senior-game-designer",
+        "https://www.mobygames.com/game/129489/rival-wheels/credits/android"
+      ],
+      "notes": "Gameloft directly states that Kiryl Krayushkin joined Gameloft Minsk as a game designer; MobyGames independently credits Kirill Krayushkin as Rival Wheels' lead game designer under Gameloft Minsk."
+    },
+    {
+      "claim_id": "claim_4adad44e10acc4b5",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "Aterdux's Steam announcement names Nikolay Armonik its technical director; MobyGames independently lists Technical Direction, Engine and Utilities Programming in the Aterdux team credits."
+    },
+    {
+      "claim_id": "claim_5ab0853fc2bc9d99",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://app2top.com/industry/results-of-2017-yuri-krasilnikov-from-belka-games-about-the-main-thing-for-the-year-112900.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "App2Top interviews Yuri Krasilnikov as Belka Games Business Development Director; dev.by independently identifies him as VP and director of business development in the stated period."
+    },
+    {
+      "claim_id": "claim_6f53ef10a38345b9",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "Aterdux's Steam announcement names Ressa Schwarzwald its composer; MobyGames independently credits her for sound design, sound direction and music in the Aterdux team."
+    },
+    {
+      "claim_id": "claim_7bbecf069f864078",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.goha.ru/bolshoe-intervyu-s-belorusskimi-razrabotchikami-psihologicheskogo-horrora-1917-the-prologue-lP0k3V",
+        "https://devby.io/news/igra-1917"
+      ],
+      "notes": "Pashkel's GoHa interview directly states Payara co-founding and game-design work. The live dev.by page calls her the project's author but does not independently confirm co-founder or game-designer status."
+    },
+    {
+      "claim_id": "claim_7e72a21f1a11d800",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://3d-bug.artstation.com/resume",
+        "https://www.mobygames.com/person/130330/igor-khabibov"
+      ],
+      "notes": "Khabibov's public ArtStation resume records a Wargaming contract on Massive Assault for modeling and texturing; MobyGames independently credits the same person and role on the game."
+    },
+    {
+      "claim_id": "claim_7fda1458726fe4db",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://wnhub.io/news/analytics/item-2140",
+        "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+      ],
+      "notes": "WN Hub interviews Matvey Fedorenchik as MintFrogs CEO and founder; dev.by independently names him co-founder and CEO of the same game-development startup."
+    },
+    {
+      "claim_id": "claim_8653386506cf172c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "A developer-marked Aterdux Steam post names Victor Armonik as writer; MobyGames independently credits Writing to Victor Armonik within the Aterdux Entertainment team."
+    },
+    {
+      "claim_id": "claim_b2fe11491742aa28",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://app2top.ru/interview/menya-podkupilo-chto-v-belka-games-gotovy-sharit-priby-l-na-komandu-120245.html",
+        "https://devby.io/news/belka"
+      ],
+      "notes": "App2Top directly interviews Bogdanov after he became Belka Games general director; dev.by independently names him Belka Games CEO in 2019. The historical period is exact."
+    },
+    {
+      "claim_id": "claim_badd2b02abeb89da",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?fp=2&l=schinese",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+      ],
+      "notes": "A developer-marked Aterdux Steam post names Denis Lomako AI programmer and lists scenario-editor work; MobyGames independently credits AI and Scenario Editor Programming."
+    },
+    {
+      "claim_id": "claim_c4d7b342149226d4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://knari.by/en/about-me",
+        "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+      ],
+      "notes": "Gerasimovich's professional site directly identifies him as Eschatology Entertainment CPO; Game World Observer independently names Alexey Gerasimovich CPO at the same studio."
+    }
+  ]
+}

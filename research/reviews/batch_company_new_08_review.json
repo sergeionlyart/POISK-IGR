@@ -1,0 +1,35 @@
+{
+  "id": "review-company-new-08",
+  "source_sha256": "53e408d517e2b8af3a7d04bc8ab41694a9eca688f0ab77b343e60e68fe9ca8f3",
+  "reviewer": "independent-evidence-reviewer-08",
+  "reviewed_at": "2026-07-16T00:38:49Z",
+  "claims": [
+    {
+      "claim_id": "claim_19847165bc0dc781",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://slbzer.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+      ],
+      "notes": "The official site and Google Play map Slbzer to individual developer Sergey Rasich in Belarus/Brest. Both are developer-controlled official surfaces, not an independent A pair. The absolute no-company/no-team claim and ingestion as a company remain unresolved; no personal address is reproduced."
+    },
+    {
+      "claim_id": "claim_154b82bd6cbdcc36",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://slbzer.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+      ],
+      "notes": "The pages directly show Slbzer, Craftsman 4, Android, sandbox, and crafting. Google Play is an official developer listing, not independent secondary corroboration, and only the self-description says it is not a team. A reliable separate source or brand/person model is required."
+    },
+    {
+      "claim_id": "claim_4f82e1b62e82dcfe",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://slbzer.com/",
+        "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+      ],
+      "notes": "The official site carries a 2026 footer and the live Google Play HTML reproduces Updated on Jul 10, 2026, supporting recent activity. They remain developer-controlled official surfaces, not an independent A pair; active status needs reliable secondary corroboration."
+    }
+  ]
+}

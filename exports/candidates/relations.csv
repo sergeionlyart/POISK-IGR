@@ -1,0 +1,298 @@
+id,relation_type,company_id,game_id,person_id,related_company_id,role,started_at,ended_at,confidence,claim_ids
+relation_01e4c62dc28ea874,company_game,company_c734009d4f0a4692,game_f3c7f44ac23dde81,,,developer,,,C,"[""game-b02-003-company-role""]"
+relation_023f91f16204a002,person_company,company_e313a591a726d08b,,person_1765ad07a7ba3601,,CEO and managing director,,,A,"[""claim_fac5b1c5c32cb315""]"
+relation_055290fa194c37df,company_game,company_2d6d1fe5c4751f00,game_88f0f8619047e1a0,,,developer,,,A,"[""game-016-company-role""]"
+relation_0657efe6bb192a6d,company_game,company_d0006518c2df50a9,game_69e22f6279ffad4a,,,developer,,,C,"[""game-b03-009-company-role""]"
+relation_068710f6d5bd61de,company_game,company_bb3cbc2955dfa176,game_c4187ec1bb97250d,,,developer_and_publisher,,,A,"[""game-023-company-role""]"
+relation_06ad8b50b01e976e,company_game,company_c34ceae03a9a5539,game_76cb6d10d8e1ce1d,,,developer_reported_by_game_catalog,,,C,[]
+relation_06c3bd4e71f95468,person_company,company_6faa8ce48dba930f,,person_a5ba94e1dbb83943,,co-founder and CEO,,,C,"[""claim_23424b335a77dd44""]"
+relation_07edad78cc2679c5,person_game,,game_ea802eaada004813,person_688bc05c3632e11f,,lead game designer and co-founder of the developer; public profile lists the project,,,C,[]
+relation_0d1cd23cc98223d7,company_game,company_9d0d1e25328a5c8b,game_d7e00446cb38e419,,,developer,,,A,"[""game-b02-017-company-role""]"
+relation_0eb61765915caf2f,company_game,company_012cac6c8ba46e84,game_a3f538191e5b7769,,,developer,,,C,[]
+relation_0fbd0af4f97806c6,company_game,company_9d0d1e25328a5c8b,game_98e0ea5b9f2a7968,,,publisher_and_development_support,,,C,[]
+relation_0ffc55294a1386e3,person_company,company_915654d8b75509d1,,person_6d38e1839005290e,,game designer,,,A,"[""claim_3bb6cc55848ed097""]"
+relation_100497df627d18f3,company_game,company_9e4bba37fb44244e,game_1a1b050a825fc213,,,developed_by_minsk_origin_team_within_game_insight_reported,,,C,[]
+relation_10092db4eb51945d,company_game,company_cd0abeb430a4bcf4,game_8475fbc5f2884a18,,,developer,,,C,[]
+relation_104e15631692382e,company_game,company_5f0be9e756b0e885,game_8e01ff10892e386c,,,developer_and_publisher,,,A,"[""game-013-company-role""]"
+relation_108253560a458acd,company_game,company_cd0abeb430a4bcf4,game_ea95a8ec9d91f9f8,,,co_development_contribution,,,A,"[""game-030-company-role""]"
+relation_1100c8dbcff9483e,company_game,company_d0a154b039b4a5f9,game_c630942b2219327f,,,developer,,,C,"[""game-b03-005-company-role""]"
+relation_120811626bb7ba11,person_game,,game_39235ac5ee92be58,person_0c72c0940142f16d,,company executive; no individual development credit asserted,,,C,[]
+relation_121d557e7334f237,company_game,company_9d0d1e25328a5c8b,game_d8f28c753045a82f,,,developer,,,A,"[""game-b02-012-company-role""]"
+relation_12b56d9eb468e7e7,company_game,company_c734009d4f0a4692,game_c7e3fc2c075c3bf6,,,developer,,,A,"[""game-b02-007-company-role""]"
+relation_1641858cfd5264c9,company_game,company_e95793b7a8beeffc,game_e152ee32777828fe,,,developer,,,A,"[""game-b02-027-company-role""]"
+relation_16bdc7a3274c76b0,person_company,company_6b4b3cb684ff51df,,person_01b60ccddde6e5f2,,Unity developer,,,C,"[""claim_1908dbc04938aed0""]"
+relation_172cf86e829583f1,person_game,,game_39235ac5ee92be58,person_65042d5978f3c864,,company technology executive; no individual development credit asserted,,,C,[]
+relation_18784f8135609bdc,person_company,company_26b9b5fae82f1e9f,,person_dd16c524e940e517,,"developer, studio co-founder, programmer",,,A,"[""claim_0b99d4ff6a2f9703""]"
+relation_18f03177493bb975,company_game,company_9d0d1e25328a5c8b,game_2f678d55e2c439d6,,,developer,,,A,"[""game-b02-020-company-role""]"
+relation_194850c4bebb9074,company_game,company_c734009d4f0a4692,game_833b98cb9d40224f,,,developer,,,A,"[""game-b02-006-company-role""]"
+relation_1af0e28bc6208004,person_company,company_5d2500d3c9bf06f2,,person_3115fc10888e6e8b,,chief production officer,,,A,"[""claim_c4d7b342149226d4""]"
+relation_1b47c47c5582bbd8,company_game,company_2260e4a1bf2e9c99,game_e9edffd51f4fb5c4,,,developer,,,A,"[""game-b02-032-company-role""]"
+relation_1b7548dc1c99867e,company_game,company_b98bdd00ef176eea,game_a253a2fa6e95a326,,,developer_and_publisher,,,A,"[""game-007-company-role""]"
+relation_1c5cfb61ec4a7074,person_company,company_2260e4a1bf2e9c99,,person_51056402dd399814,,co-founder,,,C,"[""claim_3f2a52866c46f7a1""]"
+relation_1cc1dda1a7b9e271,person_company,company_012cac6c8ba46e84,,person_b9cef114aac03d3d,,art director,,,C,"[""claim_428caf8af38cf562""]"
+relation_1cda0bf46602df08,company_game,company_d0a154b039b4a5f9,game_3b6e5ce0adf2416d,,,developer_and_publisher,,,C,"[""game-003-company-role""]"
+relation_1d3972f1f34659c1,person_company,company_4fa06bf6f4b83592,,person_8f72f6655dff6872,,programmer,,,C,"[""claim_435ed53399d8602b""]"
+relation_1dd3c9cdea4509ee,person_game,,game_26f9b5ded8b7c73b,person_d7916fc2426663b2,,studio founder; no individual development credit asserted,,,C,[]
+relation_1ef9844280f2b3b1,company_game,company_38b9851d151946ca,game_0e54a2381eb21935,,,developer_and_publisher,,,C,[]
+relation_1f9c769f2132fd52,company_game,company_ab65a29871af7da7,game_e7ff942627f2ff2d,,,developer_and_publisher,,,C,[]
+relation_20e114b4bb2fae25,company_game,company_5720bd185d4bcbb4,game_ad7d85e85c68ac0e,,,developer,,,C,[]
+relation_21fa498109b03afd,company_game,company_5f0be9e756b0e885,game_fc55a57b854a65c2,,,developer_and_publisher,,,C,"[""game-012-company-role""]"
+relation_2285eaf72711b731,person_company,company_6b4b3cb684ff51df,,person_3e638c1cf2c5afea,,project manager,,,C,"[""claim_656582a3803b8a5a""]"
+relation_23e56d6ba1c37a70,company_game,company_5f0be9e756b0e885,game_c0e29cf09959d0aa,,,developer_and_publisher,,,A,"[""game-014-company-role""]"
+relation_2414be094c596570,company_game,company_c734009d4f0a4692,game_868de90451b1f481,,,developer,,,A,"[""game-b02-004-company-role""]"
+relation_250d6aa00f5eed7c,person_company,company_6b4b3cb684ff51df,,person_5fc6c6d66a9cb130,,co-founder and CEO,,,C,"[""claim_c220a03bda033a60""]"
+relation_2723e308d023bb73,company_game,company_50eb4f2039ff7055,game_9628181f34504379,,,developer,,,A,"[""game-035-company-role""]"
+relation_27935fe1c4278fdf,person_company,company_012cac6c8ba46e84,,person_f17ee51c298fbd61,,CEO and co-founder,,,C,"[""claim_5dcf6d5b26281d7f"",""claim_2ae112e36f2adf28""]"
+relation_28093bccd964e3d2,company_game,company_2d6d1fe5c4751f00,game_68c56abce0b3141a,,,developer,,,A,"[""game-017-company-role""]"
+relation_296991c60fad765d,person_company,company_ab65a29871af7da7,,person_96942610f9b58504,,co-founder and CEO,,,A,"[""claim_22849391a3dfa9c1""]"
+relation_29fd4d7d6d0a89df,company_game,company_9d0d1e25328a5c8b,game_98e0ea5b9f2a7968,,,developer,,,A,"[""game-b02-015-company-role""]"
+relation_2b26b3aa1c8ffd5e,person_game,,game_3b6e5ce0adf2416d,person_580d6340ff0c3dec,,general-management relation through Wargaming Mobile,,,C,[]
+relation_2c2b4cb06f9da4ac,company_game,company_b98bdd00ef176eea,game_7715d1b457e31816,,,developer,,,C,"[""game-b02-040-company-role""]"
+relation_2e69a84f30c4b300,person_game,,game_7cb33451fb4b85db,person_4ea4f07a2487848d,,"co-founder, creative producer, artist, and game designer",,,C,[]
+relation_2f0d0f354a916f12,company_game,company_5e76350248f56108,game_3bcb3f927aa11e8c,,,developer,,,A,"[""game-005-company-role""]"
+relation_2f0fca953415ca4f,company_game,company_d0006518c2df50a9,game_5ee409a07591846e,,,developer,,,A,"[""game-028-company-role""]"
+relation_2fe0045e481b77ad,company_game,company_38b9851d151946ca,game_22d26cf966f77107,,,developer_and_publisher,,,C,"[""game-033-company-role""]"
+relation_30b936746ce075ba,person_company,company_2260e4a1bf2e9c99,,person_13484a3ae749e8aa,,co-founder and managing partner,,,C,"[""claim_bb3c730b0e68b342""]"
+relation_31e876c6714cd654,person_company,company_38b9851d151946ca,,person_f068c2a44620020a,,founder and CEO,,,C,"[""claim_6fdb0db56eeae092""]"
+relation_320f244f3f3ee582,company_game,company_e313a591a726d08b,game_0266df0bf1cffd22,,,developer_and_publisher,,,C,[]
+relation_321b0f8e7206e6d5,company_game,company_9d0d1e25328a5c8b,game_39235ac5ee92be58,,,developer,,,A,"[""game-b02-009-company-role""]"
+relation_332a7f21322193f8,company_game,company_91c993b3f15193b0,game_fef75d2a8eacfc1e,,,developer,,,C,"[""game-020-company-role""]"
+relation_3427b5f5207faa39,company_game,company_6faa8ce48dba930f,game_016ad91d6c8c25f7,,,publisher,,,C,[]
+relation_34d796a5f8823ba6,company_game,company_9d0d1e25328a5c8b,game_58af33e642b7000f,,,developer,,,A,"[""game-b02-008-company-role""]"
+relation_35217ce576e27ffe,person_game,,game_dc187e8d341eb9d8,person_14e601f876fcc43c,,creator and developer,,,C,[]
+relation_35d91be80d590385,person_company,company_6b4b3cb684ff51df,,person_6f8420fabc8138cb,,HR and official company representative,,,C,"[""claim_86f8e3911aa4097e""]"
+relation_35ffa81ac4b33369,company_game,company_91c993b3f15193b0,game_02f4b29405f5136f,,,developer,,,C,"[""game-021-company-role""]"
+relation_370415aff75dc756,company_game,company_9d0d1e25328a5c8b,game_727187a273375b5e,,,developer,,,A,"[""game-b02-019-company-role""]"
+relation_38c979a09c10e795,person_company,company_b98bdd00ef176eea,,person_f154f1302631804f,,co-founder,,,A,"[""claim_1ae6d3118fd59977"",""claim_cd63d258ee24d48c""]"
+relation_391991c021bfc522,person_company,company_e95793b7a8beeffc,,person_bc2613bcaa0368c2,,co-founder and management-team member,,,A,"[""claim_d7890f57595c0f99""]"
+relation_3a59df00e204388b,person_company,company_c734009d4f0a4692,,person_eed58865377966a3,,art director,,,A,"[""claim_14a7c9b01931f53a""]"
+relation_3bab24b9775c7c84,company_game,company_e95793b7a8beeffc,game_2e389c4f2b2bdddb,,,developer,,,A,"[""game-b02-022-company-role""]"
+relation_3bcdc856909eed7e,person_company,company_b98bdd00ef176eea,,person_4e08ff8f134a6433,,business-development director,,,A,"[""claim_5ab0853fc2bc9d99""]"
+relation_3c47a8893a6e34a7,person_company,company_26b9b5fae82f1e9f,,person_4ea4f07a2487848d,,"co-founder, creative producer, artist, game designer",,,C,"[""claim_1f3cfc2b7edc5c68""]"
+relation_3c91327e698a0763,company_game,company_e95793b7a8beeffc,game_7b0a79ce4dea67a5,,,developer,,,A,"[""game-b04-002-company-role""]"
+relation_3ca14b3d8d6b6a34,person_company,company_5f0be9e756b0e885,,person_c00f6e43458a9891,,CEO,,,A,"[""claim_0b3b340e34a2be28""]"
+relation_3dd96a9a5a5ff11c,person_company,company_8e99d63261b891b3,,person_fe3d0c4d6bcfd458,,co-founder and producer,,,C,"[""claim_8eca664e7bf1088d""]"
+relation_3e907b85c38b1902,company_game,company_1c95f17db4888427,game_247ec9f0d2ff381b,,,developer_and_publisher,,,C,[]
+relation_3ea60b2fd58376b6,company_game,company_b98bdd00ef176eea,game_4300952aa245e453,,,developer,,,A,"[""game-b02-037-company-role""]"
+relation_3f0dbc6ac89fa612,company_game,company_76c36697bef2f9dc,game_9ad4c09eef8fe5f0,,,developer,,,C,[]
+relation_3f3dc5b94682c8c9,person_company,company_5f0be9e756b0e885,,person_ba2e140efb044d34,,technical director and engine programmer,,,A,"[""claim_4adad44e10acc4b5""]"
+relation_4029abdfa753fdc5,company_game,company_ccdd213e37b1b191,game_d94f696f0f0c60d0,,,credited_developer,,,C,[]
+relation_405acf012bd42ee8,person_company,company_d0a154b039b4a5f9,,person_ff6f697c6884eba4,,producer and lead producer,,,A,"[""claim_0cf1d4699ca1eae6""]"
+relation_4125673f5b9754f4,company_game,company_d0a154b039b4a5f9,game_207b13a62e33b798,,,developer_and_publisher,,,A,"[""game-001-company-role""]"
+relation_4424872309095b32,person_company,company_d0a154b039b4a5f9,,person_fb748f8d5f23bb11,,game designer and developer,,,C,"[""claim_0079d6a6d7bad9a7""]"
+relation_44f29d70b69f52b1,person_company,company_b98fe15e6d8e36d8,,person_7b6eaa152d9a4165,,"game designer, idea author and level designer",,,A,"[""claim_591ee04ba80fb613""]"
+relation_451d2a1f0c0fc406,person_company,company_9d0d1e25328a5c8b,,person_65042d5978f3c864,,co-founder and CTO,,,C,"[""claim_139dffaf8f7fb022""]"
+relation_457ab18578b7a4df,company_game,company_e95793b7a8beeffc,game_52096b0ddaa6f6e7,,,developer,,,A,"[""game-b02-025-company-role""]"
+relation_49a5878951ad2036,company_game,company_50eb4f2039ff7055,game_0df450206b8b3dc6,,,developer,,,A,"[""game-b03-006-company-role""]"
+relation_4a2a7a8b1888e60f,company_game,company_c34ceae03a9a5539,game_bd6a3c89f7b03eed,,,developer,,,C,[]
+relation_4a3c16afeeaf8d95,company_game,company_e95793b7a8beeffc,game_ec6c9f9cb6e39486,,,developer,,,A,"[""game-b02-030-company-role""]"
+relation_4a62529094366a49,person_game,,game_a0e16f18302799d0,person_725350ebf87aaaff,,art-director/co-founder relation; public profile lists the project,,,C,"[""claim_8cf5716d76d0d655""]"
+relation_4a91f7d3f01960c7,person_company,company_6b4b3cb684ff51df,,person_acfff19706b3a19e,,3D artist,,,C,"[""claim_1650f055835d8e39""]"
+relation_4c0b028434da6f5c,person_game,,game_ea95a8ec9d91f9f8,person_e9e6faf6172b6c38,,Eon Games Team credit,,,C,[]
+relation_4caee32bc9843109,company_game,company_e95793b7a8beeffc,game_e81c0f5949cb8360,,,developer_and_publisher,,,C,[]
+relation_4d1a59fc1f61be0f,person_game,,game_7cb33451fb4b85db,person_dd16c524e940e517,,programmer and developer,,,C,[]
+relation_4da5e386436561f3,person_company,company_d0a154b039b4a5f9,,person_19f13505e489c80e,,Chief Business Development Officer,,,A,"[""claim_684a75d47f9c0c08""]"
+relation_4e9b12943f91e43e,person_game,,game_ff7bf8b7f803dd92,person_258a985249682c4f,,creative and game director,,,A,"[""claim_951e55e6140efe8e""]"
+relation_4fa3cc844ffabbb5,company_game,company_2cc7271adc45a174,game_782d745584396c06,,,co_development_contribution_company_claimed,,,C,[]
+relation_4fa4d18eaf435536,company_game,company_ccdd213e37b1b191,game_a2ffccd1ebc51f16,,,developer,,,C,[]
+relation_5045e56e9635f1ad,person_company,company_d0a154b039b4a5f9,,person_a4fe712adc85918a,,World of Tanks rendering engineer,,,A,"[""claim_71cbaebb80b75741""]"
+relation_50eba3ea6f898af6,company_game,company_e95793b7a8beeffc,game_9435969a1abee937,,,developer,,,A,"[""game-b02-028-company-role""]"
+relation_514ddb60e82fe680,person_game,,game_3b6e5ce0adf2416d,person_ff6f697c6884eba4,,lead producer,,,C,[]
+relation_5180605afc7fab1c,company_game,company_d0a154b039b4a5f9,game_df7530dc00628574,,,publisher,,,A,"[""game-024-company-role""]"
+relation_5276c05a62f0272d,company_game,company_1bb6152426e21ca7,game_08bdc7fa44d2a69a,,,developer,,,C,[]
+relation_52c04f5338c464d7,person_company,company_5f0be9e756b0e885,,person_e1f98a44bf73ad66,,writer,,,A,"[""claim_8653386506cf172c""]"
+relation_52e7d13553ce9b4d,person_game,,game_bb512d7803f4559b,person_ede05005b1339a2d,,"co-founder of VIZOR, the project's investor; no individual development credit asserted",,,C,[]
+relation_548c717eb9d61fcc,company_game,company_1bb6152426e21ca7,game_bc5bdd9db49f6350,,,developer,,,C,[]
+relation_54cc1c082ffb6308,company_game,company_cd0abeb430a4bcf4,game_2bba8bad57890761,,,developer,,,A,"[""game-031-company-role""]"
+relation_55b2cc6d1f40ce51,company_game,company_ea8b127c08c94af6,game_fff20670011aff35,,,developer_reported,,,C,[]
+relation_55d45759cd79bd1f,person_company,company_ab65a29871af7da7,,person_2ab8714e9c39b885,,"marketing, communications, and business-development leader",,,C,"[""claim_fba66a8f358c5b02""]"
+relation_5659712d140405b3,company_game,company_50eb4f2039ff7055,game_2f7b9a8fd4c7d7b8,,,developer_and_publisher,,,C,[]
+relation_56992641bfd37c37,company_game,company_cd0abeb430a4bcf4,game_ea95a8ec9d91f9f8,,,developer,,,C,[]
+relation_572297e98a6e8e67,company_game,company_91c993b3f15193b0,game_6fe5e0306e5aaf16,,,co_developer,,,C,[]
+relation_5726bb5bcba51d05,person_game,,game_c4187ec1bb97250d,person_14e601f876fcc43c,,creator and developer,,,C,[]
+relation_57789fd61f37954f,person_company,company_d0a154b039b4a5f9,,person_4d9198e4005c3dc0,,lead producer and product director,,,C,"[""claim_ae02794c672d2f77""]"
+relation_5799bb6e12583d8f,company_game,company_6faa8ce48dba930f,game_9e2c096a46a8eb28,,,publisher,,,C,[]
+relation_57b0c2c658d60d28,company_game,company_012cac6c8ba46e84,game_612203fdf6de5f81,,,developer,,,C,[]
+relation_57c40309e1bbc7aa,person_company,company_d0a154b039b4a5f9,,person_4de069c820a11b43,,3D modeling and texturing artist,,,A,"[""claim_7e72a21f1a11d800""]"
+relation_58007748da577c9a,person_company,company_5e76350248f56108,,person_722eece7e76c373b,,founder and former head,,,C,"[""claim_cb4b7749da05caf7"",""claim_be191cf3259aab1a""]"
+relation_58b474e13d595a3c,company_game,company_5e76350248f56108,game_c7aa7094e68a444c,,,developer_and_publisher,,,A,"[""game-004-company-role""]"
+relation_5942c1ea4509623f,company_game,company_d0a154b039b4a5f9,game_5e5af82775b92e3e,,,developer,,,C,"[""game-b03-003-company-role""]"
+relation_5a516ad6a6965e1a,company_game,company_2260e4a1bf2e9c99,game_f65c65c96ff543be,,,developer,,,A,"[""game-b02-034-company-role""]"
+relation_5b0674ea56914b1b,company_game,company_e95793b7a8beeffc,game_ec6c9f9cb6e39486,,,developer_and_publisher,,,C,[]
+relation_5bd8cf0e9374eec9,person_game,,game_ff7bf8b7f803dd92,person_18326b365284e0a7,,composer,,,C,"[""claim_9ff95a9ff44a754a""]"
+relation_5c17e019e75ae668,company_game,company_1bb6152426e21ca7,game_bc5bdd9db49f6350,,,developer_and_publisher,,,A,"[""game-025-company-role""]"
+relation_5d6e326e468e1e2e,company_game,company_b98bdd00ef176eea,game_601df2de9270b5a9,,,developer,,,A,"[""game-b02-039-company-role""]"
+relation_5e42fb66e78ff865,person_company,company_2260e4a1bf2e9c99,,person_ede05005b1339a2d,,co-founder and managing director,,,C,"[""claim_f6d8434034142feb"",""claim_5b5f299649aaa151""]"
+relation_5e6baccfa2fbf1a9,company_game,company_e95793b7a8beeffc,game_5ce20563722e8138,,,developer,,,A,"[""game-b04-007-company-role""]"
+relation_5e713a9aa5ef6f2e,company_game,company_9d0d1e25328a5c8b,game_279a345cd549fc6b,,,developer,,,A,"[""game-b02-018-company-role""]"
+relation_61ba2765077a9baf,company_game,company_d0006518c2df50a9,game_2db59e60c128ba31,,,developer,,,C,"[""game-b03-015-company-role""]"
+relation_61f6427141406fa7,person_company,company_6b4b3cb684ff51df,,person_688bc05c3632e11f,,co-founder and lead game designer,,,C,"[""claim_27fce1bd4d5c0836""]"
+relation_6285801a0dba8582,company_game,company_38b9851d151946ca,game_a931296ada374dcf,,,developer_and_publisher,,,C,[]
+relation_62aa2d3e1efe767a,person_company,company_50eb4f2039ff7055,,person_7c3573909f48f1c2,,founder and CEO,,,C,"[""claim_27ef2e88373d16c2""]"
+relation_63730970a32dc1a1,company_game,company_467e241fb829caa5,game_01090f2f4166660d,,,developer_reported_by_app_archive,,,C,[]
+relation_637ffb06f2912d53,company_game,company_4a68a0b16ccdc40c,game_3c0d67f0f7e42822,,,developer_reported_by_devby,,,C,[]
+relation_64c00014f3de5494,person_company,company_d0a154b039b4a5f9,,person_6ca2630921aef42d,,World of Tanks rendering team lead,,,A,"[""claim_4b8e2eb621a6d7c3""]"
+relation_64c0e089d8d23c7a,company_game,company_50eb4f2039ff7055,game_9628181f34504379,,,developer_and_publisher,,,C,[]
+relation_652c625c33c60642,person_game,,game_9ad4c09eef8fe5f0,person_7cf41eaff2777f2d,,head of the developer studio; no individual development credit asserted,,,C,[]
+relation_660835bc2a8c7bd3,company_game,company_5f0be9e756b0e885,game_9d96ef5e7ae89296,,,developer,,,C,[]
+relation_663cefde706bbe1e,person_company,company_d0a154b039b4a5f9,,person_254b7ffd888f9fed,,data and analytics leader,,,C,"[""claim_65e44c8559d647d7""]"
+relation_66b0a3bde6700c18,person_game,,game_b5fce9bd4d366429,person_7c3573909f48f1c2,,founder and studio executive; no individual development credit asserted,,,C,[]
+relation_677cf4488f5d2c1e,company_game,company_d0006518c2df50a9,game_39003ec348f6dd8f,,,developer,,,C,"[""game-b03-013-company-role""]"
+relation_67ad93b4fd3420cc,company_game,company_1c95f17db4888427,game_ce8fc65bb1977be9,,,developer,,,C,[]
+relation_68b67e2a9ca36523,company_game,company_9d0d1e25328a5c8b,game_66566ab1f8691e49,,,developer,,,A,"[""game-b02-014-company-role""]"
+relation_68d80339ac7541b6,company_game,company_9d0d1e25328a5c8b,game_e0dfaa1966f4b656,,,developer,,,A,"[""game-b02-010-company-role""]"
+relation_6a218cfa295c6beb,company_game,company_c04d863e3c437bbd,game_e1c6d8f8e697a65b,,,group_developer; Minsk-specific contribution unverified,,,C,[]
+relation_6b0aafbf1829d511,person_game,,game_26f9b5ded8b7c73b,person_1765ad07a7ba3601,,studio founder and executive; no individual development credit asserted,,,C,[]
+relation_6bc55f7aa11ee782,person_company,company_25fdd7141038016c,,person_bde33e0b733074b2,,co-founder and game designer,,,C,"[""claim_7bbecf069f864078""]"
+relation_6bed8c187dc8d432,company_game,company_26b9b5fae82f1e9f,game_7cb33451fb4b85db,,,developer_and_publisher,,,A,"[""game-018-company-role""]"
+relation_6ca92c151990190f,company_game,company_2260e4a1bf2e9c99,game_05bf32639fae082c,,,developer_and_publisher,,,C,[]
+relation_7177d5572b3488c0,person_company,company_26b9b5fae82f1e9f,,person_309fccd50bf0b255,,"co-founder, lead developer, programmer",,,A,"[""claim_b7c8d5d8a82753f3""]"
+relation_744cb390d9b944ed,person_company,company_32dafb7189ef112f,,person_3aae82f984a9628f,,co-founder and mobile-game developer,,,A,"[""claim_09d40b90346c544c""]"
+relation_74e8a38a43647e56,person_company,company_b98fe15e6d8e36d8,,person_35df16dabef4a921,,programmer and Belarusian-localization contributor,,,A,"[""claim_1fae334a87da131c""]"
+relation_75f0fb566f346933,company_game,company_74608e6f82dcf927,game_505f9bdb41b42a72,,,developer (independent brand),,,C,[]
+relation_76174337cce2c477,person_company,company_b98fe15e6d8e36d8,,person_a1b4d4e0693529d7,,creative producer and 2D artist,,,A,"[""claim_1518ef41fa14bb60""]"
+relation_77a6607d71eb1dab,person_game,,game_f233eca2347e3924,person_49e8ebddc952eb94,,studio founder; no individual development credit asserted,,,C,[]
+relation_78455bd9f01dc6e6,person_game,,game_9232b93380caeeaa,person_7150110f0e9e6480,,director and co-founder of the developer,,,C,"[""claim_0567da64f3c80827""]"
+relation_78d30a2fd25f9fcf,person_company,company_4fa06bf6f4b83592,,person_8104c3feaa4f39c9,,"co-founder, producer, and game designer",,,A,"[""claim_cddb8b5cd4c73eb7""]"
+relation_7ab757629aeb1f5f,person_company,company_d0a154b039b4a5f9,,person_9e2ff63b8b3e132a,,global publishing producer,,,C,"[""claim_1d49ff934503f15f""]"
+relation_7cdcd6f6b9531748,company_game,company_9d0d1e25328a5c8b,game_4b93ad057109f74d,,,developer,,,A,"[""game-b02-016-company-role""]"
+relation_7ce735a2a8629ee3,person_game,,game_fc55a57b854a65c2,person_c00f6e43458a9891,,studio CEO; no individual development credit asserted,,,C,[]
+relation_7dc5ca2d3dc0d2be,company_game,company_012cac6c8ba46e84,game_0b4c46c65723b73d,,,developer,,,C,[]
+relation_7f09d650cc0f238e,company_game,company_cd0abeb430a4bcf4,game_8475fbc5f2884a18,,,developer_brand,,,C,"[""game-032-company-role""]"
+relation_81f6f46cf12550df,person_company,company_ab65a29871af7da7,,person_926874c62cf05110,,co-founder and CTO,,,C,"[""claim_7e218958e461e628""]"
+relation_831149bac8ee648b,person_company,company_2260e4a1bf2e9c99,,person_51056402dd399814,,founder,,,A,"[""claim_2c4e260340f3da0e""]"
+relation_83ccd94583bfc55f,company_game,company_1bb6152426e21ca7,game_78cba0f7546ca981,,,developer_and_publisher,,,A,"[""game-026-company-role""]"
+relation_84a11e571ff69ae1,person_company,company_e313a591a726d08b,,person_d7916fc2426663b2,,co-founder,,,A,"[""claim_c99f6b5afffe2ef3""]"
+relation_84bfcf90459c9a49,company_game,company_8e99d63261b891b3,game_cd590dba15fdbb27,,,developer,,,C,[]
+relation_84c001c88de4bfdf,person_company,company_ab65a29871af7da7,,person_cf068cdce9d3b1b1,,administrative director of the Minsk office,,,C,"[""claim_97e683bb6cbdd540""]"
+relation_84d63ce1a9ad6b71,company_game,company_6b4b3cb684ff51df,game_ea802eaada004813,,,developer,,,C,[]
+relation_85c7d9e97d25c989,company_game,company_c734009d4f0a4692,game_e15eef7d8349aa2b,,,developer,,,A,"[""game-b02-005-company-role""]"
+relation_8b7e4d843f5219ac,person_company,company_627a47e43984b906,,person_258a985249682c4f,,co-founder and game director,,,A,"[""claim_daba842cce4b06c0""]"
+relation_8c4db0f0466c54f8,person_game,,game_ea802eaada004813,person_5fc6c6d66a9cb130,,company CEO and co-founder; no granular development credit asserted,,,C,[]
+relation_8d129c4661a565c9,person_game,,game_f233eca2347e3924,person_f154f1302631804f,,studio founder; no individual development credit asserted,,,C,[]
+relation_8d33ba0d73e28336,person_company,company_6b4b3cb684ff51df,,person_cedb16f2ce2790ca,,narrative designer,,,C,"[""claim_40012f1ff362a3b9""]"
+relation_8d3436873d4f9957,person_company,company_4fa06bf6f4b83592,,person_7150110f0e9e6480,,co-founder and game director,,,C,"[""claim_06018537be76705e"",""claim_73af8d0aae56d2c1""]"
+relation_8d96880c27764ee7,company_game,company_c734009d4f0a4692,game_cf5eba8d7c970979,,,developer_and_publisher,,,C,[]
+relation_8f8e2b6f325c831b,company_game,company_679dfa8f6d7bf095,game_4e90a2b78e299f4a,,,developer_and_publisher,,,C,[]
+relation_919826ddf148a2ce,company_game,company_8e99d63261b891b3,game_d2e0fdebea04c1e7,,,developer,,,C,[]
+relation_92f7d3145fd33965,person_company,company_679dfa8f6d7bf095,,person_386bb5d22d73f1b2,,"co-founder, CEO, and director",,,C,"[""claim_eebc9be5a1e1ad81"",""claim_8a174120ec153c83""]"
+relation_93a5cb0f19b5a28e,company_game,company_9d0d1e25328a5c8b,game_a7accfa88ea4df07,,,developer,,,A,"[""game-b02-011-company-role""]"
+relation_948ff8810073681f,person_company,company_d0a154b039b4a5f9,,person_580d6340ff0c3dec,,"general manager, Wargaming Mobile Minsk",,,A,"[""claim_08d286da604a5c86""]"
+relation_9608ae904a123ac6,company_game,company_5720bd185d4bcbb4,game_e9572110cac9ac1d,,,developer,,,A,"[""game-b02-036-company-role""]"
+relation_962d151ab58f02c4,company_game,company_9d0d1e25328a5c8b,game_b4d410a02247f9fc,,,developer,,,A,"[""game-b02-013-company-role""]"
+relation_9684ee30a5f83377,person_company,company_5720bd185d4bcbb4,,person_cf8703f180c99a3a,,founder and studio head,,,C,"[""claim_2ce0d9050c21031e""]"
+relation_97ed31330be7f2c8,company_game,company_5e76350248f56108,game_3bcb3f927aa11e8c,,,developer_and_publisher,,,C,[]
+relation_987930721fc0708e,company_game,company_2cc7271adc45a174,game_bff42f653a1d3169,,,co_development_contribution_company_claimed,,,C,[]
+relation_9977b9cc9ee229b2,person_company,company_5f0be9e756b0e885,,person_8172153cafa6bd01,,AI and scenario-editor programmer,,,A,"[""claim_badd2b02abeb89da""]"
+relation_99cfad21d30ab45d,company_game,company_d0006518c2df50a9,game_6645da1fdf0e45d1,,,developer,,,C,"[""game-b03-012-company-role""]"
+relation_9acdf76113a9e47e,company_game,company_e95793b7a8beeffc,game_8f256463f8f766a9,,,developer,,,A,"[""game-b02-023-company-role""]"
+relation_9b2844f3be323059,person_game,,game_be632cf5ab5ff21f,person_52e62073e622fa1f,,company CEO and product leader; no granular development credit asserted,,,C,[]
+relation_9b8886abe08fa21a,company_game,company_ccdd213e37b1b191,game_24710749cddfaf64,,,credited_developer,,,C,[]
+relation_9d4117393ee72e33,person_game,,game_7cb33451fb4b85db,person_309fccd50bf0b255,,programmer and co-founder of the developer,,,C,[]
+relation_9fbd761cadb05846,person_company,company_f5ba5a8b686d1c2d,,person_24e1157f6d7d7802,,co-founder and CEO,,,A,"[""claim_7fda1458726fe4db""]"
+relation_a0ceb243ca3fd3d6,person_company,company_b98bdd00ef176eea,,person_49e8ebddc952eb94,,co-founder,,,A,"[""claim_9fcc34d7d01846ea"",""claim_f6805f180da1c4b3""]"
+relation_a1606598810cdc04,company_game,company_b98bdd00ef176eea,game_5573790ab8e55543,,,developer,,,C,"[""game-b02-038-company-role""]"
+relation_a178eb6881938212,company_game,company_467e241fb829caa5,game_655605fcb696d412,,,portfolio_attribution_in_unclaimed_directory,,,C,[]
+relation_a33b6dfae08b4349,company_game,company_e95793b7a8beeffc,game_4a36802f8cd4aa42,,,developer,,,A,"[""game-b04-004-company-role""]"
+relation_a345d61384c84b25,person_company,company_8e99d63261b891b3,,person_52e62073e622fa1f,,co-founder and CEO,,,C,"[""claim_c96616d91dbbd0ab"",""claim_184a9274b11ef799""]"
+relation_a356d200c0add86c,company_game,company_2260e4a1bf2e9c99,game_7c6806d2d32d3cca,,,developer,,,A,"[""game-b02-031-company-role""]"
+relation_a38525209d6cc4aa,person_company,company_5e76350248f56108,,person_dae23355a2e87f17,,CEO and studio leader,,,A,"[""claim_335626321ccf17ef""]"
+relation_a4d0be3ad08e37f4,company_game,company_e95793b7a8beeffc,game_538af9391de89e6d,,,developer,,,A,"[""game-b02-029-company-role""]"
+relation_a4faf828dc78c77b,company_game,company_e95793b7a8beeffc,game_0274979d472cc2e7,,,developer,,,A,"[""game-b04-003-company-role""]"
+relation_a5224e9a55875cf2,person_company,company_d0a154b039b4a5f9,,person_03060fbe0a57c277,,mobile-products and development leader,,,A,"[""claim_13b0bba71cec2f40""]"
+relation_a5e18ae08c1a68b5,person_company,company_c734009d4f0a4692,,person_082c5c608a306fc0,,founder and CEO,,,C,"[""claim_6d9b5a200103c546"",""claim_442abb5311b8481d""]"
+relation_a65fee7b617c532a,person_company,company_d0a154b039b4a5f9,,person_3540c9f7511ebf6c,,founder,,,A,"[""claim_894fd0f863b0bb38""]"
+relation_a690780ede0cc141,company_game,company_c515dc85d697cfa3,game_207b13a62e33b798,,,historical_developer,,,C,[]
+relation_a7e3921a67cd1bae,company_game,company_467e241fb829caa5,game_54fa374820aa64c5,,,portfolio_attribution_in_unclaimed_directory,,,C,[]
+relation_a85e991c3dd57cfa,company_game,company_38b9851d151946ca,game_58669862a4fd5885,,,developer,,,C,"[""game-034-company-role""]"
+relation_a92927f7f6d5f900,person_company,company_e313a591a726d08b,,person_7ca4bf04089d989f,,co-founder and lead developer,,,A,"[""claim_3110f8280cecc4aa""]"
+relation_ab4e40a46fa94143,company_game,company_e95793b7a8beeffc,game_b98a83eb9e9e1d49,,,developer,,,A,"[""game-b02-021-company-role""]"
+relation_ab9fdbde5d90f2c5,person_company,company_76c36697bef2f9dc,,person_7cf41eaff2777f2d,,head of the Minsk studio,,,A,"[""claim_41ad7069614a886f"",""claim_b41895354a11d3a8""]"
+relation_af8f508ed5923c98,company_game,company_c734009d4f0a4692,game_ba50f950cd236602,,,developer_and_publisher,,,C,[]
+relation_b0710cef61afd365,person_company,company_9d0d1e25328a5c8b,,person_0c72c0940142f16d,,co-founder and CEO,,,C,"[""claim_af6c55e91cf26a80""]"
+relation_b136772330c662fb,person_company,company_32dafb7189ef112f,,person_a6e73251ddbb7897,,co-founder and mobile-game developer,,,A,"[""claim_3a39979c8948f7cb""]"
+relation_b156ab1fa798e79f,person_company,company_d0a154b039b4a5f9,,person_9e3d8d7c687578d1,,World of Tanks development director,,,C,"[""claim_c33203c77fce1f2c""]"
+relation_b3c6b1a2f4b74660,company_game,company_c734009d4f0a4692,game_cf5eba8d7c970979,,,developer,,,A,"[""game-b02-002-company-role""]"
+relation_b5d4d2ad1cf90f27,company_game,company_d0a154b039b4a5f9,game_14b2fb17aa8dacde,,,developer_and_publisher,,,A,"[""game-002-company-role""]"
+relation_b6668c9d75d54e03,company_game,company_9d0d1e25328a5c8b,game_39235ac5ee92be58,,,publisher_and_development_support,,,C,[]
+relation_b6c0820c72308a93,company_game,company_bb3cbc2955dfa176,game_dc187e8d341eb9d8,,,developer_and_publisher,,,A,"[""game-022-company-role""]"
+relation_b6f5f415f6f7328b,person_company,company_2cc7271adc45a174,,person_9e4ee963659163ce,,CEO and studio leader,,,C,"[""claim_02530af7fa323271""]"
+relation_ba1eacdcb96f578c,company_game,company_4a68a0b16ccdc40c,game_e61fe4f8260774be,,,developer,,,C,[]
+relation_ba22d0bd5970b7c9,company_game,company_e95793b7a8beeffc,game_0b8877131e0b8002,,,developer,,,A,"[""game-b02-024-company-role""]"
+relation_ba50dcf748c99a83,person_company,company_ab65a29871af7da7,,person_d47d7c22f9cd6d34,,game and level designer,,,C,"[""claim_2e1709ec9daf6dd8""]"
+relation_bd11de4cfd2871ec,company_game,company_2cc7271adc45a174,game_0257976b10b84988,,,co_development_contribution_company_claimed,,,C,[]
+relation_bd3018d42aa84223,company_game,company_c734009d4f0a4692,game_ba50f950cd236602,,,developer,,,A,"[""game-b02-001-company-role""]"
+relation_bded09609e7418cb,person_company,company_b98fe15e6d8e36d8,,person_9de80d9155854291,,product manager and promotion contributor,,,A,"[""claim_bebd6d5a76d601f3""]"
+relation_bece5d82d56d4a1c,company_game,company_915654d8b75509d1,game_92833c9d18821411,,,studio_credited_as_developer,,,C,[]
+relation_bf601b86cc2ccd97,company_game,company_c04d863e3c437bbd,game_c93a43401700c4ec,,,group_developer; Minsk-specific contribution unverified,,,C,[]
+relation_c00108d111254fde,company_game,company_86f7e51f40e453c6,game_6d904520c50b212d,,,provider_reported_by_platform,,,C,[]
+relation_c0075bcf865930c0,company_game,company_d0006518c2df50a9,game_4c7edabe69abb9a8,,,developer,,,C,"[""game-b03-010-company-role""]"
+relation_c02ded6173b0a1ad,company_game,company_d0006518c2df50a9,game_2eea1074fc954da9,,,developer,,,C,"[""game-b03-011-company-role""]"
+relation_c11753999b242471,company_game,company_bb3cbc2955dfa176,game_dc187e8d341eb9d8,,,developer,,,C,[]
+relation_c2812a867e937d43,company_game,company_d0a154b039b4a5f9,game_d14cd7affb04b8af,,,developer,,,C,"[""game-b03-002-company-role""]"
+relation_c346a60f65f09558,person_company,company_e95793b7a8beeffc,,person_563b228ef12db4db,,co-founder and CEO,,,A,"[""claim_97ced68e25e5651a""]"
+relation_c458935a424d9585,person_company,company_d0a154b039b4a5f9,,person_2a6da1fb0f20b67b,,R&D operations director and production leader,,,C,"[""claim_f661201ae16a9c8c""]"
+relation_c45e983817b9fac8,person_company,company_cb0e8414ff0a0197,,person_c04e381387d4d95d,,office head and R&D manager,,,C,"[""claim_34ae4b15ed812afe""]"
+relation_c4823a53cf177488,company_game,company_e95793b7a8beeffc,game_97fc8e5efe462fb7,,,developer,,,A,"[""game-b04-005-company-role""]"
+relation_c54a18ef23559cf1,person_company,company_2260e4a1bf2e9c99,,person_13484a3ae749e8aa,,owner-partner,,,A,"[""claim_45470e5a39ac7165""]"
+relation_c55db19c4a143326,person_company,company_d0a154b039b4a5f9,,person_05c4e98ea1097fa8,,general manager of the Minsk development studio,,,C,"[""claim_1abdf04ad536232d""]"
+relation_c5b2f6d1aa23f349,company_game,company_915654d8b75509d1,game_abce640f98b022dd,,,studio_credited_as_developer,,,C,[]
+relation_c5cc4d9b4130e2f2,company_game,company_91c993b3f15193b0,game_e373c8910c078df1,,,developer,,,C,[]
+relation_c6c16a5626be4f2f,company_game,company_1bb6152426e21ca7,game_78cba0f7546ca981,,,developer,,,C,[]
+relation_c7d983e846355f37,company_game,company_4fa06bf6f4b83592,game_9232b93380caeeaa,,,developer,,,C,"[""game-008-company-role""]"
+relation_c943f93dc5b1ec30,company_game,company_627a47e43984b906,game_ff7bf8b7f803dd92,,,developer,,,A,"[""game-011-company-role""]"
+relation_c985f9e62277741c,person_company,company_5f0be9e756b0e885,,person_2caed3341fb636b6,,composer and sound designer,,,A,"[""claim_6f53ef10a38345b9""]"
+relation_cb78d692aad930b5,person_company,company_6b4b3cb684ff51df,,person_1c03192a979e4034,,monetization designer,,,C,"[""claim_1a85661b0cc4cf2c""]"
+relation_cbd56b4a9180cff2,company_game,company_d0006518c2df50a9,game_6645da1fdf0e45d1,,,developer_and_publisher,,,C,[]
+relation_cd03c98f4144b5ce,company_game,company_2260e4a1bf2e9c99,game_05bf32639fae082c,,,developer,,,A,"[""game-b02-033-company-role""]"
+relation_cdee93cb6b66921e,person_company,company_d0a154b039b4a5f9,,person_5b12660274a34f2d,,vice president of game design and World of Tanks lead game designer,,,C,"[""claim_2757af0eff6ba870""]"
+relation_ceeeaadfab78b7a6,person_company,company_d0a154b039b4a5f9,,person_9e2ff63b8b3e132a,,World of Tanks executive producer and publishing director,,,A,"[""claim_211d51006c040c10""]"
+relation_cf370f7a6b036539,person_game,,game_3634d326000fd189,person_b9cef114aac03d3d,,art-director relation documented by the public profile,,,C,"[""claim_99a66bf504b23a67""]"
+relation_cfb8f8c5a380d7e8,company_game,company_e95793b7a8beeffc,game_e40b7c2f7e525448,,,developer,,,A,"[""game-b04-006-company-role""]"
+relation_d1b61784ecfbb8a1,person_company,company_cd0abeb430a4bcf4,,person_e9e6faf6172b6c38,,credited Eon Games team member,,,C,"[""claim_cf7a564d7c2f92ef""]"
+relation_d54bb28099fb1146,company_game,company_d0006518c2df50a9,game_2eea1074fc954da9,,,developer_and_publisher,,,C,[]
+relation_d5bb1b7960cc2680,company_game,company_2d6d1fe5c4751f00,game_9133e99dc0bd9673,,,developer,,,A,"[""game-015-company-role""]"
+relation_d83c593968d38b5a,company_game,company_2260e4a1bf2e9c99,game_7c6806d2d32d3cca,,,developer_and_publisher,,,C,[]
+relation_d8462fb2b7b936c3,company_game,company_e95793b7a8beeffc,game_e81c0f5949cb8360,,,developer,,,A,"[""game-b02-026-company-role""]"
+relation_d8515f750a5b0ac5,company_game,company_d0a154b039b4a5f9,game_8f30d84c298f7224,,,developer,,,A,"[""game-b03-004-company-role""]"
+relation_d99334c230be816f,person_game,,game_01ad48d269f4952c,person_fe3d0c4d6bcfd458,,NeskinSoft producer and co-founder associated with the title,,,C,[]
+relation_d9f528bd95d5885f,person_company,company_8e99d63261b891b3,,person_fe3d0c4d6bcfd458,,co-founder,,,A,"[""claim_c582a83652f8e78c""]"
+relation_da4a5f214e732029,person_company,company_e92e283b40795801,,person_4c74df9d29092d9e,,game developer,,,C,"[""claim_404c6c4073ee428a""]"
+relation_da7842d22a59975f,company_game,company_4fa06bf6f4b83592,game_caf82720a75892c3,,,developer,,,A,"[""game-009-company-role""]"
+relation_da9ad4ebae01a274,company_game,company_d0006518c2df50a9,game_5ee409a07591846e,,,developer_and_publisher,,,C,[]
+relation_db47b3ac8c4ee874,company_game,company_5720bd185d4bcbb4,game_aaf669971bc8e087,,,developer,,,A,"[""game-b02-035-company-role""]"
+relation_dc6234eb24ad2e6d,person_company,company_5f0be9e756b0e885,,person_2ce9b08f7938be73,,game designer and scenario scripter,,,A,"[""claim_20a14abc0c15a07a""]"
+relation_dd91310e5ba6b3d1,company_game,company_c04d863e3c437bbd,game_4d365ae22d4de534,,,group_developer; Minsk-specific contribution unverified,,,C,[]
+relation_ddfafd1dd83c4788,company_game,company_d0a154b039b4a5f9,game_2a0a0d08a4794012,,,developer,,,C,"[""game-b03-001-company-role""]"
+relation_e1bd7dfe8790eae0,company_game,company_d0006518c2df50a9,game_5b2d0fbe98bdb582,,,developer,,,C,"[""game-b03-014-company-role""]"
+relation_e4065590fdc671d5,person_company,company_d0a154b039b4a5f9,,person_87f71f734f78a2d8,,co-founder,,,A,"[""claim_2699988267974305""]"
+relation_e5b8528eb3da7aba,person_company,company_ab65a29871af7da7,,person_b0c8e0c1e812a89d,,product owner and product manager,,,C,"[""claim_29a6adb933dd5115""]"
+relation_e60c8425b248696e,person_game,,game_5a6799d2562d1ce4,person_1c03192a979e4034,,monetization designer working on LiveOps offers,,,C,[]
+relation_e623fc09020e4b78,company_game,company_bb3cbc2955dfa176,game_c4187ec1bb97250d,,,developer,,,C,[]
+relation_e7543b4ed68d28af,person_company,company_e313a591a726d08b,,person_1765ad07a7ba3601,,co-founder and managing director,,,A,"[""claim_d880f5555ae5ab46""]"
+relation_e7568a3a13a80725,person_company,company_ab65a29871af7da7,,person_926874c62cf05110,,co-founder,,,A,"[""claim_d2d63414286a0eed""]"
+relation_e792272fbba6fe46,company_game,company_4fa06bf6f4b83592,game_d973376eba07aa33,,,developer,,,A,"[""game-010-company-role""]"
+relation_e85a3db30ff3a37b,person_company,company_ab65a29871af7da7,,person_2a86bd4e89279229,,head of game development,,,C,"[""claim_5d175a93b84885ad""]"
+relation_e892186f1e683c2d,company_game,company_91c993b3f15193b0,game_6fe5e0306e5aaf16,,,developer,,,C,"[""game-019-company-role""]"
+relation_e92948891c18d777,company_game,company_ad2b954e0422daa4,game_efe97f5fb9892d54,,,developer_and_publisher,,,C,[]
+relation_e9d59310dce5e2e8,person_company,company_6b4b3cb684ff51df,,person_725350ebf87aaaff,,co-founder and art director,,,C,"[""claim_9c611f20e38c09e7""]"
+relation_ea1142e162aca1b3,company_game,company_97b244b8090083ea,game_129f077cc9247433,,,developer_and_publisher,,,A,"[""game-027-company-role""]"
+relation_ea5583a3bbb2709c,person_game,,game_612203fdf6de5f81,person_f17ee51c298fbd61,,studio co-founder and CEO; no granular development credit asserted,,,C,[]
+relation_eb9a35f7176725ce,company_game,company_b98bdd00ef176eea,game_f233eca2347e3924,,,developer_and_publisher,,,A,"[""game-006-company-role""]"
+relation_ebf429e71e7ebd61,company_game,company_50eb4f2039ff7055,game_27525b3dc38b3b90,,,developer,,,C,"[""game-b03-007-company-role""]"
+relation_ec3766f19a1b1e29,company_game,company_7163b3a573fcf060,game_5fd57c04b9b7a719,,,reported_developer; X-FLOW publishing relationship not independently verified,,,C,[]
+relation_ed92ff4801d5c6f7,company_game,company_c515dc85d697cfa3,game_fd79bafd425ed44f,,,current_development_center_participation,,,C,[]
+relation_ee4ea8cb7d555837,person_company,company_b98bdd00ef176eea,,person_d98d2e6af9d51ab8,,CEO,,,A,"[""claim_b2fe11491742aa28""]"
+relation_f00b5546fd8f43da,company_game,company_679dfa8f6d7bf095,game_940d49e462b65b15,,,developer_and_publisher,,,C,[]
+relation_f07e988f238f577e,company_game,company_e95793b7a8beeffc,game_876cb95a3a8ab71b,,,developer,,,C,"[""game-b04-001-company-role""]"
+relation_f14fb2d741e215a5,company_game,company_4a68a0b16ccdc40c,game_e9c2df0583e27e53,,,developer,,,C,[]
+relation_f1eb109ff40907f7,company_game,company_d0006518c2df50a9,game_52fc3e0cb9f3f10c,,,developer,,,C,"[""game-029-company-role""]"
+relation_f4aefd463bca0e2a,company_game,company_86f7e51f40e453c6,game_057aa9be2d9d7ca2,,,developer_and_publisher,,,C,[]
+relation_f4c9f3d96e261ecb,person_company,company_6faa8ce48dba930f,,person_a5ba94e1dbb83943,,CEO,,,A,"[""claim_b54d1e501331b712""]"
+relation_f63c2f50b0a4ac7c,person_company,company_bb3cbc2955dfa176,,person_14e601f876fcc43c,,founder and indie developer,,,A,"[""claim_b7cab6c93c9a8755""]"
+relation_f82b0f85c9482527,company_game,company_e313a591a726d08b,game_5180f2ec465cb9f0,,,developer_and_publisher,,,C,[]
+relation_fa4143f7d2a29947,company_game,company_8e99d63261b891b3,game_be632cf5ab5ff21f,,,developer,,,C,[]
+relation_fa6be54aaedd58a6,person_game,,game_207b13a62e33b798,person_3540c9f7511ebf6c,,founder of the developer/publisher; no individual development credit asserted,,,C,[]
+relation_fb2ef263693fea69,company_game,company_bb3cbc2955dfa176,game_3edb34186c10bb4f,,,developer,,,C,[]
+relation_fcb73b51035c0f97,person_company,company_627a47e43984b906,,person_18326b365284e0a7,,co-founder,,,A,"[""claim_b3f89d035c3d725f"",""claim_2a974a6925b55271""]"
+relation_fd1775711e3a62b8,company_game,company_d0006518c2df50a9,game_90039b340608200b,,,developer,,,C,"[""game-b03-008-company-role""]"

@@ -1,0 +1,40 @@
+{
+  "imported": {
+    "claims": 898,
+    "companies": 58,
+    "contacts": 68,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 628
+  },
+  "ingest": {
+    "claims": 17,
+    "contacts": 17,
+    "reviewable_level_a_claims": 17,
+    "source_mix_blocked_claims": 0,
+    "sources": 34,
+    "unknown_companies": 0,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 898,
+    "companies": 58,
+    "contacts": 68,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 628
+  },
+  "promoted_claims": 15,
+  "review_id": "batch_contacts_recovery_02_review_b",
+  "reviewer": "codex-independent-reviewer-contacts-recovery-02-b",
+  "total_level_a_contacts": 25
+}

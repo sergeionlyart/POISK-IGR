@@ -1,0 +1,2914 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming R&D operations director and production leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I have to move to Minsk. It’s just impossible to do it all remotely anymore",
+          "is_primary": true,
+          "published_at": "2018-11-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6c23456f205d8b83",
+          "source_type": "founder_interview",
+          "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+          "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В Минске я провел 3 года, пройдя путь от младшего продюсера одной из игр до руководителя небольшого подразделения продюсирования.",
+          "is_primary": false,
+          "published_at": "2020-06-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_639e7281b1fa3752",
+          "source_type": "industry_media",
+          "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+          "url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+        }
+      ],
+      "id": "aleksandr-zezulin-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Zezulin spent three years working in Minsk and progressed from junior producer to production-department leader.",
+      "status": "verified",
+      "subject_id": "person_2a6da1fb0f20b67b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming R&D operations director and production leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I work as the Operations Director for a small department at Wargaming called Research and Development.",
+          "is_primary": true,
+          "published_at": "2018-11-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6c23456f205d8b83",
+          "source_type": "founder_interview",
+          "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+          "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Александра Зезюлина, главу R&D Wargaming и предводителя рабочей группы GameNet НТИ",
+          "is_primary": false,
+          "published_at": "2020-06-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_639e7281b1fa3752",
+          "source_type": "industry_media",
+          "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+          "url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+        }
+      ],
+      "id": "aleksandr-zezulin-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Aleksandr Zezulin worked as operations director for Wargaming's Research and Development department.",
+      "status": "verified",
+      "subject_id": "person_2a6da1fb0f20b67b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart game and level designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "С тех пор как я переехала в Минск, не слышала ни одной шутки про девушек в «мужской» профессии.",
+          "is_primary": true,
+          "published_at": "2020-06-23T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b780efa85c5aab64",
+          "source_type": "official_credits",
+          "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+          "url": "https://rb.ru/young/gamedev-job"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk-based Turabova, a level designer",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b3484dc8efdeb12",
+          "source_type": "industry_media",
+          "title": "Why are there so few female developers in video games industry?",
+          "url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry"
+        }
+      ],
+      "id": "aleksandra-turabova-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Turabova lived and worked as a game designer in Minsk in 2020.",
+      "status": "verified",
+      "subject_id": "person_d47d7c22f9cd6d34",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart game and level designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "сейчас Александре 23 года и она работает геймдизайнером в крупной геймдев-компании Gismart",
+          "is_primary": true,
+          "published_at": "2020-06-23T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b780efa85c5aab64",
+          "source_type": "official_credits",
+          "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+          "url": "https://rb.ru/young/gamedev-job"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk-based Turabova, a level designer ... at Gismart",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b3484dc8efdeb12",
+          "source_type": "industry_media",
+          "title": "Why are there so few female developers in video games industry?",
+          "url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry"
+        }
+      ],
+      "id": "aleksandra-turabova-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Aleksandra Turabova worked as a game and level designer at Gismart in 2020.",
+      "status": "verified",
+      "subject_id": "person_d47d7c22f9cd6d34",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Eschatology Entertainment chief production officer and former game programmer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "When I started to work in software development, game development didn’t really exist in Minsk.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8ff5dfa661df34ac",
+          "source_type": "founder_interview",
+          "title": "Employee Spotlight: Alexey Gerasimovich, R&D Director at Wargaming Cyprus",
+          "url": "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wargaming.net Belarus Team ... Programming Team ... Alexey Gerasimovich",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_70fa71624292d878",
+          "source_type": "industry_database",
+          "title": "Order of War credits (Windows, 2009) - MobyGames",
+          "url": "https://www.mobygames.com/game/46644/order-of-war/credits/windows"
+        }
+      ],
+      "id": "alexey-gerasimovich-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Gerasimovich describes beginning game development in Minsk, and independent credits place him on Wargaming.net's Belarus programming team.",
+      "status": "pending",
+      "subject_id": "person_3115fc10888e6e8b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Eschatology Entertainment chief production officer and former game programmer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Currently, I hold the position of Chief Production Officer (CPO) at Eschatology Entertainment",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813f08db5048e673",
+          "source_type": "professional_profile",
+          "title": "About me – The Notes of Glitch the Hamster",
+          "url": "https://knari.by/en/about-me"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Other team members of Eschatology Entertainment include CPO Alexey Gerasimovich",
+          "is_primary": false,
+          "published_at": "2022-11-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dddbb5651a48f474",
+          "source_type": "industry_media",
+          "title": "Half-Life 2 art director Viktor Antonov and Wargaming veterans form new studio Eschatology Entertainment",
+          "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+        }
+      ],
+      "id": "alexey-gerasimovich-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Alexey Gerasimovich served as chief production officer at Eschatology Entertainment.",
+      "status": "verified",
+      "subject_id": "person_3115fc10888e6e8b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming Minsk development-studio general manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "все игры, которые выпускал минский центр разработки Wargaming с 2005 года, были выпущены под моим руководством",
+          "is_primary": true,
+          "published_at": "2020-05-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a046a2bdc135e5f",
+          "source_type": "founder_interview",
+          "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+          "url": "https://devby.io/news/samsung-alla-vasileva"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "She was responsible for development in the Minsk office of Wargaming for more than ten years.",
+          "is_primary": false,
+          "published_at": "2018-04-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f238402c5e30e8fa",
+          "source_type": "industry_media",
+          "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+          "url": "https://wnhub.io/news/other/item-14115"
+        }
+      ],
+      "id": "alla-vasilyeva-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Vasilyeva spent eleven years managing game development in Wargaming's Minsk studio.",
+      "status": "verified",
+      "subject_id": "person_05c4e98ea1097fa8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming Minsk development-studio general manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "уходила генеральным менеджером Минской студии разработки спустя 11 лет",
+          "is_primary": true,
+          "published_at": "2020-05-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a046a2bdc135e5f",
+          "source_type": "founder_interview",
+          "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+          "url": "https://devby.io/news/samsung-alla-vasileva"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Before leaving Wargaming, she was also the CEO of the Minsk development studio for two years.",
+          "is_primary": false,
+          "published_at": "2018-04-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f238402c5e30e8fa",
+          "source_type": "industry_media",
+          "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+          "url": "https://wnhub.io/news/other/item-14115"
+        }
+      ],
+      "id": "alla-vasilyeva-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Alla Vasilyeva led Wargaming's Minsk development studio as general manager.",
+      "status": "verified",
+      "subject_id": "person_05c4e98ea1097fa8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart head of game development",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Experience ... Gismart — Минск, Республика Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ef14422d897a8117",
+          "source_type": "professional_profile",
+          "title": "Andrey Mikhlin - Gismart | LinkedIn",
+          "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "работать в Беларуси ... К нам переехал Андрей Михлин ... В Gismart Андрей развивает новое GameDev направление",
+          "is_primary": false,
+          "published_at": "2019-07-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_ee8fdb66e37de56c",
+          "source_type": "industry_media",
+          "title": "«Не хватает людей с уникальной экспертизой». Сколько человек и зачем релоцируют IT-компании",
+          "url": "https://devby.io/news/it-company-relocate"
+        }
+      ],
+      "id": "andrey-mikhlin-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Mikhlin moved to Belarus and developed Gismart's game-development direction in Minsk.",
+      "status": "pending",
+      "subject_id": "person_2a86bd4e89279229",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart head of game development",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Mikhlin is head of Gamedev at Gismart",
+          "is_primary": true,
+          "published_at": "2020-12-28T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a59e37940c2a448",
+          "source_type": "official_credits",
+          "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+          "url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Mikhlin, the head of the game dev direction at Gismart",
+          "is_primary": false,
+          "published_at": "2019-12-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f6e23a2bab76ef7e",
+          "source_type": "industry_media",
+          "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+          "url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+        }
+      ],
+      "id": "andrey-mikhlin-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Andrey Mikhlin led Gismart's game-development direction in 2019–2020.",
+      "status": "verified",
+      "subject_id": "person_2a86bd4e89279229",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wild Spike game developer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk, BY ... Wild Spike, Belarus — Game developer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_733ad03011f4d364",
+          "source_type": "professional_profile",
+          "title": "Andrey A. Ugolnik — Resume",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike в Минске ... Andrey Ugolnik Game developer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "andrey-ugolnik-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Ugolnik's public CV and an independent company directory place his Wild Spike game-development work in Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_4c74df9d29092d9e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wild Spike game developer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike, Belarus — Game developer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_733ad03011f4d364",
+          "source_type": "professional_profile",
+          "title": "Andrey A. Ugolnik — Resume",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Ugolnik Game developer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "andrey-ugolnik-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Andrey Ugolnik worked as a game developer at Wild Spike.",
+      "status": "pending",
+      "subject_id": "person_4c74df9d29092d9e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming global publishing producer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Experience: Wargaming — Nicosia, Cyprus ... Minsk",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c74e110f2dbd2eee",
+          "source_type": "professional_profile",
+          "title": "Anton Pankov - Wargaming | LinkedIn",
+          "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "3DJuegos pudo hablar con algunos de sus desarrolladores en nuestra reciente visita a Minsk ... aseguró Anton Pankov",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "anton-pankov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Pankov's public employment history includes Wargaming work in Minsk, and independent media interviewed him during a Minsk development visit.",
+      "status": "pending",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming global publishing producer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov (Global Publishing Producer)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2aa465598754b6ac",
+          "source_type": "official_website",
+          "title": "WG Fest Recap Video",
+          "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "anton-pankov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Anton Pankov served as Wargaming's global publishing producer.",
+      "status": "verified",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "daniil-shek-role",
+        "period": "documented before his 2021 departure from Minsk and in a 2022 publisher page",
+        "raw_confidence": "A",
+        "role": "game designer and developer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Daniil Shek, a game developer who worked on Steel Hunter",
+          "is_primary": true,
+          "published_at": "2022-06-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c515660cf744bc86",
+          "source_type": "official_website",
+          "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+          "url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Даниил Шек ... успел поработать геймдизайнером в Wargaming и польской компании Techland",
+          "is_primary": false,
+          "published_at": "2025-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_10840c074919b59f",
+          "source_type": "industry_media",
+          "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+          "url": "https://devby.io/news/Techland"
+        }
+      ],
+      "id": "claim_0079d6a6d7bad9a7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Daniil Shek worked as a Wargaming game designer and contributed as a developer to Steel Hunter.",
+      "status": "pending",
+      "subject_id": "relation_4424872309095b32",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "alla-vasilyeva-role",
+        "period": "eleven-year tenure ending before the 2018 secondary source",
+        "raw_confidence": "A",
+        "role": "general manager of the Minsk development studio"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "уходила генеральным менеджером Минской студии разработки спустя 11 лет",
+          "is_primary": true,
+          "published_at": "2020-05-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a046a2bdc135e5f",
+          "source_type": "founder_interview",
+          "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+          "url": "https://devby.io/news/samsung-alla-vasileva"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Before leaving Wargaming, she was also the CEO of the Minsk development studio for two years.",
+          "is_primary": false,
+          "published_at": "2018-04-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f238402c5e30e8fa",
+          "source_type": "industry_media",
+          "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+          "url": "https://wnhub.io/news/other/item-14115"
+        }
+      ],
+      "id": "claim_1abdf04ad536232d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alla Vasilyeva led Wargaming's Minsk development studio as general manager.",
+      "status": "pending",
+      "subject_id": "relation_c55db19c4a143326",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "anton-pankov-role",
+        "period": "documented around WG Fest and World of Tanks 1.0 in 2018",
+        "raw_confidence": "A",
+        "role": "global publishing producer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov (Global Publishing Producer)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2aa465598754b6ac",
+          "source_type": "official_website",
+          "title": "WG Fest Recap Video",
+          "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "claim_1d49ff934503f15f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Anton Pankov served as Wargaming's global publishing producer.",
+      "status": "pending",
+      "subject_id": "relation_7ab757629aeb1f5f",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "pavel-khasanau-role",
+        "period": "documented in 2017",
+        "raw_confidence": "A",
+        "role": "product owner and product manager"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Pavel has been heading Product Team ... turning Gismart from startup into multi-million company.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b8625f5054c65f93",
+          "source_type": "professional_profile",
+          "title": "Pavel Khasanau – nove8 | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Павел Хасанов, Product Owner компании Gismart",
+          "is_primary": false,
+          "published_at": "2017-12-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fd67be4137c016b0",
+          "source_type": "industry_media",
+          "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+          "url": "https://devby.io/news/product-owner-gismart"
+        }
+      ],
+      "id": "claim_29a6adb933dd5115",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pavel Khasanau worked as a product owner and product manager at Gismart.",
+      "status": "pending",
+      "subject_id": "relation_e5b8528eb3da7aba",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "aleksandra-turabova-role",
+        "period": "documented in 2020",
+        "raw_confidence": "A",
+        "role": "game and level designer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "сейчас Александре 23 года и она работает геймдизайнером в крупной геймдев-компании Gismart",
+          "is_primary": true,
+          "published_at": "2020-06-23T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b780efa85c5aab64",
+          "source_type": "official_credits",
+          "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+          "url": "https://rb.ru/young/gamedev-job"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk-based Turabova, a level designer ... at Gismart",
+          "is_primary": false,
+          "published_at": "2020-10-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b3484dc8efdeb12",
+          "source_type": "industry_media",
+          "title": "Why are there so few female developers in video games industry?",
+          "url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry"
+        }
+      ],
+      "id": "claim_2e1709ec9daf6dd8",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aleksandra Turabova worked as a game and level designer at Gismart in 2020.",
+      "status": "pending",
+      "subject_id": "relation_ba50dcf748c99a83",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wild Spike",
+        "origin_claim_id": "andrey-ugolnik-role",
+        "period": "documented from February 2018 in an undated public CV",
+        "raw_confidence": "A",
+        "role": "game developer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike, Belarus — Game developer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_733ad03011f4d364",
+          "source_type": "professional_profile",
+          "title": "Andrey A. Ugolnik — Resume",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Ugolnik Game developer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "claim_404c6c4073ee428a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Andrey Ugolnik worked as a game developer at Wild Spike.",
+      "status": "pending",
+      "subject_id": "relation_da4a5f214e732029",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "andrey-mikhlin-role",
+        "period": "documented in 2019–2020",
+        "raw_confidence": "A",
+        "role": "head of game development"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Mikhlin is head of Gamedev at Gismart",
+          "is_primary": true,
+          "published_at": "2020-12-28T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6a59e37940c2a448",
+          "source_type": "official_credits",
+          "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+          "url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Mikhlin, the head of the game dev direction at Gismart",
+          "is_primary": false,
+          "published_at": "2019-12-26T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f6e23a2bab76ef7e",
+          "source_type": "industry_media",
+          "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+          "url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+        }
+      ],
+      "id": "claim_5d175a93b84885ad",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Andrey Mikhlin led Gismart's game-development direction in 2019–2020.",
+      "status": "pending",
+      "subject_id": "relation_e85a3db30ff3a37b",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "FreePlay",
+        "origin_claim_id": "evgeny-sidorov-role",
+        "period": "documented in 2021",
+        "raw_confidence": "A",
+        "role": "founder and CEO"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Evgeny Sidorov, Founder and CEO of FreePlay",
+          "is_primary": true,
+          "published_at": "2021-09-27T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c21bfd65280fff62",
+          "source_type": "founder_interview",
+          "title": "An interview with FreePlay about the success of Join Clash",
+          "url": "https://wnhub.io/news/other/item-19244"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "CEO Evgeni Sidorov said in an interview with GamesBeat",
+          "is_primary": false,
+          "published_at": "2021-09-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        }
+      ],
+      "id": "claim_6fdb0db56eeae092",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Evgeny Sidorov was the founder and CEO of mobile-game studio FreePlay in 2021.",
+      "status": "pending",
+      "subject_id": "relation_31e876c6714cd654",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "evgeny-nagel-role",
+        "period": "documented in 2017 and 2019",
+        "raw_confidence": "A",
+        "role": "administrative director of the Minsk office"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает Евгений Нагель, административный директор минского офиса Gismart",
+          "is_primary": true,
+          "published_at": "2019-04-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_97c8dfb6f3282faf",
+          "source_type": "founder_interview",
+          "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+          "url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Экскурсию по офису Gismart нам проводили ... Евгений Нагель, административный директор минского офиса компании.",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "claim_97e683bb6cbdd540",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Evgeny Nagel served as administrative director of Gismart's Minsk office.",
+      "status": "pending",
+      "subject_id": "relation_84c001c88de4bfdf",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "milos-jerabek-role",
+        "period": "documented from his 2016 move to Wargaming Minsk",
+        "raw_confidence": "A",
+        "role": "World of Tanks development director"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Miloš Jeřábek (World of Tanks Development Director)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2aa465598754b6ac",
+          "source_type": "official_website",
+          "title": "WG Fest Recap Video",
+          "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Milos Jerabek, Development Director, World of Tanks, Minsk, Belarus",
+          "is_primary": false,
+          "published_at": "2016-10-11T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b82f9239d3f68c78",
+          "source_type": "industry_media",
+          "title": "Helsinki October Gathering with Wargaming",
+          "url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+        }
+      ],
+      "id": "claim_c33203c77fce1f2c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Miloš Jeřábek served as development director for World of Tanks at Wargaming.",
+      "status": "pending",
+      "subject_id": "relation_b156ab1fa798e79f",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "aleksandr-zezulin-role",
+        "period": "documented during his three-year Minsk period and in the cited Wargaming interview",
+        "raw_confidence": "A",
+        "role": "R&D operations director and production leader"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "I work as the Operations Director for a small department at Wargaming called Research and Development.",
+          "is_primary": true,
+          "published_at": "2018-11-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6c23456f205d8b83",
+          "source_type": "founder_interview",
+          "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+          "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Александра Зезюлина, главу R&D Wargaming и предводителя рабочей группы GameNet НТИ",
+          "is_primary": false,
+          "published_at": "2020-06-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_639e7281b1fa3752",
+          "source_type": "industry_media",
+          "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+          "url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+        }
+      ],
+      "id": "claim_f661201ae16a9c8c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Aleksandr Zezulin worked as operations director for Wargaming's Research and Development department.",
+      "status": "pending",
+      "subject_id": "relation_c458935a424d9585",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "lana-meisak-role",
+        "period": "documented from the 2017 office profile through her 2022 departure post",
+        "raw_confidence": "A",
+        "role": "marketing, communications, and business-development leader"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "This month I am wrapping up my work at Gismart ... business development ... marketing partnerships ... communications.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1b06a33099be4b28",
+          "source_type": "professional_profile",
+          "title": "Lana Meisak’s Post | LinkedIn",
+          "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VP of Marketing & Business Development ... Gismart",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cde7dd8e88bc75ec",
+          "source_type": "industry_media",
+          "title": "Lana Meisak - Profile & Coverage | PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/industry/lana-meisak"
+        }
+      ],
+      "id": "claim_fba66a8f358c5b02",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Lana Meisak led marketing and business-development work at Gismart before leaving in 2022.",
+      "status": "pending",
+      "subject_id": "relation_55d45759cd79bd1f",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming game designer and Steel Hunter developer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Experience ... Minsk, Belarus ... Belarusian State University of Informatics and Radioelectronics",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_92bbc8965b8c9985",
+          "source_type": "professional_profile",
+          "title": "Daniil Shek | LinkedIn",
+          "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В 2021-м Даниил решил уехать из Минска.",
+          "is_primary": false,
+          "published_at": "2025-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_10840c074919b59f",
+          "source_type": "industry_media",
+          "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+          "url": "https://devby.io/news/Techland"
+        }
+      ],
+      "id": "daniil-shek-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Shek's public education and work history includes Minsk, Belarus, where he lived until leaving in 2021.",
+      "status": "pending",
+      "subject_id": "person_fb748f8d5f23bb11",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming game designer and Steel Hunter developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Daniil Shek, a game developer who worked on Steel Hunter",
+          "is_primary": true,
+          "published_at": "2022-06-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c515660cf744bc86",
+          "source_type": "official_website",
+          "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+          "url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Даниил Шек ... успел поработать геймдизайнером в Wargaming и польской компании Techland",
+          "is_primary": false,
+          "published_at": "2025-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_10840c074919b59f",
+          "source_type": "industry_media",
+          "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+          "url": "https://devby.io/news/Techland"
+        }
+      ],
+      "id": "daniil-shek-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Daniil Shek worked as a Wargaming game designer and contributed as a developer to Steel Hunter.",
+      "status": "verified",
+      "subject_id": "person_fb748f8d5f23bb11",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former administrative director of Gismart's Minsk office",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает Евгений Нагель, административный директор минского офиса Gismart",
+          "is_primary": true,
+          "published_at": "2019-04-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_97c8dfb6f3282faf",
+          "source_type": "founder_interview",
+          "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+          "url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Евгений Нагель, административный директор минского офиса компании",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "evgeny-nagel-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Nagel's administrative leadership of Gismart's Minsk office is directly documented in 2017 and 2019.",
+      "status": "verified",
+      "subject_id": "person_cf068cdce9d3b1b1",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former administrative director of Gismart's Minsk office",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "рассказывает Евгений Нагель, административный директор минского офиса Gismart",
+          "is_primary": true,
+          "published_at": "2019-04-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_97c8dfb6f3282faf",
+          "source_type": "founder_interview",
+          "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+          "url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Экскурсию по офису Gismart нам проводили ... Евгений Нагель, административный директор минского офиса компании.",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "evgeny-nagel-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Evgeny Nagel served as administrative director of Gismart's Minsk office.",
+      "status": "verified",
+      "subject_id": "person_cf068cdce9d3b1b1",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "FreePlay founder and CEO",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "How easy was it to launch a development business in Minsk? Evgeny: With the advent of HTP",
+          "is_primary": true,
+          "published_at": "2021-09-27T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c21bfd65280fff62",
+          "source_type": "founder_interview",
+          "title": "An interview with FreePlay about the success of Join Clash",
+          "url": "https://wnhub.io/news/other/item-19244"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "FreePlay, a Minsk, Belarus-based game studio ... CEO Evgeni Sidorov",
+          "is_primary": false,
+          "published_at": "2021-09-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        }
+      ],
+      "id": "evgeny-sidorov-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Sidorov led FreePlay as a Minsk-based game-development business.",
+      "status": "verified",
+      "subject_id": "person_f068c2a44620020a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "FreePlay founder and CEO",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Evgeny Sidorov, Founder and CEO of FreePlay",
+          "is_primary": true,
+          "published_at": "2021-09-27T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c21bfd65280fff62",
+          "source_type": "founder_interview",
+          "title": "An interview with FreePlay about the success of Join Clash",
+          "url": "https://wnhub.io/news/other/item-19244"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "CEO Evgeni Sidorov said in an interview with GamesBeat",
+          "is_primary": false,
+          "published_at": "2021-09-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        }
+      ],
+      "id": "evgeny-sidorov-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Evgeny Sidorov was the founder and CEO of mobile-game studio FreePlay in 2021.",
+      "status": "verified",
+      "subject_id": "person_f068c2a44620020a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart marketing and business-development executive",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Experience ... Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6be24afa823ae95c",
+          "source_type": "professional_profile",
+          "title": "Lana Meisak - Campaignswell | LinkedIn",
+          "url": "https://ca.linkedin.com/in/lana-meisak"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Экскурсию по офису нам проводили Светлана Мейсак, менеджер по маркетингу и PR ... минского офиса компании",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "lana-meisak-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Meisak's public history and an independent office profile place her Gismart marketing work in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_2ab8714e9c39b885",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart marketing and business-development executive",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "This month I am wrapping up my work at Gismart ... business development ... marketing partnerships ... communications.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1b06a33099be4b28",
+          "source_type": "professional_profile",
+          "title": "Lana Meisak’s Post | LinkedIn",
+          "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VP of Marketing & Business Development ... Gismart",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cde7dd8e88bc75ec",
+          "source_type": "industry_media",
+          "title": "Lana Meisak - Profile & Coverage | PocketGamer.biz",
+          "url": "https://www.pocketgamer.biz/industry/lana-meisak"
+        }
+      ],
+      "id": "lana-meisak-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Lana Meisak led marketing and business-development work at Gismart before leaving in 2022.",
+      "status": "verified",
+      "subject_id": "person_2ab8714e9c39b885",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "MintFrogs co-founder and CEO",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "a gamedev studio MintFrogs, based in Minsk, Belarus ... Matvey Fedorenchik, CEO and founder",
+          "is_primary": true,
+          "published_at": "2016-11-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6e9fe8931eacbe0e",
+          "source_type": "founder_interview",
+          "title": "“We Started Working on Game Before Pokemon GO Was Released” - MintFrogs CEO on League of Arosaurs",
+          "url": "https://wnhub.io/news/analytics/item-2140"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Минский стартап MintFrogs ... Сооснователь и CEO компании Матвей Федоренчик",
+          "is_primary": false,
+          "published_at": "2017-01-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2c3392acd09d7db3",
+          "source_type": "industry_media",
+          "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+          "url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+        }
+      ],
+      "id": "matvey-fedorenchik-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Fedorenchik led MintFrogs as a game-development startup based in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_24e1157f6d7d7802",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "MintFrogs co-founder and CEO",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Matvey Fedorenchik, CEO and founder of the studio",
+          "is_primary": true,
+          "published_at": "2016-11-15T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6e9fe8931eacbe0e",
+          "source_type": "founder_interview",
+          "title": "“We Started Working on Game Before Pokemon GO Was Released” - MintFrogs CEO on League of Arosaurs",
+          "url": "https://wnhub.io/news/analytics/item-2140"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сооснователь и CEO компании Матвей Федоренчик",
+          "is_primary": false,
+          "published_at": "2017-01-09T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2c3392acd09d7db3",
+          "source_type": "industry_media",
+          "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+          "url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+        }
+      ],
+      "id": "matvey-fedorenchik-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Matvey Fedorenchik was the co-founder and CEO of game-development startup MintFrogs.",
+      "status": "verified",
+      "subject_id": "person_24e1157f6d7d7802",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former World of Tanks development director at Wargaming",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "World of Tanks PC ... Experience ... Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_fa550cf1074c3869",
+          "source_type": "professional_profile",
+          "title": "Miloš Jeřábek – Tencent | LinkedIn",
+          "url": "https://pl.linkedin.com/in/milosjerabek"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Miloš joined Wargaming in 2016 in Minsk as the Development Director for World of Tanks.",
+          "is_primary": false,
+          "published_at": "2016-10-11T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b82f9239d3f68c78",
+          "source_type": "industry_media",
+          "title": "Helsinki October Gathering with Wargaming",
+          "url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+        }
+      ],
+      "id": "milos-jerabek-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Jeřábek joined Wargaming in Minsk in 2016 as World of Tanks development director.",
+      "status": "verified",
+      "subject_id": "person_9e3d8d7c687578d1",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former World of Tanks development director at Wargaming",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Miloš Jeřábek (World of Tanks Development Director)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2aa465598754b6ac",
+          "source_type": "official_website",
+          "title": "WG Fest Recap Video",
+          "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Milos Jerabek, Development Director, World of Tanks, Minsk, Belarus",
+          "is_primary": false,
+          "published_at": "2016-10-11T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b82f9239d3f68c78",
+          "source_type": "industry_media",
+          "title": "Helsinki October Gathering with Wargaming",
+          "url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+        }
+      ],
+      "id": "milos-jerabek-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Miloš Jeřábek served as development director for World of Tanks at Wargaming.",
+      "status": "verified",
+      "subject_id": "person_9e3d8d7c687578d1",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart product owner and product manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Experience ... Minsk ... Minsk, Belarus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b8625f5054c65f93",
+          "source_type": "professional_profile",
+          "title": "Pavel Khasanau – nove8 | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Сходили в гости в минский офис компании Gismart ... Павел Хасанов, продакт-менеджер компании",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "pavel-khasanau-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Khasanau's public history and an independent office profile place his Gismart product work in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_b0c8e0c1e812a89d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Gismart product owner and product manager",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Pavel has been heading Product Team ... turning Gismart from startup into multi-million company.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b8625f5054c65f93",
+          "source_type": "professional_profile",
+          "title": "Pavel Khasanau – nove8 | LinkedIn",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Павел Хасанов, Product Owner компании Gismart",
+          "is_primary": false,
+          "published_at": "2017-12-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fd67be4137c016b0",
+          "source_type": "industry_media",
+          "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+          "url": "https://devby.io/news/product-owner-gismart"
+        }
+      ],
+      "id": "pavel-khasanau-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Pavel Khasanau worked as a product owner and product manager at Gismart.",
+      "status": "pending",
+      "subject_id": "person_b0c8e0c1e812a89d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former head of Playtika's Minsk office and R&D manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В интервью dev.by глава минского офиса компании Сергей Протасовский рассказал о предназначении белорусского представительства",
+          "is_primary": true,
+          "published_at": "2016-09-22T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_680588a9905b8154",
+          "source_type": "founder_interview",
+          "title": "Как растёт минский офис израильской геймдев-компании, проданной за $4,4 млрд",
+          "url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В Беларуси у Playtika находятся 568 сотрудников ... Крупный офис компании расположен в Минске. Его глава Сергей Протасовский",
+          "is_primary": false,
+          "published_at": "2020-06-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_97f42ebf86eec0d2",
+          "source_type": "industry_media",
+          "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников вместе с семьями",
+          "url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+        }
+      ],
+      "id": "sergey-protasovsky-belarus-activity",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Protasovsky's documented game-industry leadership was based in Playtika's Minsk office in Belarus.",
+      "status": "verified",
+      "subject_id": "person_c04e381387d4d95d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former head of Playtika's Minsk office and R&D manager",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "глава минского офиса компании Сергей Протасовский ... директор минского офиса и R&D менеджер проекта",
+          "is_primary": true,
+          "published_at": "2016-09-22T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_680588a9905b8154",
+          "source_type": "founder_interview",
+          "title": "Как растёт минский офис израильской геймдев-компании, проданной за $4,4 млрд",
+          "url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Крупный офис компании расположен в Минске. Его глава Сергей Протасовский подтвердил",
+          "is_primary": false,
+          "published_at": "2020-06-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_97f42ebf86eec0d2",
+          "source_type": "industry_media",
+          "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников вместе с семьями",
+          "url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+        }
+      ],
+      "id": "sergey-protasovsky-role",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:11:59Z",
+      "reviewed_by": "codex-independent-reviewer-people-04-reattestation",
+      "statement": "Sergey Protasovsky led Playtika's Minsk office and worked as an R&D project manager.",
+      "status": "verified",
+      "subject_id": "person_c04e381387d4d95d",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alla-vasilyeva-role",
+        "alla-vasilyeva-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Alla Vasilyeva",
+      "id": "person_05c4e98ea1097fa8",
+      "name_variants": [
+        "Alla Vasileva",
+        "Алла Васильева"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Wargaming Minsk development-studio general manager",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "matvey-fedorenchik-role",
+        "matvey-fedorenchik-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Matvey Fedorenchik",
+      "id": "person_24e1157f6d7d7802",
+      "name_variants": [
+        "Matvei Fedorenchik",
+        "Матвей Федоренчик"
+      ],
+      "professional_profiles": [],
+      "public_role": "MintFrogs co-founder and CEO",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "aleksandr-zezulin-role",
+        "aleksandr-zezulin-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Aleksandr Zezulin",
+      "id": "person_2a6da1fb0f20b67b",
+      "name_variants": [
+        "Alexander Zezulin",
+        "Alexsandr Zezulin",
+        "Александр Зезюлин"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Wargaming R&D operations director and production leader",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrey-mikhlin-role",
+        "andrey-mikhlin-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Andrey Mikhlin",
+      "id": "person_2a86bd4e89279229",
+      "name_variants": [
+        "Андрей Михлин"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+        }
+      ],
+      "public_role": "Former Gismart head of game development",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "lana-meisak-role",
+        "lana-meisak-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Lana Meisak",
+      "id": "person_2ab8714e9c39b885",
+      "name_variants": [
+        "Svetlana Meisak",
+        "Светлана Мейсак"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://ca.linkedin.com/in/lana-meisak"
+        },
+        {
+          "profile_type": "linkedin",
+          "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb"
+        }
+      ],
+      "public_role": "Former Gismart marketing and business-development executive",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexey-gerasimovich-role",
+        "alexey-gerasimovich-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Alexey Gerasimovich",
+      "id": "person_3115fc10888e6e8b",
+      "name_variants": [
+        "Aleksey Gerasimovich",
+        "Алексей Герасимович",
+        "Vladimir Knari"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://knari.by/en/about-me"
+        }
+      ],
+      "public_role": "Eschatology Entertainment chief production officer and former game programmer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrey-ugolnik-role",
+        "andrey-ugolnik-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Andrey Ugolnik",
+      "id": "person_4c74df9d29092d9e",
+      "name_variants": [
+        "Andrey A. Ugolnik",
+        "Andrei Ugolnik",
+        "Andrew Ugolnik",
+        "Андрей Угольник"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        }
+      ],
+      "public_role": "Wild Spike game developer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "anton-pankov-role",
+        "anton-pankov-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Anton Pankov",
+      "id": "person_9e2ff63b8b3e132a",
+      "name_variants": [
+        "Антон Панков"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+        }
+      ],
+      "public_role": "Former Wargaming global publishing producer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "milos-jerabek-role",
+        "milos-jerabek-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Miloš Jeřábek",
+      "id": "person_9e3d8d7c687578d1",
+      "name_variants": [
+        "Milos Jerabek",
+        "Милош Ерабек"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/milosjerabek"
+        }
+      ],
+      "public_role": "Former World of Tanks development director at Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "pavel-khasanau-role",
+        "pavel-khasanau-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Pavel Khasanau",
+      "id": "person_b0c8e0c1e812a89d",
+      "name_variants": [
+        "Pavel Khasanov",
+        "Pavel Hasanov",
+        "Павел Хасанов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/pavelhasanov"
+        }
+      ],
+      "public_role": "Former Gismart product owner and product manager",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-protasovsky-role",
+        "sergey-protasovsky-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Sergey Protasovsky",
+      "id": "person_c04e381387d4d95d",
+      "name_variants": [
+        "Sergey Protasovskiy",
+        "Sergei Protasovsky",
+        "Сергей Протасовский"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former head of Playtika's Minsk office and R&D manager",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "evgeny-nagel-role",
+        "evgeny-nagel-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Evgeny Nagel",
+      "id": "person_cf068cdce9d3b1b1",
+      "name_variants": [
+        "Evgeniy Nagel",
+        "Eugene Nagel",
+        "Евгений Нагель"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former administrative director of Gismart's Minsk office",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "aleksandra-turabova-role",
+        "aleksandra-turabova-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Aleksandra Turabova",
+      "id": "person_d47d7c22f9cd6d34",
+      "name_variants": [
+        "Alexandra Turabova",
+        "Александра Турабова"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Gismart game and level designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "evgeny-sidorov-role",
+        "evgeny-sidorov-belarus-activity"
+      ],
+      "confidence": "A",
+      "display_name": "Evgeny Sidorov",
+      "id": "person_f068c2a44620020a",
+      "name_variants": [
+        "Evgeni Sidorov",
+        "Eugene Sidorov",
+        "Евгений Сидоров"
+      ],
+      "professional_profiles": [],
+      "public_role": "FreePlay founder and CEO",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "daniil-shek-role",
+        "daniil-shek-belarus-activity"
+      ],
+      "confidence": "C",
+      "display_name": "Daniil Shek",
+      "id": "person_fb748f8d5f23bb11",
+      "name_variants": [
+        "Daniel Shek",
+        "Даниил Шек"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+        }
+      ],
+      "public_role": "Former Wargaming game designer and Steel Hunter developer",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_6fdb0db56eeae092"
+      ],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_31e876c6714cd654",
+      "person_id": "person_f068c2a44620020a",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and CEO",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_0079d6a6d7bad9a7"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_4424872309095b32",
+      "person_id": "person_fb748f8d5f23bb11",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "game designer and developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_fba66a8f358c5b02"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_55d45759cd79bd1f",
+      "person_id": "person_2ab8714e9c39b885",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "marketing, communications, and business-development leader",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1d49ff934503f15f"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_7ab757629aeb1f5f",
+      "person_id": "person_9e2ff63b8b3e132a",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "global publishing producer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_97e683bb6cbdd540"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_84c001c88de4bfdf",
+      "person_id": "person_cf068cdce9d3b1b1",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "administrative director of the Minsk office",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_c33203c77fce1f2c"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_b156ab1fa798e79f",
+      "person_id": "person_9e3d8d7c687578d1",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "World of Tanks development director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2e1709ec9daf6dd8"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_ba50dcf748c99a83",
+      "person_id": "person_d47d7c22f9cd6d34",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "game and level designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_f661201ae16a9c8c"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_c458935a424d9585",
+      "person_id": "person_2a6da1fb0f20b67b",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "R&D operations director and production leader",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1abdf04ad536232d"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_c55db19c4a143326",
+      "person_id": "person_05c4e98ea1097fa8",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "general manager of the Minsk development studio",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_404c6c4073ee428a"
+      ],
+      "company_id": "company_e92e283b40795801",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_da4a5f214e732029",
+      "person_id": "person_4c74df9d29092d9e",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "game developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_29a6adb933dd5115"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_e5b8528eb3da7aba",
+      "person_id": "person_b0c8e0c1e812a89d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "product owner and product manager",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_5d175a93b84885ad"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_e85a3db30ff3a37b",
+      "person_id": "person_2a86bd4e89279229",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "head of game development",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_10840c074919b59f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-09-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«После 17.00 есть жизнь». Геймдизайнер поработал в польской Techland — сравнил с Wargaming",
+      "url": "https://devby.io/news/Techland"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1b06a33099be4b28",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Lana Meisak’s Post | LinkedIn",
+      "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2aa465598754b6ac",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "WG Fest Recap Video",
+      "url": "https://worldoftanks.eu/en/news/general-news/wg-fest-recap"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2c3392acd09d7db3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-01-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Стартап экс-участников Masquerade запустил конкурента Pokémon Go",
+      "url": "https://devby.io/news/startap-eks-uchastnikov-masquerade-zapustil-konkurenta-pok-mon-go"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3557b83a6d2a2d5f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-08-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Минские корпорации: офис разработчиков Gismart",
+      "url": "https://citydog.io/post/gismart"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_639e7281b1fa3752",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-06-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«2020 — не лучший год для смены страны и работы». Интервью о «наших» айтишниках на Кипре",
+      "url": "https://vc.ru/life/135384-2020-ne-luchshii-god-dlya-smeny-strany-i-raboty-intervyu-o-nashih-aitishnikah-na-kipre"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_680588a9905b8154",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-09-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Как растёт минский офис израильской геймдев-компании, проданной за $4,4 млрд",
+      "url": "https://devby.io/news/kak-rastyot-minskiy-ofis-izrailskoy-geymdev-kompanii-za-kotoruyu-zaplatili-4-4-mlrd"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6a046a2bdc135e5f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-05-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«Женщина-руководитель и блондинка». Алла Васильева: уход из WG, Кислый, геймдев",
+      "url": "https://devby.io/news/samsung-alla-vasileva"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6a59e37940c2a448",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "After 2020’s boom, how should hypercasual developers prepare for 2021?",
+      "url": "https://www.pocketgamer.biz/after-2020-boom-hypercasual-mobile-game-developers-prepare-2021"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6be24afa823ae95c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Lana Meisak - Campaignswell | LinkedIn",
+      "url": "https://ca.linkedin.com/in/lana-meisak"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6c23456f205d8b83",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-11-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+      "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6e9fe8931eacbe0e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-11-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "“We Started Working on Game Before Pokemon GO Was Released” - MintFrogs CEO on League of Arosaurs",
+      "url": "https://wnhub.io/news/analytics/item-2140"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_70fa71624292d878",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Order of War credits (Windows, 2009) - MobyGames",
+      "url": "https://www.mobygames.com/game/46644/order-of-war/credits/windows"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_733ad03011f4d364",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Andrey A. Ugolnik — Resume",
+      "url": "https://www.ugolnik.info/Resume_EN.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_813f08db5048e673",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "About me – The Notes of Glitch the Hamster",
+      "url": "https://knari.by/en/about-me"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_897c68915c286468",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+      "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8b3484dc8efdeb12",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Why are there so few female developers in video games industry?",
+      "url": "https://businesscloud.co.uk/news/why-are-there-so-few-female-developers-in-video-games-industry"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8ff5dfa661df34ac",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Employee Spotlight: Alexey Gerasimovich, R&D Director at Wargaming Cyprus",
+      "url": "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_92bbc8965b8c9985",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Daniil Shek | LinkedIn",
+      "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97c8dfb6f3282faf",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-04-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "IT-компания Gismart откроет первый в стране STEAM-центр на базе общеобразовательной школы",
+      "url": "https://edu4future.by/article/it-kompaniya-gismart-otkroet-pervyj-v-strane-steam-centr-na-baze-obsheobrazovatelnoj-shkoly"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97f42ebf86eec0d2",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-06-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Playtika вывезет из Беларуси в Турцию всех сотрудников вместе с семьями",
+      "url": "https://app2top.ru/industry/playtika-vy-vezet-iz-belarusi-v-turtsiyu-vseh-sotrudnikov-vmeste-s-sem-yami-168003.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a24674ab877b566a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Wild Spike в Минске — dev.by company profile",
+      "url": "https://companies.devby.io/wild-spike"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b780efa85c5aab64",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-06-23T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "От игры в «змейку» до работы в Gismart: как я стала геймдизайнером",
+      "url": "https://rb.ru/young/gamedev-job"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b82f9239d3f68c78",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-10-11T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Helsinki October Gathering with Wargaming",
+      "url": "https://www.igda.fi/new-events/2016/helsinki-october-gathering"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b8625f5054c65f93",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Pavel Khasanau – nove8 | LinkedIn",
+      "url": "https://pl.linkedin.com/in/pavelhasanov"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c21bfd65280fff62",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-27T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "An interview with FreePlay about the success of Join Clash",
+      "url": "https://wnhub.io/news/other/item-19244"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c515660cf744bc86",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-06-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Steel Hunter CC Tournament: Tune In for Twitch Drops",
+      "url": "https://worldoftanks.eu/ru/news/live-streams/steel-hunter-content-creator-tournament"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c74e110f2dbd2eee",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Anton Pankov - Wargaming | LinkedIn",
+      "url": "https://cy.linkedin.com/in/anton-pankov-0a937672"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cde7dd8e88bc75ec",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Lana Meisak - Profile & Coverage | PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/industry/lana-meisak"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dddbb5651a48f474",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-11-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Half-Life 2 art director Viktor Antonov and Wargaming veterans form new studio Eschatology Entertainment",
+      "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e8bc422303954fe6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-03-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+      "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ee8fdb66e37de56c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-07-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Не хватает людей с уникальной экспертизой». Сколько человек и зачем релоцируют IT-компании",
+      "url": "https://devby.io/news/it-company-relocate"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ef14422d897a8117",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Andrey Mikhlin - Gismart | LinkedIn",
+      "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f238402c5e30e8fa",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-04-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mail.Ru Group has launched a studio in Minsk, looking for developers with experience in CryEngine",
+      "url": "https://wnhub.io/news/other/item-14115"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f6e23a2bab76ef7e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-12-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Results of 2019: Andrey Mikhlin from Gismart about the main thing for the year",
+      "url": "https://app2top.com/itogi_2019/results-of-2019-andrey-mikhlin-from-gismart-about-the-main-thing-for-the-year-157001.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fa550cf1074c3869",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Miloš Jeřábek – Tencent | LinkedIn",
+      "url": "https://pl.linkedin.com/in/milosjerabek"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fd67be4137c016b0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-12-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Радиофизик, музыкант и Product Owner из Gismart: «Нужно уметь вовлекать команду в продукт»",
+      "url": "https://devby.io/news/product-owner-gismart"
+    }
+  ]
+}

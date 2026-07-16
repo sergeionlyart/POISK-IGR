@@ -1,0 +1,921 @@
+[
+  {
+    "canonical_name": "Wargaming",
+    "aliases": [
+      "Wargaming.net"
+    ],
+    "connection_category": "historical_origin",
+    "company_type": "game_developer_and_publisher",
+    "status": "active; exited Belarus and Russia in 2022",
+    "official_url": "https://wargaming.com/",
+    "geography_current": [
+      "Nicosia, Cyprus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Wargaming была основана в Минске и большую часть ранней истории базировалась в Беларуси.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong/",
+            "title": "Wargaming: 20 Years Strong!",
+            "source_type": "official_company",
+            "publication_date": "2018-08-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Founded two decades ago in Minsk, Belarus as a small game studio"
+          },
+          {
+            "exact_url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview/",
+            "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+            "source_type": "independent_media",
+            "publication_date": "2023-09-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "For much of its existence, including its early years in the 1990s, the company was based in Minsk, Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "World of Tanks",
+        "role": "developer_and_publisher",
+        "url": "https://worldoftanks.com/"
+      },
+      {
+        "name": "World of Warships",
+        "role": "developer_and_publisher",
+        "url": "https://worldofwarships.com/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Partnership request",
+        "source_url": "https://wargaming.com/en/partners/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "VIZOR",
+    "aliases": [
+      "Vizor Games",
+      "Vizor Interactive"
+    ],
+    "connection_category": "historical_office_and_legal_presence",
+    "company_type": "mobile_and_social_game_developer",
+    "status": "active internationally; Belarus entity renamed GameTech in 2024",
+    "official_url": "https://vizor-games.com/",
+    "geography_current": [
+      "Limassol, Cyprus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "VIZOR исторически работала из Минска; в 2024 году ее белорусское юрлицо сменило название.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.artstation.com/vizorgames",
+            "title": "Vizor Games",
+            "source_type": "official_professional_profile",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "location_on Minsk, Belarus"
+          },
+          {
+            "exact_url": "https://devby.io/news/vizor-games-bolshe-net-v-belarusi",
+            "title": "Vizor Games больше нет в Беларуси. Компания сменила название",
+            "source_type": "independent_media",
+            "publication_date": "2024-04-11",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Известный мобильный разработчик Vizor Games сменил имя компании в Беларуси — теперь она называется «ГеймТек»."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Klondike Adventures",
+        "role": "developer_and_publisher",
+        "url": "https://vizor-games.com/"
+      },
+      {
+        "name": "Atlantis Odyssey",
+        "role": "developer_and_publisher",
+        "url": "https://vizor-games.com/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Company contact form",
+        "source_url": "https://vizor-games.com/contacts"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Melsoft Games",
+    "aliases": [
+      "Melsoft",
+      "Melsoft Games Ltd"
+    ],
+    "connection_category": "historical_development_center",
+    "company_type": "mobile_game_developer",
+    "status": "acquired by Moon Active in 2020",
+    "official_url": "https://melsoft-games.com/",
+    "geography_current": [
+      "Cyprus headquarters reported at acquisition; part of Moon Active"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "На момент приобретения в 2020 году большинство сотрудников Melsoft работало в Минске.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://en.globes.co.il/en/article-Israels-Moonactive-buys-Belarus-gaming-co-Melsoft-1001354218",
+            "title": "Israel's Moonactive buys Belarus gaming co Melsoft",
+            "source_type": "independent_media",
+            "publication_date": "2020-12-23",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Melsoft has 240 employees, most of them in the Belarus capital Minsk although the company's headquarters is in Cyprus."
+          },
+          {
+            "exact_url": "https://wnhub.io/news/investment/item-18001",
+            "title": "Belarusian Melsoft was bought by the authors of Coin Master",
+            "source_type": "independent_industry_media",
+            "publication_date": "2020-12-23",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Israeli developer and publisher Moon Active announced the purchase of Belarusian Melsoft"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Family Island",
+        "role": "developer_and_publisher",
+        "url": "https://play.google.com/store/apps/dev?id=7512418058857457125"
+      },
+      {
+        "name": "My Cafe",
+        "role": "developer_and_publisher",
+        "url": "https://mycafe.games/"
+      }
+    ],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Belka Games",
+    "aliases": [
+      "Belka Technologies"
+    ],
+    "connection_category": "historical_origin_and_former_office",
+    "company_type": "mobile_game_developer_and_publisher",
+    "status": "active; Belarus legal presence closed in 2024",
+    "official_url": "https://www.belka-games.com/",
+    "geography_current": [
+      "Limassol, Cyprus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Belka Games публично относила себя к белорусской игровой экосистеме; независимые источники называли ее белорусской студией.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+            "title": "Belka Games’ Post",
+            "source_type": "official_company_social",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Belarus is definitely a strong region for international investment."
+          },
+          {
+            "exact_url": "https://devby.io/news/belka",
+            "title": "Belka Games привлекла инвестиции",
+            "source_type": "independent_media",
+            "publication_date": "2019-12-13",
+            "accessed_at": "2026-07-15",
+            "excerpt": "В сентябре белорусская геймдев-студия Belka Games сообщила о партнёрстве"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Clockmaker",
+        "role": "developer_and_publisher",
+        "url": "https://www.belka-games.com/games"
+      },
+      {
+        "name": "Solitaire Cruise",
+        "role": "developer_and_publisher",
+        "url": "https://www.belka-games.com/games"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_email",
+        "value": "info@belka-games.com",
+        "source_url": "https://www.belka-games.com/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Easybrain",
+    "aliases": [
+      "Easybrain Ltd",
+      "Easybrain LLC"
+    ],
+    "connection_category": "current_or_recent_office",
+    "company_type": "mobile_game_developer",
+    "status": "active; joined Miniclip in 2024",
+    "official_url": "https://easybrain.com/",
+    "geography_current": [
+      "Limassol, Cyprus",
+      "Warsaw, Poland",
+      "Minsk, Belarus, listed on the official site"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Easybrain открыла офис в Минске и продолжает указывать минскую структуру на официальном сайте.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://easybrain.com/news/100-million-downloads",
+            "title": "100 Million Downloads",
+            "source_type": "official_company",
+            "publication_date": "2018-07-17",
+            "accessed_at": "2026-07-15",
+            "excerpt": "The two offices were opened — in Minsk, Belarus, and Limassol, Cyprus."
+          },
+          {
+            "exact_url": "https://embracer.com/releases/embracer-group-to-merge-with-easybrain-forming-eighth-operating-group/",
+            "title": "Embracer Group to merge with Easybrain",
+            "source_type": "corporate_transaction_release",
+            "publication_date": "2021-02-03",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Easybrain are headquartered in Limassol, Cyprus and has an office in Minsk, Belarus"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Sudoku.com",
+        "role": "developer_and_publisher",
+        "url": "https://easybrain.com/"
+      },
+      {
+        "name": "Nonogram.com",
+        "role": "developer_and_publisher",
+        "url": "https://easybrain.com/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Company contact form",
+        "source_url": "https://easybrain.com/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "SayGames",
+    "aliases": [
+      "SayGames Ltd",
+      "SayGames LLC"
+    ],
+    "connection_category": "historical_office_and_legal_presence",
+    "company_type": "mobile_game_developer_and_publisher",
+    "status": "active internationally; Belarus entity liquidated in 2024",
+    "official_url": "https://say.games/",
+    "geography_current": [
+      "Cyprus",
+      "Poland",
+      "Distributed international team"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "SayGames имела зарегистрированную в Минске компанию и независимо описывалась как белорусская игровая компания.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://saygames.by/privacy-policy-and-terms-of-use/johnnytrigger",
+            "title": "Privacy Policy and Terms of Use",
+            "source_type": "official_legal",
+            "publication_date": "2018-09-01",
+            "accessed_at": "2026-07-15",
+            "excerpt": "We are SayGames LLC, a company with registered address at: Belarus, Minsk"
+          },
+          {
+            "exact_url": "https://devby.io/news/mobile-games-from-belarus",
+            "title": "Мобильные игры из Беларуси",
+            "source_type": "independent_media",
+            "publication_date": "2019-10-07",
+            "accessed_at": "2026-07-15",
+            "excerpt": "работы только трёх белорусских геймдев-компаний: Playgendary, Say Games и Gismart"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Dreamdale",
+        "role": "publisher_and_development_support",
+        "url": "https://say.games/about/"
+      },
+      {
+        "name": "My Perfect Hotel",
+        "role": "publisher_and_development_support",
+        "url": "https://say.games/about/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Game publishing submission",
+        "source_url": "https://say.games/publishing/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Gismart",
+    "aliases": [
+      "Gismart Limited"
+    ],
+    "connection_category": "historical_office_and_game_division",
+    "company_type": "mobile_app_developer_with_historical_game_division",
+    "status": "active; publicly pivoted toward health, wellness and utility apps",
+    "official_url": "https://gismart.com/",
+    "geography_current": [
+      "London, United Kingdom",
+      "Kyiv, Ukraine and remote teams"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "В период развития игрового направления Gismart имела офис и значительную команду в Беларуси.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.pocketgamer.biz/music-apps-focused-gismart-studio-profile/",
+            "title": "Studio Profile: Gismart",
+            "source_type": "independent_industry_media",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Founded in 2013, the studio currently employs 150 staff across its offices in the UK and Belarus"
+          },
+          {
+            "exact_url": "https://devby.io/ru/news/gismart-gamedev",
+            "title": "Gismart запускает направление мобильных игр",
+            "source_type": "independent_media",
+            "publication_date": "2019-05-15",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Белорусско-британский разработчик Gismart запускает новое направление — создание мобильных игр."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Cool Goal!",
+        "role": "developer_and_publisher",
+        "url": "https://www.prnewswire.com/news-releases/gismart-opens-game-development-studio-for-casual-and-hyper-casual-titles-300856466.html"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Company contact form",
+        "source_url": "https://gismart.com/contacts/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Awem Games",
+    "aliases": [
+      "Awem Studio"
+    ],
+    "connection_category": "historical_origin_and_current_team",
+    "company_type": "mobile_game_developer",
+    "status": "active",
+    "official_url": "https://awem.com/en/",
+    "geography_current": [
+      "Paphos, Cyprus",
+      "Mogilev, Belarus, with a substantial Belarus-based team reported in 2024"
+    ],
+    "geography_historical": [
+      "Mogilev, Belarus",
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Awem была основана в Могилеве; в 2024 году независимый источник сообщал, что основная часть команды оставалась в Беларуси.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/kto-ostalsya-v-belarusi",
+            "title": "Кто из крупных ИТ-компаний остался в Беларуси",
+            "source_type": "independent_media",
+            "publication_date": "2024-12-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Основная часть команды Awem Games находится в Беларуси."
+          },
+          {
+            "exact_url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem/",
+            "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+            "source_type": "independent_industry_media",
+            "publication_date": "2013-05-20",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Awem is based in Belarus' third largest city, Mogilev."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Cradle of Empires",
+        "role": "developer_and_publisher",
+        "url": "https://awem.com/en/games"
+      },
+      {
+        "name": "Cradle of Maya",
+        "role": "developer_and_publisher",
+        "url": "https://awem.com/en/games"
+      }
+    ],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Weappy",
+    "aliases": [
+      "Weappy Studio",
+      "Weappy Limited"
+    ],
+    "connection_category": "historical_origin_and_former_office",
+    "company_type": "pc_and_console_game_developer",
+    "status": "active",
+    "official_url": "https://weappy-studio.com/",
+    "geography_current": [
+      "Paphos, Cyprus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Weappy начинала как игровая студия из Минска.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.wired.com/2016/05/this-is-the-police-preview/",
+            "title": "This Is the Police Preview",
+            "source_type": "independent_media",
+            "publication_date": "2016-05-05",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Weappy Studio, a small indie joint based out of Minsk, Belarus."
+          },
+          {
+            "exact_url": "https://www.indiedb.com/company/weappy-studio",
+            "title": "Weappy Studio company",
+            "source_type": "independent_industry_directory",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Weappy Studio is an independent game development studio based in Minsk, Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "This Is the Police",
+        "role": "developer",
+        "url": "https://store.steampowered.com/app/443810/This_Is_the_Police/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_email",
+        "value": "socials@weappy.com",
+        "source_url": "https://weappy-studio.com/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Sad Cat Studios",
+    "aliases": [
+      "Sad Cat Studio"
+    ],
+    "connection_category": "historical_team_and_office",
+    "company_type": "pc_and_console_game_developer",
+    "status": "active",
+    "official_url": "https://www.sadcat.studio/",
+    "geography_current": [
+      "Limassol, Cyprus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus",
+      "Distributed team in Belarus and Ukraine"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Sad Cat Studios независимо описывалась как белорусская студия с разработчиками в Беларуси.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.gamedeveloper.com/business/sat-cat-studios-delays-i-replaced-i-to-support-staff-affected-by-ukraine-invasion",
+            "title": "Sad Cat Studios delays Replaced to support staff affected by Ukraine invasion",
+            "source_type": "independent_industry_media",
+            "publication_date": "2022-05-25",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Belarusian developer Sad Cat Studios has delayed its sci-fi action platformer Replaced"
+          },
+          {
+            "exact_url": "https://www.gamespot.com/articles/replaced-debuts-brand-new-trailer/1100-6509887/",
+            "title": "Replaced Debuts Brand-New Trailer",
+            "source_type": "independent_media",
+            "publication_date": "2022-12-08",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Sad Cat Studios is based in Belarus, with a team of developers in Belarus and Ukraine"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "REPLACED",
+        "role": "developer",
+        "url": "https://www.sadcat.studio/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_form",
+        "value": "Company contact form",
+        "source_url": "https://www.sadcat.studio/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Mamboo Entertainment",
+    "aliases": [
+      "Mamboo Games",
+      "Mamboo Entertainment ME FZ LLC"
+    ],
+    "connection_category": "historical_origin_and_headquarters",
+    "company_type": "mobile_game_publisher",
+    "status": "active; sold back to its founding team in 2024",
+    "official_url": "https://ent.mamboo.games/",
+    "geography_current": [
+      "Abu Dhabi, United Arab Emirates"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "До переезда и ребрендинга Mamboo Games была игровым издателем и разработчиком из Минска.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://about.my.games/news/144",
+            "title": "MY.GAMES acquires Mamboo Games",
+            "source_type": "corporate_transaction_release",
+            "publication_date": "2021-09-20",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Mamboo Games is headquartered in Minsk and employs 35 people."
+          },
+          {
+            "exact_url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual/",
+            "title": "Mamboo Games: From hypercasual to hybrid-casual",
+            "source_type": "independent_industry_media",
+            "publication_date": "2021-10-26",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Mamboo Games is a hypercasual and hybrid-casual games publisher and game developer, based in Minsk, Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Shift Race",
+        "role": "publisher",
+        "url": "https://ent.mamboo.games/"
+      },
+      {
+        "name": "Billion Builders",
+        "role": "publisher",
+        "url": "https://ent.mamboo.games/"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_email",
+        "value": "info@mamboogames.com",
+        "source_url": "https://ent.mamboo.games/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "OpenMyGame",
+    "aliases": [
+      "Open My Game"
+    ],
+    "connection_category": "current_origin_and_offices",
+    "company_type": "mobile_game_developer",
+    "status": "active",
+    "official_url": "https://www.openmygame.com/?lang=en",
+    "geography_current": [
+      "Gomel, Belarus",
+      "Minsk, Belarus",
+      "International team locations also listed by the company"
+    ],
+    "geography_historical": [
+      "Gomel, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "OpenMyGame прямо называет себя основанной в Беларуси студией; независимый материал также идентифицирует ее как белорусского разработчика.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.openmygame.com/?lang=en",
+            "title": "OpenMyGame - We make games",
+            "source_type": "official_company",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "A game development studio from Belarus founded by programmers in 2015."
+          },
+          {
+            "exact_url": "https://yandex.ru/blog/gamesfordevelopers/openmygame-keys-dlya-razrabotchikov",
+            "title": "OpenMyGame: keys для разработчиков",
+            "source_type": "independent_platform_case_study",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "как белорусский разработчик игр OpenMyGame использует Defold"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Word Pizza",
+        "role": "developer_and_publisher",
+        "url": "https://www.openmygame.com/?lang=en"
+      },
+      {
+        "name": "Word Search Sea",
+        "role": "developer_and_publisher",
+        "url": "https://www.openmygame.com/?lang=en"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_email",
+        "value": "support@openmygame.com",
+        "source_url": "https://www.openmygame.com/?lang=en"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Playgendary",
+    "aliases": [
+      "Playgendary Games",
+      "Playgendary Development"
+    ],
+    "connection_category": "historical_office_and_team",
+    "company_type": "mobile_game_developer_and_publisher",
+    "status": "active",
+    "official_url": "https://www.linkedin.com/company/queengames/",
+    "geography_current": [
+      "Limassol, Cyprus",
+      "Distributed team"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Playgendary имела минскую студию и независимо относилась к белорусским игровым компаниям.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.behance.net/playgendarygames/info",
+            "title": "Playgendary Development",
+            "source_type": "official_professional_profile",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Game Developer · Minsk, Belarus"
+          },
+          {
+            "exact_url": "https://devby.io/news/mobile-games-from-belarus",
+            "title": "Мобильные игры из Беларуси",
+            "source_type": "independent_media",
+            "publication_date": "2019-10-07",
+            "accessed_at": "2026-07-15",
+            "excerpt": "трёх белорусских геймдев-компаний: Playgendary, Say Games и Gismart"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Kick the Buddy",
+        "role": "developer_and_publisher",
+        "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+      },
+      {
+        "name": "Bowmasters",
+        "role": "developer_and_publisher",
+        "url": "https://play.google.com/store/apps/dev?id=4614678246860437532"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_linkedin",
+        "value": "https://www.linkedin.com/company/queengames/",
+        "source_url": "https://www.linkedin.com/company/queengames/"
+      }
+    ]
+  },
+  {
+    "canonical_name": "Aterdux Entertainment",
+    "aliases": [
+      "Aterdux"
+    ],
+    "connection_category": "belarus_based_studio",
+    "company_type": "pc_game_developer",
+    "status": "active as of 2025 reporting",
+    "official_url": "https://aterdux.com/",
+    "geography_current": [
+      "Belarus; city not independently reverified for 2026"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Aterdux Entertainment последовательно описывается как белорусская, исторически минская игровая студия.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://steamcommunity.com/groups/Legends_of_Eisenwald",
+            "title": "Steam Community :: Group :: Legends of Eisenwald",
+            "source_type": "official_platform_group",
+            "publication_date": "2013-04-06",
+            "accessed_at": "2026-07-15",
+            "excerpt": "This is the official Steam group for Legends of Eisenwald"
+          },
+          {
+            "exact_url": "https://www.playground.ru/thorny_times/news/aterdux_vpervye_pokazali_gejmplej_thorny_times_i_rasskazali_o_razrabotke_v_ramkah_intervyu-1782542",
+            "title": "Aterdux впервые показали геймплей Thorny Times",
+            "source_type": "independent_media",
+            "publication_date": "2025-07-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Белорусская студия Aterdux Entertainment продемонстрировала игровой процесс своего грядущего проекта Thorny Times."
+          },
+          {
+            "exact_url": "https://devby.io/news/pershuyu-kamp-yutarnuyu-gulnyu-na-belaruskay-move-pradae-buyneyshy-amerykanski-magazin",
+            "title": "Першую камп’ютарную гульню на беларускай мове прадае найбуйнейшы амерыканскі магазін",
+            "source_type": "independent_media",
+            "publication_date": "2015-02-25",
+            "accessed_at": "2026-07-15",
+            "excerpt": "«Легенды Айзэнвальда» мінскай студыі Aterdux Entertainment"
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Legends of Eisenwald",
+        "role": "developer_and_publisher",
+        "url": "https://steamcommunity.com/groups/Legends_of_Eisenwald"
+      },
+      {
+        "name": "Thorny Times",
+        "role": "developer",
+        "url": "https://aterdux.com/"
+      }
+    ],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "SWAG MASHA",
+    "aliases": [
+      "Swag Masha",
+      "SWAG MASHA LLC"
+    ],
+    "connection_category": "historical_origin_and_current_office",
+    "company_type": "mobile_game_developer",
+    "status": "active; part of MY.GAMES",
+    "official_url": "https://swagmasha.org/index_en.html",
+    "geography_current": [
+      "Amsterdam, Netherlands",
+      "Los Angeles, United States",
+      "Minsk, Belarus"
+    ],
+    "geography_historical": [
+      "Minsk, Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "SWAG MASHA была основана в Минске и продолжает публично указывать минский офис.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://swagmasha.org/index_en.html",
+            "title": "SWAG MASHA",
+            "source_type": "official_company",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "hybrid-remote in the Los Angeles and Minsk company offices, or our Amsterdam HQ"
+          },
+          {
+            "exact_url": "https://devby.io/news/kto-ostalsya-v-belarusi",
+            "title": "Кто из крупных ИТ-компаний остался в Беларуси",
+            "source_type": "independent_media",
+            "publication_date": "2024-12-02",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Головной офис компании находится в Амстердаме. Также есть офисы в Лос-Анджелесе и Минске."
+          },
+          {
+            "exact_url": "https://about.my.games/ru-RU/news/27",
+            "title": "Mail.ru Group инвестирует в SWAG MASHA",
+            "source_type": "corporate_transaction_release",
+            "publication_date": "2019-07-16",
+            "accessed_at": "2026-07-15",
+            "excerpt": "SWAG MASHA was founded in May 2018 in Minsk, Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Love Sick",
+        "role": "developer_and_publisher",
+        "url": "https://swagmasha.org/index_en.html"
+      },
+      {
+        "name": "Dream Zone",
+        "role": "developer_and_publisher",
+        "url": "https://swagmasha.org/index_en.html"
+      }
+    ],
+    "people": [],
+    "contacts": [
+      {
+        "type": "corporate_email",
+        "value": "marketing@swagmasha.org",
+        "source_url": "https://swagmasha.org/index_en.html"
+      }
+    ]
+  }
+]

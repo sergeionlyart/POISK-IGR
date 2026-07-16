@@ -1,0 +1,146 @@
+{
+  "id": "review-company-enrichment-09",
+  "source_sha256": "556a5f2a6e1f0033df02ab68c0479dc4bdeabcee95045365b1551111b5171cac",
+  "reviewer": "codex-independent-evidence-reviewer-company-09",
+  "reviewed_at": "2026-07-16T01:03:33Z",
+  "claims": [
+    {
+      "claim_id": "claim_01a80ecc28930e30",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/3999100/PsyPro",
+        "https://steamdb.info/app/4400740/"
+      ],
+      "notes": "Steam exposes the separately installable PSYPRO Demo under Sector13Studio. SteamDB independently identifies app 4400740, its developer and publisher, released state, parent app 3999100, and 22 February 2026 release date. This supports operation through that date only."
+    },
+    {
+      "claim_id": "claim_04a986b2c225a15e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "The Flying Bears site presents HiddenLight as its adventure platformer and links its store pages. MMO13 independently lists Flying Bears as both developer and publisher and describes the same title. The shared title and studio name resolve the entity without inferring a legal entity."
+    },
+    {
+      "claim_id": "claim_47516cebb237ca9a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://apm2.studio/",
+        "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+      ],
+      "notes": "The live APM2 site identifies itself as a game-development studio. dev.by independently maps APM2 Studio to LLC «АПМ2 Студио» and states that it develops games and mobile applications. The narrow relevance and named-entity mapping are direct."
+    },
+    {
+      "claim_id": "claim_50eba7682dc08a06",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://grp.nalog.gov.by/api/grp-public/data?unp=192817913&charset=UTF-8&type=json",
+        "https://www.behance.net/joblist/217323/3D-artist",
+        "https://a4-vlogger-idle-simulator.softonic.ru/iphone"
+      ],
+      "notes": "The state endpoint returns LLC «АПМ2 Студио» as active. The exact Behance URL now redirects to the generic job list, and Softonic returns a client challenge. The claimed February recruitment and independent 2025 update were not reproducible; a live independent status source is required."
+    },
+    {
+      "claim_id": "claim_59d2506b9ba1fbf3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/",
+        "https://www.mobygames.com/company/53772/storymode-llc/"
+      ],
+      "notes": "StoryMode's official site directly presents game-development and co-development services. MobyGames independently identifies Storymode LLC and credits it on Crime Boss: Rockay City. The sources support the narrow service-and-credit statement without asserting a broader development role on that game."
+    },
+    {
+      "claim_id": "claim_600aef5c4c0f1f3a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://grp.nalog.gov.by/api/grp-public/data?unp=193022562&charset=UTF-8&type=json",
+        "https://devby.io/news/what-do-new-htp-residents-do"
+      ],
+      "notes": "The Belarus state endpoint directly identifies LLC «СториМод», UNP 193022562, registered in Minsk. dev.by independently maps StoryMode to that exact LLC in its 2018 HTP-resident article and describes its game work. The brand-to-entity and Minsk connection are direct."
+    },
+    {
+      "claim_id": "claim_66df923115042543",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.storymode.pro/privacy-policy",
+        "https://rejestr.io/krs/911142/mindateq",
+        "https://www.imsig.pl/krs/0000911142"
+      ],
+      "notes": "The 20 February 2026 StoryMode policy says MINDATEQ operates storymode.pro and gives KRS 0000911142. Rejestr.io shows MINDATEQ data effective from 1 June 2026, while IMSIG independently lists the same KRS entity as active. This resolves the current operator and status."
+    },
+    {
+      "claim_id": "claim_a0ea52e2307b472b",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Founder Tim Dvoskin directly states that Steel Monkeys made video, PC, and mobile games and that I, Gladiator was its first full-development-cycle title. KV independently reports Steel Monkeys developing games for PC and multiple consoles. The platform and development assertions are direct."
+    },
+    {
+      "claim_id": "claim_aaa02fbd2a1f5284",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+        "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+      ],
+      "notes": "A first-person post under Sector 13 Studio's official account identifies the team as from Belarus and links the same project lineage. dev.by independently calls Sector13 a Belarusian game-development studio working on Losted. This supports country-level geography and entity continuity only."
+    },
+    {
+      "claim_id": "claim_c9568b2e8a7e13e2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview/",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Founder Tim Dvoskin describes starting Steel Monkeys to build game development in Belarus; Hardcore Droid identifies it as Belarus-based. KV independently reports visiting its Minsk office and says the company moved there from the United Kingdom. Together they support the historical connection."
+    },
+    {
+      "claim_id": "claim_d084c40d52beed93",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://grp.nalog.gov.by/api/grp-public/data?unp=190656273&charset=UTF-8&type=json",
+        "https://belmarket.by/index.php/news/a97aeb36-2764-4f7d-a035-b77dabea8eff"
+      ],
+      "notes": "The Belarus state endpoint identifies «Стил Манкиз Компани», UNP 190656273, as liquidated on 18 July 2024. Belmarket independently maps that legal entity to Steel Monkeys and reports liquidation in summer 2024. The record must remain dissolved, not active."
+    },
+    {
+      "claim_id": "claim_d7a98109175bf2c2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/3999100/PsyPro",
+        "https://steamdb.info/app/3999100/info/"
+      ],
+      "notes": "Steam directly lists Sector13Studio as PsyPro's developer and publisher, describes it as first-person psychological horror, and exposes a downloadable demo. SteamDB independently confirms app 3999100, developer, publisher, Windows support, and prerelease state."
+    },
+    {
+      "claim_id": "claim_db5677bdb3b6d2e9",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://t.me/s/gameexpominsk?before=2546"
+      ],
+      "notes": "The official site states MINSK. GameExpo does announce HiddenLight by Flying Bears for its September 2025 Minsk program, but appearing at a local event does not independently establish that the studio is Belarus-based. A reliable independent source stating its location or origin is required."
+    },
+    {
+      "claim_id": "claim_e4ab4c552b3fa0e0",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "The studio site says a secret project is still in development, and MMO13 labels HiddenLight in development. Neither ties that status to a dated studio action; MMO13's timestamp can reflect database maintenance. A dated 2026 release, update, hiring post, or first-person activity is required."
+    },
+    {
+      "claim_id": "claim_ffbb19b7bdabe3f1",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://grp.nalog.gov.by/api/grp-public/data?unp=192817913&charset=UTF-8&type=json",
+        "https://www.behance.net/joblist/217323/3D-artist",
+        "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+      ],
+      "notes": "The state endpoint maps UNP 192817913 to LLC «АПМ2 Студио» in Minsk; dev.by independently maps APM2 Studio to that LLC and the Belarus HTP. The exact Behance URL redirects to the generic job list, so the statement's February 2026 job-post clause is not reproducible."
+    }
+  ]
+}

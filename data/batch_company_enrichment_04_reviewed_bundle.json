@@ -1,0 +1,1110 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli GAMES в Минске; сотрудники в Беларуси — 5; 2020 год основания; указан официальный представитель.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2c25c440b0b3062a",
+          "source_type": "official_website",
+          "title": "Guli GAMES в Минске",
+          "url": "https://companies.devby.io/guli-games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games is based in Minsk (Belarus), and was founded in 2020.",
+          "is_primary": false,
+          "published_at": "2025-12-01T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        }
+      ],
+      "id": "claim_1d68b87b274a4a38",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Guli Games was founded in 2020 and has a documented base in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "company_6b4b3cb684ff51df",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Google Play lists Byril and its current portfolio, including Sea Battle 2 and Archers Online.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5c087b831e92e7aa",
+          "source_type": "official_store",
+          "title": "Android Apps by Byril on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=8341295587556280210"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AppBrain records Byril game updates on January 30 and February 2, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_91f5d4722a474f83",
+          "source_type": "industry_database",
+          "title": "Byril — Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Byril"
+        }
+      ],
+      "id": "claim_2963047b47304505",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "BYRIL remained active in 2026, with mobile games receiving updates in January and February.",
+      "status": "pending",
+      "subject_id": "company_32dafb7189ef112f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Tripledot Studios announced that ZephyrMobile had joined the company.",
+          "is_primary": true,
+          "published_at": "2024-06-19T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b4e6d4bbdcdc2429",
+          "source_type": "official_website",
+          "title": "Tripledot Studios announces ZephyrMobile has joined the company",
+          "url": "https://www.linkedin.com/posts/tripledot-studios_tripledot-studios-acquires-get-color-developer-activity-7209875806750183426-Y7qX"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Zephyr Mobile CEO Serge Morozov will continue running the studio's day-to-day operations.",
+          "is_primary": false,
+          "published_at": "2024-06-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0db1aa95e06debed",
+          "source_type": "industry_media",
+          "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+          "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+        }
+      ],
+      "id": "claim_3372005fb9843ac7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "ZephyrMobile joined Tripledot Studios in 2024 and retained day-to-day studio leadership after the acquisition.",
+      "status": "verified",
+      "subject_id": "company_4fd59d2d111372c5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wild Spike, LLC: 104A-1605, Dzerzhinsky Ave., Minsk 220116, Republic of Belarus.",
+          "is_primary": true,
+          "published_at": "2023-07-26T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_49ff471b6e9526d7",
+          "source_type": "government_registry",
+          "title": "Wild Spike Privacy Policy",
+          "url": "https://www.wildspike.com/privacy-policy"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wild Spike в Минске; категория Mobile, Games; сотрудники в Беларуси — 30.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "claim_3def259f24fc3860",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Wild Spike is a Belarusian game company with its data controller address in Minsk.",
+      "status": "verified",
+      "subject_id": "company_e92e283b40795801",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary Development — Game Developer — Playgendary — Minsk, Belarus.",
+          "is_primary": true,
+          "published_at": "2018-11-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b6114905a257ec30",
+          "source_type": "official_website",
+          "title": "Playgendary Development — Game Developer in Minsk",
+          "url": "https://www.behance.net/playgendarygames/info"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary с начала февраля официально ликвидирует юрлицо в Беларуси; минский офис был закрыт.",
+          "is_primary": false,
+          "published_at": "2023-02-28T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_68a139a375e28054",
+          "source_type": "industry_media",
+          "title": "Офис закрыли, все на фрилансе. Как работает минская команда Playgendary",
+          "url": "https://devby.io/news/kak-rabotaet-komanda-playgendary"
+        }
+      ],
+      "id": "claim_4dfd6e21005eae40",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Playgendary historically operated a game-development studio and legal presence in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "company_c734009d4f0a4692",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Студия Weappy сделала This Is the Police 1-2 и Rebel Cops; место работы — Минск, офис.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_0a9d0dd1f42d15be",
+          "source_type": "official_website",
+          "title": "weappy hiring Game Tester in Minsk",
+          "url": "https://by.linkedin.com/jobs/view/game-tester-at-weappy-4224370181"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Weappy Studio, a small indie joint based out of Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2016-05-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_aa29fb8c63b8a9a9",
+          "source_type": "industry_media",
+          "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+        }
+      ],
+      "id": "claim_5c9485576ef9ff3c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Weappy has a documented historical game-development base and office in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "company_4fa06bf6f4b83592",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "ZephyrMobile describes itself among Belarus product companies and offers work in its Minsk office or remotely.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f529b3e032257fc4",
+          "source_type": "official_website",
+          "title": "ZephyrMobile hiring Machine Learning Specialist in Minsk",
+          "url": "https://by.linkedin.com/jobs/view/machine-learning-specialist-at-zephyr-mobile-2838689611"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "ZephyrMobile, ООО Зефир Девелопмент, вошла в набор резидентов белорусского Парка высоких технологий.",
+          "is_primary": false,
+          "published_at": "2019-10-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_323e0b6cd18db7b0",
+          "source_type": "industry_media",
+          "title": "Кто вошёл в самый большой набор ПВТ",
+          "url": "https://devby.io/news/pvt-october-2019"
+        }
+      ],
+      "id": "claim_5d25d75f99df2b76",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "ZephyrMobile operated a Belarusian mobile-game team with a documented office in Minsk.",
+      "status": "verified",
+      "subject_id": "company_4fd59d2d111372c5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wild Spike is an independent game development company focused on Android, iOS, desktop, television, and web.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cafcae2114bc1d2d",
+          "source_type": "official_store",
+          "title": "Android Apps by Wild Spike, LLC on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wild Spike made Worm Hunt; platforms include web browser, Android, and iOS.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_dcc3393067072eed",
+          "source_type": "industry_database",
+          "title": "Worm Hunt — CrazyGames",
+          "url": "https://www.crazygames.com/game/worm-hunt"
+        }
+      ],
+      "id": "claim_7897155135d0a48e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Wild Spike develops games across mobile, desktop, television, and web platforms.",
+      "status": "pending",
+      "subject_id": "company_e92e283b40795801",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames has 200+ launched games, 8 billion downloads, and 140M+ monthly players.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames and Doors Studio have partnered to launch midcore title BagMaster Isekai globally on iOS and Android.",
+          "is_primary": false,
+          "published_at": "2026-04-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e023eb490ff774b",
+          "source_type": "industry_media",
+          "title": "SayGames expands into Vietnam with BagMaster Isekai",
+          "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+        }
+      ],
+      "id": "claim_a0f8cf0fd451a9c2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames publishes and launches mobile games, with more than 200 launched titles.",
+      "status": "pending",
+      "subject_id": "company_9d0d1e25328a5c8b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Byril: We love games, we make games; Sea Battle 2 has more than 50 million downloads.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_5c087b831e92e7aa",
+          "source_type": "official_store",
+          "title": "Android Apps by Byril on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=8341295587556280210"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Byril is an Android game developer; the current portfolio contains 12 games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_91f5d4722a474f83",
+          "source_type": "industry_database",
+          "title": "Byril — Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Byril"
+        }
+      ],
+      "id": "claim_c34427edbc615888",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "BYRIL develops and publishes mobile games for Android and iOS.",
+      "status": "pending",
+      "subject_id": "company_32dafb7189ef112f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We are now around 45 people in offices in Minsk and London.",
+          "is_primary": true,
+          "published_at": "2016-12-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_01995bbe01e2e460",
+          "source_type": "founder_interview",
+          "title": "Gismart about itself and the market of mobile music games",
+          "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Сходили в гости в минский офис компании Gismart, которая делает симуляторы игры на гитаре, пианино, барабане.",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        }
+      ],
+      "id": "claim_c723ff7f25277e5c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Gismart operated a Minsk office in 2016-2017 as part of its Anglo-Belarusian business.",
+      "status": "verified",
+      "subject_id": "company_ab65a29871af7da7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "ZephyrMobile lists Get Color, Hey Color, Hey Wood, Nonogram, Puzzle 360, and other games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3a1a7bd08dfe5eef",
+          "source_type": "official_website",
+          "title": "ZephyrMobile — Our games",
+          "url": "https://zephyrmobile.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Zephyr Mobile is best known for Get Colour, Hey Colour and Math Crossword.",
+          "is_primary": false,
+          "published_at": "2024-06-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0db1aa95e06debed",
+          "source_type": "industry_media",
+          "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+          "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+        }
+      ],
+      "id": "claim_d32f986b3641ff96",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "ZephyrMobile develops and publishes casual mobile games, including Get Color and Hey Color.",
+      "status": "pending",
+      "subject_id": "company_4fd59d2d111372c5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Bringing great games to all platforms. Copyright Wild Spike, LLC 2017-2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cf5d48faea59c2c3",
+          "source_type": "official_website",
+          "title": "Wild Spike — small independent game company",
+          "url": "https://www.wildspike.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Worm Hunt was made by Wild Spike and was last updated October 9, 2025.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_dcc3393067072eed",
+          "source_type": "industry_database",
+          "title": "Worm Hunt — CrazyGames",
+          "url": "https://www.crazygames.com/game/worm-hunt"
+        }
+      ],
+      "id": "claim_f43396d595311b98",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "Wild Spike maintained its official company site in 2026 and updated Worm Hunt in October 2025.",
+      "status": "verified",
+      "subject_id": "company_e92e283b40795801",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BYRIL refers to BYRIL OOO; contact address: 18 Shafarnyanskaya Street, office 18, Minsk, Belarus.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4e1524fecf52b95f",
+          "source_type": "government_registry",
+          "title": "BYRIL Privacy Policy",
+          "url": "https://byril.com/en/policy"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Создатели Byril учились и работали в Минске; нынешний офис студии находился в ЖК Маяк Минска.",
+          "is_primary": false,
+          "published_at": "2018-03-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a6005f28ec07f7",
+          "source_type": "industry_media",
+          "title": "Как белорусы создали Морской бой, в который играют миллионы",
+          "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+        }
+      ],
+      "id": "claim_fe2d862c29011467",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T23:03:11Z",
+      "reviewed_by": "independent-evidence-reviewer-04",
+      "statement": "BYRIL is a Belarusian game company with a registered contact address in Minsk.",
+      "status": "verified",
+      "subject_id": "company_32dafb7189ef112f",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Byril",
+        "BYRIL OOO"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_fe2d862c29011467",
+        "claim_c34427edbc615888",
+        "claim_2963047b47304505"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_32dafb7189ef112f",
+      "name": "BYRIL",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://byril.com/"
+    },
+    {
+      "aliases": [
+        "Weappy Studio",
+        "WEAPPY LIMITED"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_5c9485576ef9ff3c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_4fa06bf6f4b83592",
+      "name": "Weappy",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://weappy-studio.com/"
+    },
+    {
+      "aliases": [
+        "Zephyr Mobile",
+        "Zephyr Development"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_5d25d75f99df2b76",
+        "claim_d32f986b3641ff96",
+        "claim_3372005fb9843ac7"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_4fd59d2d111372c5",
+      "name": "ZephyrMobile",
+      "status": "acquired",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://zephyrmobile.com/"
+    },
+    {
+      "aliases": [
+        "Guli GAMES",
+        "Guli Games LTD"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_1d68b87b274a4a38"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_6b4b3cb684ff51df",
+      "name": "Guli Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.guli-games.com/"
+    },
+    {
+      "aliases": [
+        "SayGames Ltd",
+        "SayGames LLC"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_a0f8cf0fd451a9c2"
+      ],
+      "closed_at": null,
+      "company_type": "publisher",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_9d0d1e25328a5c8b",
+      "name": "SayGames",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://say.games/"
+    },
+    {
+      "aliases": [
+        "Gismart Limited"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_c723ff7f25277e5c"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ab65a29871af7da7",
+      "name": "Gismart",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://gismart.com/"
+    },
+    {
+      "aliases": [
+        "Playgendary Development",
+        "Queen Games"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_4dfd6e21005eae40"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c734009d4f0a4692",
+      "name": "Playgendary",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://playgendary.com/"
+    },
+    {
+      "aliases": [
+        "Wild Spike, LLC",
+        "ООО Уайлдспайк"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_3def259f24fc3860",
+        "claim_7897155135d0a48e",
+        "claim_f43396d595311b98"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_e92e283b40795801",
+      "name": "Wild Spike",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.wildspike.com/"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_01995bbe01e2e460",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Gismart about itself and the market of mobile music games",
+      "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0a9d0dd1f42d15be",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "weappy hiring Game Tester in Minsk",
+      "url": "https://by.linkedin.com/jobs/view/game-tester-at-weappy-4224370181"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0db1aa95e06debed",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-06-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Tripledot Studios acquires Get Color developer Zephyr Mobile",
+      "url": "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2c25c440b0b3062a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Guli GAMES в Минске",
+      "url": "https://companies.devby.io/guli-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e023eb490ff774b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SayGames expands into Vietnam with BagMaster Isekai",
+      "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_323e0b6cd18db7b0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-10-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Кто вошёл в самый большой набор ПВТ",
+      "url": "https://devby.io/news/pvt-october-2019"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_346ddf83335ba37f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About SayGames",
+      "url": "https://say.games/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3557b83a6d2a2d5f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-08-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Минские корпорации: офис разработчиков Gismart",
+      "url": "https://citydog.io/post/gismart"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3a1a7bd08dfe5eef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "ZephyrMobile — Our games",
+      "url": "https://zephyrmobile.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_49ff471b6e9526d7",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-07-26T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "Wild Spike Privacy Policy",
+      "url": "https://www.wildspike.com/privacy-policy"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4e1524fecf52b95f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "BYRIL Privacy Policy",
+      "url": "https://byril.com/en/policy"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5c087b831e92e7aa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Byril on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=8341295587556280210"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_68a139a375e28054",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-02-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Офис закрыли, все на фрилансе. Как работает минская команда Playgendary",
+      "url": "https://devby.io/news/kak-rabotaet-komanda-playgendary"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7171e1843df5df97",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-12-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mobile Games Growing Companies",
+      "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_82a6005f28ec07f7",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-03-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как белорусы создали Морской бой, в который играют миллионы",
+      "url": "https://devby.io/news/v-minus-20-poehal-pokoryat-stolitsu-kak-belorusy-sozdali-morskoy-boy-v-kotoryy-igrayut-milliony"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_91f5d4722a474f83",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Byril — Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Byril"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a24674ab877b566a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Wild Spike в Минске — dev.by company profile",
+      "url": "https://companies.devby.io/wild-spike"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_aa29fb8c63b8a9a9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-05-05T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+      "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b4e6d4bbdcdc2429",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-06-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Tripledot Studios announces ZephyrMobile has joined the company",
+      "url": "https://www.linkedin.com/posts/tripledot-studios_tripledot-studios-acquires-get-color-developer-activity-7209875806750183426-Y7qX"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b6114905a257ec30",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-11-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Playgendary Development — Game Developer in Minsk",
+      "url": "https://www.behance.net/playgendarygames/info"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cafcae2114bc1d2d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Wild Spike, LLC on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cf5d48faea59c2c3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wild Spike — small independent game company",
+      "url": "https://www.wildspike.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dcc3393067072eed",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Worm Hunt — CrazyGames",
+      "url": "https://www.crazygames.com/game/worm-hunt"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f529b3e032257fc4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "ZephyrMobile hiring Machine Learning Specialist in Minsk",
+      "url": "https://by.linkedin.com/jobs/view/machine-learning-specialist-at-zephyr-mobile-2838689611"
+    }
+  ]
+}

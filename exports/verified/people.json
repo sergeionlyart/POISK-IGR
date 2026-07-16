@@ -1,0 +1,1549 @@
+[
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-shilyaev-belarus-connection-07",
+      "alexander-shilyaev-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Shilyaev",
+    "id": "person_03060fbe0a57c277",
+    "name_variants": [
+      "Alex Shilyaev",
+      "Aleksandr Shilyaev",
+      "Александр Шиляев"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.e-xecutive.ru/users/13067-aleksandr-shilyaev"
+      }
+    ],
+    "public_role": "Former Wargaming mobile-products and World of Tanks development leader",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alla-vasilyeva-belarus-activity",
+      "alla-vasilyeva-role"
+    ],
+    "confidence": "A",
+    "display_name": "Alla Vasilyeva",
+    "id": "person_05c4e98ea1097fa8",
+    "name_variants": [
+      "Alla Vasileva",
+      "Алла Васильева"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former Wargaming Minsk development-studio general manager",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitriy-shelengovskiy-belarus-activity-05",
+      "dmitriy-shelengovskiy-role-05"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitriy Shelengovskiy",
+    "id": "person_082c5c608a306fc0",
+    "name_variants": [
+      "Dmitry Shelengovsky",
+      "Dmitry Shelyangovsky",
+      "Дмитрий Шеленговский"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://rb.ru/columns/risk-opravdan"
+      }
+    ],
+    "public_role": "Founder and former CEO of Playgendary",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "yegor-vaikhanski-belarus-founding-05",
+      "yegor-vaikhanski-role"
+    ],
+    "confidence": "A",
+    "display_name": "Yegor Vaikhanski",
+    "id": "person_0c72c0940142f16d",
+    "name_variants": [
+      "Egor Voikhansky",
+      "Егор Войханский"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://say.games/about"
+      }
+    ],
+    "public_role": "Co-founder and CEO of SayGames",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "igor-lukyanov-belarus-operation-05",
+      "igor-lukyanov-role"
+    ],
+    "confidence": "A",
+    "display_name": "Igor Lukyanov",
+    "id": "person_14e601f876fcc43c",
+    "name_variants": [
+      "Игорь Лукьянов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+      }
+    ],
+    "public_role": "Founder and indie developer of Pozirk Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "aleksei-korneev-belarus-connection-10",
+      "aleksei-korneev-role",
+      "aleksei-korneev-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Aleksei Korneev",
+    "id": "person_1765ad07a7ba3601",
+    "name_variants": [
+      "Alexei Korneev",
+      "Алексей Корнеев"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://devby.io/be/news/swag-masha"
+      }
+    ],
+    "public_role": "Former CEO and managing director of SWAG MASHA",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "igor-gritsay-belarus-activity",
+      "igor-gritsay-role-cofounder-02"
+    ],
+    "confidence": "A",
+    "display_name": "Igor Gritsay",
+    "id": "person_18326b365284e0a7",
+    "name_variants": [
+      "Игорь Грицай"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.escapistmagazine.com/replaced-interview-sad-cat-studios-igor-gritsay-yura-zhdanovich"
+      }
+    ],
+    "public_role": "Co-founder of Sad Cat Studios and composer for REPLACED",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "nikolai-katselapov-belarus-connection-09",
+      "nikolai-katselapov-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Nikolai Katselapov",
+    "id": "person_19f13505e489c80e",
+    "name_variants": [
+      "Nick Katselapov",
+      "Mikalai Kacelapau",
+      "Николай Кацелапов"
+    ],
+    "professional_profiles": [],
+    "public_role": "Chief Business Development Officer of Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "matvey-fedorenchik-belarus-activity",
+      "matvey-fedorenchik-role"
+    ],
+    "confidence": "A",
+    "display_name": "Matvey Fedorenchik",
+    "id": "person_24e1157f6d7d7802",
+    "name_variants": [
+      "Matvei Fedorenchik",
+      "Матвей Федоренчик"
+    ],
+    "professional_profiles": [],
+    "public_role": "MintFrogs co-founder and CEO",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "eugene-kislyi-belarus-connection-09",
+      "eugene-kislyi-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Eugene Kislyi",
+    "id": "person_254b7ffd888f9fed",
+    "name_variants": [
+      "Evgeny Kislyi",
+      "Евгений Кислый"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://www.linkedin.com/in/ekislyi"
+      }
+    ],
+    "public_role": "Data and analytics leader at Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "yura-zhdanovich-belarus-activity",
+      "yura-zhdanovich-role"
+    ],
+    "confidence": "A",
+    "display_name": "Yura Zhdanovich",
+    "id": "person_258a985249682c4f",
+    "name_variants": [
+      "Yury Zhdanovich",
+      "Юра Жданович"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://news.xbox.com/en-us/2026/04/14/replaced-combat"
+      }
+    ],
+    "public_role": "Co-founder and Game Director at Sad Cat Studios",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "aleksandr-zezulin-belarus-activity",
+      "aleksandr-zezulin-role"
+    ],
+    "confidence": "A",
+    "display_name": "Aleksandr Zezulin",
+    "id": "person_2a6da1fb0f20b67b",
+    "name_variants": [
+      "Alexander Zezulin",
+      "Alexsandr Zezulin",
+      "Александр Зезюлин"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former Wargaming R&D operations director and production leader",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "andrey-mikhlin-belarus-connection-08",
+      "andrey-mikhlin-role",
+      "andrey-mikhlin-role-08"
+    ],
+    "confidence": "A",
+    "display_name": "Andrey Mikhlin",
+    "id": "person_2a86bd4e89279229",
+    "name_variants": [
+      "Andrei Mikhlin",
+      "Андрей Михлин"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://il.linkedin.com/in/andrey-mikhlin-8bb640b7"
+      }
+    ],
+    "public_role": "Former Gismart head of game development",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "lana-meisak-belarus-activity",
+      "lana-meisak-role"
+    ],
+    "confidence": "A",
+    "display_name": "Lana Meisak",
+    "id": "person_2ab8714e9c39b885",
+    "name_variants": [
+      "Svetlana Meisak",
+      "Светлана Мейсак"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://ca.linkedin.com/in/lana-meisak"
+      },
+      {
+        "profile_type": "linkedin",
+        "url": "https://www.linkedin.com/posts/lana-meisak_work-opportunities-communications-activity-7003957328030949377-cDAb"
+      }
+    ],
+    "public_role": "Former Gismart marketing and business-development executive",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "ressa-schwarzwald-belarus-connection-06",
+      "ressa-schwarzwald-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Ressa Schwarzwald",
+    "id": "person_2caed3341fb636b6",
+    "name_variants": [],
+    "professional_profiles": [],
+    "public_role": "Aterdux composer and sound designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitry-goncharov-belarus-connection-11",
+      "dmitry-goncharov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitry Goncharov",
+    "id": "person_2ce9b08f7938be73",
+    "name_variants": [
+      "Dmitriy Goncharov",
+      "Дмитрий Гончаров"
+    ],
+    "professional_profiles": [],
+    "public_role": "Legends of Eisenwald game designer and scenario scripter; former Wargaming lead animator",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitry-minsky-belarus-activity",
+      "dmitry-minsky-role"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitry Minsky",
+    "id": "person_309fccd50bf0b255",
+    "name_variants": [
+      "Dmitriy Minsky",
+      "Дмитрий Минский"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+      }
+    ],
+    "public_role": "Co-founder and lead developer at Halfbus; programmer on Basement",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexey-gerasimovich-belarus-connection-07",
+      "alexey-gerasimovich-role",
+      "alexey-gerasimovich-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Alexey Gerasimovich",
+    "id": "person_3115fc10888e6e8b",
+    "name_variants": [
+      "Aleksey Gerasimovich",
+      "Алексей Герасимович",
+      "Vladimir Knari"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://knari.by/en/about-me"
+      }
+    ],
+    "public_role": "Eschatology Entertainment chief production officer and former Wargaming development leader",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "victor-kislyi-belarus-activity-02",
+      "victor-kislyi-role"
+    ],
+    "confidence": "A",
+    "display_name": "Victor Kislyi",
+    "id": "person_3540c9f7511ebf6c",
+    "name_variants": [
+      "Viktor Kislyi",
+      "Виктор Кислый"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://belprauda.org/en/profile/victor-kislyi"
+      }
+    ],
+    "public_role": "Founder of Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "uladzislau-tsinavets-belarus-connection-11",
+      "uladzislau-tsinavets-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Uladzislau Tsinavets",
+    "id": "person_35df16dabef4a921",
+    "name_variants": [
+      "Vladislav Tinovets",
+      "Владислав Тиновец",
+      "Влад"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+      }
+    ],
+    "public_role": "Qualestory Games programmer and Belarusian-localization contributor",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "vladimir-timoshkov-belarus-activity-05",
+      "vladimir-timoshkov-belarus-connection-08",
+      "vladimir-timoshkov-role-08"
+    ],
+    "confidence": "A",
+    "display_name": "Vladimir Timoshkov",
+    "id": "person_386bb5d22d73f1b2",
+    "name_variants": [
+      "Uladzimir Tsimashkou",
+      "Владимир Тимошков"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://forum.defold.com/t/developer-case-study-open-my-game/67819"
+      }
+    ],
+    "public_role": "Co-founder and former CEO of OpenMyGame",
+    "specializations": []
+  },
+  {
+    "by_connection": "confirmed",
+    "claim_ids": [
+      "dmitry-byr-belarus-connection-06",
+      "dmitry-byr-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitry Byr",
+    "id": "person_3aae82f984a9628f",
+    "name_variants": [
+      "Дмитрий Быр"
+    ],
+    "professional_profiles": [],
+    "public_role": "Byril co-founder and mobile-game developer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "yury-mazanik-belarus-connection-10",
+      "yury-mazanik-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Yury Mazanik",
+    "id": "person_49e8ebddc952eb94",
+    "name_variants": [
+      "Yuriy Mazanik",
+      "Юрий Мазаник"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://about.me/mazanik"
+      },
+      {
+        "profile_type": "professional_website",
+        "url": "https://gazetaby.com/post/belorusskij-krokodil-kotoryj-porval-v-kontakte/30172"
+      }
+    ],
+    "public_role": "Co-founder of Belka Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "andrey-ugolnik-belarus-connection-07",
+      "andrey-ugolnik-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Andrey Ugolnik",
+    "id": "person_4c74df9d29092d9e",
+    "name_variants": [
+      "Andrey A. Ugolnik",
+      "Andrei Ugolnik",
+      "Andrew Ugolnik",
+      "Андрей Угольник"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.ugolnik.info/Resume_EN.pdf"
+      }
+    ],
+    "public_role": "Wild Spike game developer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "igor-khabibov-belarus-connection-07",
+      "igor-khabibov-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Igor Khabibov",
+    "id": "person_4de069c820a11b43",
+    "name_variants": [
+      "Igor Kabibov",
+      "Игорь Хабибов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "artstation",
+        "url": "https://3d-bug.artstation.com/resume"
+      }
+    ],
+    "public_role": "Wargaming 3D artist on Massive Assault",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "yuri-krasilnikov-belarus-connection-06",
+      "yuri-krasilnikov-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Yuri Krasilnikov",
+    "id": "person_4e08ff8f134a6433",
+    "name_variants": [
+      "Yury Krasilnikov",
+      "Юрий Красильников"
+    ],
+    "professional_profiles": [],
+    "public_role": "Belka Games business-development director in the 2017–2019 evidence period",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "vadim-kovtun-belarus-connection-07",
+      "vadim-kovtun-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Vadim Kovtun",
+    "id": "person_4ea4f07a2487848d",
+    "name_variants": [
+      "Вадим Ковтун"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "artstation",
+        "url": "https://vadimkovtun.artstation.com/resume"
+      }
+    ],
+    "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "anton-yaroshuk-belarus-connection-10",
+      "anton-yaroshuk-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Anton Yaroshuk",
+    "id": "person_51056402dd399814",
+    "name_variants": [
+      "Anton Yarashuk",
+      "Антон Ярошук"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://dtf.ru/gamedev/3257-dve-igry-vizor-interactive-preodoleli-porog-v-10-millionov-skachivanii"
+      }
+    ],
+    "public_role": "Founder of VIZOR",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "sergey-neskin-belarus-activity-05",
+      "sergey-neskin-role-05"
+    ],
+    "confidence": "A",
+    "display_name": "Sergey Neskin",
+    "id": "person_52e62073e622fa1f",
+    "name_variants": [
+      "Сергей Нескин"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://devby.io/news/neskin-interview"
+      }
+    ],
+    "public_role": "Co-founder and CEO of Neskin Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "oleg-grushevich-belarus-education-02",
+      "oleg-grushevich-role"
+    ],
+    "confidence": "A",
+    "display_name": "Oleg Grushevich",
+    "id": "person_563b228ef12db4db",
+    "name_variants": [
+      "Олег Грушевич"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+      }
+    ],
+    "public_role": "Co-founder and CEO of Easybrain",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "thaine-lyman-belarus-activity",
+      "thaine-lyman-role"
+    ],
+    "confidence": "A",
+    "display_name": "Thaine Lyman",
+    "id": "person_580d6340ff0c3dec",
+    "name_variants": [],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://wargaming.com/en/news/employee-spotlight-thaine-lyman"
+      }
+    ],
+    "public_role": "General Manager of Wargaming Mobile Minsk",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "sergey-burkatovskiy-belarus-connection-10",
+      "sergey-burkatovskiy-role-07",
+      "sergey-burkatovskiy-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Sergey Burkatovskiy",
+    "id": "person_5b12660274a34f2d",
+    "name_variants": [
+      "Sergey Burkatovsky",
+      "Sergey Burkatovski",
+      "Сергей Буркатовский"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "andrei-sokal-belarus-founding-05",
+      "andrei-sokal-role"
+    ],
+    "confidence": "A",
+    "display_name": "Andrei Sokal",
+    "id": "person_65042d5978f3c864",
+    "name_variants": [
+      "Andrey Sokol",
+      "Андрей Сокол"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://say.games/about"
+      }
+    ],
+    "public_role": "Co-founder and CTO of SayGames",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "bronislav-sviglo-belarus-connection-11",
+      "bronislav-sviglo-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Bronislav Sviglo",
+    "id": "person_6ca2630921aef42d",
+    "name_variants": [
+      "Бронислав Свигло"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+      }
+    ],
+    "public_role": "World of Tanks rendering team lead at Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "confirmed",
+    "claim_ids": [
+      "kiryl-krayushkin-belarus-connection-06",
+      "kiryl-krayushkin-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Kiryl Krayushkin",
+    "id": "person_6d38e1839005290e",
+    "name_variants": [
+      "Kirill Krayushkin",
+      "Кирилл Краюшкин"
+    ],
+    "professional_profiles": [],
+    "public_role": "Game designer at Gameloft, including lead game design work at Gameloft Minsk",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "ilya-yanovich-belarus-activity-05",
+      "ilya-yanovich-role-05"
+    ],
+    "confidence": "A",
+    "display_name": "Ilya Yanovich",
+    "id": "person_7150110f0e9e6480",
+    "name_variants": [
+      "Илья Янович"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+      }
+    ],
+    "public_role": "Co-founder and game-development lead at Weappy",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexey-meleshkevich-belarus-activity-05",
+      "alexey-meleshkevich-role-05"
+    ],
+    "confidence": "A",
+    "display_name": "Alexey Meleshkevich",
+    "id": "person_722eece7e76c373b",
+    "name_variants": [
+      "Aleksey Meleshkevich",
+      "Алексей Мелешкевич"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://app2top.ru/industry/na-toy-defense-my-osvaivali-frituplej-s-nulya-osnovatel-melsoft-ob-istorii-studii-93532.html"
+      }
+    ],
+    "public_role": "Founder and former head of Melsoft/Melesta",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "david-dedovec-belarus-connection-11",
+      "david-dedovec-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "David Dedovec",
+    "id": "person_7b6eaa152d9a4165",
+    "name_variants": [
+      "David Dedovets",
+      "Давид Дедовец"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+      }
+    ],
+    "public_role": "Qualestory Games game designer, idea author and level designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "oleg-rogovenko-belarus-activity",
+      "oleg-rogovenko-role"
+    ],
+    "confidence": "A",
+    "display_name": "Oleg Rogovenko",
+    "id": "person_7c3573909f48f1c2",
+    "name_variants": [
+      "Олег Роговенко"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://cy.linkedin.com/in/oleg-rogovenko-4aaa1321"
+      }
+    ],
+    "public_role": "Founder and CEO of Awem Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "kirill-nadezhdin-belarus-connection-11",
+      "kirill-nadezhdin-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Kirill Nadezhdin",
+    "id": "person_7ca4bf04089d989f",
+    "name_variants": [
+      "Кирилл Надеждин"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+      }
+    ],
+    "public_role": "Co-founder and lead developer of SWAG MASHA",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "denis-voykhansky-belarus-connection-10",
+      "denis-voykhansky-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Denis Voykhansky",
+    "id": "person_7cf41eaff2777f2d",
+    "name_variants": [
+      "Denis Voikhansky",
+      "Денис Войханский"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://app2top.com/industry/interview-with-alis-games-37249.html"
+      }
+    ],
+    "public_role": "Former head of Alis Games' Minsk studio",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "vitaly-simonov-belarus-connection-11",
+      "vitaly-simonov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Vitaly Simonov",
+    "id": "person_8104c3feaa4f39c9",
+    "name_variants": [
+      "Виталий Симонов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+      }
+    ],
+    "public_role": "Weappy co-founder and This Is the Police producer and game designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "denis-lomako-belarus-connection-06",
+      "denis-lomako-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Denis Lomako",
+    "id": "person_8172153cafa6bd01",
+    "name_variants": [
+      "Денис Ломако"
+    ],
+    "professional_profiles": [],
+    "public_role": "Aterdux AI and scenario-editor programmer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "ivan-mikhnevich-belarus-connection-09",
+      "ivan-mikhnevich-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Ivan Mikhnevich",
+    "id": "person_87f71f734f78a2d8",
+    "name_variants": [
+      "Иван Михневич"
+    ],
+    "professional_profiles": [],
+    "public_role": "Co-founder of Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-minets-belarus-connection-09",
+      "alexander-minets-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Minets",
+    "id": "person_926874c62cf05110",
+    "name_variants": [
+      "Alex Minets",
+      "Aleksandr Minets",
+      "Alexander Mints",
+      "Александр Минец",
+      "Александр Минц"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://es.linkedin.com/in/alex-minets"
+      }
+    ],
+    "public_role": "Co-founder of Gismart",
+    "specializations": []
+  },
+  {
+    "by_connection": "confirmed",
+    "claim_ids": [
+      "dmitri-lipnitsky-belarus-activity-02",
+      "dmitri-lipnitsky-role"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitri Lipnitsky",
+    "id": "person_96942610f9b58504",
+    "name_variants": [
+      "Dmitry Lipnitsky",
+      "Дмитрий Липницкий"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://ain.ua/ru/2020/08/19/blitz-gismart"
+      }
+    ],
+    "public_role": "Co-founder and CEO of Gismart",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "vyacheslav-sukhovalo-belarus-connection-11",
+      "vyacheslav-sukhovalo-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Vyacheslav Sukhovalo",
+    "id": "person_9de80d9155854291",
+    "name_variants": [
+      "Вячеслав Суховало",
+      "Слава"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+      }
+    ],
+    "public_role": "Qualestory Games product manager and promotion contributor",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "anton-pankov-belarus-activity-11",
+      "anton-pankov-role",
+      "anton-pankov-role-08",
+      "anton-pankov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Anton Pankov",
+    "id": "person_9e2ff63b8b3e132a",
+    "name_variants": [
+      "Антон Панков"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://lenta.ru/articles/2014/08/06/wot"
+      }
+    ],
+    "public_role": "Former Wargaming World of Tanks executive producer and publishing director",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "milos-jerabek-belarus-activity",
+      "milos-jerabek-role"
+    ],
+    "confidence": "A",
+    "display_name": "Miloš Jeřábek",
+    "id": "person_9e3d8d7c687578d1",
+    "name_variants": [
+      "Milos Jerabek",
+      "Милош Ерабек"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://pl.linkedin.com/in/milosjerabek"
+      }
+    ],
+    "public_role": "Former World of Tanks development director at Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "bogdan-ipatov-belarus-connection-11",
+      "bogdan-ipatov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Bogdan Ipatov",
+    "id": "person_a1b4d4e0693529d7",
+    "name_variants": [
+      "Богдан Ипатов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+      }
+    ],
+    "public_role": "Qualestory Games creative producer and 2D artist",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "denis-ishmukhametov-belarus-connection-11",
+      "denis-ishmukhametov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Denis Ishmukhametov",
+    "id": "person_a4fe712adc85918a",
+    "name_variants": [
+      "Денис Ишмухаметов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+      }
+    ],
+    "public_role": "World of Tanks rendering engineer at Wargaming",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "ivan-leshkevich-belarus-connection-10",
+      "ivan-leshkevich-role-10"
+    ],
+    "confidence": "A",
+    "display_name": "Ivan Leshkevich",
+    "id": "person_a5ba94e1dbb83943",
+    "name_variants": [
+      "Иван Лешкевич"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://www.pocketgamer.biz/mamboo-games-from-hypercasual-to-hybrid-casual"
+      }
+    ],
+    "public_role": "Former CEO of Mamboo Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "confirmed",
+    "claim_ids": [
+      "denis-ilyushenko-belarus-connection-06",
+      "denis-ilyushenko-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Denis Ilyushenko",
+    "id": "person_a6e73251ddbb7897",
+    "name_variants": [
+      "Денис Ильюшенко"
+    ],
+    "professional_profiles": [],
+    "public_role": "Byril co-founder and mobile-game developer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "pavel-khasanau-belarus-activity",
+      "pavel-khasanau-belarus-connection-08",
+      "pavel-khasanau-role-08"
+    ],
+    "confidence": "A",
+    "display_name": "Pavel Khasanau",
+    "id": "person_b0c8e0c1e812a89d",
+    "name_variants": [
+      "Pavel Khasanov",
+      "Pavel Hasanov",
+      "Павел Хасанов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://pl.linkedin.com/in/pavelhasanov"
+      }
+    ],
+    "public_role": "Former Gismart product owner and product manager",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "nikolay-armonik-belarus-connection-06",
+      "nikolay-armonik-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Nikolay Armonik",
+    "id": "person_ba2e140efb044d34",
+    "name_variants": [
+      "Nikolai Armonik",
+      "Николай Армоник"
+    ],
+    "professional_profiles": [],
+    "public_role": "Aterdux technical director and engine programmer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "peter-skoromnyi-belarus-education-02",
+      "peter-skoromnyi-role"
+    ],
+    "confidence": "A",
+    "display_name": "Peter Skoromnyi",
+    "id": "person_bc2613bcaa0368c2",
+    "name_variants": [
+      "Peter Skoromny",
+      "Пётр Скоромный",
+      "Петр Скоромный"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://www.linkedin.com/posts/peterskoromnyi_after-co-founding-easybrain-in-2016-its-activity-7400109040971907073-NL4b"
+      }
+    ],
+    "public_role": "Co-founder of Easybrain",
+    "specializations": []
+  },
+  {
+    "by_connection": "confirmed",
+    "claim_ids": [
+      "ekaterina-pashkel-belarus-connection-06",
+      "ekaterina-pashkel-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Ekaterina Pashkel",
+    "id": "person_bde33e0b733074b2",
+    "name_variants": [
+      "Katsiaryna Pashkel",
+      "Katerina Pashkel",
+      "Екатерина Пашкель",
+      "Катерина Пашкель"
+    ],
+    "professional_profiles": [],
+    "public_role": "Payara Games co-founder, 1917 author, and game designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-dergay-belarus-activity",
+      "alexander-dergay-role"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Dergay",
+    "id": "person_c00f6e43458a9891",
+    "name_variants": [
+      "Alexander Dergai",
+      "Александр Дергай"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://rpgcodex.net/content.php?id=8126"
+      }
+    ],
+    "public_role": "CEO of Aterdux Entertainment and producer on Legends of Eisenwald",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "sergey-protasovsky-belarus-activity",
+      "sergey-protasovsky-role"
+    ],
+    "confidence": "A",
+    "display_name": "Sergey Protasovsky",
+    "id": "person_c04e381387d4d95d",
+    "name_variants": [
+      "Sergey Protasovskiy",
+      "Sergei Protasovsky",
+      "Сергей Протасовский"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former head of Playtika's Minsk office and R&D manager",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "evgeny-nagel-belarus-activity",
+      "evgeny-nagel-role"
+    ],
+    "confidence": "A",
+    "display_name": "Evgeny Nagel",
+    "id": "person_cf068cdce9d3b1b1",
+    "name_variants": [
+      "Evgeniy Nagel",
+      "Eugene Nagel",
+      "Евгений Нагель"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former administrative director of Gismart's Minsk office",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "timofey-dvoskin-belarus-connection-09",
+      "timofey-dvoskin-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Timofey Dvoskin",
+    "id": "person_cf8703f180c99a3a",
+    "name_variants": [
+      "Tim Dvoskin",
+      "Tsimafei Dvoskin",
+      "Тимофей Двоскин"
+    ],
+    "professional_profiles": [],
+    "public_role": "Founder and head of Steel Monkeys",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "aleksandra-turabova-belarus-activity",
+      "aleksandra-turabova-role"
+    ],
+    "confidence": "A",
+    "display_name": "Aleksandra Turabova",
+    "id": "person_d47d7c22f9cd6d34",
+    "name_variants": [
+      "Alexandra Turabova",
+      "Александра Турабова"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former Gismart game and level designer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitry-nikiforov-belarus-activity",
+      "dmitry-nikiforov-role"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitry Nikiforov",
+    "id": "person_d7916fc2426663b2",
+    "name_variants": [
+      "Dmitriy Nikiforov",
+      "Дмитрий Никифоров"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://devby.io/be/news/swag-masha"
+      }
+    ],
+    "public_role": "Co-founder of SWAG MASHA",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-bogdanov-belarus-connection-06",
+      "alexander-bogdanov-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Bogdanov",
+    "id": "person_d98d2e6af9d51ab8",
+    "name_variants": [
+      "Alexandr Bogdanov",
+      "Александр Богданов"
+    ],
+    "professional_profiles": [],
+    "public_role": "Belka Games CEO in the 2018–2019 evidence period",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "andrei-yarantsau-belarus-connection-07",
+      "andrei-yarantsau-role-07"
+    ],
+    "confidence": "A",
+    "display_name": "Andrei Yarantsau",
+    "id": "person_dae23355a2e87f17",
+    "name_variants": [
+      "Andrey Yarantsau",
+      "Andrey Yarantsev",
+      "Андрей Яранцев"
+    ],
+    "professional_profiles": [],
+    "public_role": "Former Melsoft leader and Wargaming vice president of publishing",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-degtyarev-belarus-activity",
+      "alexander-degtyarev-role"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Degtyarev",
+    "id": "person_dd16c524e940e517",
+    "name_variants": [
+      "Aleksandr Degtyarev",
+      "Александр Дегтярев"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://xdegtyarev.com/cv"
+      }
+    ],
+    "public_role": "Halfbus co-founder and programmer; developer of Basement",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "victor-armonik-belarus-connection-06",
+      "victor-armonik-role-06"
+    ],
+    "confidence": "A",
+    "display_name": "Victor Armonik",
+    "id": "person_e1f98a44bf73ad66",
+    "name_variants": [
+      "Виктор Армоник"
+    ],
+    "professional_profiles": [],
+    "public_role": "Writer for Aterdux and Legends of Eisenwald",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "sergey-bruy-belarus-activity-05",
+      "sergey-bruy-role-05"
+    ],
+    "confidence": "A",
+    "display_name": "Sergey Bruy",
+    "id": "person_ede05005b1339a2d",
+    "name_variants": [
+      "Siarhei Bruy",
+      "Сергей Бруй"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://dtf.ru/kdi/654295-problemy-rosta-kompanii-v-geimdeve-kak-delayut-igry-285"
+      }
+    ],
+    "public_role": "Co-founder and Managing Director of VIZOR",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "alexander-danilov-belarus-connection-recovery-02",
+      "alexander-danilov-role-11"
+    ],
+    "confidence": "A",
+    "display_name": "Alexander Danilov",
+    "id": "person_eed58865377966a3",
+    "name_variants": [
+      "Aleksander Danilov",
+      "Александр Данилов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://render.ru/ru/articles/post/16321"
+      }
+    ],
+    "public_role": "Former art director at Playgendary",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "evgeny-sidorov-belarus-activity",
+      "evgeny-sidorov-role"
+    ],
+    "confidence": "A",
+    "display_name": "Evgeny Sidorov",
+    "id": "person_f068c2a44620020a",
+    "name_variants": [
+      "Evgeni Sidorov",
+      "Eugene Sidorov",
+      "Евгений Сидоров"
+    ],
+    "professional_profiles": [],
+    "public_role": "FreePlay founder and CEO",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dzmitry-khusainau-belarus-connection-07",
+      "dzmitry-khusainau-belarus-connection-09",
+      "dzmitry-khusainau-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Dzmitry Khusainau",
+    "id": "person_f154f1302631804f",
+    "name_variants": [
+      "Dmitry Khusainov",
+      "Дмитрий Хусаинов"
+    ],
+    "professional_profiles": [],
+    "public_role": "Co-founder of Belka Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitri-molchanov-belarus-connection-09",
+      "dmitri-molchanov-role-09"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitri Molchanov",
+    "id": "person_f17ee51c298fbd61",
+    "name_variants": [
+      "Dmitry Molchanov",
+      "Dzmitry Malchanau",
+      "Дмитрий Молчанов"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+      }
+    ],
+    "public_role": "CEO and co-founder of Flying Whale Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "daniil-shek-belarus-connection-08",
+      "daniil-shek-role",
+      "daniil-shek-role-08"
+    ],
+    "confidence": "A",
+    "display_name": "Daniil Shek",
+    "id": "person_fb748f8d5f23bb11",
+    "name_variants": [
+      "Daniel Shek",
+      "Даниил Шек"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "linkedin",
+        "url": "https://pl.linkedin.com/in/shekdaniels/ru"
+      }
+    ],
+    "public_role": "Former Wargaming game designer and Steel Hunter developer",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "valentin-merzlikin-belarus-activity",
+      "valentin-merzlikin-producer-role-02",
+      "valentin-merzlikin-role-recovery-01"
+    ],
+    "confidence": "A",
+    "display_name": "Valentin Merzlikin",
+    "id": "person_fe3d0c4d6bcfd458",
+    "name_variants": [
+      "Валентин Мерзликин",
+      "woobinda"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://habr.com/ru/users/woobinda"
+      }
+    ],
+    "public_role": "Co-founder of Neskin Games",
+    "specializations": []
+  },
+  {
+    "by_connection": "strong_connection",
+    "claim_ids": [
+      "dmitry-yudo-belarus-activity",
+      "dmitry-yudo-role"
+    ],
+    "confidence": "A",
+    "display_name": "Dmitry Yudo",
+    "id": "person_ff6f697c6884eba4",
+    "name_variants": [
+      "Dzmitry Yudo",
+      "Dmitry “Overlord” Yudo",
+      "Дмитрий Юдо"
+    ],
+    "professional_profiles": [
+      {
+        "profile_type": "professional_website",
+        "url": "https://overlord-wot.blogspot.com/2012/10/all-overlord-yes-please.html"
+      }
+    ],
+    "public_role": "Former Wargaming producer and lead producer for World of Tanks Blitz",
+    "specializations": []
+  }
+]

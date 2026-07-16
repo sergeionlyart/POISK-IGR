@@ -1,0 +1,107 @@
+{
+  "id": "independent-rereview-games-01",
+  "reviewer": "codex-independent-rereviewer-games-01-root",
+  "reviewed_at": "2026-07-16T02:04:40Z",
+  "claims": [
+    {
+      "claim_id": "game-b02-031-identity",
+      "claim_sha256": "e2ab4188c1d6693a717018aa29f032b7399b914ad99b41d5fdca8c3993357531",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/android/236407-klondike-adventures/data"
+      ],
+      "notes": "Google Play lists Klondike Adventures under VIZOR APPS LTD.; GameFAQs independently identifies the released Android title."
+    },
+    {
+      "claim_id": "game-b02-032-identity",
+      "claim_sha256": "6c556a0db6ad302a1d4125a533a7bf533676b151fbb23142bc44534cafe3f184",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=8530020481101400394",
+        "https://gamefaqs.gamespot.com/iphone/191809-zombie-castaways"
+      ],
+      "notes": "Google Play lists Zombie Castaways under VIZOR APPS LTD.; GameFAQs independently gives its 2016 release."
+    },
+    {
+      "claim_id": "game-b02-035-identity",
+      "claim_sha256": "636db0859784536cac6f326a75b634858ba20285d72efeac4eae82f50c167569",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/339700/I_Gladiator",
+        "https://gamefaqs.gamespot.com/pc/144589-i-gladiator/data"
+      ],
+      "notes": "Steam identifies I, Gladiator and its 2015 release; GameFAQs independently provides the PC release record."
+    },
+    {
+      "claim_id": "game-b02-036-identity",
+      "claim_sha256": "6045346a129710a447d25233cdd546d6ac98fb5a1bc561fec71428921a699dca",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/91900/Post_Apocalyptic_Mayhem",
+        "https://gamefaqs.gamespot.com/pc/622317-pam-post-apocalyptic-mayhem/data"
+      ],
+      "notes": "Steam identifies Post Apocalyptic Mayhem and its 2011 release; GameFAQs independently records the same title and date."
+    },
+    {
+      "claim_id": "game-b02-037-identity",
+      "claim_sha256": "cbca09461cced62f87e5f6997078c8b9c7ca3e0138222bba2bbb1dc16b966bfc",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6293068219283584514",
+        "https://gamefaqs.gamespot.com/android/387868-bermuda-adventures-farm-island/data"
+      ],
+      "notes": "Google Play lists Bermuda Adventures Farm Island under BELKA GAMES; GameFAQs independently records its 2021 release."
+    },
+    {
+      "claim_id": "game-b03-001-identity",
+      "claim_sha256": "ef37fb8851adc7fa4916c4add115d67b9328bf6f1e55a3bb725808c88198b231",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault",
+        "https://gamefaqs.gamespot.com/pc/914546-massive-assault"
+      ],
+      "notes": "GOG offers Massive Assault as a released PC title; GameFAQs independently records its 2003 release."
+    },
+    {
+      "claim_id": "game-b03-002-identity",
+      "claim_sha256": "1e560710f4a660b829af92e19c7548ded9a9ecc44b6899dc70f8bfbe4e852aa2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+        "https://gamefaqs.gamespot.com/pc/634459-massive-assault-phantom-renaissance/data"
+      ],
+      "notes": "GOG offers Massive Assault: Phantom Renaissance; GameFAQs independently records its PC release."
+    },
+    {
+      "claim_id": "game-b03-004-identity",
+      "claim_sha256": "b910578a87db4d9e49574d710c0c76785209332d48e4b4dfb44f1d3840357321",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/34600/Order_of_War",
+        "https://gamefaqs.gamespot.com/pc/959472-order-of-war"
+      ],
+      "notes": "Steam identifies Order of War and its 2009 release; GameFAQs independently records the same PC release."
+    },
+    {
+      "claim_id": "game-b03-005-identity",
+      "claim_sha256": "db584846458217c16e935d4fb0b05d9d7fee07c5392238bef34cf3490bee22f4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+        "https://gamefaqs.gamespot.com/pc/939272-galactic-assault-prisoner-of-power"
+      ],
+      "notes": "GOG offers Galactic Assault: Prisoner of Power; GameFAQs independently records its 2007 PC release."
+    },
+    {
+      "claim_id": "game-b03-006-identity",
+      "claim_sha256": "44e1bccc05eda6466b9136a2a005754dc1161efc3e2126a66e46dbc24f9a9fd1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/38180/Cradle_of_Persia",
+        "https://gamefaqs.gamespot.com/pc/945003-cradle-of-persia/data"
+      ],
+      "notes": "Steam identifies Cradle of Persia and its 2007 release; GameFAQs independently records the released PC title."
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "batch_people_02_relations_review",
+  "source_sha256": "51be9fc51148ac000d49b5b6785621d4065c3b3e7c6237ffa48be05f933adf30",
+  "reviewer": "codex-independent-reviewer-people-relations-02",
+  "reviewed_at": "2026-07-16T00:00:40+02:00",
+  "claims": [
+    {
+      "claim_id": "claim_02530af7fa323271",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/pavel-baslak-82355966",
+        "https://companies.devby.io/storymode"
+      ],
+      "notes": "dev.by directly lists Pavel Baslak as Storymode CEO, but the LinkedIn primary returned an internal fetch error. The exact employment relation lacks a fully checked A mix."
+    },
+    {
+      "claim_id": "claim_0b99d4ff6a2f9703",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://xdegtyarev.com/cv/",
+        "https://www.gamesradar.com/indie-game-week/"
+      ],
+      "notes": "Degtyarev's CV directly records Halfbus developer and studio co-founder work; GamesRadar independently identifies him as Basement's programmer. Both exact pages support the stated Halfbus relation."
+    },
+    {
+      "claim_id": "claim_1650f055835d8e39",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Yuliya Medvedeva–Guli Games 3D-artist relation is raw C and relies on one self-maintained LinkedIn profile."
+    },
+    {
+      "claim_id": "claim_1908dbc04938aed0",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Uladzislau Kachanovich–Guli Games Unity-developer relation is raw C and supported only by one self-maintained profile."
+    },
+    {
+      "claim_id": "claim_1a85661b0cc4cf2c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Alexey Gusarov–Guli Games relation is raw C; both evidence items come from the same vendor case study and lack independent corroboration."
+    },
+    {
+      "claim_id": "claim_1f3cfc2b7edc5c68",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Vadim Kovtun–Halfbus multi-role relation is raw C and has only first-party sources, with no reliable independent confirmation."
+    },
+    {
+      "claim_id": "claim_27fce1bd4d5c0836",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Aleksandr Shevadzutski–Guli Games relation is raw C; its secondary report is supplementary and LinkedIn-derived."
+    },
+    {
+      "claim_id": "claim_40012f1ff362a3b9",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Diana Znaydyuk–Guli Games narrative-designer relation is raw C and relies on one self-maintained profile without independent credits."
+    },
+    {
+      "claim_id": "claim_41ad7069614a886f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Denis Voykhansky–Alis Games studio-head relation is raw C and supported by a single 2014 secondary article."
+    },
+    {
+      "claim_id": "claim_428caf8af38cf562",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Roman Artyomov–Flying Whale Games art-director relation is raw C and relies on one self-maintained LinkedIn profile."
+    },
+    {
+      "claim_id": "claim_5dcf6d5b26281d7f",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://pl.linkedin.com/in/dmitri-molchanov",
+        "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+      ],
+      "notes": "dev.by directly identifies Molchanov as Flying Whale Games CEO and co-founder, but the LinkedIn primary failed to fetch. The complete A audit is unavailable."
+    },
+    {
+      "claim_id": "claim_656582a3803b8a5a",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Victoria Kazantseva–Guli Games project-manager relation is raw C and supported only by one self-maintained profile."
+    },
+    {
+      "claim_id": "claim_86f8e3911aa4097e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Marina Khodas–Guli Games HR relation is raw C; the directory is supplementary and the profile does not establish exact dates or current status."
+    },
+    {
+      "claim_id": "claim_8cf5716d76d0d655",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Dorzhgotov Bum-Erdenehiyn–Legendale authorship relation is raw C, and the supplied excerpts support a company role rather than an exact individual game credit."
+    },
+    {
+      "claim_id": "claim_8eca664e7bf1088d",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Valentin Merzlikin–Neskin Games relation is raw B with secondary-only evidence and cannot be promoted to A."
+    },
+    {
+      "claim_id": "claim_99a66bf504b23a67",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Roman Artyomov–CowLifters authorship relation is raw C; the sole excerpt supports company employment, not an exact individual CowLifters credit."
+    },
+    {
+      "claim_id": "claim_9c611f20e38c09e7",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Dorzhgotov Bum-Erdenehiyn–Guli Games relation is raw C and supported only by self-maintained Behance and LinkedIn profiles."
+    },
+    {
+      "claim_id": "claim_b7c8d5d8a82753f3",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://devby.io/news/dmitriy-minskiy-pora-slomat-shemu-bystrenko-i-plohonko"
+      ],
+      "notes": "Halfbus directly lists Minsky as its core-team programmer; dev.by independently identifies him as Halfbus co-founder and lead developer. The exact company relation has a complete A mix."
+    },
+    {
+      "claim_id": "claim_b7cab6c93c9a8755",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/about/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "Pozirk directly names Lukyanov and his games; Google calls him founder; dev.by independently identifies his Pozirk employment. The separate Pozirk primary preserves the relation's A mix."
+    },
+    {
+      "claim_id": "claim_c220a03bda033a60",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [],
+      "notes": "The Artem Hodas–Guli Games CEO/co-founder relation is raw C; the exact title comes only from a supplementary LinkedIn-derived report."
+    },
+    {
+      "claim_id": "claim_c96616d91dbbd0ab",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/sergey-neskin-4aa85141",
+        "https://devby.io/news/neskin-interview"
+      ],
+      "notes": "dev.by directly identifies Neskin as Neskin Games co-founder and CEO, but LinkedIn was denied by robots. The primary evidence page could not be inspected."
+    },
+    {
+      "claim_id": "claim_cf7a564d7c2f92ef",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://by.linkedin.com/in/kmir",
+        "https://www.mobygames.com/person/26670/konstantin-mironovich/"
+      ],
+      "notes": "LinkedIn was denied by robots and MobyGames failed to fetch. The supplied pages could not verify the exact Konstantin Mironovich–Eon Games relation."
+    }
+  ]
+}

@@ -1,0 +1,1115 @@
+{
+  "batch_id": "games-03-candidates-2026-07-15",
+  "accessed_at": "2026-07-15",
+  "games": [
+    {
+      "title": "Massive Assault",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://www.gog.com/en/game/massive_assault",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-001-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Massive Assault is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/massive_assault",
+              "title": "Massive Assault on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Massive Assault as a 2003 game by Wargaming.net."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/914546-massive-assault",
+              "title": "Massive Assault for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault for PC with Wargaming.net as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-001-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming, credited as Wargaming.net, developed Massive Assault.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/massive_assault",
+              "title": "Massive Assault on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Massive Assault as a 2003 game by Wargaming.net."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/914546-massive-assault",
+              "title": "Massive Assault for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault for PC with Wargaming.net as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Massive Assault: Phantom Renaissance",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+      "store_ids": {
+        "steam": "34640"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-002-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Massive Assault: Phantom Renaissance is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+              "title": "Massive Assault: Phantom Renaissance on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Massive Assault: Phantom Renaissance with Wargaming.net as its company."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/634459-massive-assault-phantom-renaissance/data",
+              "title": "Massive Assault: Phantom Renaissance Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault: Phantom Renaissance for PC with Wargaming.net as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-002-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming, credited as Wargaming.net, developed Massive Assault: Phantom Renaissance.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/massive_assault_phantom_renaissance",
+              "title": "Massive Assault: Phantom Renaissance on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Massive Assault: Phantom Renaissance with Wargaming.net as its company."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/634459-massive-assault-phantom-renaissance/data",
+              "title": "Massive Assault: Phantom Renaissance Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault: Phantom Renaissance for PC with Wargaming.net as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Massive Assault Network 2",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://massiveassaultnetwork.com/forum/viewtopic.php?p=34117",
+      "store_ids": {
+        "steam": "34650"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-003-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Massive Assault Network 2 is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://massiveassaultnetwork.com/forum/viewtopic.php?p=34117",
+              "title": "Refined M.A.N. 2 Demo and patch released! - Massive Assault Official Forum",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Wargaming.net announces Massive Assault Network 2 as its turn-based strategy game on the official game forum."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/930749-massive-assault-network-2/data",
+              "title": "Massive Assault Network 2 Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault Network 2 for PC with Wargaming.net as developer and publisher."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-003-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming, credited as Wargaming.net, developed Massive Assault Network 2.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://massiveassaultnetwork.com/forum/viewtopic.php?p=34117",
+              "title": "Refined M.A.N. 2 Demo and patch released! - Massive Assault Official Forum",
+              "source_type": "official_game",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Wargaming.net announces Massive Assault Network 2 as its turn-based strategy game on the official game forum."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/930749-massive-assault-network-2/data",
+              "title": "Massive Assault Network 2 Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Massive Assault Network 2 for PC with Wargaming.net as developer and publisher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Order of War",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://store.steampowered.com/app/34600/Order_of_War/",
+      "store_ids": {
+        "steam": "34600"
+      },
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-004-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Order of War is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/34600/Order_of_War/",
+              "title": "Order of War on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Order of War for PC with Wargaming.net as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/959472-order-of-war",
+              "title": "Order of War for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Order of War for PC with Wargaming.net as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-004-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming, credited as Wargaming.net, developed Order of War.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/34600/Order_of_War/",
+              "title": "Order of War on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Order of War for PC with Wargaming.net as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/959472-order-of-war",
+              "title": "Order of War for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Order of War for PC with Wargaming.net as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Galactic Assault: Prisoner of Power",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Wargaming",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-005-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Galactic Assault: Prisoner of Power is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+              "title": "Galactic Assault: Prisoner of Power on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Galactic Assault: Prisoner of Power with Wargaming.net as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/939272-galactic-assault-prisoner-of-power",
+              "title": "Galactic Assault: Prisoner of Power for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Galactic Assault: Prisoner of Power for PC with Wargaming.net as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-005-company-role",
+          "predicate": "company_game_role",
+          "company": "Wargaming",
+          "statement": "Wargaming, credited as Wargaming.net, developed Galactic Assault: Prisoner of Power.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://www.gog.com/en/game/galactic_assault_prisoner_of_power",
+              "title": "Galactic Assault: Prisoner of Power on GOG.com",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GOG lists Galactic Assault: Prisoner of Power with Wargaming.net as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/939272-galactic-assault-prisoner-of-power",
+              "title": "Galactic Assault: Prisoner of Power for PC - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Galactic Assault: Prisoner of Power for PC with Wargaming.net as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cradle of Persia",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://store.steampowered.com/app/38180/Cradle_of_Persia/",
+      "store_ids": {
+        "steam": "38180"
+      },
+      "company_relations": [
+        {
+          "company": "Awem Games",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-006-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cradle of Persia is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/38180/Cradle_of_Persia/",
+              "title": "Cradle of Persia on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Cradle of Persia for PC with Awem Studio as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/945003-cradle-of-persia/data",
+              "title": "Cradle of Persia Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cradle of Persia for PC with AWEM Studio as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-006-company-role",
+          "predicate": "company_game_role",
+          "company": "Awem Games",
+          "statement": "Awem Games, credited as Awem Studio, developed Cradle of Persia.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/38180/Cradle_of_Persia/",
+              "title": "Cradle of Persia on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Cradle of Persia for PC with Awem Studio as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/945003-cradle-of-persia/data",
+              "title": "Cradle of Persia Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cradle of Persia for PC with AWEM Studio as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Romance of Rome",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://store.steampowered.com/app/38190/Romance_of_Rome/",
+      "store_ids": {
+        "steam": "38190"
+      },
+      "company_relations": [
+        {
+          "company": "Awem Games",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-007-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Romance of Rome is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/38190/Romance_of_Rome/",
+              "title": "Romance of Rome on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Romance of Rome for PC with Awem Studio as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/977466-romance-of-rome/data",
+              "title": "Romance of Rome Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Romance of Rome for PC with AWEM Studio as developer."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-007-company-role",
+          "predicate": "company_game_role",
+          "company": "Awem Games",
+          "statement": "Awem Games, credited as Awem Studio, developed Romance of Rome.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://store.steampowered.com/app/38190/Romance_of_Rome/",
+              "title": "Romance of Rome on Steam",
+              "source_type": "official_store",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Steam lists Romance of Rome for PC with Awem Studio as developer."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/pc/977466-romance-of-rome/data",
+              "title": "Romance of Rome Release Details - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Romance of Rome for PC with AWEM Studio as developer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cooking Dash",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-008-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cooking Dash is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-008-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Cooking Dash.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cooking Dash: DinerTown Studios",
+      "aliases": [
+        "Cooking Dash: Dinertown Studios"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-009-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cooking Dash: DinerTown Studios is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash: Dinertown Studios among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash: DinerTown Studios among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-009-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Cooking Dash: DinerTown Studios.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash: Dinertown Studios among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash: DinerTown Studios among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cooking Dash 3: Thrills & Spills",
+      "aliases": [
+        "Cooking Dash 3: Thrills and Spills"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-010-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cooking Dash 3: Thrills & Spills is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash 3: Thrills and Spills among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash 3: Thrills & Spills among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-010-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Cooking Dash 3: Thrills & Spills.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Dash 3: Thrills and Spills among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Dash 3: Thrills & Spills among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kingdom Chronicles",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-011-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Kingdom Chronicles is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Kingdom Chronicles among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Kingdom Chronicles among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-011-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Kingdom Chronicles.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Kingdom Chronicles among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Kingdom Chronicles among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Solitaire Perfect Match",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-012-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Solitaire Perfect Match is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Solitaire Perfect Match among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Solitaire Perfect Match among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-012-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Solitaire Perfect Match.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Solitaire Perfect Match among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Solitaire Perfect Match among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "My Farm Life 2",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-013-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "My Farm Life 2 is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists My Farm Life 2 among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists My Farm Life 2 among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-013-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed My Farm Life 2.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists My Farm Life 2 among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists My Farm Life 2 among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kingdom Chronicles 2",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-014-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Kingdom Chronicles 2 is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Kingdom Chronicles 2 among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Kingdom Chronicles 2 among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-014-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Kingdom Chronicles 2.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Kingdom Chronicles 2 among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Kingdom Chronicles 2 among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Cooking Stars",
+      "aliases": [],
+      "platforms": [
+        "PC"
+      ],
+      "release_status": "released",
+      "release_at": null,
+      "official_url": "https://aliasworlds.net/about/",
+      "store_ids": {},
+      "company_relations": [
+        {
+          "company": "Aliasworlds",
+          "role": "developer"
+        }
+      ],
+      "claims": [
+        {
+          "claim_id": "game-b03-015-identity",
+          "predicate": "game_identity",
+          "company": null,
+          "statement": "Cooking Stars is a released PC game.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Stars among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Stars among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        },
+        {
+          "claim_id": "game-b03-015-company-role",
+          "predicate": "company_game_role",
+          "company": "Aliasworlds",
+          "statement": "Aliasworlds, credited as Aliasworlds Entertainment, developed Cooking Stars.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://aliasworlds.net/about/",
+              "title": "About Aliasworlds — games we developed",
+              "source_type": "official_company",
+              "reliability": "primary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "Aliasworlds lists Cooking Stars among the games it developed."
+            },
+            {
+              "exact_url": "https://gamefaqs.gamespot.com/games/company/76283-aliasworlds-entertainment",
+              "title": "Game Companies - Aliasworlds Entertainment - GameFAQs",
+              "source_type": "game_database",
+              "reliability": "reliable_secondary",
+              "publication_date": null,
+              "accessed_at": "2026-07-15",
+              "excerpt": "GameFAQs lists Cooking Stars among games developed by Aliasworlds Entertainment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

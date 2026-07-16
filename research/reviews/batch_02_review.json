@@ -1,0 +1,134 @@
+{
+  "id": "review_487d38941e0ef889",
+  "source_sha256": "bfef3ceccba5565241819101f3af504b53ef4e656e7bec1b8e109236cafa51c6",
+  "reviewer": "codex-independent-reviewer-batch-02",
+  "reviewed_at": "2026-07-15T20:55:00Z",
+  "claims": [
+    {
+      "claim_id": "claim_1a096dc88c1289f1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamepressure.com/games/basement/z14238"
+      ],
+      "notes": "Both exact pages opened and directly identify Halfbus as a Minsk/Belarus studio. This approves only the historical Belarus-connection claim; current_status is still missing."
+    },
+    {
+      "claim_id": "claim_26da5d2f1357595c",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://sampadgames.com/about",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "dev.by directly supports the Sampad/Awem role, but the exact primary URL now fails TLS validation and resolves to 404. Search-cache text is not evidence; a live or archived primary source is required."
+    },
+    {
+      "claim_id": "claim_282ed62a4ec4af8f",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vaveda.games/",
+        "https://devby.io/news/pvt-nabor-july-2020"
+      ],
+      "notes": "The official page directly states Minsk, Belarus; the independent 2020 dev.by new-resident list names Vaveda Games LLC. No namesake conflict found. current_status remains unreviewed."
+    },
+    {
+      "claim_id": "claim_38ed8f5720ed77b2",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pozirk.com/about/",
+        "https://www.google.com/ads/publisher/stories/pozirk_games/"
+      ],
+      "notes": "The official page identifies Pozirk Games as an indie game developer; Google's separate publisher case study directly identifies both named titles and Igor's development work."
+    },
+    {
+      "claim_id": "claim_3b07ed77d775fd28",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://saber.games/",
+        "https://www.gamepressure.com/newsroom/snowrunner-played-by-10-million-people-success-lined-with-trouble/zb51b3"
+      ],
+      "notes": "Both pages support the Saber Interactive group, not the candidate subject Saber Interactive Belarus. The statement itself concedes that no Minsk-studio contribution is established, so this is an entity-scope mismatch."
+    },
+    {
+      "claim_id": "claim_3b8ff1dce0c80da8",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/361550/Cradle/",
+        "https://www.4gamer.net/developer/019/D01918/"
+      ],
+      "notes": "Steam directly lists Flying Cafe for Semianimals as both developer and publisher of Cradle; 4Gamer independently attributes Cradle's development and release to the same exact entity."
+    },
+    {
+      "claim_id": "claim_879916234bf17ab1",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/es/g/fish-eat-fish"
+      ],
+      "notes": "Both pages state Belarus, but the Poki game listing is misclassified as an independent platform case study. It is a hosted product page, not independent reporting; add a reliable secondary source."
+    },
+    {
+      "claim_id": "claim_90dff838153aad5c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://halfbus.co/presskit",
+        "https://www.gamepressure.com/games/basement/z14238"
+      ],
+      "notes": "The official press kit identifies Halfbus as the developer and describes Basement; Gamepressure independently calls Basement an economic strategy game by Halfbus."
+    },
+    {
+      "claim_id": "claim_9475da7f2316bb22",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://vaveda.games/",
+        "https://devby.io/news/pvt-nabor-july-2020"
+      ],
+      "notes": "The official site calls Vaveda a mobile-games studio and dev.by independently identifies Vaveda Games LLC's activity as mobile-game development."
+    },
+    {
+      "claim_id": "claim_a1fde706ca67dd35",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million/",
+        "https://www.gamepressure.com/newsroom/warhammer-40k-space-marine-2-on-bloody-gameplay/z35716"
+      ],
+      "notes": "The 2020 transaction release explicitly lists Saber's Minsk, Belarus studio; independent 2023 Gamepressure coverage again lists Minsk. This verifies a historical connection only."
+    },
+    {
+      "claim_id": "claim_b16f36a8b21a3559",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://www.indiesoft.by/",
+        "https://poki.com/es/g/fish-eat-fish"
+      ],
+      "notes": "The pages directly support web-game development and Fish Eat Fish authorship, but Poki is a hosted product page rather than the claimed independent case study. A reliable independent secondary source is still needed."
+    },
+    {
+      "claim_id": "claim_cdcba01ecb7b8bab",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://neoviso.com/services/",
+        "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+      ],
+      "notes": "The official page links neoviso to OOO Envision and gives a Gomel, Belarus address; dev.by independently places the neoviso studio in Gomel. No namesake conflict found."
+    },
+    {
+      "claim_id": "claim_e402ec76eaad739c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://neoviso.com/services/",
+        "https://www.hexcompany.com/assets/images_eastern_bloc/CEE-SoftwareDev-Report.pdf"
+      ],
+      "notes": "The official services page lists game development; the independent 2019 AVentures/Aventis/Capital Times report lists Neoviso, neoviso.com, Gomel and game development on one row."
+    },
+    {
+      "claim_id": "claim_ff1466ad1ff91863",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.door407.com/our-games",
+        "https://indiegamesjournal.jp/2024/10/2740.html"
+      ],
+      "notes": "Door 407's official products page names both games; independent Indie Games Journal coverage describes Door 407 as a strategy-game studio working on both titles."
+    }
+  ]
+}

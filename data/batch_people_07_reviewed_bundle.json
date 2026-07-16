@@ -1,0 +1,1622 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming mobile-products and World of Tanks development leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Arise Ltd ... Директор по графике ... Разработка компьютерных игр ... Беларусь",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_390c309c56dea7a0",
+          "source_type": "professional_profile",
+          "title": "Александр Шиляев, Руководитель проекта | Executive.ru",
+          "url": "https://www.e-xecutive.ru/users/13067-aleksandr-shilyaev"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Александр Шиляев, замдиректора ... «Гейм Стрим» ... И все делается в Минске",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_43cabedeaf171672",
+          "source_type": "industry_media",
+          "title": "GameDev Startup'2011: как это было",
+          "url": "https://www.kv.by/content/gamedev-startup2011-kak-eto-bylo"
+        }
+      ],
+      "id": "alexander-shilyaev-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Shilyaev's game-development leadership work is documented in Belarus, including Game Stream's Minsk World of Tanks development center.",
+      "status": "verified",
+      "subject_id": "person_03060fbe0a57c277",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming mobile-products and World of Tanks development leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "the development process itself took us two years",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_63d7ca68f35a70e3",
+          "source_type": "founder_interview",
+          "title": "Alex Shilyaev: Making of World of Tanks Blitz",
+          "url": "https://wargaming.com/en/news/wotb-exclusive-interview-alex-shilyaev"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Для Wargaming я исполнял обязанности директора по глобальному оперированию мобильных и мета-проектов.",
+          "is_primary": false,
+          "published_at": "2015-05-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4c7b668ab3fb85cb",
+          "source_type": "industry_media",
+          "title": "Александр Шиляев о сделке Wargaming с Melesta: «Мы ступаем на новую землю»",
+          "url": "https://devby.io/news/aleksandr-shilyaev-o-sdelke-wargaming-s-melesta-my-stupaem-na-novuyu-zemlyu"
+        }
+      ],
+      "id": "alexander-shilyaev-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Alexander Shilyaev participated in World of Tanks development and later managed Wargaming mobile and meta-project operations.",
+      "status": "verified",
+      "subject_id": "person_03060fbe0a57c277",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Eschatology Entertainment chief production officer and former Wargaming development leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "When I started to work in software development, game development didn’t really exist in Minsk.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8ff5dfa661df34ac",
+          "source_type": "founder_interview",
+          "title": "Employee Spotlight: Alexey Gerasimovich, R&D Director at Wargaming Cyprus",
+          "url": "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wargaming.net Belarus Team ... Programming Team ... Alexey Gerasimovich",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_70fa71624292d878",
+          "source_type": "industry_database",
+          "title": "Order of War credits (Windows, 2009) - MobyGames",
+          "url": "https://www.mobygames.com/game/46644/order-of-war/credits/windows"
+        }
+      ],
+      "id": "alexey-gerasimovich-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Gerasimovich began game development in Minsk and worked on Wargaming.net's Belarus programming team.",
+      "status": "verified",
+      "subject_id": "person_3115fc10888e6e8b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Eschatology Entertainment chief production officer and former Wargaming development leader",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Currently, I hold the position of Chief Production Officer (CPO) at Eschatology Entertainment",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_813f08db5048e673",
+          "source_type": "professional_profile",
+          "title": "About me – The Notes of Glitch the Hamster",
+          "url": "https://knari.by/en/about-me"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Other team members of Eschatology Entertainment include CPO Alexey Gerasimovich",
+          "is_primary": false,
+          "published_at": "2022-11-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_dddbb5651a48f474",
+          "source_type": "industry_media",
+          "title": "Half-Life 2 art director Viktor Antonov and Wargaming veterans form new studio Eschatology Entertainment",
+          "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+        }
+      ],
+      "id": "alexey-gerasimovich-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Alexey Gerasimovich served as chief production officer at Eschatology Entertainment.",
+      "status": "verified",
+      "subject_id": "person_3115fc10888e6e8b",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Melsoft leader and Wargaming vice president of publishing",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Надо открыть офис ... зарегистрировал ООО ... Минск был в 2-3 раза дешевле Москвы",
+          "is_primary": true,
+          "published_at": "2016-09-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_e6fb5e674d3bfa17",
+          "source_type": "founder_interview",
+          "title": "«Моя Кофейня» за три месяца набрала около семи миллионов скачиваний» — интервью с руководителем Melsoft Андреем Яранцевым",
+          "url": "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrei Yarantsau ... Minsk ... first day of work as Wargaming.net’s Vice President of Publishing",
+          "is_primary": false,
+          "published_at": "2012-05-23T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f85d9fdeebc8db56",
+          "source_type": "industry_media",
+          "title": "A very brief look at the history of Wargaming.net",
+          "url": "https://www.gamingnexus.com/Article/3497/A-very-brief-look-at-the-history-of-Wargamingnet"
+        }
+      ],
+      "id": "andrei-yarantsau-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Yarantsau opened Nival's Minsk office and later worked as Wargaming's vice president of publishing in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_dae23355a2e87f17",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Melsoft leader and Wargaming vice president of publishing",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Руководитель разработчика мобильных игр Melsoft ... Андрей Яранцев поговорил с редакцией DTF.",
+          "is_primary": true,
+          "published_at": "2016-09-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_e6fb5e674d3bfa17",
+          "source_type": "founder_interview",
+          "title": "«Моя Кофейня» за три месяца набрала около семи миллионов скачиваний» — интервью с руководителем Melsoft Андреем Яранцевым",
+          "url": "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrei Yarantsau, CEO at Melsoft",
+          "is_primary": false,
+          "published_at": "2022-05-28T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0d1990fdceafb9e0",
+          "source_type": "industry_media",
+          "title": "Melsoft Games: The successful mobile casual games developer",
+          "url": "https://cyprus-mail.com/2022/05/28/melsoft-games-the-successful-mobile-casual-games-developer"
+        }
+      ],
+      "id": "andrei-yarantsau-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Andrei Yarantsau led mobile-game developer Melsoft and was later identified as its CEO.",
+      "status": "verified",
+      "subject_id": "person_dae23355a2e87f17",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wild Spike game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Minsk, BY ... Wild Spike, Belarus — Game developer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_733ad03011f4d364",
+          "source_type": "professional_profile",
+          "title": "Andrey A. Ugolnik — Resume",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike в Минске ... Andrey Ugolnik Game developer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "andrey-ugolnik-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Ugolnik's public CV and an independent directory place his Wild Spike game-development work in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_4c74df9d29092d9e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wild Spike game developer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike, Belarus — Game developer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_733ad03011f4d364",
+          "source_type": "professional_profile",
+          "title": "Andrey A. Ugolnik — Resume",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Andrey Ugolnik Game developer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_a24674ab877b566a",
+          "source_type": "industry_database",
+          "title": "Wild Spike в Минске — dev.by company profile",
+          "url": "https://companies.devby.io/wild-spike"
+        }
+      ],
+      "id": "andrey-ugolnik-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Andrey Ugolnik worked as a game developer at Wild Spike.",
+      "status": "verified",
+      "subject_id": "person_4c74df9d29092d9e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux art director and animator",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our art director Dmitry Goncharov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Dmitry Goncharov, he used to work as a lead animator for largest Belorussian game development company – Wargaming.net.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "founder_interview",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "dmitry-goncharov-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Goncharov worked for Minsk-based Aterdux after serving as a lead animator at Belarusian game developer Wargaming.",
+      "status": "pending",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Aterdux art director and animator",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our art director Dmitry Goncharov will take over",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Art Direction, Animation Dmitry Goncharov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_42fe159a73535fb6",
+          "source_type": "industry_database",
+          "title": "Legends of Eisenwald credits (Windows, 2013)",
+          "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+        }
+      ],
+      "id": "dmitry-goncharov-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Dmitry Goncharov worked in art direction and animation on Legends of Eisenwald.",
+      "status": "verified",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belarus Dzmitry Khusainau Silver",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de5c370234ef3472",
+          "source_type": "official_store",
+          "title": "IOI 2004 Results",
+          "url": "https://ioi.te.lv/locations/ioi04/contest/results.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Dmitry Khusainov ... founding their own company Belka Games in 2010.",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belka Games co-founders Yury Mazanik and Dzmitry Khusainau",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_b89d0357cfc59043",
+          "source_type": "professional_profile",
+          "title": "Belka Games’ Post",
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+        }
+      ],
+      "id": "dzmitry-khusainau-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Khusainau represented Belarus at IOI 2004; independent Belarusian media later identified him as a Belka Games founder.",
+      "status": "verified",
+      "subject_id": "person_f154f1302631804f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belka Games co-founders Yury Mazanik and Dzmitry Khusainau",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_b89d0357cfc59043",
+          "source_type": "professional_profile",
+          "title": "Belka Games’ Post",
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Our studio was started a decade ago by two friends, Dzmitry Khusainau and Yury Mazanik.",
+          "is_primary": false,
+          "published_at": "2020-11-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b4bb5f1e112d61ac",
+          "source_type": "industry_media",
+          "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+          "url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+        }
+      ],
+      "id": "dzmitry-khusainau-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Dzmitry Khusainau co-founded Belka Games.",
+      "status": "pending",
+      "subject_id": "person_f154f1302631804f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wargaming 3D artist on Massive Assault",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "3D Generalist at Wargaming Minsk, Belarus May 2003 - July 2003 ... Project: Massive assault.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_569a28459042449f",
+          "source_type": "professional_profile",
+          "title": "Igor Khabibov - Resume",
+          "url": "https://3d-bug.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wargaming.net has development offices in Minsk, Belarus ... previous military strategy titles include ... the Massive Assault series.",
+          "is_primary": false,
+          "published_at": "2008-11-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8d27e49b9961820a",
+          "source_type": "industry_media",
+          "title": "Wargaming.net Licenses BigWorld Suite For Upcoming MMO",
+          "url": "https://www.gamedeveloper.com/game-platforms/wargaming-net-licenses-bigworld-suite-for-upcoming-mmo"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Massive Assault (2003, Windows) 3D Modeling & Texturing",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_95a24d2bd60d5c35",
+          "source_type": "industry_database",
+          "title": "Igor Khabibov - MobyGames",
+          "url": "https://www.mobygames.com/person/130330/igor-khabibov"
+        }
+      ],
+      "id": "igor-khabibov-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Khabibov's Wargaming work on Massive Assault took place in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_4de069c820a11b43",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Wargaming 3D artist on Massive Assault",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "3D Generalist at Wargaming ... Project: Massive assault.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_569a28459042449f",
+          "source_type": "professional_profile",
+          "title": "Igor Khabibov - Resume",
+          "url": "https://3d-bug.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Massive Assault (2003, Windows) 3D Modeling & Texturing",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_95a24d2bd60d5c35",
+          "source_type": "industry_database",
+          "title": "Igor Khabibov - MobyGames",
+          "url": "https://www.mobygames.com/person/130330/igor-khabibov"
+        }
+      ],
+      "id": "igor-khabibov-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Igor Khabibov performed 3D modeling and texturing on Wargaming's Massive Assault.",
+      "status": "verified",
+      "subject_id": "person_4de069c820a11b43",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Inventor: Sergey Burkatovskiy, Minsk (BY) ... Assignee: Wargaming.net LLP",
+          "is_primary": true,
+          "published_at": "2014-09-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_61233dc8175328e4",
+          "source_type": "official_store",
+          "title": "United States Design Patent US D712,786 S",
+          "url": "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, Wargaming's vice president of Game Design",
+          "is_primary": false,
+          "published_at": "2013-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_36e194d4c7897dfa",
+          "source_type": "industry_media",
+          "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+          "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+        }
+      ],
+      "id": "sergey-burkatovskiy-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "A 2014 Wargaming patent record identified Sergey Burkatovskiy as an inventor in Minsk, Belarus.",
+      "status": "pending",
+      "subject_id": "person_5b12660274a34f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, the World of Tanks lead game designer",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_1ed943a0081ec14d",
+          "source_type": "founder_interview",
+          "title": "Exclusive Interview with Sergey Burkatovskiy, Lead Game Designer",
+          "url": "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sergey Burkatovskiy, Wargaming's vice president of Game Design",
+          "is_primary": false,
+          "published_at": "2013-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_36e194d4c7897dfa",
+          "source_type": "industry_media",
+          "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+          "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+        }
+      ],
+      "id": "sergey-burkatovskiy-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Sergey Burkatovskiy served as Wargaming's vice president of game design and World of Tanks lead game designer.",
+      "status": "verified",
+      "subject_id": "person_5b12660274a34f2d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming lead producer and vice president of product vision",
+        "raw_confidence": "A",
+        "review_decision": "needs_more_evidence",
+        "review_final_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Slava Makarov [Head of R&D/Product Director of WoT] interviewed me ... We were a producing center for Wargaming in Minsk.",
+          "is_primary": true,
+          "published_at": "2018-11-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_6c23456f205d8b83",
+          "source_type": "founder_interview",
+          "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+          "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vyacheslav (Slava) Makarov ... will now be the head of the Minsk office of WoT",
+          "is_primary": false,
+          "published_at": "2017-07-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_97a6a9eb11651fbc",
+          "source_type": "industry_media",
+          "title": "Summer Transfer at Wargaming",
+          "url": "https://thearmoredpatrol.com/2017/07/07/summer-transfer-at-wargaming"
+        }
+      ],
+      "id": "slava-makarov-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Wargaming documents Makarov at its Minsk producing center; independent reporting says he later headed the Minsk World of Tanks office.",
+      "status": "pending",
+      "subject_id": "person_4d9198e4005c3dc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming lead producer and vice president of product vision",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "closely related to World of Tanks, lead producer Slava Makarov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_26d2b7ec1e25013d",
+          "source_type": "official_website",
+          "title": "The Chieftain's Hatch: Wargaming Veterans",
+          "url": "https://worldoftanks.com/en/news/history/wargaming-veterans"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vice President of Product Vision Slava Makarov",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ffe2b7c896236bd3",
+          "source_type": "industry_database",
+          "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+          "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+        }
+      ],
+      "id": "slava-makarov-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Slava Makarov served as a Wargaming lead producer and vice president of product vision.",
+      "status": "verified",
+      "subject_id": "person_4d9198e4005c3dc0",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Co-founder at Halfbus Minsk, BY January 2014 - November 2019",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2dd913d8cb648e6a",
+          "source_type": "professional_profile",
+          "title": "Vadim Kovtun - Resume",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belarus-based developer Halfbus ... It was the first real-world Ludum gathering in Minsk",
+          "is_primary": false,
+          "published_at": "2015-02-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_49d3be49cc7b9ee6",
+          "source_type": "industry_media",
+          "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+          "url": "https://www.gamesradar.com/indie-game-week"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дизайнер Вадим Ковтун ... Разработчик HalfBus",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_61f074350efc6dbf",
+          "source_type": "industry_media",
+          "title": "Игра Basement (2015) — трейлеры, дата выхода | КГ-Портал",
+          "url": "https://kg-portal.ru/games/basement"
+        }
+      ],
+      "id": "vadim-kovtun-belarus-connection-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Kovtun worked on Basement as a Halfbus co-founder in Minsk, Belarus.",
+      "status": "verified",
+      "subject_id": "person_4ea4f07a2487848d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+        "raw_confidence": "A",
+        "review_decision": "approved",
+        "review_final_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Basement ... Co-founder, Creative Producer, Artist, Gamedesigner ... Halfbus",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2dd913d8cb648e6a",
+          "source_type": "professional_profile",
+          "title": "Vadim Kovtun - Resume",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Дизайнер Вадим Ковтун ... Разработчик HalfBus",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_61f074350efc6dbf",
+          "source_type": "industry_media",
+          "title": "Игра Basement (2015) — трейлеры, дата выхода | КГ-Портал",
+          "url": "https://kg-portal.ru/games/basement"
+        }
+      ],
+      "id": "vadim-kovtun-role-07",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": "2026-07-16T00:41:48Z",
+      "reviewed_by": "independent-evidence-reviewer-people-07",
+      "statement": "Vadim Kovtun designed Basement for Halfbus and described his work as co-founder, creative producer, artist, and game designer.",
+      "status": "verified",
+      "subject_id": "person_4ea4f07a2487848d",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-shilyaev-role-07",
+        "alexander-shilyaev-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Alexander Shilyaev",
+      "id": "person_03060fbe0a57c277",
+      "name_variants": [
+        "Alex Shilyaev",
+        "Aleksandr Shilyaev",
+        "Александр Шиляев"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.e-xecutive.ru/users/13067-aleksandr-shilyaev"
+        }
+      ],
+      "public_role": "Former Wargaming mobile-products and World of Tanks development leader",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitry-goncharov-role-07",
+        "dmitry-goncharov-belarus-connection-07"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitry Goncharov",
+      "id": "person_2ce9b08f7938be73",
+      "name_variants": [
+        "Dmitriy Goncharov",
+        "Дмитрий Гончаров"
+      ],
+      "professional_profiles": [],
+      "public_role": "Aterdux art director and animator",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexey-gerasimovich-role-07",
+        "alexey-gerasimovich-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Alexey Gerasimovich",
+      "id": "person_3115fc10888e6e8b",
+      "name_variants": [
+        "Aleksey Gerasimovich",
+        "Алексей Герасимович",
+        "Vladimir Knari"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://knari.by/en/about-me"
+        }
+      ],
+      "public_role": "Eschatology Entertainment chief production officer and former Wargaming development leader",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrey-ugolnik-role-07",
+        "andrey-ugolnik-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Andrey Ugolnik",
+      "id": "person_4c74df9d29092d9e",
+      "name_variants": [
+        "Andrey A. Ugolnik",
+        "Andrei Ugolnik",
+        "Andrew Ugolnik",
+        "Андрей Угольник"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.ugolnik.info/Resume_EN.pdf"
+        }
+      ],
+      "public_role": "Wild Spike game developer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "slava-makarov-role-07",
+        "slava-makarov-belarus-connection-07"
+      ],
+      "confidence": "C",
+      "display_name": "Slava Makarov",
+      "id": "person_4d9198e4005c3dc0",
+      "name_variants": [
+        "Vyacheslav Makarov",
+        "Вячеслав Макаров",
+        "Слава Макаров"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Wargaming lead producer and vice president of product vision",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "igor-khabibov-role-07",
+        "igor-khabibov-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Igor Khabibov",
+      "id": "person_4de069c820a11b43",
+      "name_variants": [
+        "Igor Kabibov",
+        "Игорь Хабибов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "artstation",
+          "url": "https://3d-bug.artstation.com/resume"
+        }
+      ],
+      "public_role": "Wargaming 3D artist on Massive Assault",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vadim-kovtun-role-07",
+        "vadim-kovtun-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Vadim Kovtun",
+      "id": "person_4ea4f07a2487848d",
+      "name_variants": [
+        "Вадим Ковтун"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "artstation",
+          "url": "https://vadimkovtun.artstation.com/resume"
+        }
+      ],
+      "public_role": "Halfbus co-founder, creative producer, artist, and game designer on Basement",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "sergey-burkatovskiy-role-07",
+        "sergey-burkatovskiy-belarus-connection-07"
+      ],
+      "confidence": "C",
+      "display_name": "Sergey Burkatovskiy",
+      "id": "person_5b12660274a34f2d",
+      "name_variants": [
+        "Sergey Burkatovsky",
+        "Sergey Burkatovski",
+        "Сергей Буркатовский"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Wargaming vice president and World of Tanks lead game designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "andrei-yarantsau-role-07",
+        "andrei-yarantsau-belarus-connection-07"
+      ],
+      "confidence": "A",
+      "display_name": "Andrei Yarantsau",
+      "id": "person_dae23355a2e87f17",
+      "name_variants": [
+        "Andrey Yarantsau",
+        "Andrey Yarantsev",
+        "Андрей Яранцев"
+      ],
+      "professional_profiles": [],
+      "public_role": "Former Melsoft leader and Wargaming vice president of publishing",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dzmitry-khusainau-role-07",
+        "dzmitry-khusainau-belarus-connection-07"
+      ],
+      "confidence": "C",
+      "display_name": "Dzmitry Khusainau",
+      "id": "person_f154f1302631804f",
+      "name_variants": [
+        "Dmitry Khusainov",
+        "Дмитрий Хусаинов"
+      ],
+      "professional_profiles": [],
+      "public_role": "Co-founder of Belka Games",
+      "specializations": []
+    }
+  ],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0d1990fdceafb9e0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-05-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Melsoft Games: The successful mobile casual games developer",
+      "url": "https://cyprus-mail.com/2022/05/28/melsoft-games-the-successful-mobile-casual-games-developer"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1ed943a0081ec14d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Exclusive Interview with Sergey Burkatovskiy, Lead Game Designer",
+      "url": "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_23068ce4b8a2c282",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "RPG Codex Interview: Legends of Eisenwald",
+      "url": "https://rpgcodex.net/content.php?id=8126"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_26d2b7ec1e25013d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "The Chieftain's Hatch: Wargaming Veterans",
+      "url": "https://worldoftanks.com/en/news/history/wargaming-veterans"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2dd913d8cb648e6a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Vadim Kovtun - Resume",
+      "url": "https://vadimkovtun.artstation.com/resume"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_344b06b2abbbc62f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-08-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Who is behind Belarusian game development companies?",
+      "url": "https://nashaniva.com/en/297567"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_36e194d4c7897dfa",
+      "is_public": true,
+      "language": null,
+      "published_at": "2013-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "War Is Research: An Interview With VP of Game Design at Wargaming, Sergey Burkatovskiy",
+      "url": "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_390c309c56dea7a0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Александр Шиляев, Руководитель проекта | Executive.ru",
+      "url": "https://www.e-xecutive.ru/users/13067-aleksandr-shilyaev"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_42fe159a73535fb6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Legends of Eisenwald credits (Windows, 2013)",
+      "url": "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_43cabedeaf171672",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "GameDev Startup'2011: как это было",
+      "url": "https://www.kv.by/content/gamedev-startup2011-kak-eto-bylo"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_49d3be49cc7b9ee6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-02-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Indie Game of the Week: Basement brings drugs, corruption, and joy",
+      "url": "https://www.gamesradar.com/indie-game-week"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4c7b668ab3fb85cb",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-05-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Александр Шиляев о сделке Wargaming с Melesta: «Мы ступаем на новую землю»",
+      "url": "https://devby.io/news/aleksandr-shilyaev-o-sdelke-wargaming-s-melesta-my-stupaem-na-novuyu-zemlyu"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_569a28459042449f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Igor Khabibov - Resume",
+      "url": "https://3d-bug.artstation.com/resume"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_61233dc8175328e4",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "United States Design Patent US D712,786 S",
+      "url": "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_61f074350efc6dbf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Игра Basement (2015) — трейлеры, дата выхода | КГ-Портал",
+      "url": "https://kg-portal.ru/games/basement"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_63d7ca68f35a70e3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Alex Shilyaev: Making of World of Tanks Blitz",
+      "url": "https://wargaming.com/en/news/wotb-exclusive-interview-alex-shilyaev"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6c23456f205d8b83",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-11-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Aleksandr Zezulin Interview, R&D Operations Director at Wargaming",
+      "url": "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_70fa71624292d878",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Order of War credits (Windows, 2009) - MobyGames",
+      "url": "https://www.mobygames.com/game/46644/order-of-war/credits/windows"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_733ad03011f4d364",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Andrey A. Ugolnik — Resume",
+      "url": "https://www.ugolnik.info/Resume_EN.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_813f08db5048e673",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "About me – The Notes of Glitch the Hamster",
+      "url": "https://knari.by/en/about-me"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8d27e49b9961820a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2008-11-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Wargaming.net Licenses BigWorld Suite For Upcoming MMO",
+      "url": "https://www.gamedeveloper.com/game-platforms/wargaming-net-licenses-bigworld-suite-for-upcoming-mmo"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8ff5dfa661df34ac",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Employee Spotlight: Alexey Gerasimovich, R&D Director at Wargaming Cyprus",
+      "url": "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_937fbbfc43b6f50a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Legends of Eisenwald developer diaries",
+      "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_95a24d2bd60d5c35",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Igor Khabibov - MobyGames",
+      "url": "https://www.mobygames.com/person/130330/igor-khabibov"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97a6a9eb11651fbc",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-07-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Summer Transfer at Wargaming",
+      "url": "https://thearmoredpatrol.com/2017/07/07/summer-transfer-at-wargaming"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a24674ab877b566a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Wild Spike в Минске — dev.by company profile",
+      "url": "https://companies.devby.io/wild-spike"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b4bb5f1e112d61ac",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-11-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+      "url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b89d0357cfc59043",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Belka Games’ Post",
+      "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_dddbb5651a48f474",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-11-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Half-Life 2 art director Viktor Antonov and Wargaming veterans form new studio Eschatology Entertainment",
+      "url": "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_de5c370234ef3472",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "IOI 2004 Results",
+      "url": "https://ioi.te.lv/locations/ioi04/contest/results.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e6fb5e674d3bfa17",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-09-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«Моя Кофейня» за три месяца набрала около семи миллионов скачиваний» — интервью с руководителем Melsoft Андреем Яранцевым",
+      "url": "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f85d9fdeebc8db56",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-05-23T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "A very brief look at the history of Wargaming.net",
+      "url": "https://www.gamingnexus.com/Article/3497/A-very-brief-look-at-the-history-of-Wargamingnet"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fbc591100ed11fcc",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-11-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+      "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ffe2b7c896236bd3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+      "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+    }
+  ]
+}

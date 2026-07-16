@@ -1,0 +1,827 @@
+[
+  {
+    "canonical_name": "Aliasworlds",
+    "aliases": ["AliasWorlds", "Aliasworlds Entertainment", "Deltamedia"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://www.aliasworlds.com/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 публичные витрины Aliasworlds сохраняются, но последняя независимо датированная версия относится к октябрю 2025 года; текущий статус не подтверждён.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=es&id=com.aliasworlds.cookingstars",
+            "title": "Cooking Stars: Restaurant Game - Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2025-10-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Última actualización 21 oct 2025; desarrollador: DELTAMEDIA, CHASTNOE PREDPRIYATIE."
+          },
+          {
+            "exact_url": "https://apkcombo.com/fr/cooking-stars-restaurant-game/com.aliasworlds.cookingstars/",
+            "title": "Cooking Stars: Restaurant Game APK - APKCombo",
+            "source_type": "store_archive",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-10-22",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Version 2025.5.6198; mise à jour 22 oct. 2025; développeur DELTAMEDIA, CHASTNOE PREDPRIYATIE."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Altwolf",
+    "aliases": ["AltWolf", "Altwolf Software LLC"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "AltWolf Software была игровой студией, базировавшейся в Беларуси.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+            "title": "Wemade onboards Global Game Developers",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2023-08-24",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Wind of Chaos is an action RPG developed by Belarus-based AltWolf Software."
+          },
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Defence Effect для iOS и Android — жирный пункт в портфолио многоопытной AltWolf."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Altwolf на 2026-07-15 остаётся неизвестным: профессиональный профиль существует, но свежая независимо датированная операционная активность не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://by.linkedin.com/company/altwolf",
+            "title": "AltWolf | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "AltWolf; Minsk; company size 11-50 employees."
+          },
+          {
+            "exact_url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html",
+            "title": "Wemade onboards Global Game Developers",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2023-08-24",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Wemade has signed onboarding contracts with global game developers, including AltWolf Software."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Door 407",
+    "aliases": ["Door407"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.door407.com/",
+    "geography_current": ["Bishkek, Kyrgyzstan"],
+    "geography_historical": ["Russia"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Квалифицирующая связь Door 407 с Беларусью не подтверждена; найденные прямые источники относят команду к России, а текущее юрлицо — к Кыргызстану.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://www.gamespark.jp/article/2022/02/19/116155.html?from=image-page-title",
+            "title": "Diplomacy is Not an Option — developer interview",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": "2022-02-19",
+            "accessed_at": "2026-07-15",
+            "excerpt": "開発チームはロシアにあります。メンバーのほとんどはモスクワとゼレノグラードに住んでいます。"
+          },
+          {
+            "exact_url": "https://www.door407.com/eula",
+            "title": "Door 407 EULA",
+            "source_type": "official_legal",
+            "reliability": "primary",
+            "publication_date": "2025-04-21",
+            "accessed_at": "2026-07-15",
+            "excerpt": "LLC Aul Games. Address: office 110, bldg. 77, str. Kievskaya, Bishkek, Kyrgyzstan, ZIP 720040."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Flying Cafe for Semianimals",
+    "aliases": ["Flying Cafe For Semianimals"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": null,
+    "geography_current": [],
+    "geography_historical": ["Kyiv, Ukraine"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Связь Flying Cafe for Semianimals с Беларусью не подтверждена; публичные профессиональные источники относят студию к Киеву и Украине.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://www.linkedin.com/company/flying-cafe-for-semianimals",
+            "title": "Flying Cafe For Semianimals | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Flying Cafe For Semianimals is an indie game development studio, located in Kyiv, Ukraine."
+          },
+          {
+            "exact_url": "https://www.4gamer.net/developer/019/D01918/",
+            "title": "Flying Cafe For Semianimals - 4Gamer",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2015-07-10",
+            "accessed_at": "2026-07-15",
+            "excerpt": "ウクライナのデベロッパ，Flying Cafe For Semianimals"
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Статус Flying Cafe for Semianimals на 2026-07-15 неизвестен: найденные прямые сведения о релизе Cradle датированы 2015 годом.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://store.steampowered.com/app/361550/Cradle/",
+            "title": "Cradle on Steam",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": "2015-07-24",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer: Flying Cafe for Semianimals; Publisher: Flying Cafe for Semianimals."
+          },
+          {
+            "exact_url": "https://www.4gamer.net/developer/019/D01918/",
+            "title": "Flying Cafe For Semianimals - 4Gamer",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2015-07-10",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Cradleを2015年7月24日にSteamでリリースするとアナウンスした。"
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Flying Whale Games",
+    "aliases": ["Flying Whale Games sp. z o.o."],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://flyingwhalegames.com/",
+    "geography_current": ["Wroclaw, Poland"],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Flying Whale Games была основана в Беларуси, после чего переехала в Польшу.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw",
+            "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": "2025-11-16",
+            "accessed_at": "2026-07-15",
+            "excerpt": "They founded the studio in Belarus but were forced to relocate to Poland."
+          },
+          {
+            "exact_url": "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave/",
+            "title": "Беларусы открыли во Вроцлаве студию «казуалок»",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2025-11-13",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Студию основали еще в Беларуси, но были вынуждены перебраться в Польшу."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Guli Games",
+    "aliases": ["Guli Games Ltd"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.guli-games.com/",
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Два отраслевых источника относят основанную в 2020 году Guli Games к Минску, Беларусь.",
+        "confidence": "B",
+        "evidence": [
+          {
+            "exact_url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf",
+            "title": "Mobile Games Growing Companies - December 2025",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Guli Games is based in Minsk (Belarus), and was founded in 2020."
+          },
+          {
+            "exact_url": "https://www.cbinsights.com/company/guli-games",
+            "title": "Guli Games - CB Insights",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Guli Games was founded in 2020 and is based in Minsk, Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Halfbus",
+    "aliases": ["HalfBus Studio"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://halfbus.co/presskit",
+    "geography_current": [],
+    "geography_historical": ["Belarus"],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "Статус Halfbus на 2026-07-15 неизвестен: официальный блог не обновлялся после 2019 года, а свежая запись SteamDB не доказывает деятельность студии.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://halfbus.co/",
+            "title": "Halfbus",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2019-02-03",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Time to expand the business. Posted by halfbusstudio on 3 February 2019."
+          },
+          {
+            "exact_url": "https://steamdb.info/app/340150/",
+            "title": "Basement - SteamDB",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Developer Halfbus; Last Record Update 10 July 2026; Store Asset Modification Time 2 November 2019."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "neoviso",
+    "aliases": ["OOO Envision", "ООО Энвижен"],
+    "connection_category": "BY-connected",
+    "company_type": "other",
+    "status": "unknown",
+    "official_url": "https://neoviso.com/",
+    "geography_current": ["Gomel, Belarus"],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 сайт и профиль Google Play neoviso доступны, но свежая независимо датированная операционная активность не подтверждена; статус остаётся неизвестным.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://neoviso.com/",
+            "title": "neoviso - Mobile and Web Development Company",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Today we are a mobile strategy, design, and app development company fully devoted to creating custom software."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/developer?hl=en&id=neoviso",
+            "title": "Android Apps by neoviso on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "neoviso: Бешенковичи, Сейсмотехника AR, Могилевэнерго AR, МАЗ 80, Зенит AR."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Neskin Games",
+    "aliases": ["NeskinSoft", "Neskin Games CY LTD"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.neskin.games/",
+    "geography_current": ["Limassol, Cyprus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Neskin Games работала как игровая студия в Минске и была резидентом белорусского ПВТ.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/neskin-interview",
+            "title": "Интервью с CEO Neskin Games",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": "2021-04-06",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Около 45 в минском офисе. Сейчас хотим увеличить минскую команду."
+          },
+          {
+            "exact_url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games/",
+            "title": "Aristocrat Digital invests in Neskin Games",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2020-10-12",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Neskin Games, a game development studio based in Minsk, Belarus."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Neskin Games разрабатывает и выпускает мобильные игры.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.neskin.games/privacy-policy",
+            "title": "Privacy Policy | Neskin Games",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Neskin Games CY LTD is a developer of mobile games. We publish our games via Apple App Store and Google Play Store."
+          },
+          {
+            "exact_url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games/",
+            "title": "Aristocrat Digital invests in Neskin Games",
+            "source_type": "independent_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2020-10-12",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Neskin Games is developing mobile free-to-play games for iOS and Android platforms."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Pozirk Games",
+    "aliases": ["Pozirk Games Inc."],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://www.pozirk.com/",
+    "geography_current": [],
+    "geography_historical": ["Horki, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Игорь Лукьянов создал Pozirk Games во время учёбы в Беларуси; студия исторически работала из Горок.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.google.com/ads/publisher/stories/pozirk_games/",
+            "title": "Pozirk Games Inc. | Google for Publishers",
+            "source_type": "founder_interview",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "In 2005, while studying computer science in Belarus, Igor created what would be known as Pozirk Games."
+          },
+          {
+            "exact_url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi",
+            "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2014-09-18",
+            "accessed_at": "2026-07-15",
+            "excerpt": "В Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Saber Interactive Belarus",
+    "aliases": ["Saber Interactive Minsk", "Saber Minsk"],
+    "connection_category": "BY-connected",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://saber.games/",
+    "geography_current": ["Belarus"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Saber Interactive Belarus является игровой студией и имеет отдельный подтверждённый кредит дополнительной разработки.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million/",
+            "title": "Embracer Group acquires Saber Interactive",
+            "source_type": "corporate_transaction_release",
+            "reliability": "primary",
+            "publication_date": "2020-02-19",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Saber Interactive is an independent developer and publisher with internal developers across studios including Minsk in Belarus."
+          },
+          {
+            "exact_url": "https://www.mobygames.com/company/47795/saber-interactive-belarus/",
+            "title": "Saber Interactive Belarus - MobyGames",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Saber Interactive Belarus, AKA Saber Minsk, is credited on Phoenix Point: Behemoth Edition."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-15 Saber указывает студии в Беларуси, а MobyGames относит Saber Interactive Belarus к текущим дочерним студиям группы.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://saber.games/privacy-policy-new/",
+            "title": "Saber Interactive Privacy Policy",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": "2024-05-29",
+            "accessed_at": "2026-07-15",
+            "excerpt": "Saber Interactive is a global company with studios in the United States, Spain, Hungary, Argentina, Serbia, Armenia, Canada, England, and Belarus."
+          },
+          {
+            "exact_url": "https://www.mobygames.com/company/3918/saber-interactive-inc/",
+            "title": "Saber Interactive, Inc. - MobyGames",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Known current subsidiaries: Saber Interactive Belarus."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "StoryMode",
+    "aliases": ["Storymode", "Storymode LLC", "MINDATEQ sp. z o.o."],
+    "connection_category": "BY-origin",
+    "company_type": "co_development",
+    "status": "active",
+    "official_url": "https://www.storymode.pro/",
+    "geography_current": ["Warsaw, Poland"],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Каталоги связывают StoryMode с игровой студией, основанной и работавшей в Минске; нынешняя штаб-квартира указана в Варшаве.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://companies.devby.io/storymode",
+            "title": "Storymode в Минске - dev.by",
+            "source_type": "independent_industry_directory",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Storymode – компания, занимающаяся разработкой и портированием игр; ассоциированное юридическое лицо ООО СториМод."
+          },
+          {
+            "exact_url": "https://www.designrush.com/agency/profile/storymode",
+            "title": "StoryMode Reviews and Clients | DesignRush",
+            "source_type": "independent_industry_directory",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Storymode.pro is a game development studio based in Belarus, Minsk; headquarters listed in Warsaw, with Minsk as another location."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "StoryMode оказывает услуги разработки и совместной разработки игр и имеет отдельный игровой кредит.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.storymode.pro/",
+            "title": "StoryMode - Game Development & Co-Dev Studio",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Game Development & Co-Dev Studio, specializing in Engineering, Tech Art pipelines, and Porting for UE5 and Unity."
+          },
+          {
+            "exact_url": "https://www.mobygames.com/company/53772/storymode-llc/",
+            "title": "Storymode LLC - MobyGames",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Storymode LLC is credited on Crime Boss: Rockay City."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Vaveda Games",
+    "aliases": ["Vaveda Games LLC", "ООО Ваведа Геймс"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "active",
+    "official_url": "https://vaveda.games/",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "current_status",
+        "statement": "Vaveda Games продолжает операционную деятельность на 2026-07-15: официальный сайт предлагает игры, а независимая витрина фиксирует обновление игры в июле 2026 года.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://vaveda.games/",
+            "title": "Vaveda Games",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Our games are available on any mobile device! Download them now!"
+          },
+          {
+            "exact_url": "https://www.taptap.io/id/app/217319/review",
+            "title": "Pinball - Smash Arcade - TapTap",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Penyedia Vaveda Games LLC; Versi Saat Ini 1.13.16; Waktu Pembaruan 07/05/2026."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Eon Games",
+    "aliases": ["EON games"],
+    "connection_category": "BY-origin",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://eon-games.com/",
+    "geography_current": [],
+    "geography_historical": ["Minsk, Belarus"],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Связь Eon Games с Беларусью спорна: dev.by относит студию к Минску, тогда как MobyGames описывает её как российскую.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://devby.io/news/devgamm-minsk-vybrali-luchshie-igry-i-samyh-yarkih-person-goda",
+            "title": "DevGAMM Minsk Awards выбрали лучшие игры",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Второй год подряд DevGAMM Minsk приносит призы студии Eon Games, обосновавшейся в белорусской столице."
+          },
+          {
+            "exact_url": "https://www.mobygames.com/company/21235/eon-games/",
+            "title": "Eon Games - MobyGames",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Eon Games is a Russian game development studio."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Eon Games разрабатывала видеоигры, включая God of Light, Fold the World и Last Outlander.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://eon-games.com/",
+            "title": "EON games",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "We developed three popular games: God of Light, Fold the World, and Last Outlander."
+          },
+          {
+            "exact_url": "https://www.mobygames.com/company/21235/eon-games/",
+            "title": "Eon Games - MobyGames",
+            "source_type": "game_database",
+            "reliability": "reliable_secondary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Eon Games is credited on God of Light and God of Light: Remastered."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Eon Games заявляет о работе над новой мобильной игрой, но на 2026-07-15 это не подтверждено свежим независимым надёжным источником; статус неизвестен.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://eon-games.com/",
+            "title": "EON games",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "We are currently working on a new casual mobile game."
+          },
+          {
+            "exact_url": "https://tr.linkedin.com/company/eon-games",
+            "title": "Eon Games | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Eon Games: Game Development company."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  },
+  {
+    "canonical_name": "Fabros",
+    "aliases": ["Fabros.by"],
+    "connection_category": "BY-based",
+    "company_type": "game_developer",
+    "status": "unknown",
+    "official_url": "https://fabros.by/en",
+    "geography_current": ["Minsk, Belarus"],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Fabros заявляет, что была основана в Минске и является резидентом ПВТ; LinkedIn также указывает штаб-квартиру в Минске, но независимой надёжной пары нет.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://fabros.by/en",
+            "title": "Fabros.by",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Founded in 2018 in Minsk, the company is a resident of the Belarusian Hi-Tech Park."
+          },
+          {
+            "exact_url": "https://by.linkedin.com/company/fabros-llc",
+            "title": "Fabros | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Fabros; Computer Games; Headquarters Minsk; Development and promotion of mobile games."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Fabros разрабатывает и продвигает мобильные игры для Android и iOS, но независимая надёжная вторичная верификация не найдена.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://fabros.by/en",
+            "title": "Fabros.by",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Fabros is a tech company that develops and promotes mobile games for Android and iOS devices."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/dev?hl=en_US&id=8125340861419401744",
+            "title": "Android Apps by fabros on Google Play",
+            "source_type": "official_store",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "fabros: Experience the joy of playing! Developer profile on Google Play."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "Fabros заявляет о продолжающейся разработке мобильных продуктов, но на 2026-07-15 свежая независимая надёжная проверка статуса отсутствует.",
+        "confidence": "C",
+        "evidence": [
+          {
+            "exact_url": "https://fabros.by/en",
+            "title": "Fabros.by",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Today, we continue our work on world-class mobile products, developing new and ambitious games."
+          },
+          {
+            "exact_url": "https://by.linkedin.com/company/fabros-llc",
+            "title": "Fabros | LinkedIn",
+            "source_type": "official_professional_profile",
+            "reliability": "supplementary",
+            "publication_date": null,
+            "accessed_at": "2026-07-15",
+            "excerpt": "Fabros lists 61 employees and describes ongoing development and promotion of mobile games."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

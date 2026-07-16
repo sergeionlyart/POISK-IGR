@@ -1,0 +1,102 @@
+[
+  {
+    "canonical_name": "Slbzer",
+    "aliases": [],
+    "connection_category": "BY-based",
+    "company_type": "independent_game_developer_brand",
+    "status": "active",
+    "official_url": "https://slbzer.com/",
+    "geography_current": [
+      "Brest, Belarus"
+    ],
+    "geography_historical": [
+      "Belarus"
+    ],
+    "claims": [
+      {
+        "predicate": "belarus_connection",
+        "statement": "Slbzer — белорусский бренд самостоятельного Android-разработчика Сергея Расича; это не компания и не команда.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://slbzer.com/",
+            "title": "Slbzer – Official Developer Page",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "I'm Sergey Rasich, an independent Android game developer from Belarus, known as Slbzer."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4",
+            "title": "Craftsman 4 – Apps on Google Play",
+            "source_type": "store_archive",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-07-10",
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "Slbzer. About the developer: Сергей Расич. Брест Брестская область 224032 Belarus."
+          }
+        ]
+      },
+      {
+        "predicate": "game_development_relevance",
+        "statement": "Slbzer — бренд самостоятельного Android-разработчика, выпускающего sandbox- и crafting-игры Craftsman; он не заявляется как команда.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://slbzer.com/",
+            "title": "Slbzer – Official Developer Page",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "Independent Android game developer creating sandbox and crafting games for millions of players worldwide."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4",
+            "title": "Craftsman 4 – Apps on Google Play",
+            "source_type": "store_archive",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-07-10",
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "Craftsman 4. Slbzer. 10M+ Downloads. Simulation. Sandbox."
+          }
+        ]
+      },
+      {
+        "predicate": "current_status",
+        "statement": "На 2026-07-16 бренд самостоятельного разработчика Slbzer активен: официальный сайт датирован 2026 годом, а Craftsman 4 обновлён 2026-07-10.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://slbzer.com/",
+            "title": "Slbzer – Official Developer Page",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "© 2021–2026 Slbzer (Sergey Rasich). All rights reserved."
+          },
+          {
+            "exact_url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4",
+            "title": "Craftsman 4 – Apps on Google Play",
+            "source_type": "store_archive",
+            "reliability": "reliable_secondary",
+            "publication_date": "2026-07-10",
+            "accessed_at": "2026-07-16T00:26:50Z",
+            "excerpt": "Craftsman 4. Slbzer. Updated on Jul 10, 2026."
+          }
+        ]
+      }
+    ],
+    "games": [
+      {
+        "name": "Craftsman 4",
+        "role": "developer (independent brand)",
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.Slbazer.Craftsman4"
+      }
+    ],
+    "people": [],
+    "contacts": []
+  }
+]

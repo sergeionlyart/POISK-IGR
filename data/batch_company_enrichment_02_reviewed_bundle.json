@@ -1,0 +1,1887 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Our games are available on any mobile device! Download them now!",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_96e3a9302e39b025",
+          "source_type": "official_website",
+          "title": "Vaveda Games",
+          "url": "https://vaveda.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Penyedia Vaveda Games LLC; Versi Saat Ini 1.13.16; Waktu Pembaruan 07/05/2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9180f5127d63bb64",
+          "source_type": "industry_database",
+          "title": "Pinball - Smash Arcade - TapTap",
+          "url": "https://www.taptap.io/id/app/217319/review"
+        }
+      ],
+      "id": "claim_0def6d22159218f2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Vaveda Games продолжает операционную деятельность на 2026-07-15: официальный сайт предлагает игры, а независимая витрина фиксирует обновление игры в июле 2026 года.",
+      "status": "verified",
+      "subject_id": "company_c34ceae03a9a5539",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Today, we continue our work on world-class mobile products, developing new and ambitious games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d5256c1e73863a76",
+          "source_type": "official_website",
+          "title": "Fabros.by",
+          "url": "https://fabros.by/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Fabros lists 61 employees and describes ongoing development and promotion of mobile games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_37bb6313336d1188",
+          "source_type": "professional_profile",
+          "title": "Fabros | LinkedIn",
+          "url": "https://by.linkedin.com/company/fabros-llc"
+        }
+      ],
+      "id": "claim_15147a8d52c7fd05",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Fabros заявляет о продолжающейся разработке мобильных продуктов, но на 2026-07-15 свежая независимая надёжная проверка статуса отсутствует.",
+      "status": "pending",
+      "subject_id": "company_7163b3a573fcf060",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Около 45 в минском офисе. Сейчас хотим увеличить минскую команду.",
+          "is_primary": true,
+          "published_at": "2021-04-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71a0df46a198b62a",
+          "source_type": "founder_interview",
+          "title": "Интервью с CEO Neskin Games",
+          "url": "https://devby.io/news/neskin-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Neskin Games, a game development studio based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2020-10-12T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2450b2ac475d40f0",
+          "source_type": "industry_media",
+          "title": "Aristocrat Digital invests in Neskin Games",
+          "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+        }
+      ],
+      "id": "claim_15bfe5d92a5615a2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Neskin Games работала как игровая студия в Минске и была резидентом белорусского ПВТ.",
+      "status": "verified",
+      "subject_id": "company_8e99d63261b891b3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Today we are a mobile strategy, design, and app development company fully devoted to creating custom software.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3456e0c5fd94584c",
+          "source_type": "official_website",
+          "title": "neoviso - Mobile and Web Development Company",
+          "url": "https://neoviso.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "neoviso: Бешенковичи, Сейсмотехника AR, Могилевэнерго AR, МАЗ 80, Зенит AR.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_90c090f992055678",
+          "source_type": "official_store",
+          "title": "Android Apps by neoviso on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en&id=neoviso"
+        }
+      ],
+      "id": "claim_2f712ef2143650a5",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "На 2026-07-15 сайт и профиль Google Play neoviso доступны, но свежая независимо датированная операционная активность не подтверждена; статус остаётся неизвестным.",
+      "status": "pending",
+      "subject_id": "company_dab25fd6052661e5",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games is based in Minsk (Belarus), and was founded in 2020.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7171e1843df5df97",
+          "source_type": "industry_media",
+          "title": "Mobile Games Growing Companies - December 2025",
+          "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Guli Games was founded in 2020 and is based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ede4779182731f28",
+          "source_type": "industry_database",
+          "title": "Guli Games - CB Insights",
+          "url": "https://www.cbinsights.com/company/guli-games"
+        }
+      ],
+      "id": "claim_38dafeddecd69e7a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Два отраслевых источника относят основанную в 2020 году Guli Games к Минску, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_6b4b3cb684ff51df",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Game Development & Co-Dev Studio, specializing in Engineering, Tech Art pipelines, and Porting for UE5 and Unity.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cfbe3d1af0181f1d",
+          "source_type": "official_website",
+          "title": "StoryMode - Game Development & Co-Dev Studio",
+          "url": "https://www.storymode.pro/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Storymode LLC is credited on Crime Boss: Rockay City.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7a5a7ab4ebfaea73",
+          "source_type": "industry_database",
+          "title": "Storymode LLC - MobyGames",
+          "url": "https://www.mobygames.com/company/53772/storymode-llc"
+        }
+      ],
+      "id": "claim_40d31dbee0ed187f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "StoryMode оказывает услуги разработки и совместной разработки игр и имеет отдельный игровой кредит.",
+      "status": "verified",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Time to expand the business. Posted by halfbusstudio on 3 February 2019.",
+          "is_primary": true,
+          "published_at": "2019-02-03T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7dca3b469efe7b32",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer Halfbus; Last Record Update 10 July 2026; Store Asset Modification Time 2 November 2019.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7cc72e8282116101",
+          "source_type": "industry_database",
+          "title": "Basement - SteamDB",
+          "url": "https://steamdb.info/app/340150"
+        }
+      ],
+      "id": "claim_4e9bdec903d496d7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Статус Halfbus на 2026-07-15 неизвестен: официальный блог не обновлялся после 2019 года, а свежая запись SteamDB не доказывает деятельность студии.",
+      "status": "pending",
+      "subject_id": "company_26b9b5fae82f1e9f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Última actualización 21 oct 2025; desarrollador: DELTAMEDIA, CHASTNOE PREDPRIYATIE.",
+          "is_primary": true,
+          "published_at": "2025-10-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_cdc7839e76634557",
+          "source_type": "official_store",
+          "title": "Cooking Stars: Restaurant Game - Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=es&id=com.aliasworlds.cookingstars"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Version 2025.5.6198; mise à jour 22 oct. 2025; développeur DELTAMEDIA, CHASTNOE PREDPRIYATIE.",
+          "is_primary": false,
+          "published_at": "2025-10-22T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_0d6d7c571d555c4a",
+          "source_type": "industry_database",
+          "title": "Cooking Stars: Restaurant Game APK - APKCombo",
+          "url": "https://apkcombo.com/fr/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+        }
+      ],
+      "id": "claim_54c673d49dbe37fd",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "На 2026-07-15 публичные витрины Aliasworlds сохраняются, но последняя независимо датированная версия относится к октябрю 2025 года; текущий статус не подтверждён.",
+      "status": "pending",
+      "subject_id": "company_d0006518c2df50a9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "They founded the studio in Belarus but were forced to relocate to Poland.",
+          "is_primary": true,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_5827a298f4cea337",
+          "source_type": "founder_interview",
+          "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Студию основали еще в Беларуси, но были вынуждены перебраться в Польшу.",
+          "is_primary": false,
+          "published_at": "2025-11-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4866765e3d1f583c",
+          "source_type": "industry_media",
+          "title": "Беларусы открыли во Вроцлаве студию «казуалок»",
+          "url": "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave"
+        }
+      ],
+      "id": "claim_60bfa7b1467b61f4",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Flying Whale Games была основана в Беларуси, после чего переехала в Польшу.",
+      "status": "verified",
+      "subject_id": "company_012cac6c8ba46e84",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wind of Chaos is an action RPG developed by Belarus-based AltWolf Software.",
+          "is_primary": true,
+          "published_at": "2023-08-24T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3526d5a24c86acb3",
+          "source_type": "official_website",
+          "title": "Wemade onboards Global Game Developers",
+          "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Defence Effect для iOS и Android — жирный пункт в портфолио многоопытной AltWolf.",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_9551609c69210752",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "AltWolf Software была игровой студией, базировавшейся в Беларуси.",
+      "status": "pending",
+      "subject_id": "company_ea8b127c08c94af6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Founded in 2018 in Minsk, the company is a resident of the Belarusian Hi-Tech Park.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d5256c1e73863a76",
+          "source_type": "official_website",
+          "title": "Fabros.by",
+          "url": "https://fabros.by/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Fabros; Computer Games; Headquarters Minsk; Development and promotion of mobile games.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_37bb6313336d1188",
+          "source_type": "professional_profile",
+          "title": "Fabros | LinkedIn",
+          "url": "https://by.linkedin.com/company/fabros-llc"
+        }
+      ],
+      "id": "claim_96241be9e0f5bb39",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Fabros заявляет, что была основана в Минске и является резидентом ПВТ; LinkedIn также указывает штаб-квартиру в Минске, но независимой надёжной пары нет.",
+      "status": "pending",
+      "subject_id": "company_7163b3a573fcf060",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Neskin Games CY LTD is a developer of mobile games. We publish our games via Apple App Store and Google Play Store.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2a0ba745d6227b0e",
+          "source_type": "official_website",
+          "title": "Privacy Policy | Neskin Games",
+          "url": "https://www.neskin.games/privacy-policy"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Neskin Games is developing mobile free-to-play games for iOS and Android platforms.",
+          "is_primary": false,
+          "published_at": "2020-10-12T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2450b2ac475d40f0",
+          "source_type": "industry_media",
+          "title": "Aristocrat Digital invests in Neskin Games",
+          "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+        }
+      ],
+      "id": "claim_9c9d399387350adc",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Neskin Games разрабатывает и выпускает мобильные игры.",
+      "status": "verified",
+      "subject_id": "company_8e99d63261b891b3",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Storymode – компания, занимающаяся разработкой и портированием игр; ассоциированное юридическое лицо ООО СториМод.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_5e9ea106f67f4579",
+          "source_type": "industry_database",
+          "title": "Storymode в Минске - dev.by",
+          "url": "https://companies.devby.io/storymode"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Storymode.pro is a game development studio based in Belarus, Minsk; headquarters listed in Warsaw, with Minsk as another location.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_605f016965043237",
+          "source_type": "industry_database",
+          "title": "StoryMode Reviews and Clients | DesignRush",
+          "url": "https://www.designrush.com/agency/profile/storymode"
+        }
+      ],
+      "id": "claim_9fee5205bb123500",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Каталоги связывают StoryMode с игровой студией, основанной и работавшей в Минске; нынешняя штаб-квартира указана в Варшаве.",
+      "status": "pending",
+      "subject_id": "company_2cc7271adc45a174",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We developed three popular games: God of Light, Fold the World, and Last Outlander.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_39884a2daf5bed88",
+          "source_type": "official_website",
+          "title": "EON games",
+          "url": "https://eon-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Eon Games is credited on God of Light and God of Light: Remastered.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_810d788af7ec3403",
+          "source_type": "industry_database",
+          "title": "Eon Games - MobyGames",
+          "url": "https://www.mobygames.com/company/21235/eon-games"
+        }
+      ],
+      "id": "claim_a1bb59439ec33c84",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Eon Games разрабатывала видеоигры, включая God of Light, Fold the World и Last Outlander.",
+      "status": "verified",
+      "subject_id": "company_cd0abeb430a4bcf4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "開発チームはロシアにあります。メンバーのほとんどはモスクワとゼレノグラードに住んでいます。",
+          "is_primary": true,
+          "published_at": "2022-02-19T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a8a87629b457bfb5",
+          "source_type": "founder_interview",
+          "title": "Diplomacy is Not an Option — developer interview",
+          "url": "https://www.gamespark.jp/article/2022/02/19/116155.html?from=image-page-title"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "LLC Aul Games. Address: office 110, bldg. 77, str. Kievskaya, Bishkek, Kyrgyzstan, ZIP 720040.",
+          "is_primary": true,
+          "published_at": "2025-04-21T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_cd8fd72209f05ccd",
+          "source_type": "government_registry",
+          "title": "Door 407 EULA",
+          "url": "https://www.door407.com/eula"
+        }
+      ],
+      "id": "claim_b626b89b07fa50e9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Квалифицирующая связь Door 407 с Беларусью не подтверждена; найденные прямые источники относят команду к России, а текущее юрлицо — к Кыргызстану.",
+      "status": "pending",
+      "subject_id": "company_1bb6152426e21ca7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Fabros is a tech company that develops and promotes mobile games for Android and iOS devices.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_d5256c1e73863a76",
+          "source_type": "official_website",
+          "title": "Fabros.by",
+          "url": "https://fabros.by/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "fabros: Experience the joy of playing! Developer profile on Google Play.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_bd87038773e785b0",
+          "source_type": "official_store",
+          "title": "Android Apps by fabros on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=8125340861419401744"
+        }
+      ],
+      "id": "claim_ba806c4e3e7dc7d9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Fabros разрабатывает и продвигает мобильные игры для Android и iOS, но независимая надёжная вторичная верификация не найдена.",
+      "status": "pending",
+      "subject_id": "company_7163b3a573fcf060",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-based",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "AltWolf; Minsk; company size 11-50 employees.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_4f38ab231aa17da2",
+          "source_type": "professional_profile",
+          "title": "AltWolf | LinkedIn",
+          "url": "https://by.linkedin.com/company/altwolf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wemade has signed onboarding contracts with global game developers, including AltWolf Software.",
+          "is_primary": true,
+          "published_at": "2023-08-24T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3526d5a24c86acb3",
+          "source_type": "official_website",
+          "title": "Wemade onboards Global Game Developers",
+          "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+        }
+      ],
+      "id": "claim_c2fbbedabf47e750",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Статус Altwolf на 2026-07-15 остаётся неизвестным: профессиональный профиль существует, но свежая независимо датированная операционная активность не найдена.",
+      "status": "pending",
+      "subject_id": "company_ea8b127c08c94af6",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "In 2005, while studying computer science in Belarus, Igor created what would be known as Pozirk Games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4512be5933a3e8da",
+          "source_type": "founder_interview",
+          "title": "Pozirk Games Inc. | Google for Publishers",
+          "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "В Горках — единственный штатный сотрудник Pozirk Games Игорь Лукьянов.",
+          "is_primary": false,
+          "published_at": "2014-09-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3da5aa84ffafb631",
+          "source_type": "industry_media",
+          "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+          "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+        }
+      ],
+      "id": "claim_d11f7a2772342acf",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Игорь Лукьянов создал Pozirk Games во время учёбы в Беларуси; студия исторически работала из Горок.",
+      "status": "verified",
+      "subject_id": "company_bb3cbc2955dfa176",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We are currently working on a new casual mobile game.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_39884a2daf5bed88",
+          "source_type": "official_website",
+          "title": "EON games",
+          "url": "https://eon-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Eon Games: Game Development company.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_4a15d27326c75acc",
+          "source_type": "professional_profile",
+          "title": "Eon Games | LinkedIn",
+          "url": "https://tr.linkedin.com/company/eon-games"
+        }
+      ],
+      "id": "claim_d1abc02af986f402",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eon Games заявляет о работе над новой мобильной игрой, но на 2026-07-15 это не подтверждено свежим независимым надёжным источником; статус неизвестен.",
+      "status": "pending",
+      "subject_id": "company_cd0abeb430a4bcf4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Saber Interactive is a global company with studios in the United States, Spain, Hungary, Argentina, Serbia, Armenia, Canada, England, and Belarus.",
+          "is_primary": true,
+          "published_at": "2024-05-29T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3d7b6185fd4eaf61",
+          "source_type": "official_website",
+          "title": "Saber Interactive Privacy Policy",
+          "url": "https://saber.games/privacy-policy-new"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Known current subsidiaries: Saber Interactive Belarus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_70e9c3e830580448",
+          "source_type": "industry_database",
+          "title": "Saber Interactive, Inc. - MobyGames",
+          "url": "https://www.mobygames.com/company/3918/saber-interactive-inc"
+        }
+      ],
+      "id": "claim_dd37c611a06434cf",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "На 2026-07-15 Saber указывает студии в Беларуси, а MobyGames относит Saber Interactive Belarus к текущим дочерним студиям группы.",
+      "status": "verified",
+      "subject_id": "company_c04d863e3c437bbd",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Второй год подряд DevGAMM Minsk приносит призы студии Eon Games, обосновавшейся в белорусской столице.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e7963cb328f901a4",
+          "source_type": "industry_media",
+          "title": "DevGAMM Minsk Awards выбрали лучшие игры",
+          "url": "https://devby.io/news/devgamm-minsk-vybrali-luchshie-igry-i-samyh-yarkih-person-goda"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Eon Games is a Russian game development studio.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_810d788af7ec3403",
+          "source_type": "industry_database",
+          "title": "Eon Games - MobyGames",
+          "url": "https://www.mobygames.com/company/21235/eon-games"
+        }
+      ],
+      "id": "claim_decf61a1505da33d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Связь Eon Games с Беларусью спорна: dev.by относит студию к Минску, тогда как MobyGames описывает её как российскую.",
+      "status": "pending",
+      "subject_id": "company_cd0abeb430a4bcf4",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer: Flying Cafe for Semianimals; Publisher: Flying Cafe for Semianimals.",
+          "is_primary": true,
+          "published_at": "2015-07-24T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_9dc740a1e1661796",
+          "source_type": "official_store",
+          "title": "Cradle on Steam",
+          "url": "https://store.steampowered.com/app/361550/Cradle"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Cradleを2015年7月24日にSteamでリリースするとアナウンスした。",
+          "is_primary": false,
+          "published_at": "2015-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9256bac14f44058a",
+          "source_type": "industry_media",
+          "title": "Flying Cafe For Semianimals - 4Gamer",
+          "url": "https://www.4gamer.net/developer/019/D01918"
+        }
+      ],
+      "id": "claim_f291962a09c37686",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Статус Flying Cafe for Semianimals на 2026-07-15 неизвестен: найденные прямые сведения о релизе Cradle датированы 2015 годом.",
+      "status": "pending",
+      "subject_id": "company_97b244b8090083ea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Saber Interactive is an independent developer and publisher with internal developers across studios including Minsk in Belarus.",
+          "is_primary": true,
+          "published_at": "2020-02-19T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b28cbeabaed20958",
+          "source_type": "official_website",
+          "title": "Embracer Group acquires Saber Interactive",
+          "url": "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Saber Interactive Belarus, AKA Saber Minsk, is credited on Phoenix Point: Behemoth Edition.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_0a9df95342a7b6ae",
+          "source_type": "industry_database",
+          "title": "Saber Interactive Belarus - MobyGames",
+          "url": "https://www.mobygames.com/company/47795/saber-interactive-belarus"
+        }
+      ],
+      "id": "claim_f7d0f5826520007a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": "2026-07-15T22:29:54Z",
+      "reviewed_by": "independent-evidence-reviewer-02",
+      "statement": "Saber Interactive Belarus является игровой студией и имеет отдельный подтверждённый кредит дополнительной разработки.",
+      "status": "verified",
+      "subject_id": "company_c04d863e3c437bbd",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Flying Cafe For Semianimals is an indie game development studio, located in Kyiv, Ukraine.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "supplementary",
+          "source_id": "source_10cf2f59d26b21f8",
+          "source_type": "professional_profile",
+          "title": "Flying Cafe For Semianimals | LinkedIn",
+          "url": "https://www.linkedin.com/company/flying-cafe-for-semianimals"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "ウクライナのデベロッパ，Flying Cafe For Semianimals",
+          "is_primary": false,
+          "published_at": "2015-07-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_9256bac14f44058a",
+          "source_type": "industry_media",
+          "title": "Flying Cafe For Semianimals - 4Gamer",
+          "url": "https://www.4gamer.net/developer/019/D01918"
+        }
+      ],
+      "id": "claim_fd9c34401782e097",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Связь Flying Cafe for Semianimals с Беларусью не подтверждена; публичные профессиональные источники относят студию к Киеву и Украине.",
+      "status": "pending",
+      "subject_id": "company_97b244b8090083ea",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Flying Whale Games sp. z o.o."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_60bfa7b1467b61f4"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_012cac6c8ba46e84",
+      "name": "Flying Whale Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://flyingwhalegames.com/"
+    },
+    {
+      "aliases": [
+        "Door407"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_b626b89b07fa50e9"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_1bb6152426e21ca7",
+      "name": "Door 407",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.door407.com/"
+    },
+    {
+      "aliases": [
+        "HalfBus Studio"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_4e9bdec903d496d7"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_26b9b5fae82f1e9f",
+      "name": "Halfbus",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://halfbus.co/presskit"
+    },
+    {
+      "aliases": [
+        "Storymode",
+        "Storymode LLC",
+        "MINDATEQ sp. z o.o."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_9fee5205bb123500",
+        "claim_40d31dbee0ed187f"
+      ],
+      "closed_at": null,
+      "company_type": "co_development",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2cc7271adc45a174",
+      "name": "StoryMode",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.storymode.pro/"
+    },
+    {
+      "aliases": [
+        "Guli Games Ltd"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_38dafeddecd69e7a"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_6b4b3cb684ff51df",
+      "name": "Guli Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.guli-games.com/"
+    },
+    {
+      "aliases": [
+        "Fabros.by"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_96241be9e0f5bb39",
+        "claim_ba806c4e3e7dc7d9",
+        "claim_15147a8d52c7fd05"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_7163b3a573fcf060",
+      "name": "Fabros",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://fabros.by/en"
+    },
+    {
+      "aliases": [
+        "NeskinSoft",
+        "Neskin Games CY LTD"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_15bfe5d92a5615a2",
+        "claim_9c9d399387350adc"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_8e99d63261b891b3",
+      "name": "Neskin Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.neskin.games/"
+    },
+    {
+      "aliases": [
+        "Flying Cafe For Semianimals"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_fd9c34401782e097",
+        "claim_f291962a09c37686"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_97b244b8090083ea",
+      "name": "Flying Cafe for Semianimals",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": null
+    },
+    {
+      "aliases": [
+        "Pozirk Games Inc."
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_d11f7a2772342acf"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_bb3cbc2955dfa176",
+      "name": "Pozirk Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.pozirk.com/"
+    },
+    {
+      "aliases": [
+        "Saber Interactive Minsk",
+        "Saber Minsk"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_f7d0f5826520007a",
+        "claim_dd37c611a06434cf"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c04d863e3c437bbd",
+      "name": "Saber Interactive Belarus",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://saber.games/"
+    },
+    {
+      "aliases": [
+        "Vaveda Games LLC",
+        "ООО Ваведа Геймс"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_0def6d22159218f2"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c34ceae03a9a5539",
+      "name": "Vaveda Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://vaveda.games/"
+    },
+    {
+      "aliases": [
+        "EON games"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_decf61a1505da33d",
+        "claim_a1bb59439ec33c84",
+        "claim_d1abc02af986f402"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_cd0abeb430a4bcf4",
+      "name": "Eon Games",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://eon-games.com/"
+    },
+    {
+      "aliases": [
+        "AliasWorlds",
+        "Aliasworlds Entertainment",
+        "Deltamedia"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_54c673d49dbe37fd"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_d0006518c2df50a9",
+      "name": "Aliasworlds",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.aliasworlds.com/"
+    },
+    {
+      "aliases": [
+        "OOO Envision",
+        "ООО Энвижен"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_2f712ef2143650a5"
+      ],
+      "closed_at": null,
+      "company_type": "other",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_dab25fd6052661e5",
+      "name": "neoviso",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://neoviso.com/"
+    },
+    {
+      "aliases": [
+        "AltWolf",
+        "Altwolf Software LLC"
+      ],
+      "by_connection": "BY-based",
+      "claim_ids": [
+        "claim_9551609c69210752",
+        "claim_c2fbbedabf47e750"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ea8b127c08c94af6",
+      "name": "Altwolf",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": null
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0a9df95342a7b6ae",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Saber Interactive Belarus - MobyGames",
+      "url": "https://www.mobygames.com/company/47795/saber-interactive-belarus"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_0d6d7c571d555c4a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-10-22T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Cooking Stars: Restaurant Game APK - APKCombo",
+      "url": "https://apkcombo.com/fr/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_10cf2f59d26b21f8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Flying Cafe For Semianimals | LinkedIn",
+      "url": "https://www.linkedin.com/company/flying-cafe-for-semianimals"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2450b2ac475d40f0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-10-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Aristocrat Digital invests in Neskin Games",
+      "url": "https://www.sorainen.com/deals/aristocrat-digital-invests-in-neskin-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2a0ba745d6227b0e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Privacy Policy | Neskin Games",
+      "url": "https://www.neskin.games/privacy-policy"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3456e0c5fd94584c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "neoviso - Mobile and Web Development Company",
+      "url": "https://neoviso.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3526d5a24c86acb3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-08-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wemade onboards Global Game Developers",
+      "url": "https://www.newswire.ca/news-releases/wemade-onboards-global-game-developers-from-poland-belarus-hong-kong-amp-south-korea-804534706.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_37bb6313336d1188",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Fabros | LinkedIn",
+      "url": "https://by.linkedin.com/company/fabros-llc"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_39884a2daf5bed88",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "EON games",
+      "url": "https://eon-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3d7b6185fd4eaf61",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-05-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Saber Interactive Privacy Policy",
+      "url": "https://saber.games/privacy-policy-new"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3da5aa84ffafb631",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-09-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Казуалки» по-белорусски. Не «Танками» едиными",
+      "url": "https://devby.io/news/kazualki-po-belorusski-ne-tankami-edinymi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4512be5933a3e8da",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Pozirk Games Inc. | Google for Publishers",
+      "url": "https://www.google.com/ads/publisher/stories/pozirk_games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4866765e3d1f583c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Беларусы открыли во Вроцлаве студию «казуалок»",
+      "url": "https://mostmedia.io/2025/11/13/studija-kazualok-vo-vroclave"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4a15d27326c75acc",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Eon Games | LinkedIn",
+      "url": "https://tr.linkedin.com/company/eon-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4f38ab231aa17da2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "AltWolf | LinkedIn",
+      "url": "https://by.linkedin.com/company/altwolf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5827a298f4cea337",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+      "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5e9ea106f67f4579",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "Storymode в Минске - dev.by",
+      "url": "https://companies.devby.io/storymode"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_605f016965043237",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "industry_database",
+      "title": "StoryMode Reviews and Clients | DesignRush",
+      "url": "https://www.designrush.com/agency/profile/storymode"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_70e9c3e830580448",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Saber Interactive, Inc. - MobyGames",
+      "url": "https://www.mobygames.com/company/3918/saber-interactive-inc"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7171e1843df5df97",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mobile Games Growing Companies - December 2025",
+      "url": "https://www.neonriver.com/wp-content/uploads/2025/12/Mobile-Games-Growing-Companies-Dec-2025-.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71a0df46a198b62a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-04-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Интервью с CEO Neskin Games",
+      "url": "https://devby.io/news/neskin-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7a5a7ab4ebfaea73",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Storymode LLC - MobyGames",
+      "url": "https://www.mobygames.com/company/53772/storymode-llc"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7cc72e8282116101",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Basement - SteamDB",
+      "url": "https://steamdb.info/app/340150"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7dca3b469efe7b32",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-03T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Halfbus",
+      "url": "https://halfbus.co/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_810d788af7ec3403",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Eon Games - MobyGames",
+      "url": "https://www.mobygames.com/company/21235/eon-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_90c090f992055678",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by neoviso on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en&id=neoviso"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9180f5127d63bb64",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Pinball - Smash Arcade - TapTap",
+      "url": "https://www.taptap.io/id/app/217319/review"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9256bac14f44058a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Flying Cafe For Semianimals - 4Gamer",
+      "url": "https://www.4gamer.net/developer/019/D01918"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_96e3a9302e39b025",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Vaveda Games",
+      "url": "https://vaveda.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9dc740a1e1661796",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-07-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Cradle on Steam",
+      "url": "https://store.steampowered.com/app/361550/Cradle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a8a87629b457bfb5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-02-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Diplomacy is Not an Option — developer interview",
+      "url": "https://www.gamespark.jp/article/2022/02/19/116155.html?from=image-page-title"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b28cbeabaed20958",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-02-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Embracer Group acquires Saber Interactive",
+      "url": "https://embracer.com/releases/embracer-group-acquires-saber-interactive-initial-consideration-usd-150-million"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bd87038773e785b0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by fabros on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=8125340861419401744"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cd8fd72209f05ccd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-04-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "Door 407 EULA",
+      "url": "https://www.door407.com/eula"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cdc7839e76634557",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-10-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Cooking Stars: Restaurant Game - Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=es&id=com.aliasworlds.cookingstars"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cfbe3d1af0181f1d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "StoryMode - Game Development & Co-Dev Studio",
+      "url": "https://www.storymode.pro/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d5256c1e73863a76",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Fabros.by",
+      "url": "https://fabros.by/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e7963cb328f901a4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "DevGAMM Minsk Awards выбрали лучшие игры",
+      "url": "https://devby.io/news/devgamm-minsk-vybrali-luchshie-igry-i-samyh-yarkih-person-goda"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ede4779182731f28",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Guli Games - CB Insights",
+      "url": "https://www.cbinsights.com/company/guli-games"
+    }
+  ]
+}

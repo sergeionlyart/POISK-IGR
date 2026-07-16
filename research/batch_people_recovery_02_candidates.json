@@ -1,0 +1,98 @@
+{
+  "batch_id": "batch_people_recovery_02",
+  "accessed_at": "2026-07-16T02:54:00Z",
+  "scope": "Minimal replacement evidence for one rejected Belarus-connection claim.",
+  "methodology": {
+    "identity_rule": "Reuse the exact independently approved identity claim from batch_people_11.",
+    "belarus_rule": "Assert only documented professional activity in Minsk, not origin or citizenship.",
+    "privacy_rule": "Use public interviews and event listings; collect no personal contact data."
+  },
+  "candidates": [
+    {
+      "canonical_name": "Alexander Danilov",
+      "name_variants": [
+        "Aleksander Danilov",
+        "Александр Данилов"
+      ],
+      "public_role": "Former art director at Playgendary",
+      "overall_confidence": "A",
+      "connection_level": "strong_connection",
+      "company_relations": [
+        {
+          "company": "Playgendary",
+          "role": "art director",
+          "period": "documented in 2018–2021",
+          "claim_ids": [
+            "alexander-danilov-role-11"
+          ]
+        }
+      ],
+      "game_relations": [],
+      "claims": [
+        {
+          "claim_id": "alexander-danilov-role-11",
+          "predicate": "professional_role",
+          "statement": "Alexander Danilov served as Playgendary's art director.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://render.ru/ru/articles/post/16321",
+              "title": "Интервью с представителем Playgendary - Александром Даниловым",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-16T02:54:00Z",
+              "excerpt": "В Playgendary пришел три года назад сразу на роль арт-директора — строить и растить команду"
+            },
+            {
+              "exact_url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html",
+              "title": "Playgendary: a story about UI design as a game design tool",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2019-04-17T00:00:00Z",
+              "accessed_at": "2026-07-16T02:54:00Z",
+              "excerpt": "Art Director of Playgendary Alexander Danilov shared ... the features of UI development for mobile games"
+            }
+          ]
+        },
+        {
+          "claim_id": "alexander-danilov-belarus-connection-recovery-02",
+          "predicate": "belarus_connection",
+          "statement": "Alexander Danilov had documented game-industry professional activity in Minsk.",
+          "confidence": "A",
+          "evidence": [
+            {
+              "exact_url": "https://render.ru/ru/articles/post/16321",
+              "title": "Интервью с представителем Playgendary - Александром Даниловым",
+              "source_type": "independent_media_interview",
+              "reliability_candidate": "primary_interview",
+              "publication_date": null,
+              "accessed_at": "2026-07-16T02:54:00Z",
+              "excerpt": "Удалось поработать в Минске, Москве и Хельсинки"
+            },
+            {
+              "exact_url": "https://events.devby.io/vstrecha-2d-hudozhnik-v-mobilnom-geymdeve-ot-ctazhera-do-art-direktora",
+              "title": "Встреча «2D-художник в мобильном геймдеве»",
+              "source_type": "independent_industry_media",
+              "reliability_candidate": "reliable_secondary",
+              "publication_date": "2018-10-23T00:00:00Z",
+              "accessed_at": "2026-07-16T02:54:00Z",
+              "excerpt": "Минск ... Спикер: Александр Данилов, арт-директор Playgendary"
+            }
+          ]
+        }
+      ],
+      "public_professional_profiles": [
+        {
+          "url": "https://render.ru/ru/articles/post/16321",
+          "type": "public_professional_interview",
+          "note": "Open professional interview; no personal contact data extracted."
+        }
+      ],
+      "verification_gaps": [
+        "Belarusian origin is not asserted; only professional activity in Minsk is verified.",
+        "No current Playgendary role or residence is asserted."
+      ]
+    }
+  ]
+}

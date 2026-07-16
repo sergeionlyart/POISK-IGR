@@ -1,0 +1,2337 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former art director at Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Удалось поработать в Минске ... Большая часть команды художников работает в нашем Минском офисе",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Арт-директор студии Playgendary Александр Данилов ... Компания помогает с переездом в Минск, активно расширяется",
+          "is_primary": false,
+          "published_at": "2018-12-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a04f01c66f0a34e4",
+          "source_type": "industry_media",
+          "title": "Как создать визуальный стиль игры, а потом перенести его на франшизу",
+          "url": "https://dtf.ru/promo/34854-making-visual-style"
+        }
+      ],
+      "id": "alexander-danilov-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Danilov directly documented game-industry work in Minsk while serving as Playgendary's art director.",
+      "status": "pending",
+      "subject_id": "person_eed58865377966a3",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former art director at Playgendary",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В Playgendary пришел три года назад сразу на роль арт-директора — строить и растить команду",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Art Director of Playgendary Alexander Danilov shared ... the features of UI development for mobile games",
+          "is_primary": false,
+          "published_at": "2019-04-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c61710c7dd1efb40",
+          "source_type": "industry_media",
+          "title": "Playgendary: a story about UI design as a game design tool",
+          "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+        }
+      ],
+      "id": "alexander-danilov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Danilov served as Playgendary's art director.",
+      "status": "pending",
+      "subject_id": "person_eed58865377966a3",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming World of Tanks executive producer and publishing director",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Специальный корреспондент «Ленты.ру» съездил на танковую битву в Минск ... рассказывали исполнительный продюсер ... Антон Панков",
+          "is_primary": true,
+          "published_at": "2014-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_d3ff93e7a0621c27",
+          "source_type": "founder_interview",
+          "title": "К танкам 10 уровня стремятся все игроки",
+          "url": "https://lenta.ru/articles/2014/08/06/wot"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "3DJuegos pudo hablar con algunos de sus desarrolladores en nuestra reciente visita a Minsk ... aseguró Anton Pankov",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "anton-pankov-belarus-activity-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Pankov carried out documented World of Tanks professional interview activity in Minsk in both 2014 and 2018.",
+      "status": "pending",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Former Wargaming World of Tanks executive producer and publishing director",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "О танковом киберспорте «Ленте.ру» рассказывали исполнительный продюсер всего танкового направления Wargaming Антон Панков",
+          "is_primary": true,
+          "published_at": "2014-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_d3ff93e7a0621c27",
+          "source_type": "founder_interview",
+          "title": "К танкам 10 уровня стремятся все игроки",
+          "url": "https://lenta.ru/articles/2014/08/06/wot"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "anton-pankov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Anton Pankov held World of Tanks production and publishing leadership roles at Wargaming.",
+      "status": "pending",
+      "subject_id": "person_9e2ff63b8b3e132a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games creative producer and 2D artist",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Над игрой работают четыре белоруса из студии Qualestory Games ... Богдан — творческий продюсер",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов ... приступили к разработке",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "bogdan-ipatov-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ipatov was identified among four Belarusian Qualestory Games developers working on Tales of Meadows from 2023.",
+      "status": "pending",
+      "subject_id": "person_a1b4d4e0693529d7",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games creative producer and 2D artist",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Богдан — творческий продюсер и 2d-Арт",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "bogdan-ipatov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Bogdan Ipatov worked on Tales of Meadows for Qualestory Games as creative producer and 2D artist.",
+      "status": "pending",
+      "subject_id": "person_a1b4d4e0693529d7",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "World of Tanks rendering team lead at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Bronislav Sviglo, Wargaming Rendering Team Lead, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "direkt mit dem Projekt betrauten Entwickler Bronislav Sviglo ... Render Team Lead",
+          "is_primary": false,
+          "published_at": "2019-10-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c0505472bfb8190",
+          "source_type": "industry_media",
+          "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+          "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+        }
+      ],
+      "id": "bronislav-sviglo-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sviglo's authored GDC presentation identifies his World of Tanks rendering-team leadership work in Minsk.",
+      "status": "pending",
+      "subject_id": "person_6ca2630921aef42d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "World of Tanks rendering team lead at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Bronislav Sviglo, Wargaming Rendering Team Lead, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wir haben mit Render Team Lead Bronislav Sviglo ... gesprochen",
+          "is_primary": false,
+          "published_at": "2019-10-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c0505472bfb8190",
+          "source_type": "industry_media",
+          "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+          "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+        }
+      ],
+      "id": "bronislav-sviglo-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Bronislav Sviglo served as Wargaming's World of Tanks rendering team lead.",
+      "status": "pending",
+      "subject_id": "person_6ca2630921aef42d",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Playgendary",
+        "origin_claim_id": "alexander-danilov-role-11",
+        "period": "documented in 2018–2021",
+        "raw_confidence": "A",
+        "role": "art director"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В Playgendary пришел три года назад сразу на роль арт-директора — строить и растить команду",
+          "is_primary": true,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "founder_interview",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Art Director of Playgendary Alexander Danilov shared ... the features of UI development for mobile games",
+          "is_primary": false,
+          "published_at": "2019-04-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c61710c7dd1efb40",
+          "source_type": "industry_media",
+          "title": "Playgendary: a story about UI design as a game design tool",
+          "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+        }
+      ],
+      "id": "claim_14a7c9b01931f53a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Alexander Danilov served as Playgendary's art director.",
+      "status": "verified",
+      "subject_id": "relation_3a59df00e204388b",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Qualestory Games",
+        "origin_claim_id": "bogdan-ipatov-role-11",
+        "period": "documented in 2023–2024",
+        "raw_confidence": "A",
+        "role": "creative producer and 2D artist"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Богдан — творческий продюсер и 2d-Арт",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "claim_1518ef41fa14bb60",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Bogdan Ipatov worked on Tales of Meadows for Qualestory Games as creative producer and 2D artist.",
+      "status": "verified",
+      "subject_id": "relation_76174337cce2c477",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Qualestory Games",
+        "origin_claim_id": "uladzislau-tsinavets-role-11",
+        "period": "documented since 2023",
+        "raw_confidence": "A",
+        "role": "programmer and Belarusian-localization contributor"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Влад: Я занимаюсь кодом вместе с Давидом ... меня представляют как специалиста по «белорусизации»",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец ... Проектом игры Tales of Meadows занимается студия Qualestory Games",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "claim_1fae334a87da131c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Uladzislau Tsinavets worked on Tales of Meadows for Qualestory Games as a programmer and Belarusian-localization contributor.",
+      "status": "verified",
+      "subject_id": "relation_74e8a38a43647e56",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Aterdux Entertainment",
+        "origin_claim_id": "dmitry-goncharov-role-11",
+        "period": "documented during Legends of Eisenwald development",
+        "raw_confidence": "A",
+        "role": "game designer and scenario scripter"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Game desing and scripting Dmitry Goncharov (Adanych)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_87f06231e32a3a8b",
+          "source_type": "official_credits",
+          "title": "Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?l=english"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "we were joined by: Dmitry Goncharov, he used to work as a lead animator for largest Belorussian game development company – Wargaming.net.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "industry_media",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "claim_20a14abc0c15a07a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Dmitry Goncharov handled game design and scripting on Legends of Eisenwald as part of its development team.",
+      "status": "verified",
+      "subject_id": "relation_dc6234eb24ad2e6d",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "anton-pankov-role-11",
+        "period": "documented in 2014–2018",
+        "raw_confidence": "A",
+        "role": "World of Tanks executive producer and publishing director"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "О танковом киберспорте «Ленте.ру» рассказывали исполнительный продюсер всего танкового направления Wargaming Антон Панков",
+          "is_primary": true,
+          "published_at": "2014-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_d3ff93e7a0621c27",
+          "source_type": "founder_interview",
+          "title": "К танкам 10 уровня стремятся все игроки",
+          "url": "https://lenta.ru/articles/2014/08/06/wot"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Anton Pankov, director de publicaciones en Wargaming.net",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "claim_211d51006c040c10",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Anton Pankov held World of Tanks production and publishing leadership roles at Wargaming.",
+      "status": "verified",
+      "subject_id": "relation_ceeeaadfab78b7a6",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "SWAG MASHA",
+        "origin_claim_id": "kirill-nadezhdin-role-11",
+        "period": "documented in 2019",
+        "raw_confidence": "A",
+        "role": "co-founder and lead developer"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We caught up with ... co-founders Dmitry Nikiforov and Kirill Nadezhdin",
+          "is_primary": true,
+          "published_at": "2019-08-14T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4102f534bbcc911b",
+          "source_type": "founder_interview",
+          "title": "SWAG MASHA on why it sold to MY.GAMES",
+          "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "producer Dmitry Nikiforov, lead developer Kirill Nadezhdin, and me",
+          "is_primary": false,
+          "published_at": "2019-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c5cf731af6cdaad6",
+          "source_type": "industry_media",
+          "title": "My Games acquires Minsk studio Swag Masha",
+          "url": "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha"
+        }
+      ],
+      "id": "claim_3110f8280cecc4aa",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Kirill Nadezhdin was a co-founder and lead developer of SWAG MASHA.",
+      "status": "verified",
+      "subject_id": "relation_a92927f7f6d5f900",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Weappy",
+        "origin_claim_id": "mahdi-jeddi-role-11",
+        "period": "documented during This Is the Police development in 2016",
+        "raw_confidence": "A",
+        "role": "programmer"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Единственный человек в команде с ощутимым опытом — наш программист Махди Джедди",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде был лишь один опытный человек — программист из Ирана Махди Джедди",
+          "is_primary": false,
+          "published_at": "2023-05-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b81773220e53fa6",
+          "source_type": "industry_media",
+          "title": "This Is the Police – затягивающая, но затянутая",
+          "url": "https://stopgame.ru/blogs/topic/112867/this_is_the_police_zatyagivayuschaya_no_zatyanutaya"
+        }
+      ],
+      "id": "claim_435ed53399d8602b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Mahdi Jeddi was Weappy's programmer on This Is the Police.",
+      "status": "rejected",
+      "subject_id": "relation_1d3972f1f34659c1",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "bronislav-sviglo-role-11",
+        "period": "documented in Minsk in 2018–2020",
+        "raw_confidence": "A",
+        "role": "World of Tanks rendering team lead"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Bronislav Sviglo, Wargaming Rendering Team Lead, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wir haben mit Render Team Lead Bronislav Sviglo ... gesprochen",
+          "is_primary": false,
+          "published_at": "2019-10-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c0505472bfb8190",
+          "source_type": "industry_media",
+          "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+          "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+        }
+      ],
+      "id": "claim_4b8e2eb621a6d7c3",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Bronislav Sviglo served as Wargaming's World of Tanks rendering team lead.",
+      "status": "verified",
+      "subject_id": "relation_64c00014f3de5494",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Qualestory Games",
+        "origin_claim_id": "david-dedovec-role-11",
+        "period": "documented in 2023–2024",
+        "raw_confidence": "A",
+        "role": "game designer, idea author and level designer"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Давид: Я – геймдизайнер проекта, автор идеи и левел-дизайнер. Занимаюсь и кодом",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Автор идеи — студент БНТУ Давид Дедовец ... Проектом игры Tales of Meadows занимается студия Qualestory Games",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "claim_591ee04ba80fb613",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "David Dedovec designed Tales of Meadows, originated its concept, designed levels, and contributed code for Qualestory Games.",
+      "status": "verified",
+      "subject_id": "relation_44f29d70b69f52b1",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "denis-ishmukhametov-role-11",
+        "period": "documented in Minsk in 2018–2020",
+        "raw_confidence": "A",
+        "role": "World of Tanks rendering engineer"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Denis Ishmukhametov, Wargaming Rendering Engineer, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Graphics Engine Developer Denis Ishmukhametov ... direkt mit dem Projekt betrauten Entwickler",
+          "is_primary": false,
+          "published_at": "2019-10-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c0505472bfb8190",
+          "source_type": "industry_media",
+          "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+          "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+        }
+      ],
+      "id": "claim_71cbaebb80b75741",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Denis Ishmukhametov worked as a Wargaming rendering and graphics-engine engineer on World of Tanks.",
+      "status": "verified",
+      "subject_id": "relation_5045e56e9635f1ad",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Qualestory Games",
+        "origin_claim_id": "vyacheslav-sukhovalo-role-11",
+        "period": "documented in 2023–2024",
+        "raw_confidence": "A",
+        "role": "product manager and promotion contributor"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Слава — Product Manager: ведет социальные сети и занимается продвижением проекта",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "claim_bebd6d5a76d601f3",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Vyacheslav Sukhovalo worked on Tales of Meadows as Qualestory Games' product manager and handled social media and promotion.",
+      "status": "verified",
+      "subject_id": "relation_bded09609e7418cb",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Weappy",
+        "origin_claim_id": "vitaly-simonov-role-11",
+        "period": "documented from the Minsk-based 2015 project through a 2024 interview",
+        "raw_confidence": "A",
+        "role": "co-founder, producer, and game designer"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vitaly Simonov Co-founder, Weappy Studio",
+          "is_primary": true,
+          "published_at": "2024-03-07T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f57b6aa31de1c097",
+          "source_type": "founder_interview",
+          "title": "Vitaly Simonov: My advice to beginners? Try taking conventional things and combining them in unconventional ways",
+          "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vitaly Simonov ... Produced By: producer ... Art Department: game designer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e63edc92a0525721",
+          "source_type": "industry_database",
+          "title": "This Is the Police details",
+          "url": "https://www.metacritic.com/game/this-is-the-police/details"
+        }
+      ],
+      "id": "claim_cddb8b5cd4c73eb7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:50:56Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-11c",
+      "statement": "Vitaly Simonov co-founded Weappy and produced and designed This Is the Police.",
+      "status": "verified",
+      "subject_id": "relation_78d30a2fd25f9fcf",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games game designer, idea author and level designer",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Над игрой работают четыре белоруса из студии Qualestory Games ... Давид: Я – геймдизайнер проекта",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Автор идеи — студент БНТУ Давид Дедовец ... они приступили к разработке в марте-апреле 2023 года",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "david-dedovec-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dedovec was documented as a BNTU student while developing Tales of Meadows with the Belarusian Qualestory Games team.",
+      "status": "pending",
+      "subject_id": "person_7b6eaa152d9a4165",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games game designer, idea author and level designer",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Давид: Я – геймдизайнер проекта, автор идеи и левел-дизайнер. Занимаюсь и кодом",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Автор идеи — студент БНТУ Давид Дедовец ... Проектом игры Tales of Meadows занимается студия Qualestory Games",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "david-dedovec-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "David Dedovec designed Tales of Meadows, originated its concept, designed levels, and contributed code for Qualestory Games.",
+      "status": "pending",
+      "subject_id": "person_7b6eaa152d9a4165",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "World of Tanks rendering engineer at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Denis Ishmukhametov, Wargaming Rendering Engineer, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "nuestra reciente visita a Minsk ... Denis Ishmukhametov ... también nos aseguró",
+          "is_primary": false,
+          "published_at": "2018-03-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8bc422303954fe6",
+          "source_type": "industry_media",
+          "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+          "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+        }
+      ],
+      "id": "denis-ishmukhametov-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ishmukhametov carried out documented World of Tanks rendering-engine work in Minsk.",
+      "status": "pending",
+      "subject_id": "person_a4fe712adc85918a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "World of Tanks rendering engineer at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Denis Ishmukhametov, Wargaming Rendering Engineer, World of Tanks, Minsk",
+          "is_primary": true,
+          "published_at": "2020-03-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7bd36aa8366960d0",
+          "source_type": "official_credits",
+          "title": "6 Years of Optimizing World of Tanks",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Graphics Engine Developer Denis Ishmukhametov ... direkt mit dem Projekt betrauten Entwickler",
+          "is_primary": false,
+          "published_at": "2019-10-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5c0505472bfb8190",
+          "source_type": "industry_media",
+          "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+          "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+        }
+      ],
+      "id": "denis-ishmukhametov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Denis Ishmukhametov worked as a Wargaming rendering and graphics-engine engineer on World of Tanks.",
+      "status": "pending",
+      "subject_id": "person_a4fe712adc85918a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Legends of Eisenwald game designer and scenario scripter; former Wargaming lead animator",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "our art director Dmitry Goncharov",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_937fbbfc43b6f50a",
+          "source_type": "official_credits",
+          "title": "Legends of Eisenwald developer diaries",
+          "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We are in Minsk, Belarus. The next project will also have turn based combat but a different system.",
+          "is_primary": true,
+          "published_at": "2017-11-09T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_fbc591100ed11fcc",
+          "source_type": "official_credits",
+          "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Dmitry Goncharov, he used to work as a lead animator for largest Belorussian game development company – Wargaming.net.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "industry_media",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "dmitry-goncharov-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Goncharov worked for Minsk-based Aterdux after serving as a lead animator at Belarusian game developer Wargaming.",
+      "status": "pending",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Legends of Eisenwald game designer and scenario scripter; former Wargaming lead animator",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Game desing and scripting Dmitry Goncharov (Adanych)",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_87f06231e32a3a8b",
+          "source_type": "official_credits",
+          "title": "Roadmap :: Legends of Eisenwald General Discussions",
+          "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?l=english"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "we were joined by: Dmitry Goncharov, he used to work as a lead animator for largest Belorussian game development company – Wargaming.net.",
+          "is_primary": false,
+          "published_at": "2012-04-25T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_23068ce4b8a2c282",
+          "source_type": "industry_media",
+          "title": "RPG Codex Interview: Legends of Eisenwald",
+          "url": "https://rpgcodex.net/content.php?id=8126"
+        }
+      ],
+      "id": "dmitry-goncharov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitry Goncharov handled game design and scripting on Legends of Eisenwald as part of its development team.",
+      "status": "pending",
+      "subject_id": "person_2ce9b08f7938be73",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead developer of SWAG MASHA",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belarus-based studio ... co-founders ... Kirill Nadezhdin ... Kirill Nadezhdin: We are very happy",
+          "is_primary": true,
+          "published_at": "2019-08-14T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4102f534bbcc911b",
+          "source_type": "founder_interview",
+          "title": "SWAG MASHA on why it sold to MY.GAMES",
+          "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "The Minsk-based studio in Belarus ... lead developer Kirill Nadezhdin",
+          "is_primary": false,
+          "published_at": "2019-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c5cf731af6cdaad6",
+          "source_type": "industry_media",
+          "title": "My Games acquires Minsk studio Swag Masha",
+          "url": "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha"
+        }
+      ],
+      "id": "kirill-nadezhdin-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Nadezhdin co-founded and led development work at the Belarus-based SWAG MASHA studio.",
+      "status": "pending",
+      "subject_id": "person_7ca4bf04089d989f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder and lead developer of SWAG MASHA",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "We caught up with ... co-founders Dmitry Nikiforov and Kirill Nadezhdin",
+          "is_primary": true,
+          "published_at": "2019-08-14T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_4102f534bbcc911b",
+          "source_type": "founder_interview",
+          "title": "SWAG MASHA on why it sold to MY.GAMES",
+          "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "producer Dmitry Nikiforov, lead developer Kirill Nadezhdin, and me",
+          "is_primary": false,
+          "published_at": "2019-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_c5cf731af6cdaad6",
+          "source_type": "industry_media",
+          "title": "My Games acquires Minsk studio Swag Masha",
+          "url": "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha"
+        }
+      ],
+      "id": "kirill-nadezhdin-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kirill Nadezhdin was a co-founder and lead developer of SWAG MASHA.",
+      "status": "pending",
+      "subject_id": "person_7ca4bf04089d989f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Programmer on This Is the Police at Weappy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "наш программист Махди Джедди: он приехал в Минск из Ирана, делал здесь мобильные игры",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Праграміст з Ірана знайшоў сябе ў Беларусі ... 33-гадовы Магдзі Джадзьдзі (Mahdi Jeddi) ... апавёў у інтэрвію Свабодзе",
+          "is_primary": false,
+          "published_at": "2015-07-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_bffafc7b1100fa7f",
+          "source_type": "industry_media",
+          "title": "«Інтэрнэт — хуткі, клімат — лагодны, людзі — талерантныя». Праграміст з Ірана знайшоў сябе ў Беларусі",
+          "url": "https://nashaniva.com/153097"
+        }
+      ],
+      "id": "mahdi-jeddi-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mahdi Jeddi moved from Iran to Belarus and performed sustained professional programming work there.",
+      "status": "pending",
+      "subject_id": "person_8f72f6655dff6872",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Programmer on This Is the Police at Weappy",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Единственный человек в команде с ощутимым опытом — наш программист Махди Джедди",
+          "is_primary": true,
+          "published_at": "2016-08-04T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_576967d209bb5dc0",
+          "source_type": "founder_interview",
+          "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+          "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде был лишь один опытный человек — программист из Ирана Махди Джедди",
+          "is_primary": false,
+          "published_at": "2023-05-13T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b81773220e53fa6",
+          "source_type": "industry_media",
+          "title": "This Is the Police – затягивающая, но затянутая",
+          "url": "https://stopgame.ru/blogs/topic/112867/this_is_the_police_zatyagivayuschaya_no_zatyanutaya"
+        }
+      ],
+      "id": "mahdi-jeddi-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mahdi Jeddi was Weappy's programmer on This Is the Police.",
+      "status": "pending",
+      "subject_id": "person_8f72f6655dff6872",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games programmer and Belarusian-localization contributor",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Над игрой работают четыре белоруса из студии Qualestory Games ... Влад: Я занимаюсь кодом вместе с Давидом",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец ... они приступили к разработке в марте-апреле 2023 года",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "uladzislau-tsinavets-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Tsinavets was identified among four Belarusian Qualestory Games developers working on Tales of Meadows from 2023.",
+      "status": "pending",
+      "subject_id": "person_35df16dabef4a921",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games programmer and Belarusian-localization contributor",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Влад: Я занимаюсь кодом вместе с Давидом ... меня представляют как специалиста по «белорусизации»",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец ... Проектом игры Tales of Meadows занимается студия Qualestory Games",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "uladzislau-tsinavets-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Uladzislau Tsinavets worked on Tales of Meadows for Qualestory Games as a programmer and Belarusian-localization contributor.",
+      "status": "pending",
+      "subject_id": "person_35df16dabef4a921",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Weappy co-founder and This Is the Police producer and game designer",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vitaly Simonov Co-founder, Weappy Studio ... This was the first full-fledged project for most of us",
+          "is_primary": true,
+          "published_at": "2024-03-07T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f57b6aa31de1c097",
+          "source_type": "founder_interview",
+          "title": "Vitaly Simonov: My advice to beginners? Try taking conventional things and combining them in unconventional ways",
+          "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "This Is the Police is the first game from Minsk-based studio Weappy",
+          "is_primary": false,
+          "published_at": "2015-01-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_137243814263ddb6",
+          "source_type": "industry_media",
+          "title": "This Is the Police is a stylish, risky crooked-cop sim",
+          "url": "https://www.pcgamer.com/this-is-the-police-is-a-stylish-risky-crooked-cop-sim"
+        }
+      ],
+      "id": "vitaly-simonov-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vitaly Simonov co-founded Weappy and represented its This Is the Police project while the studio operated from Minsk.",
+      "status": "pending",
+      "subject_id": "person_8104c3feaa4f39c9",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Weappy co-founder and This Is the Police producer and game designer",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vitaly Simonov Co-founder, Weappy Studio",
+          "is_primary": true,
+          "published_at": "2024-03-07T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_f57b6aa31de1c097",
+          "source_type": "founder_interview",
+          "title": "Vitaly Simonov: My advice to beginners? Try taking conventional things and combining them in unconventional ways",
+          "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Vitaly Simonov ... Produced By: producer ... Art Department: game designer",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e63edc92a0525721",
+          "source_type": "industry_database",
+          "title": "This Is the Police details",
+          "url": "https://www.metacritic.com/game/this-is-the-police/details"
+        }
+      ],
+      "id": "vitaly-simonov-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vitaly Simonov co-founded Weappy and produced and designed This Is the Police.",
+      "status": "pending",
+      "subject_id": "person_8104c3feaa4f39c9",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games product manager and promotion contributor",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Над игрой работают четыре белоруса из студии Qualestory Games ... Слава — Product Manager",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов ... приступили к разработке",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "vyacheslav-sukhovalo-belarus-connection-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sukhovalo was identified among four Belarusian Qualestory Games developers working on Tales of Meadows from 2023.",
+      "status": "pending",
+      "subject_id": "person_9de80d9155854291",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Qualestory Games product manager and promotion contributor",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Слава — Product Manager: ведет социальные сети и занимается продвижением проекта",
+          "is_primary": true,
+          "published_at": "2023-09-13T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8492837000292a5e",
+          "source_type": "founder_interview",
+          "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "В команде еще трое энтузиастов — Владислав Тиновец, Вячеслав Суховало и Богдан Ипатов",
+          "is_primary": false,
+          "published_at": "2024-01-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_a4610fef380253af",
+          "source_type": "industry_media",
+          "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+          "url": "https://news.zerkalo.io/cellar/58028.html"
+        }
+      ],
+      "id": "vyacheslav-sukhovalo-role-11",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vyacheslav Sukhovalo worked on Tales of Meadows as Qualestory Games' product manager and handled social media and promotion.",
+      "status": "pending",
+      "subject_id": "person_9de80d9155854291",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitry-goncharov-role-11",
+        "dmitry-goncharov-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitry Goncharov",
+      "id": "person_2ce9b08f7938be73",
+      "name_variants": [
+        "Dmitriy Goncharov",
+        "Дмитрий Гончаров"
+      ],
+      "professional_profiles": [],
+      "public_role": "Legends of Eisenwald game designer and scenario scripter; former Wargaming lead animator",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "uladzislau-tsinavets-role-11",
+        "uladzislau-tsinavets-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Uladzislau Tsinavets",
+      "id": "person_35df16dabef4a921",
+      "name_variants": [
+        "Vladislav Tinovets",
+        "Владислав Тиновец",
+        "Влад"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        }
+      ],
+      "public_role": "Qualestory Games programmer and Belarusian-localization contributor",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "bronislav-sviglo-role-11",
+        "bronislav-sviglo-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Bronislav Sviglo",
+      "id": "person_6ca2630921aef42d",
+      "name_variants": [
+        "Бронислав Свигло"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        }
+      ],
+      "public_role": "World of Tanks rendering team lead at Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "david-dedovec-role-11",
+        "david-dedovec-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "David Dedovec",
+      "id": "person_7b6eaa152d9a4165",
+      "name_variants": [
+        "David Dedovets",
+        "Давид Дедовец"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        }
+      ],
+      "public_role": "Qualestory Games game designer, idea author and level designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "kirill-nadezhdin-role-11",
+        "kirill-nadezhdin-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Kirill Nadezhdin",
+      "id": "person_7ca4bf04089d989f",
+      "name_variants": [
+        "Кирилл Надеждин"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+        }
+      ],
+      "public_role": "Co-founder and lead developer of SWAG MASHA",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vitaly-simonov-role-11",
+        "vitaly-simonov-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Vitaly Simonov",
+      "id": "person_8104c3feaa4f39c9",
+      "name_variants": [
+        "Виталий Симонов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+        }
+      ],
+      "public_role": "Weappy co-founder and This Is the Police producer and game designer",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "mahdi-jeddi-role-11",
+        "mahdi-jeddi-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Mahdi Jeddi",
+      "id": "person_8f72f6655dff6872",
+      "name_variants": [
+        "Махди Джедди",
+        "Магдзі Джадзьдзі"
+      ],
+      "professional_profiles": [],
+      "public_role": "Programmer on This Is the Police at Weappy",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vyacheslav-sukhovalo-role-11",
+        "vyacheslav-sukhovalo-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Vyacheslav Sukhovalo",
+      "id": "person_9de80d9155854291",
+      "name_variants": [
+        "Вячеслав Суховало",
+        "Слава"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        }
+      ],
+      "public_role": "Qualestory Games product manager and promotion contributor",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "anton-pankov-role-11",
+        "anton-pankov-belarus-activity-11"
+      ],
+      "confidence": "C",
+      "display_name": "Anton Pankov",
+      "id": "person_9e2ff63b8b3e132a",
+      "name_variants": [
+        "Антон Панков"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://lenta.ru/articles/2014/08/06/wot"
+        }
+      ],
+      "public_role": "Former Wargaming World of Tanks executive producer and publishing director",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "bogdan-ipatov-role-11",
+        "bogdan-ipatov-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Bogdan Ipatov",
+      "id": "person_a1b4d4e0693529d7",
+      "name_variants": [
+        "Богдан Ипатов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+        }
+      ],
+      "public_role": "Qualestory Games creative producer and 2D artist",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "denis-ishmukhametov-role-11",
+        "denis-ishmukhametov-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Denis Ishmukhametov",
+      "id": "person_a4fe712adc85918a",
+      "name_variants": [
+        "Денис Ишмухаметов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+        }
+      ],
+      "public_role": "World of Tanks rendering engineer at Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-danilov-role-11",
+        "alexander-danilov-belarus-connection-11"
+      ],
+      "confidence": "C",
+      "display_name": "Alexander Danilov",
+      "id": "person_eed58865377966a3",
+      "name_variants": [
+        "Aleksander Danilov",
+        "Александр Данилов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "professional_website",
+          "url": "https://render.ru/ru/articles/post/16321"
+        }
+      ],
+      "public_role": "Former art director at Playgendary",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_435ed53399d8602b"
+      ],
+      "company_id": "company_4fa06bf6f4b83592",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_1d3972f1f34659c1",
+      "person_id": "person_8f72f6655dff6872",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "programmer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_14a7c9b01931f53a"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_3a59df00e204388b",
+      "person_id": "person_eed58865377966a3",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "art director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_591ee04ba80fb613"
+      ],
+      "company_id": "company_b98fe15e6d8e36d8",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_44f29d70b69f52b1",
+      "person_id": "person_7b6eaa152d9a4165",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "game designer, idea author and level designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_71cbaebb80b75741"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_5045e56e9635f1ad",
+      "person_id": "person_a4fe712adc85918a",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "World of Tanks rendering engineer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_4b8e2eb621a6d7c3"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_64c00014f3de5494",
+      "person_id": "person_6ca2630921aef42d",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "World of Tanks rendering team lead",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1fae334a87da131c"
+      ],
+      "company_id": "company_b98fe15e6d8e36d8",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_74e8a38a43647e56",
+      "person_id": "person_35df16dabef4a921",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "programmer and Belarusian-localization contributor",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_1518ef41fa14bb60"
+      ],
+      "company_id": "company_b98fe15e6d8e36d8",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_76174337cce2c477",
+      "person_id": "person_a1b4d4e0693529d7",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "creative producer and 2D artist",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_cddb8b5cd4c73eb7"
+      ],
+      "company_id": "company_4fa06bf6f4b83592",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_78d30a2fd25f9fcf",
+      "person_id": "person_8104c3feaa4f39c9",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder, producer, and game designer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_3110f8280cecc4aa"
+      ],
+      "company_id": "company_e313a591a726d08b",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_a92927f7f6d5f900",
+      "person_id": "person_7ca4bf04089d989f",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder and lead developer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_bebd6d5a76d601f3"
+      ],
+      "company_id": "company_b98fe15e6d8e36d8",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_bded09609e7418cb",
+      "person_id": "person_9de80d9155854291",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "product manager and promotion contributor",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_211d51006c040c10"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_ceeeaadfab78b7a6",
+      "person_id": "person_9e2ff63b8b3e132a",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "World of Tanks executive producer and publishing director",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_20a14abc0c15a07a"
+      ],
+      "company_id": "company_5f0be9e756b0e885",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_dc6234eb24ad2e6d",
+      "person_id": "person_2ce9b08f7938be73",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "game designer and scenario scripter",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_137243814263ddb6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-01-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "This Is the Police is a stylish, risky crooked-cop sim",
+      "url": "https://www.pcgamer.com/this-is-the-police-is-a-stylish-risky-crooked-cop-sim"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_23068ce4b8a2c282",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "RPG Codex Interview: Legends of Eisenwald",
+      "url": "https://rpgcodex.net/content.php?id=8126"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4102f534bbcc911b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-08-14T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SWAG MASHA on why it sold to MY.GAMES",
+      "url": "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4b81773220e53fa6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-05-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "This Is the Police – затягивающая, но затянутая",
+      "url": "https://stopgame.ru/blogs/topic/112867/this_is_the_police_zatyagivayuschaya_no_zatyanutaya"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_576967d209bb5dc0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-08-04T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "«В первый день мы продали столько, сколько надеялись продать за месяц» — Илья Янович о This Is the Police",
+      "url": "https://dtf.ru/gameindustry/635-v-pervyi-den-my-prodali-stolko-skolko-nadeyalis-prodat-za-mesyac-ilya-yanovich-o-proekte-this-is-the-police"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5c0505472bfb8190",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-10-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "World of Tanks mit Software-Raytracing: Hardcore-Interview",
+      "url": "https://www.pcgameshardware.de/World-of-Tanks-Spiel-42967/Specials/World-of-Tanks-Software-Raytracing-Direct-X-11-Interview-1334337"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7bd36aa8366960d0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-03-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "6 Years of Optimizing World of Tanks",
+      "url": "https://media.gdcvault.com/gdc2020/presentations/6-years-optimizing-world-tanks-Ishmukhametov-denis.pdf"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8492837000292a5e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-09-13T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Древний Туров и открытый мир. Поговорили с разработчиками белорусской игры Tales of Meadows",
+      "url": "https://procyber.me/intervyu/2023/09/drevnij-turov-i-otkrytyj-mir-pogovorili-s-razrabotchikami-belorusskoj-igry-tales-of-meadows?amp=1"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_87f06231e32a3a8b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Roadmap :: Legends of Eisenwald General Discussions",
+      "url": "https://steamcommunity.com/app/246760/discussions/0/666824801387931710?l=english"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_937fbbfc43b6f50a",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Legends of Eisenwald developer diaries",
+      "url": "https://store.steampowered.com/news/posts?appids=246760&enddate=1402302519&feed=steam_community_announcements"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a04f01c66f0a34e4",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-12-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как создать визуальный стиль игры, а потом перенести его на франшизу",
+      "url": "https://dtf.ru/promo/34854-making-visual-style"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a4610fef380253af",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-01-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Студент БНТУ создает компьютерную игру о средневековом Турове",
+      "url": "https://news.zerkalo.io/cellar/58028.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b482e528220a2038",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Интервью с представителем Playgendary — Александром Даниловым",
+      "url": "https://render.ru/ru/articles/post/16321"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_bffafc7b1100fa7f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2015-07-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "«Інтэрнэт — хуткі, клімат — лагодны, людзі — талерантныя». Праграміст з Ірана знайшоў сябе ў Беларусі",
+      "url": "https://nashaniva.com/153097"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c5cf731af6cdaad6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-07-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "My Games acquires Minsk studio Swag Masha",
+      "url": "https://mcvuk.com/business-news/my-games-acquires-minsk-studio-swag-masha"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c61710c7dd1efb40",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-04-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Playgendary: a story about UI design as a game design tool",
+      "url": "https://app2top.com/e-kspertnaya-kolonka/playgendary-a-story-about-ui-design-as-a-game-design-tool-139373.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d3ff93e7a0621c27",
+      "is_public": true,
+      "language": null,
+      "published_at": "2014-08-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "К танкам 10 уровня стремятся все игроки",
+      "url": "https://lenta.ru/articles/2014/08/06/wot"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e63edc92a0525721",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "This Is the Police details",
+      "url": "https://www.metacritic.com/game/this-is-the-police/details"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e8bc422303954fe6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-03-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "World of Tanks 1.0: «Es uno de los mayores cambios dados por un F2P»",
+      "url": "https://www.3djuegos.com/juegos/world-of-tanks/noticias/world-of-tanks-10-es-uno-de-los-mayores-cambios-dados-por-180302-78997"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f57b6aa31de1c097",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-03-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Vitaly Simonov: My advice to beginners? Try taking conventional things and combining them in unconventional ways",
+      "url": "https://www.cbn.com.cy/article/110024/vitaly-simonov-my-advice-to-beginners-try-taking-conventional-things-and-combining-them-in-unconventional-ways"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fbc591100ed11fcc",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-11-09T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_credits",
+      "title": "Didn't understand Iron Forest. [Minor Spoilers] :: Legends of Eisenwald General Discussions",
+      "url": "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981?l=french"
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "independent_rereview_contradictions_01",
+  "reviewer": "codex-independent-rereviewer-contradictions-01d",
+  "reviewed_at": "2026-07-16T02:28:55Z",
+  "claims": [
+    {
+      "claim_id": "aleksei-korneev-role",
+      "claim_sha256": "78da936491ae5451a53279b63e8b61685ec3d18fc3d82d826b99a25caa1690aa",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://www.pocketgamer.biz/swag-masha-on-why-it-sold-to-mygames"
+      ],
+      "notes": "Both public pages reopened. dev.by directly identifies Korneev as a SWAG MASHA co-founder and CEO; PocketGamer directly identifies him as the studio's managing director. Together they support the exact composite statement."
+    },
+    {
+      "claim_id": "aleksei-korneev-role-10",
+      "claim_sha256": "0b6484eb9ff40f4b81e9bc8096cd1ceec42b85e8b39c69f531035ef45cf3c4ca",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/be/news/swag-masha",
+        "https://wnhub.io/news/other/item-15865"
+      ],
+      "notes": "Both public pages reopened. dev.by directly names Korneev SWAG MASHA co-founder and CEO; WN Hub directly names him managing director. The evidence set supports both stated leadership titles."
+    },
+    {
+      "claim_id": "alexey-gerasimovich-role",
+      "claim_sha256": "bfcf53ffaede00066865cb1f13cdc343a42fad1d906c424c69d4adff007d0647",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://knari.by/en/about-me",
+        "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+      ],
+      "notes": "Both public pages reopened and independently identify Alexey Gerasimovich as Eschatology Entertainment's CPO. Person, company, and role match the statement exactly."
+    },
+    {
+      "claim_id": "alexey-gerasimovich-role-07",
+      "claim_sha256": "ee045b7b02c507dbb5d878dbfead79fe3f678d568019d7d69d1739b586e917a4",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://knari.by/en/about-me",
+        "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+      ],
+      "notes": "Both public pages reopened and independently identify Alexey Gerasimovich as Eschatology Entertainment's CPO. Person, company, and role match the statement exactly."
+    },
+    {
+      "claim_id": "claim_04a986b2c225a15e",
+      "claim_sha256": "078cd478eb35b8395896c4c13fb9f3d9aea4b75bbe018889be684766686970c0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "Both exact URLs were reachable. Flying Bears' site identifies HiddenLight as its adventure platformer; MMO13 directly lists Flying Bears as developer and publisher and describes the adventure-platformer features."
+    },
+    {
+      "claim_id": "claim_1ae6d3118fd59977",
+      "claim_sha256": "daf8f5c3ba916148a1a4214493d44282a533ad19d74604195fef5d74d9125646",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Both public pages reopened. Belka Games' post names Dzmitry Khusainau a co-founder, and Gaming.net independently says Dzmitry Khusainau and Yury Mazanik started the studio."
+    },
+    {
+      "claim_id": "claim_2f51debbf6d99578",
+      "claim_sha256": "5f35276f24064b869fb40d982710928177bf8c550071aa6a871a551126314678",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://flyingbears.studio/",
+        "https://mmo13.ru/games/114986_hiddenlight"
+      ],
+      "notes": "Both exact URLs were reachable. Flying Bears' site identifies HiddenLight as its adventure platformer; MMO13 directly lists Flying Bears as developer and publisher and describes the adventure-platformer features."
+    },
+    {
+      "claim_id": "claim_40d31dbee0ed187f",
+      "claim_sha256": "e9ee1ac191ecf59ab3ef4ad4456528d0a35c1a1651e8c9a2923d84aa536001cb",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.storymode.pro/",
+        "https://www.mobygames.com/company/53772/storymode-llc"
+      ],
+      "notes": "StoryMode's live site directly confirms game-development and co-development services, but the exact MobyGames company URL returned HTTP 403. The distinct game credit could not be independently reverified."
+    },
+    {
+      "claim_id": "claim_47516cebb237ca9a",
+      "claim_sha256": "e6bb1a56ef78db665673467d93b65b7bcae73e00bd0ad62e961de8afce6afb3d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://apm2.studio/",
+        "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+      ],
+      "notes": "Both exact URLs reopened. The official page returned HTTP 200 with the title 'APM2.Studio - Game Development Studio'; dev.by directly reports that APM2 Studio LLC develops games and mobile applications."
+    },
+    {
+      "claim_id": "claim_59d2506b9ba1fbf3",
+      "claim_sha256": "1047ca1e370bc135bb55d2e2f38b78b5dedf446d435bd8e3f402d2ae9bbc4716",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://www.storymode.pro/",
+        "https://www.mobygames.com/company/53772/storymode-llc"
+      ],
+      "notes": "StoryMode's live site directly confirms game-development and co-development services, but the exact MobyGames company URL returned HTTP 403. The distinct game credit could not be independently reverified."
+    },
+    {
+      "claim_id": "claim_9fcc34d7d01846ea",
+      "claim_sha256": "e7ad8988ec8846a753448005a1b8e4432570a270e52f7e67e75677ca1cd6ed5e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Both public pages reopened. Belka Games' post names Yury Mazanik a co-founder, and Gaming.net independently says Dzmitry Khusainau and Yury Mazanik started the studio."
+    },
+    {
+      "claim_id": "claim_a0ea52e2307b472b",
+      "claim_sha256": "ff0f69ec105d1261715d448882ed4a9c5ec822bf629d08539ffd3505a72f9ef0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Both pages reopened. Steel Monkeys' founder directly describes PC and mobile work and I, Gladiator's full development cycle; KV independently documents the studio's PC and console development."
+    },
+    {
+      "claim_id": "claim_aaa02fbd2a1f5284",
+      "claim_sha256": "b087f32b22189e0022ae488db0e92116f174e65efcd57babbb3be25dd4e63d97",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+        "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+      ],
+      "notes": "Both pages reopened. Sector 13's public team post directly identifies an indie team from Belarus; dev.by independently calls Sector13 a Belarusian game-development studio."
+    },
+    {
+      "claim_id": "claim_c4c0080f2f8f524a",
+      "claim_sha256": "9429d4857af1582997f1018ea25a81ba762dffe3854999978cae55099084e59e",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://apm2.studio/",
+        "https://devby.io/news/56-kompanii-novichkov-v-pvt-polnyi-spisok"
+      ],
+      "notes": "Both exact URLs reopened. The official page returned HTTP 200 and identifies APM2 as a game-development studio; dev.by independently reports that APM2 Studio LLC develops games."
+    },
+    {
+      "claim_id": "claim_c801bf1dfadeb0c4",
+      "claim_sha256": "e3854b13440d39b2213fdb85ff3e837d444dde26297003afc173b7d04f7ce729",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.hardcoredroid.com/i-gladiator-interview",
+        "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+      ],
+      "notes": "Both pages reopened. Steel Monkeys' founder directly describes PC and mobile work and I, Gladiator's full development cycle; KV independently documents the studio's PC and console development."
+    },
+    {
+      "claim_id": "claim_cd63d258ee24d48c",
+      "claim_sha256": "29c81b4fac8353674e6a67b82e2c7f43e0b325d02adf9ef1a54f111e9c84b592",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+      ],
+      "notes": "Both public pages reopened. Belka Games' post names Dzmitry Khusainau a co-founder, and Gaming.net independently says Dzmitry Khusainau and Yury Mazanik started the studio."
+    },
+    {
+      "claim_id": "claim_f6805f180da1c4b3",
+      "claim_sha256": "617014d2ff091545ad3d46c3dae918284f9468e41ced00bce855d48a7689b44a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://about.me/mazanik",
+        "https://belmarket.by/businessman/063dc9d1-7752-4ae0-88a1-fe207381db0c"
+      ],
+      "notes": "Both public pages reopened. Mazanik's biography says he helped start Belka Games; Belmarket independently identifies Yury Mazanik and Dzmitry Khusainau as its founders."
+    },
+    {
+      "claim_id": "claim_ff3ebb96f59d8e73",
+      "claim_sha256": "2bca4f9739dc9f26af8489f28889364154797a5c556d031c591da59b21e3e589",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/indie/4139597-indi-komanda-sector-13-iz-belarusi",
+        "https://devby.io/news/belarusy-razrabatyvaut-igru-o-srednevekovom-polotskom-knyazhestve"
+      ],
+      "notes": "Both pages reopened. Sector 13's public team post directly identifies an indie team from Belarus; dev.by independently calls Sector13 a Belarusian game-development studio."
+    },
+    {
+      "claim_id": "slava-makarov-role-07",
+      "claim_sha256": "fb98c45b85193b6062bf608fa9c1355d01ae641fda95c6a173976b09664eea99",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/history/wargaming-veterans",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+      ],
+      "notes": "The live World of Tanks article directly identifies Slava Makarov as lead producer, but the exact MobyGames credits URL returned HTTP 403. The vice-president-of-product-vision half could not be reverified."
+    },
+    {
+      "claim_id": "slava-makarov-role-10",
+      "claim_sha256": "fab63d9ce120eb544c9dadacc66e4e758c335178335d7632ffff9c1adfb0f7d8",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/history/wargaming-veterans",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+      ],
+      "notes": "The live World of Tanks article directly identifies Slava Makarov as lead producer, but the exact MobyGames credits URL returned HTTP 403. The vice-president-of-product-vision half could not be reverified."
+    },
+    {
+      "claim_id": "vincent-naiden-belarus-connection-08",
+      "claim_sha256": "99f92c475d8c925d83314e42f566594f4c1bc6ec85d8495fd0cae8db1035797c",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/vincent-naiden-a0850852",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "Belmarket's live biography directly confirms Belarusian State University. The exact LinkedIn profile was blocked by robots and returned HTTP 999, so its education entry could not be independently reverified."
+    },
+    {
+      "claim_id": "vincent-naiden-belarus-connection-09",
+      "claim_sha256": "afe0bef3708ab88aadd8b26fc505f70ccaa7c20d540eb62e4acb7e4fff10143e",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://cy.linkedin.com/in/vincent-naiden-a0850852",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "Belmarket's live biography directly confirms Belarusian State University. The exact LinkedIn profile was blocked by robots and returned HTTP 999, so its education entry could not be independently reverified."
+    },
+    {
+      "claim_id": "vincent-naiden-belarus-connection-10",
+      "claim_sha256": "affdaf0a1eb4c3aae0c0c20ca1c209715bd99226f126b1371d1b6b74d79a8b1c",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF directly documents Vizor's joint Grodno State University laboratory, technology development, and teaching. Belmarket is reachable but only confirms Naiden's BSU education and Vizor co-ownership; it does not support the stated Grodno activity."
+    },
+    {
+      "claim_id": "vincent-naiden-role-09",
+      "claim_sha256": "19454ee7d23d1ac5befcf95784ff8cbcfe7fb3d21fcb3c0e2287051c06e34232",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://dtf.ru/amp/2754",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "Both exact URLs reopened. DTF identifies Naiden as Vizor Games managing partner and co-founder; Belmarket independently says he joined Vizor Games as co-owner. Both directly support the normalized owner-partner role."
+    },
+    {
+      "claim_id": "vincent-naiden-role-10",
+      "claim_sha256": "4b4ecddc72d3d881260c9b109999f2df0fe82b5ec1cf93baa1a040f105fb4c8f",
+      "decision": "rejected",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/2754-chto-takoe-laboratoriya-iskusstvennogo-intellekta-i-kompyuternoi-bezopasnosti-i-zachem-ona-nuzhna",
+        "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+      ],
+      "notes": "DTF directly identifies Naiden as Vizor Games co-founder and managing partner. Belmarket is reachable but describes him only as a co-owner who joined in the early 2010s, so it does not independently confirm the full composite role."
+    }
+  ]
+}

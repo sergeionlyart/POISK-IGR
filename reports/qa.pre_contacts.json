@@ -1,0 +1,94 @@
+{
+  "issues": [],
+  "metrics": [
+    {
+      "denominator": 1,
+      "name": "level_a_companies",
+      "numerator": 40,
+      "passed": true,
+      "threshold": "40..50",
+      "value": 40.0
+    },
+    {
+      "denominator": 1,
+      "name": "level_a_games",
+      "numerator": 75,
+      "passed": true,
+      "threshold": ">=75",
+      "value": 75.0
+    },
+    {
+      "denominator": 1,
+      "name": "level_a_people",
+      "numerator": 75,
+      "passed": true,
+      "threshold": ">=75",
+      "value": 75.0
+    },
+    {
+      "denominator": 115,
+      "name": "belarus_claim_coverage",
+      "numerator": 115,
+      "passed": true,
+      "threshold": ">=100.00%",
+      "value": 1.0
+    },
+    {
+      "denominator": 454,
+      "name": "key_field_evidence_coverage",
+      "numerator": 454,
+      "passed": true,
+      "threshold": ">=90.00%",
+      "value": 1.0
+    },
+    {
+      "denominator": 37,
+      "name": "priority_company_contact_coverage",
+      "numerator": 0,
+      "passed": false,
+      "threshold": ">=60.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 299,
+      "name": "independent_rereview_coverage",
+      "numerator": 38,
+      "passed": true,
+      "threshold": ">=10.00%",
+      "value": 0.12709030100334448
+    },
+    {
+      "denominator": 30,
+      "name": "manual_level_a_sample_precision",
+      "numerator": 30,
+      "passed": true,
+      "threshold": ">=95.00%",
+      "value": 1.0
+    },
+    {
+      "denominator": 190,
+      "name": "possible_duplicate_rate",
+      "numerator": 0,
+      "passed": true,
+      "threshold": "<3.00%",
+      "value": 0.0
+    },
+    {
+      "denominator": 854,
+      "name": "privacy_policy_compliance",
+      "numerator": 854,
+      "passed": true,
+      "threshold": "100%",
+      "value": 1.0
+    },
+    {
+      "denominator": 15,
+      "name": "contradiction_rereview_coverage",
+      "numerator": 15,
+      "passed": true,
+      "threshold": "100% when contradictions exist",
+      "value": 1.0
+    }
+  ],
+  "passed": false
+}

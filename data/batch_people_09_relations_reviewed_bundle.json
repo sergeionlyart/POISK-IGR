@@ -1,0 +1,1715 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Gismart",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University of Informatics and Radioelectronics ... 2002 - 2007",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e615601655c7e17c",
+          "source_type": "professional_profile",
+          "title": "Alex Minets - Swypes | LinkedIn",
+          "url": "https://es.linkedin.com/in/alex-minets"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Серед власників британської Gismart громадяни Білорусі Дмитро Липницький та Олександр Мінєц",
+          "is_primary": false,
+          "published_at": "2024-03-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_1802d0e2778c0a92",
+          "source_type": "industry_media",
+          "title": "Хороші росіяни",
+          "url": "https://ngl.media/2024/03/30/horoshi-rosiyani"
+        }
+      ],
+      "id": "alexander-minets-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Minets studied at BSUIR, and independent reporting identifies him as a Belarusian citizen.",
+      "status": "pending",
+      "subject_id": "person_926874c62cf05110",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Gismart",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We talked with the co-founder and CTO of the company Alexander Mints",
+          "is_primary": true,
+          "published_at": "2016-12-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_01995bbe01e2e460",
+          "source_type": "founder_interview",
+          "title": "Gismart about itself and the market of mobile music games",
+          "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "с Александром Минцом, с которым в 2013 году он создал компанию-разработчика мобильных приложений Gismart",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_250c1f3b78fe6b14",
+          "source_type": "industry_media",
+          "title": "Белорусский геймдев: кто стоит за крупнейшими компаниями",
+          "url": "https://nashaniva.com/297567?lang=ru"
+        }
+      ],
+      "id": "alexander-minets-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Alexander Minets co-founded Gismart.",
+      "status": "pending",
+      "subject_id": "person_926874c62cf05110",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "ivan-mikhnevich-role-09",
+        "period": "1998–2014",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Сооснователь самого известного белорусского разработчика онлайнигр Wargaming Group Иван МИХНЕВИЧ",
+          "is_primary": true,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_21a4eeec69eff562",
+          "source_type": "founder_interview",
+          "title": "Иван МИХНЕВИЧ: Для моих детей Беларусь не будет родиной",
+          "url": "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "сооснователь Wargaming Иван Михневич, возглавлявший главный центр разработок холдинга в Минске",
+          "is_primary": false,
+          "published_at": "2017-06-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b843a593e89e60c5",
+          "source_type": "industry_media",
+          "title": "Больно за недальновидную политику в отношении бизнеса. Как Иван Михневич вышел из Wargaming",
+          "url": "https://nashaniva.com/ru/articles/192018?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+        }
+      ],
+      "id": "claim_2699988267974305",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:15:51Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-09b",
+      "statement": "Ivan Mikhnevich co-founded Wargaming.",
+      "status": "verified",
+      "subject_id": "relation_e4065590fdc671d5",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Flying Whale Games",
+        "origin_claim_id": "dmitri-molchanov-role-09",
+        "period": "documented in 2025–2026",
+        "raw_confidence": "A",
+        "role": "CEO and co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "As the CEO and Founder of Flying Whale Games, I lead a team",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4e55fda8b10bc6d4",
+          "source_type": "professional_profile",
+          "title": "Dmitri Molchanov - BAFTA | LinkedIn",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Molchanov is the CEO and co-founder of game development studio Flying Whale Games",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        }
+      ],
+      "id": "claim_2ae112e36f2adf28",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitri Molchanov led Flying Whale Games as CEO and co-founder.",
+      "status": "pending",
+      "subject_id": "relation_27935fe1c4278fdf",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Steel Monkeys",
+        "origin_claim_id": "timofey-dvoskin-role-09",
+        "period": "documented in historical studio profiles",
+        "raw_confidence": "A",
+        "role": "founder and studio head"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "My name is Tim Dvoskin and I'm the head of Steel Monkeys' European studio.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Тимофей Двоскин, глава компании",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "claim_2ce0d9050c21031e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Timofey Dvoskin founded and led Steel Monkeys.",
+      "status": "pending",
+      "subject_id": "relation_9684ee30a5f83377",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "VIZOR",
+        "origin_claim_id": "vincent-naiden-role-09",
+        "period": "documented in the 2010s",
+        "raw_confidence": "A",
+        "role": "owner-partner"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "управляющим партнером студии Винсентом Найденом ... сооснователь Vizor Games",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c287225f6e4c36f6",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/amp/2754"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "в начале 2010-х в качестве совладельца присоединился к компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "claim_45470e5a39ac7165",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:15:51Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-09b",
+      "statement": "Vincent Naiden was an owner-partner of Vizor Games.",
+      "status": "verified",
+      "subject_id": "relation_c54a18ef23559cf1",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "eugene-kislyi-role-09",
+        "period": "documented in 2016–2021",
+        "raw_confidence": "A",
+        "role": "data and analytics leader"
+      },
+      "claim_type": "employment",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Eugene Kislyi, Chief of Data and Analytics at Wargaming, explains how it works",
+          "is_primary": true,
+          "published_at": "2021-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8c306f1b73bcf94b",
+          "source_type": "founder_interview",
+          "title": "Cyprus 4.0: Wargaming makes effective use of analytics for online success",
+          "url": "https://cyprus-mail.com/2021/04/25/wargaming-gaming-analytics-online"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming.net ... Chief Data Officer Eugene Kislyi",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ffe2b7c896236bd3",
+          "source_type": "industry_database",
+          "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+          "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+        }
+      ],
+      "id": "claim_65e44c8559d647d7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eugene Kislyi led data and analytics at Wargaming.",
+      "status": "pending",
+      "subject_id": "relation_663cefde706bbe1e",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Wargaming",
+        "origin_claim_id": "nikolai-katselapov-role-09",
+        "period": "role documented from 2009 through 2023",
+        "raw_confidence": "A",
+        "role": "Chief Business Development Officer"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Mr. Katselapov currently serves as Chief Business Development Officer of Wargaming Group",
+          "is_primary": true,
+          "published_at": "2018-10-11T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_2c0abef517846216",
+          "source_type": "official_website",
+          "title": "Eurotorg confirms intention to float on London Stock Exchange",
+          "url": "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Nikolai Katselapov, the chief business development officer at World of Tanks studio Wargaming",
+          "is_primary": false,
+          "published_at": "2023-01-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_db697f0ed42b8c9e",
+          "source_type": "industry_media",
+          "title": "Belarusian KGB adds World of Tanks studio boss to terrorist list",
+          "url": "https://www.pcgamer.com/belarusian-kgb-adds-world-of-tanks-studio-boss-to-terrorist-list"
+        }
+      ],
+      "id": "claim_684a75d47f9c0c08",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:15:51Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-09b",
+      "statement": "Nikolai Katselapov served as Wargaming's Chief Business Development Officer.",
+      "status": "verified",
+      "subject_id": "relation_4da5e386436561f3",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Belka Games",
+        "origin_claim_id": "dzmitry-khusainau-role-09",
+        "period": "studio described as founded in 2010",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belka Games co-founders Yury Mazanik and Dzmitry Khusainau",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b89d0357cfc59043",
+          "source_type": "professional_profile",
+          "title": "Belka Games’ Post",
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Our studio was started a decade ago by two friends, Dzmitry Khusainau and Yury Mazanik.",
+          "is_primary": false,
+          "published_at": "2020-11-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b4bb5f1e112d61ac",
+          "source_type": "industry_media",
+          "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+          "url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+        }
+      ],
+      "id": "claim_cd63d258ee24d48c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:15:51Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-09b",
+      "statement": "Dzmitry Khusainau co-founded Belka Games.",
+      "status": "verified",
+      "subject_id": "relation_38c979a09c10e795",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "company": "Gismart",
+        "origin_claim_id": "alexander-minets-role-09",
+        "period": "company created in 2013; role documented in 2016",
+        "raw_confidence": "A",
+        "role": "co-founder"
+      },
+      "claim_type": "employment",
+      "confidence": "A",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We talked with the co-founder and CTO of the company Alexander Mints",
+          "is_primary": true,
+          "published_at": "2016-12-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_01995bbe01e2e460",
+          "source_type": "founder_interview",
+          "title": "Gismart about itself and the market of mobile music games",
+          "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "с Александром Минцом, с которым в 2013 году он создал компанию-разработчика мобильных приложений Gismart",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_250c1f3b78fe6b14",
+          "source_type": "industry_media",
+          "title": "Белорусский геймдев: кто стоит за крупнейшими компаниями",
+          "url": "https://nashaniva.com/297567?lang=ru"
+        }
+      ],
+      "id": "claim_d2d63414286a0eed",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "employment",
+      "reviewed_at": "2026-07-16T02:15:51Z",
+      "reviewed_by": "codex-independent-reviewer-people-relations-09b",
+      "statement": "Alexander Minets co-founded Gismart.",
+      "status": "verified",
+      "subject_id": "relation_e7568a3a13a80725",
+      "subject_type": "relation"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and co-founder of Flying Whale Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Shirokov's Institute of Contemporary Knowledge ... 2006 - 2011 ... Art faculty",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4e55fda8b10bc6d4",
+          "source_type": "professional_profile",
+          "title": "Dmitri Molchanov - BAFTA | LinkedIn",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "graduated from the first class of virtual environment design at the Institute of Modern Knowledge in Minsk",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        }
+      ],
+      "id": "dmitri-molchanov-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Molchanov studied virtual-environment design at the Institute of Modern Knowledge in Minsk.",
+      "status": "pending",
+      "subject_id": "person_f17ee51c298fbd61",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "CEO and co-founder of Flying Whale Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "As the CEO and Founder of Flying Whale Games, I lead a team",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4e55fda8b10bc6d4",
+          "source_type": "professional_profile",
+          "title": "Dmitri Molchanov - BAFTA | LinkedIn",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Molchanov is the CEO and co-founder of game development studio Flying Whale Games",
+          "is_primary": false,
+          "published_at": "2025-11-16T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_4b493f2f52fdb50c",
+          "source_type": "industry_media",
+          "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+          "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+        }
+      ],
+      "id": "dmitri-molchanov-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dmitri Molchanov led Flying Whale Games as CEO and co-founder.",
+      "status": "pending",
+      "subject_id": "person_f17ee51c298fbd61",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarus Dzmitry Khusainau Silver",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_de5c370234ef3472",
+          "source_type": "official_store",
+          "title": "IOI 2004 Results",
+          "url": "https://ioi.te.lv/locations/ioi04/contest/results.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Dmitry Khusainov ... founding their own company Belka Games in 2010.",
+          "is_primary": false,
+          "published_at": "2022-08-17T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_344b06b2abbbc62f",
+          "source_type": "industry_media",
+          "title": "Who is behind Belarusian game development companies?",
+          "url": "https://nashaniva.com/en/297567"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belka Games co-founders Yury Mazanik and Dzmitry Khusainau",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b89d0357cfc59043",
+          "source_type": "professional_profile",
+          "title": "Belka Games’ Post",
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+        }
+      ],
+      "id": "dzmitry-khusainau-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Khusainau represented Belarus at IOI 2004; independent media later identified the same person as a Belka Games founder.",
+      "status": "pending",
+      "subject_id": "person_f154f1302631804f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Belka Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belka Games co-founders Yury Mazanik and Dzmitry Khusainau",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b89d0357cfc59043",
+          "source_type": "professional_profile",
+          "title": "Belka Games’ Post",
+          "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Our studio was started a decade ago by two friends, Dzmitry Khusainau and Yury Mazanik.",
+          "is_primary": false,
+          "published_at": "2020-11-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b4bb5f1e112d61ac",
+          "source_type": "industry_media",
+          "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+          "url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+        }
+      ],
+      "id": "dzmitry-khusainau-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dzmitry Khusainau co-founded Belka Games.",
+      "status": "pending",
+      "subject_id": "person_f154f1302631804f",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Data and analytics leader at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian State University ... 1996 - 2001",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4d373118491c5ee4",
+          "source_type": "professional_profile",
+          "title": "Eugene Kislyi - Wargaming | LinkedIn",
+          "url": "https://www.linkedin.com/in/ekislyi"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "a degree in Computer Science from Belarusian State University",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_37ba1957a7caf1ea",
+          "source_type": "industry_database",
+          "title": "Eugene Kislyi - CDO & Co-Founder at Wargaming | The Org",
+          "url": "https://theorg.com/org/wargaming/org-chart/eugene-kislyi"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Founded by Victor Kislyi and his brother Eugene, it was a tiny affair that started in their basement in Minsk.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ef829be0a4302b6d",
+          "source_type": "industry_media",
+          "title": "This Game Studio Makes War History Fun To Play As An Interactive Learning Experience",
+          "url": "https://www.indiatimes.com/technology/news/this-game-studio-makes-war-history-fun-to-play-as-an-interactive-learning-experience-376558.html"
+        }
+      ],
+      "id": "eugene-kislyi-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Kislyi studied at Belarusian State University; independent biographies also link him to Wargaming's Minsk founding team.",
+      "status": "pending",
+      "subject_id": "person_254b7ffd888f9fed",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Data and analytics leader at Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Eugene Kislyi, Chief of Data and Analytics at Wargaming, explains how it works",
+          "is_primary": true,
+          "published_at": "2021-04-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8c306f1b73bcf94b",
+          "source_type": "founder_interview",
+          "title": "Cyprus 4.0: Wargaming makes effective use of analytics for online success",
+          "url": "https://cyprus-mail.com/2021/04/25/wargaming-gaming-analytics-online"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming.net ... Chief Data Officer Eugene Kislyi",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ffe2b7c896236bd3",
+          "source_type": "industry_database",
+          "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+          "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+        }
+      ],
+      "id": "eugene-kislyi-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Eugene Kislyi led data and analytics at Wargaming.",
+      "status": "pending",
+      "subject_id": "person_254b7ffd888f9fed",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Моей родиной была и навсегда останется Беларусь.",
+          "is_primary": true,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_21a4eeec69eff562",
+          "source_type": "founder_interview",
+          "title": "Иван МИХНЕВИЧ: Для моих детей Беларусь не будет родиной",
+          "url": "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Иван Михневич окончил факультет прикладной математики и информатики БГУ ... центр разработок в Минске",
+          "is_primary": false,
+          "published_at": "2017-06-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b843a593e89e60c5",
+          "source_type": "industry_media",
+          "title": "Больно за недальновидную политику в отношении бизнеса. Как Иван Михневич вышел из Wargaming",
+          "url": "https://nashaniva.com/ru/articles/192018?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+        }
+      ],
+      "id": "ivan-mikhnevich-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mikhnevich described Belarus as his homeland and was independently reported as a BSU graduate who led Wargaming's Minsk centre.",
+      "status": "pending",
+      "subject_id": "person_87f71f734f78a2d8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Co-founder of Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Сооснователь самого известного белорусского разработчика онлайнигр Wargaming Group Иван МИХНЕВИЧ",
+          "is_primary": true,
+          "published_at": "2021-08-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_21a4eeec69eff562",
+          "source_type": "founder_interview",
+          "title": "Иван МИХНЕВИЧ: Для моих детей Беларусь не будет родиной",
+          "url": "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "сооснователь Wargaming Иван Михневич, возглавлявший главный центр разработок холдинга в Минске",
+          "is_primary": false,
+          "published_at": "2017-06-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b843a593e89e60c5",
+          "source_type": "industry_media",
+          "title": "Больно за недальновидную политику в отношении бизнеса. Как Иван Михневич вышел из Wargaming",
+          "url": "https://nashaniva.com/ru/articles/192018?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+        }
+      ],
+      "id": "ivan-mikhnevich-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Ivan Mikhnevich co-founded Wargaming.",
+      "status": "pending",
+      "subject_id": "person_87f71f734f78a2d8",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Chief Business Development Officer of Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "graduated from the Belarusian State University in 2001 with a master's degree in radio physics",
+          "is_primary": true,
+          "published_at": "2018-10-11T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_2c0abef517846216",
+          "source_type": "official_website",
+          "title": "Eurotorg confirms intention to float on London Stock Exchange",
+          "url": "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Он окончил физфак БГУ, после университета пошел работать в компанию InterVelopers",
+          "is_primary": false,
+          "published_at": "2023-01-27T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_71c3ce842248c72e",
+          "source_type": "industry_media",
+          "title": "КГБ внес совладельца Wargaming в список террористов",
+          "url": "https://nashaniva.com/ru/308405"
+        }
+      ],
+      "id": "nikolai-katselapov-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Katselapov graduated from Belarusian State University with a master's degree in radio physics.",
+      "status": "pending",
+      "subject_id": "person_19f13505e489c80e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Chief Business Development Officer of Wargaming",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Mr. Katselapov currently serves as Chief Business Development Officer of Wargaming Group",
+          "is_primary": true,
+          "published_at": "2018-10-11T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_2c0abef517846216",
+          "source_type": "official_website",
+          "title": "Eurotorg confirms intention to float on London Stock Exchange",
+          "url": "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Nikolai Katselapov, the chief business development officer at World of Tanks studio Wargaming",
+          "is_primary": false,
+          "published_at": "2023-01-30T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_db697f0ed42b8c9e",
+          "source_type": "industry_media",
+          "title": "Belarusian KGB adds World of Tanks studio boss to terrorist list",
+          "url": "https://www.pcgamer.com/belarusian-kgb-adds-world-of-tanks-studio-boss-to-terrorist-list"
+        }
+      ],
+      "id": "nikolai-katselapov-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Nikolai Katselapov served as Wargaming's Chief Business Development Officer.",
+      "status": "pending",
+      "subject_id": "person_19f13505e489c80e",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and head of Steel Monkeys",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "I started the company ... we didn't really have any game development in Belarus as such.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Офис, который мы посетили, располагается по адресу: Минск ... глава компании, Тимофей Двоскин",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "timofey-dvoskin-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Dvoskin started Steel Monkeys to build game-development talent in Belarus and later led its Minsk office.",
+      "status": "pending",
+      "subject_id": "person_cf8703f180c99a3a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Founder and head of Steel Monkeys",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "My name is Tim Dvoskin and I'm the head of Steel Monkeys' European studio.",
+          "is_primary": true,
+          "published_at": "2024-07-10T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_3f0ac5b1fec714c6",
+          "source_type": "founder_interview",
+          "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+          "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Тимофей Двоскин, глава компании",
+          "is_primary": false,
+          "published_at": "2012-06-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fcddf0ea8d1b8035",
+          "source_type": "industry_media",
+          "title": "Steel Monkeys — душевный геймдев",
+          "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+        }
+      ],
+      "id": "timofey-dvoskin-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Timofey Dvoskin founded and led Steel Monkeys.",
+      "status": "pending",
+      "subject_id": "person_cf8703f180c99a3a",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Owner-partner of Vizor Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Education ... BSU ... 1997 - 2002",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ebb5395b60257db2",
+          "source_type": "professional_profile",
+          "title": "Vincent Naiden - Vizor Interactive | LinkedIn",
+          "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Образование: Белорусский государственный университет",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-belarus-connection-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Naiden studied at Belarusian State University.",
+      "status": "pending",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    },
+    {
+      "asserted_value": {
+        "connection_level": "strong_connection",
+        "public_role": "Owner-partner of Vizor Games",
+        "raw_confidence": "A"
+      },
+      "claim_type": "identity",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "управляющим партнером студии Винсентом Найденом ... сооснователь Vizor Games",
+          "is_primary": true,
+          "published_at": "2016-12-12T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c287225f6e4c36f6",
+          "source_type": "founder_interview",
+          "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+          "url": "https://dtf.ru/amp/2754"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "в начале 2010-х в качестве совладельца присоединился к компании Vizor Games",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9abfeb9fd898fda8",
+          "source_type": "industry_media",
+          "title": "Винсент Найден",
+          "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+        }
+      ],
+      "id": "vincent-naiden-role-09",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "professional_role",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Vincent Naiden was an owner-partner of Vizor Games.",
+      "status": "pending",
+      "subject_id": "person_13484a3ae749e8aa",
+      "subject_type": "person"
+    }
+  ],
+  "companies": [],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "vincent-naiden-role-09",
+        "vincent-naiden-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Vincent Naiden",
+      "id": "person_13484a3ae749e8aa",
+      "name_variants": [
+        "Винсент Найден"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+        }
+      ],
+      "public_role": "Owner-partner of Vizor Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "nikolai-katselapov-role-09",
+        "nikolai-katselapov-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Nikolai Katselapov",
+      "id": "person_19f13505e489c80e",
+      "name_variants": [
+        "Nick Katselapov",
+        "Mikalai Kacelapau",
+        "Николай Кацелапов"
+      ],
+      "professional_profiles": [],
+      "public_role": "Chief Business Development Officer of Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "eugene-kislyi-role-09",
+        "eugene-kislyi-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Eugene Kislyi",
+      "id": "person_254b7ffd888f9fed",
+      "name_variants": [
+        "Evgeny Kislyi",
+        "Евгений Кислый"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://www.linkedin.com/in/ekislyi"
+        }
+      ],
+      "public_role": "Data and analytics leader at Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "ivan-mikhnevich-role-09",
+        "ivan-mikhnevich-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Ivan Mikhnevich",
+      "id": "person_87f71f734f78a2d8",
+      "name_variants": [
+        "Иван Михневич"
+      ],
+      "professional_profiles": [],
+      "public_role": "Co-founder of Wargaming",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "alexander-minets-role-09",
+        "alexander-minets-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Alexander Minets",
+      "id": "person_926874c62cf05110",
+      "name_variants": [
+        "Alex Minets",
+        "Aleksandr Minets",
+        "Alexander Mints",
+        "Александр Минец",
+        "Александр Минц"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://es.linkedin.com/in/alex-minets"
+        }
+      ],
+      "public_role": "Co-founder of Gismart",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "timofey-dvoskin-role-09",
+        "timofey-dvoskin-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Timofey Dvoskin",
+      "id": "person_cf8703f180c99a3a",
+      "name_variants": [
+        "Tim Dvoskin",
+        "Tsimafei Dvoskin",
+        "Тимофей Двоскин"
+      ],
+      "professional_profiles": [],
+      "public_role": "Founder and head of Steel Monkeys",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dzmitry-khusainau-role-09",
+        "dzmitry-khusainau-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Dzmitry Khusainau",
+      "id": "person_f154f1302631804f",
+      "name_variants": [
+        "Dmitry Khusainov",
+        "Дмитрий Хусаинов"
+      ],
+      "professional_profiles": [],
+      "public_role": "Co-founder of Belka Games",
+      "specializations": []
+    },
+    {
+      "by_connection": "strong_connection",
+      "claim_ids": [
+        "dmitri-molchanov-role-09",
+        "dmitri-molchanov-belarus-connection-09"
+      ],
+      "confidence": "C",
+      "display_name": "Dmitri Molchanov",
+      "id": "person_f17ee51c298fbd61",
+      "name_variants": [
+        "Dmitry Molchanov",
+        "Dzmitry Malchanau",
+        "Дмитрий Молчанов"
+      ],
+      "professional_profiles": [
+        {
+          "profile_type": "linkedin",
+          "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+        }
+      ],
+      "public_role": "CEO and co-founder of Flying Whale Games",
+      "specializations": []
+    }
+  ],
+  "relations": [
+    {
+      "claim_ids": [
+        "claim_2ae112e36f2adf28"
+      ],
+      "company_id": "company_012cac6c8ba46e84",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_27935fe1c4278fdf",
+      "person_id": "person_f17ee51c298fbd61",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "CEO and co-founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_cd63d258ee24d48c"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_38c979a09c10e795",
+      "person_id": "person_f154f1302631804f",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_684a75d47f9c0c08"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_4da5e386436561f3",
+      "person_id": "person_19f13505e489c80e",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "Chief Business Development Officer",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_65e44c8559d647d7"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_663cefde706bbe1e",
+      "person_id": "person_254b7ffd888f9fed",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "data and analytics leader",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2ce0d9050c21031e"
+      ],
+      "company_id": "company_5720bd185d4bcbb4",
+      "confidence": "C",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_9684ee30a5f83377",
+      "person_id": "person_cf8703f180c99a3a",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "founder and studio head",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_45470e5a39ac7165"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_c54a18ef23559cf1",
+      "person_id": "person_13484a3ae749e8aa",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "owner-partner",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_2699988267974305"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_e4065590fdc671d5",
+      "person_id": "person_87f71f734f78a2d8",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    },
+    {
+      "claim_ids": [
+        "claim_d2d63414286a0eed"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "A",
+      "ended_at": null,
+      "game_id": null,
+      "id": "relation_e7568a3a13a80725",
+      "person_id": "person_926874c62cf05110",
+      "related_company_id": null,
+      "relation_type": "person_company",
+      "role": "co-founder",
+      "started_at": null
+    }
+  ],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_01995bbe01e2e460",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Gismart about itself and the market of mobile music games",
+      "url": "https://app2top.com/industry/the-main-way-of-income-of-music-applications-is-subscription-gismart-about-itself-and-the-market-of-mobile-music-games-92285.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_1802d0e2778c0a92",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-03-30T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Хороші росіяни",
+      "url": "https://ngl.media/2024/03/30/horoshi-rosiyani"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_21a4eeec69eff562",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Иван МИХНЕВИЧ: Для моих детей Беларусь не будет родиной",
+      "url": "https://belmarket.by/news/0bb49e02-13ab-4e27-9800-4671c747248e"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_250c1f3b78fe6b14",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-08-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Белорусский геймдев: кто стоит за крупнейшими компаниями",
+      "url": "https://nashaniva.com/297567?lang=ru"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2c0abef517846216",
+      "is_public": true,
+      "language": null,
+      "published_at": "2018-10-11T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Eurotorg confirms intention to float on London Stock Exchange",
+      "url": "https://lexismarkettracker.lexisnexis.com/documents/0031/31242/152276/MT_Confirmation%20of%20listing%20to%20LSE_11%20October%202018_Eurotorg%20Holdings%20plc.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_344b06b2abbbc62f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2022-08-17T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Who is behind Belarusian game development companies?",
+      "url": "https://nashaniva.com/en/297567"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_37ba1957a7caf1ea",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Eugene Kislyi - CDO & Co-Founder at Wargaming | The Org",
+      "url": "https://theorg.com/org/wargaming/org-chart/eugene-kislyi"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_3f0ac5b1fec714c6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-07-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "I, Gladiator Interview with Director/Producer Tim Dvoskin",
+      "url": "https://www.hardcoredroid.com/i-gladiator-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4b493f2f52fdb50c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-11-16T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Calls — in Polish. Ex-Wargaming and Vizor employee opens casual game studio in Wrocław",
+      "url": "https://devby.io/en/news/calls-in-polish-ex-wargaming-and-vizor-employee-opens-casual-game-studio-in-wroclaw.amp"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4d373118491c5ee4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Eugene Kislyi - Wargaming | LinkedIn",
+      "url": "https://www.linkedin.com/in/ekislyi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4e55fda8b10bc6d4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Dmitri Molchanov - BAFTA | LinkedIn",
+      "url": "https://pl.linkedin.com/in/dmitri-molchanov/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71c3ce842248c72e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-01-27T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "КГБ внес совладельца Wargaming в список террористов",
+      "url": "https://nashaniva.com/ru/308405"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8c306f1b73bcf94b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-04-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Cyprus 4.0: Wargaming makes effective use of analytics for online success",
+      "url": "https://cyprus-mail.com/2021/04/25/wargaming-gaming-analytics-online"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9abfeb9fd898fda8",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Винсент Найден",
+      "url": "https://belmarket.by/businessman/18bb7355-ce55-4168-b40e-eede36003202"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b4bb5f1e112d61ac",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-11-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Yuriy Krasilnikov, VP of Business Development, Belka Games — Interview",
+      "url": "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b843a593e89e60c5",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-06-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Больно за недальновидную политику в отношении бизнеса. Как Иван Михневич вышел из Wargaming",
+      "url": "https://nashaniva.com/ru/articles/192018?mo=a693f7e5d6297f50aaf9eac3c8490e42c498f091"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b89d0357cfc59043",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "supplementary",
+      "source_type": "professional_profile",
+      "title": "Belka Games’ Post",
+      "url": "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c287225f6e4c36f6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-12-12T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "Что такое лаборатория «Искусственного Интеллекта и Компьютерной Безопасности» и зачем она нужна",
+      "url": "https://dtf.ru/amp/2754"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_db697f0ed42b8c9e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-01-30T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Belarusian KGB adds World of Tanks studio boss to terrorist list",
+      "url": "https://www.pcgamer.com/belarusian-kgb-adds-world-of-tanks-studio-boss-to-terrorist-list"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_de5c370234ef3472",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "IOI 2004 Results",
+      "url": "https://ioi.te.lv/locations/ioi04/contest/results.pdf"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e615601655c7e17c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Alex Minets - Swypes | LinkedIn",
+      "url": "https://es.linkedin.com/in/alex-minets"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ebb5395b60257db2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "professional_profile",
+      "title": "Vincent Naiden - Vizor Interactive | LinkedIn",
+      "url": "https://cy.linkedin.com/in/vincent-naiden-a0850852"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ef829be0a4302b6d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "This Game Studio Makes War History Fun To Play As An Interactive Learning Experience",
+      "url": "https://www.indiatimes.com/technology/news/this-game-studio-makes-war-history-fun-to-play-as-an-interactive-learning-experience-376558.html"
+    },
+    {
+      "accessed_at": "2026-07-16T00:51:03Z",
+      "archived_url": null,
+      "id": "source_fcddf0ea8d1b8035",
+      "is_public": true,
+      "language": null,
+      "published_at": "2012-06-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Steel Monkeys — душевный геймдев",
+      "url": "https://www.kv.by/content/steel-monkeys-dushevnyi-geimdev"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ffe2b7c896236bd3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Master of Orion credits (Windows, 2016) - MobyGames",
+      "url": "https://www.mobygames.com/game/84113/master-of-orion/credits/windows"
+    }
+  ]
+}

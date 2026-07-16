@@ -1,0 +1,2891 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer: Sad Cat Studios. Release date: 14.4.2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_341688682f2dd6e6",
+          "source_type": "official_website",
+          "title": "REPLACED | Thunderful Games",
+          "url": "https://thunderfulgames.com/games/replaced"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Title: REPLACED. Released: April 14, 2026. Developer: Sad Cat Studios.",
+          "is_primary": false,
+          "published_at": "2026-05-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b55b57dcdc897210",
+          "source_type": "industry_media",
+          "title": "The time to replace your current Xbox / PC game with REPLACED is now",
+          "url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+        }
+      ],
+      "id": "claim_084e9877f2180d0e",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sad Cat Studios разработала видеоигру REPLACED.",
+      "status": "pending",
+      "subject_id": "company_627a47e43984b906",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming today announced the launch of Season 1 for its new free-to-play tactical vehicle shooter World of Tanks: HEAT.",
+          "is_primary": true,
+          "published_at": "2026-07-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7e9a51a1ba5fe5c9",
+          "source_type": "official_website",
+          "title": "World of Tanks: HEAT Reveals Season 1 ‘Lost Eden’",
+          "url": "https://wargaming.com/en/news/wot-heat-reveals-season-one"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming Group has announced that World of Tanks: HEAT, its new free-to-play vehicle shooter, will officially launch on May 26, 2026.",
+          "is_primary": false,
+          "published_at": "2026-05-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_93c20398c1ab00a3",
+          "source_type": "industry_media",
+          "title": "World of Tanks: HEAT officially launches later this month",
+          "url": "https://www.techradar.com/gaming/world-of-tanks-heat-wargamings-new-standalone-and-free-to-play-tactical-vehicle-shooter-officially-launches-later-this-month"
+        }
+      ],
+      "id": "claim_0a34fc97a1ba8376",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Wargaming продолжает активную деятельность по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_d0a154b039b4a5f9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Sad Cat Studios was founded in 2018 in Minsk, Belarus, by game developers and entrepreneurs Yura Zhdanovich and Igor Gritsay.",
+          "is_primary": true,
+          "published_at": "2025-08-25T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8df491ed5d63f395",
+          "source_type": "official_website",
+          "title": "REPLACED Gets New Spring Launch Window",
+          "url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Дебютный проект инди-студии Sad Cat Studios, которая ранее базировалась в Минске.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c81beae4f715032d",
+          "source_type": "industry_media",
+          "title": "REPLACED с беларусскими корнями набрал 750K вишлистов",
+          "url": "https://devby.io/news/kiberpank-platformer-replaced-s-belarusskimi-kornyami-nabral-750k-vishlistov-k-relizu"
+        }
+      ],
+      "id": "claim_0cb0c628f342e695",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sad Cat Studios была основана в Минске, Беларусь, в 2018 году.",
+      "status": "pending",
+      "subject_id": "company_627a47e43984b906",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Gismart — Mobile entertainment apps and games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_affaf7a3d27311d0",
+          "source_type": "official_store",
+          "title": "Android Apps by Gismart on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Gismart is an Android developer that has been active since 2013. The current app portfolio contains 21 apps.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9f22529710448969",
+          "source_type": "industry_database",
+          "title": "Gismart - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Gismart"
+        }
+      ],
+      "id": "claim_10503e3f01e5d2cf",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gismart продолжает распространять мобильные игры наряду с другими приложениями.",
+      "status": "pending",
+      "subject_id": "company_ab65a29871af7da7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "50+ games successfully published. 828M Downloads. 35+ Employees. 23 Ongoing projects.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b89d6203dada9d3e",
+          "source_type": "official_website",
+          "title": "Mamboo Entertainment",
+          "url": "https://ent.mamboo.games/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Abu Dhabi-based developer Mamboo Entertainment has surpassed $55 million in lifetime revenue and crossed 1 billion installs.",
+          "is_primary": false,
+          "published_at": "2026-01-29T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_e3da298d13f99cd0",
+          "source_type": "industry_media",
+          "title": "Mamboo Entertainment surpasses $55m in lifetime revenue",
+          "url": "https://www.pocketgamer.biz/mamboo-entertainment-surpasses-55m-in-lifetime-revenue"
+        }
+      ],
+      "id": "claim_204a5f981e8ab35a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mamboo Entertainment продолжает активную издательскую деятельность в 2026 году.",
+      "status": "pending",
+      "subject_id": "company_6faa8ce48dba930f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary Limited publishes Tomb of the Mask, Bowmasters, Kick the Buddy and other games on Google Play.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_693fed91d9e36bdf",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Bowmasters and Kick the Buddy were updated on July 14, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f70fcfd901c0524b",
+          "source_type": "industry_database",
+          "title": "Playgendary Limited | Developer — AppAgg",
+          "url": "https://appagg.com/developer/playgendary-limited?hl=en"
+        }
+      ],
+      "id": "claim_27169bf9955dc83b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary Limited продолжает обновлять игры по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_c734009d4f0a4692",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Melsoft, headquartered in Cyprus and with the majority of its employees in Belarus, has developed multiple mobile games.",
+          "is_primary": true,
+          "published_at": "2020-12-23T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_71af04f9f374bd5a",
+          "source_type": "official_website",
+          "title": "Latham & Watkins Advises on Sale of Melsoft Games to Moon Active",
+          "url": "https://www.lw.com/en/news/latham-watkins-advises-sale-melsoft-games-moon-active"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The Cyprus headquartered company has a staff count of over 240, the majority of which are based in Belarus.",
+          "is_primary": false,
+          "published_at": "2020-12-24T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_fd717dbbfe35f62a",
+          "source_type": "industry_media",
+          "title": "Moon Active snaps up mobile games dev Melsoft",
+          "url": "https://www.pocketgamer.biz/moon-active-snaps-up-mobile-games-dev-melsoft"
+        }
+      ],
+      "id": "claim_2c876223278d0428",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "На момент приобретения в 2020 году большинство сотрудников Melsoft находились в Беларуси.",
+      "status": "pending",
+      "subject_id": "company_5e76350248f56108",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Minsk — Easybrain LLC, 27A Prytyckaha Street, Floor 15th, Minsk, Belarus 220092.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_33070e31910434de",
+          "source_type": "official_website",
+          "title": "Easybrain - Simple Mobile Experiences",
+          "url": "https://easybrain.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Штаб-квартира Easybrain находится в Лимассоле. По-прежнему работает офис разработки в Минске.",
+          "is_primary": false,
+          "published_at": "2024-12-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f262e27f7045bd11",
+          "source_type": "industry_media",
+          "title": "Кто из мобильных разработчиков остался?",
+          "url": "https://devby.io/news/kto-ostalsya-v-belarusi"
+        }
+      ],
+      "id": "claim_2d90357f8814b7ff",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain сохраняет офис разработки в Минске, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_e95793b7a8beeffc",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary Limited publishes Tomb of the Mask, Bowmasters, Kick the Buddy and other games on Google Play.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_693fed91d9e36bdf",
+          "source_type": "official_store",
+          "title": "Android Apps by Playgendary Limited on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary Limited is a developer of games available on Google Play and App Store, with 31 published titles.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_f70fcfd901c0524b",
+          "source_type": "industry_database",
+          "title": "Playgendary Limited | Developer — AppAgg",
+          "url": "https://appagg.com/developer/playgendary-limited?hl=en"
+        }
+      ],
+      "id": "claim_3446c11c1d9d9110",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary Limited разрабатывает и распространяет мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_c734009d4f0a4692",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames LLC. Address: Belarus, Minsk, ul. Platonova 20b/112-1.",
+          "is_primary": true,
+          "published_at": "2020-09-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_a413942c7880108f",
+          "source_type": "government_registry",
+          "title": "Johnny Trigger Privacy Policy and Terms of Use - SayGames",
+          "url": "https://saygames.by/privacy-policy-and-terms-of-use/johnnytrigger"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "В топ-100 самых скачиваемых приложений попадают работы только трёх белорусских геймдев-компаний: Playgendary, Say Games и Gismart.",
+          "is_primary": false,
+          "published_at": "2019-10-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8965dcbe781ce155",
+          "source_type": "industry_media",
+          "title": "Как белорусские мобильные игры завоёвывают мир",
+          "url": "https://devby.io/news/mobile-games-from-belarus"
+        }
+      ],
+      "id": "claim_34ef1c4bc58fc4e6",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames имеет подтверждённую белорусскую связь и работала через компанию в Минске.",
+      "status": "pending",
+      "subject_id": "company_9d0d1e25328a5c8b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We are creating mobile games that provide challenge and fun for players all over the world.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8564aef9305618e4",
+          "source_type": "official_store",
+          "title": "Android Apps by Melsoft Games on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=5280080061020002660"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "My Cafe — Restaurant Game is a casual app developed by Melsoft Games Ltd.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e53b8ba4919c2b79",
+          "source_type": "industry_database",
+          "title": "My Cafe — Restaurant Game",
+          "url": "https://www.appbrain.com/app/my-cafe-restaurant-game/com.melesta.coffeeshop"
+        }
+      ],
+      "id": "claim_393c42242708c03c",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Melsoft Games разрабатывает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_5e76350248f56108",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Оба основателя компании — белорусы. Когда создавался Gismart, один жил в Лондоне, а второй — в Минске.",
+          "is_primary": false,
+          "published_at": "2017-08-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3557b83a6d2a2d5f",
+          "source_type": "industry_media",
+          "title": "Минские корпорации: офис разработчиков Gismart",
+          "url": "https://citydog.io/post/gismart"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The studio employed 150 staff across offices in the UK and Belarus and developed music-based mobile apps and games.",
+          "is_primary": false,
+          "published_at": "2019-02-07T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_401a64aa7c13a4c6",
+          "source_type": "industry_media",
+          "title": "Music apps-focused Gismart studio profile",
+          "url": "https://www.pocketgamer.biz/music-apps-focused-gismart-studio-profile"
+        }
+      ],
+      "id": "claim_39af52ff723c200a",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gismart имеет подтверждённую белорусскую связь через белорусских основателей и офис в Беларуси.",
+      "status": "pending",
+      "subject_id": "company_ab65a29871af7da7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "They are distributed among three studios. One in Moscow, two in Minsk.",
+          "is_primary": true,
+          "published_at": "2021-09-27T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_c21bfd65280fff62",
+          "source_type": "founder_interview",
+          "title": "An interview with FreePlay about the success of Join Clash",
+          "url": "https://wnhub.io/news/other/item-19244"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "FreePlay, a Minsk, Belarus-based game studio.",
+          "is_primary": false,
+          "published_at": "2021-09-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_897c68915c286468",
+          "source_type": "industry_media",
+          "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+          "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+        }
+      ],
+      "id": "claim_3f61013956debe44",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "FreePlay имеет подтверждённую связь с Беларусью через две студии в Минске.",
+      "status": "pending",
+      "subject_id": "company_38b9851d151946ca",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BELKA GAMES: Brilliant Sort, Clockmaker, Color Cube Match, Train of Hope, Roger That!, Solitaire Cruise and Bermuda Adventures.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2bb6adcaf1970d83",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Brilliant Sort — 2026-07-15; Clockmaker: Jewel Match 3 Game — 2026-07-13.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5ca2f75ec056af69",
+          "source_type": "industry_database",
+          "title": "BELKA GAMES | Developer — AppAgg",
+          "url": "https://appagg.com/developer/belka-games?hl=en"
+        }
+      ],
+      "id": "claim_46cf29ac29dd00ba",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games продолжает активно обновлять мобильные игры на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_b98bdd00ef176eea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "OpenMyGame presents Solitaria. The game is now available on Google Play. April 2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4b7bc6207710a0af",
+          "source_type": "official_website",
+          "title": "OpenMyGame - We make games",
+          "url": "https://www.openmygame.com/?lang=en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Jul 08, 2026 — ZooDoku: Brain Puzzle — New App.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_99bc9b3169e81335",
+          "source_type": "industry_database",
+          "title": "OpenMyGame - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/OpenMyGame"
+        }
+      ],
+      "id": "claim_4f6482c3bce143a8",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "OpenMyGame продолжает выпускать игры по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_679dfa8f6d7bf095",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "A game development studio from Belarus founded by programmers in 2015.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4b7bc6207710a0af",
+          "source_type": "official_website",
+          "title": "OpenMyGame - We make games",
+          "url": "https://www.openmygame.com/?lang=en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian game developer OpenMyGame are using the cross-platform and source available Defold game engine to create web games on Yandex.Games.",
+          "is_primary": false,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5ba636e83d1f8d9",
+          "source_type": "other_public",
+          "title": "Developer case study - Open My Game",
+          "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+        }
+      ],
+      "id": "claim_554236e389695efd",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "OpenMyGame была основана как белорусская студия разработки игр.",
+      "status": "pending",
+      "subject_id": "company_679dfa8f6d7bf095",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming today announced the launch of Season 1 for its new free-to-play tactical vehicle shooter World of Tanks: HEAT.",
+          "is_primary": true,
+          "published_at": "2026-07-01T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7e9a51a1ba5fe5c9",
+          "source_type": "official_website",
+          "title": "World of Tanks: HEAT Reveals Season 1 ‘Lost Eden’",
+          "url": "https://wargaming.com/en/news/wot-heat-reveals-season-one"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Wargaming Group has announced that World of Tanks: HEAT, its new free-to-play vehicle shooter, will officially launch on May 26, 2026.",
+          "is_primary": false,
+          "published_at": "2026-05-19T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_93c20398c1ab00a3",
+          "source_type": "industry_media",
+          "title": "World of Tanks: HEAT officially launches later this month",
+          "url": "https://www.techradar.com/gaming/world-of-tanks-heat-wargamings-new-standalone-and-free-to-play-tactical-vehicle-shooter-officially-launches-later-this-month"
+        }
+      ],
+      "id": "claim_577a9c4921b11fd1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Wargaming разрабатывает и выпускает видеоигры, включая World of Tanks: HEAT.",
+      "status": "pending",
+      "subject_id": "company_d0a154b039b4a5f9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The company is headquartered in Vilnius, Lithuania with international development studios in Europe.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cca6eb2cb1834a8e",
+          "source_type": "official_website",
+          "title": "Game Insight",
+          "url": "https://www.game-insight.com/en/about"
+        }
+      ],
+      "id": "claim_5d6ba92664321924",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Официальная страница Game Insight на 2026-07-15 указывает Вильнюс и европейские студии, не выделяя минскую команду.",
+      "status": "pending",
+      "subject_id": "company_9e4bba37fb44244e",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belka Gamesは、ベラルーシの首都ミンスクを拠点に、10年以上にわたってゲーム開発を行っています。",
+          "is_primary": true,
+          "published_at": "2019-09-06T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_8f2918b4dcd6769a",
+          "source_type": "official_website",
+          "title": "AppLovin、Belka Gamesへの戦略的投資を発表",
+          "url": "https://prtimes.jp/main/html/rd/p/000000011.000019867.html"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Основана в 2010 году, разрабатывает социальные и мобильные игры. Основная часть сотрудников работает в минском офисе разработки.",
+          "is_primary": false,
+          "published_at": "2019-09-06T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_462e4e93d854d0bd",
+          "source_type": "industry_media",
+          "title": "AppLovin инвестировала в белорусскую геймдев-студию Belka Games",
+          "url": "https://devby.io/news/applovin-invest-in-belka-games"
+        }
+      ],
+      "id": "claim_715670afc28da946",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games была основана как минская игровая студия разработки.",
+      "status": "pending",
+      "subject_id": "company_b98bdd00ef176eea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Weappy is a game developer for PC and consoles, founded in 2015.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e4531a6eb702295f",
+          "source_type": "official_website",
+          "title": "Weappy - Games developed by Weappy",
+          "url": "https://weappy-studio.com/home"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer Weappy Wholesome; Publisher Weappy Studio; Release Date 10 April 2025.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9983d3c902147062",
+          "source_type": "industry_database",
+          "title": "Hollywood Animal · SteamDB",
+          "url": "https://steamdb.info/app/2680550"
+        }
+      ],
+      "id": "claim_7c54834566d3bec9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Weappy разрабатывает игры для ПК и консолей.",
+      "status": "pending",
+      "subject_id": "company_4fa06bf6f4b83592",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Easybrain’s portfolio has reached 2.5 billion total downloads; its newest titles are already showing significant momentum.",
+          "is_primary": true,
+          "published_at": "2026-04-02T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_032cea56c664bc0c",
+          "source_type": "official_website",
+          "title": "Easybrain surpasses 2,500,000,000 downloads",
+          "url": "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Easybrain has grown into one of the world's leading developers of free-to-play puzzle and logic games.",
+          "is_primary": false,
+          "published_at": "2026-07-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b6e0ca6f610550e",
+          "source_type": "industry_media",
+          "title": "Oleg Grushevich: Sustainable growth increasingly depends on operational excellence",
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+        }
+      ],
+      "id": "claim_7e90ddef255c1ec1",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain разрабатывает free-to-play головоломки и логические мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_e95793b7a8beeffc",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Founded two decades ago in Minsk, Belarus as a small game studio, Wargaming has gone from strength to strength.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_a886cad865451b04",
+          "source_type": "official_website",
+          "title": "Wargaming: 20 Years Strong!",
+          "url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "For much of its existence, including its early years in the 1990s, the company was based in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2023-09-21T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_3bc8215dab870360",
+          "source_type": "industry_media",
+          "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+          "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+        }
+      ],
+      "id": "claim_9075e840280acafa",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Wargaming была основана в Минске, Беларусь.",
+      "status": "pending",
+      "subject_id": "company_d0a154b039b4a5f9",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Большая часть команды художников работает в нашем Минском офисе.",
+          "is_primary": false,
+          "published_at": "2021-08-31T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b482e528220a2038",
+          "source_type": "industry_media",
+          "title": "Интервью с представителем Playgendary — Александром Даниловым",
+          "url": "https://render.ru/ru/articles/post/16321"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Playgendary c начала февраля официально ликвидирует юрлицо в Беларуси.",
+          "is_primary": false,
+          "published_at": "2023-02-28T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_68a139a375e28054",
+          "source_type": "industry_media",
+          "title": "Как работает минская команда Playgendary",
+          "url": "https://devby.io/news/kak-rabotaet-komanda-playgendary"
+        }
+      ],
+      "id": "claim_a0518e1e6f9ff6b2",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Playgendary имеет подтверждённую историческую связь с Беларусью через минский офис и местное юрлицо.",
+      "status": "pending",
+      "subject_id": "company_c734009d4f0a4692",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Easybrain’s portfolio has reached 2.5 billion total downloads; its newest titles are already showing significant momentum.",
+          "is_primary": true,
+          "published_at": "2026-04-02T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_032cea56c664bc0c",
+          "source_type": "official_website",
+          "title": "Easybrain surpasses 2,500,000,000 downloads",
+          "url": "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Easybrain CEO Oleg Grushevich discusses the company's strategy for developing evergreen games.",
+          "is_primary": false,
+          "published_at": "2026-07-14T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_8b6e0ca6f610550e",
+          "source_type": "industry_media",
+          "title": "Oleg Grushevich: Sustainable growth increasingly depends on operational excellence",
+          "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+        }
+      ],
+      "id": "claim_a3115b311fc213ff",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Easybrain продолжает активную разработку игр по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_e95793b7a8beeffc",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Mamboo Games started out as a hyper casual game publisher, and has now expanded its portfolio with hybrid casual games.",
+          "is_primary": true,
+          "published_at": "2021-09-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_33ff5ebcb375fcd0",
+          "source_type": "official_website",
+          "title": "MY.GAMES acquires hyper casual Publisher, Mamboo Games",
+          "url": "https://about.my.games/news/144"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "MyGames has acquired hyper-casual mobile studio Mamboo Games.",
+          "is_primary": false,
+          "published_at": "2021-09-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_29cb064952607bf3",
+          "source_type": "industry_media",
+          "title": "MyGames acquires hyper-casual studio Mamboo Games for over $2 million",
+          "url": "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+        }
+      ],
+      "id": "claim_a79d255586a97379",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mamboo Entertainment издаёт и разрабатывает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_6faa8ce48dba930f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Gismart — Mobile entertainment apps and games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_affaf7a3d27311d0",
+          "source_type": "official_store",
+          "title": "Android Apps by Gismart on Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Gismart is an Android developer that has been active since 2013. The current app portfolio contains 21 apps.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9f22529710448969",
+          "source_type": "industry_database",
+          "title": "Gismart - Android developer info on AppBrain",
+          "url": "https://www.appbrain.com/dev/Gismart"
+        }
+      ],
+      "id": "claim_aa886391362d1bba",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Gismart продолжает активную деятельность по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_ab65a29871af7da7",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Vizor Interactive, an international game developer, located in Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2021-02-02T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_158e60c8c61c5fc0",
+          "source_type": "industry_media",
+          "title": "Vizor Interactive Offices – Minsk",
+          "url": "https://officesnapshots.com/2021/02/02/vizor-interactive-offices-minsk"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "По данным госрегистра, под новым брендом геймдев-компания работает в Беларуси с апреля.",
+          "is_primary": false,
+          "published_at": "2024-04-11T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_d0ebd26393b66048",
+          "source_type": "industry_media",
+          "title": "Vizor Games больше нет в Беларуси. Компания решила работать под другим брендом",
+          "url": "https://devby.io/news/vizor-games-bolshe-net-v-belarusi"
+        }
+      ],
+      "id": "claim_b034a852e1bb5cfe",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR имеет подтверждённую связь с Беларусью через работу команды и компании в Минске.",
+      "status": "pending",
+      "subject_id": "company_2260e4a1bf2e9c99",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Weappy is a game developer for PC and consoles. Copyright © 2026 WEAPPY LIMITED.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e4531a6eb702295f",
+          "source_type": "official_website",
+          "title": "Weappy - Games developed by Weappy",
+          "url": "https://weappy-studio.com/home"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The developers that will co-own and run the new business are Unfrozen, Sad Cat Studios, VEA Games, Game Garden and Weappy.",
+          "is_primary": false,
+          "published_at": "2026-04-10T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_5a238ca78ad24178",
+          "source_type": "industry_media",
+          "title": "Five studios come together to form Nova Assembly",
+          "url": "https://www.pocketgamer.biz/five-studios-come-together-to-form-nova-assembly"
+        }
+      ],
+      "id": "claim_b541dfbae761482f",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Weappy продолжает активную деятельность по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_4fa06bf6f4b83592",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BELKA GAMES: Brilliant Sort, Clockmaker, Color Cube Match, Train of Hope, Roger That!, Solitaire Cruise and Bermuda Adventures.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_2bb6adcaf1970d83",
+          "source_type": "official_store",
+          "title": "Android Apps by BELKA GAMES on Google Play",
+          "url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "BELKA GAMES is a developer of games available on Google Play. Their portfolio currently includes 7 published titles.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5ca2f75ec056af69",
+          "source_type": "industry_database",
+          "title": "BELKA GAMES | Developer — AppAgg",
+          "url": "https://appagg.com/developer/belka-games?hl=en"
+        }
+      ],
+      "id": "claim_b82454204f666d14",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Belka Games разрабатывает и выпускает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_b98bdd00ef176eea",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "2024—today: SayGames has 200+ launched games, 8 billion downloads, and 140M+ monthly players.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames and Doors Studio have partnered to launch midcore title BagMaster Isekai globally on iOS and Android.",
+          "is_primary": false,
+          "published_at": "2026-04-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e023eb490ff774b",
+          "source_type": "industry_media",
+          "title": "SayGames expands into Vietnam with BagMaster Isekai",
+          "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+        }
+      ],
+      "id": "claim_b9931862c27ceb5d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames продолжает активную деятельность по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_9d0d1e25328a5c8b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "VIZOR makes games for social media platforms and mobile.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_be34c0723eac9b04",
+          "source_type": "official_website",
+          "title": "About VIZOR",
+          "url": "https://vizor-games.com/about-us"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "VIZOR APPS LTD currently shows 6 tracked iOS apps in Appalize.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e53067b86668fe2",
+          "source_type": "industry_database",
+          "title": "VIZOR APPS LTD iOS Footprint & ASO Explore",
+          "url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+        }
+      ],
+      "id": "claim_cb5f31e081c6365b",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR разрабатывает игры для социальных платформ и мобильных устройств.",
+      "status": "pending",
+      "subject_id": "company_2260e4a1bf2e9c99",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Mamboo Games is headquartered in Minsk and employs 35 people.",
+          "is_primary": true,
+          "published_at": "2021-09-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_33ff5ebcb375fcd0",
+          "source_type": "official_website",
+          "title": "MY.GAMES acquires hyper casual Publisher, Mamboo Games",
+          "url": "https://about.my.games/news/144"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Based in Minsk, Mamboo currently employs 35 people and has over 30 projects in its portfolio.",
+          "is_primary": false,
+          "published_at": "2021-09-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_29cb064952607bf3",
+          "source_type": "industry_media",
+          "title": "MyGames acquires hyper-casual studio Mamboo Games for over $2 million",
+          "url": "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+        }
+      ],
+      "id": "claim_cd8607ae0611d8eb",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Mamboo Games была основана и работала как игровая компания в Минске.",
+      "status": "pending",
+      "subject_id": "company_6faa8ce48dba930f",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Initially making core PC games, the Mogilev-based company quickly moved to become a successful casual developer of match-3 and hidden object games.",
+          "is_primary": true,
+          "published_at": "2013-05-20T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_259d452f617e9bef",
+          "source_type": "founder_interview",
+          "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+          "url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Awem Games is a casual games developer. It was initially located in Belarus and since 2016 it is based in Paphos, Cyprus.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_82a52f45dd5e5c2d",
+          "source_type": "industry_database",
+          "title": "Awem Games Limited - MobyGames",
+          "url": "https://www.mobygames.com/company/5429/awem-games-limited"
+        }
+      ],
+      "id": "claim_d37b48666f43b624",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Awem Games была основана и первоначально работала в Беларуси.",
+      "status": "pending",
+      "subject_id": "company_50eb4f2039ff7055",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We have 20 years of continuous development behind us. Every day at Awem is another step to new, more ambitious products.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_fc761fc0159c3c59",
+          "source_type": "official_website",
+          "title": "Awem Games",
+          "url": "https://awem.com/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "The latest version available is 9.3.0. The last update was on May 20, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_97071c18bdc0e39c",
+          "source_type": "industry_database",
+          "title": "Cradle of Empires: 3 in a Row",
+          "url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+        }
+      ],
+      "id": "claim_d8b874d736ffd1d7",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Awem Games продолжает активную поддержку игр в 2026 году.",
+      "status": "pending",
+      "subject_id": "company_50eb4f2039ff7055",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "B"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Weappy Studio, a small indie joint based out of Minsk, Belarus.",
+          "is_primary": false,
+          "published_at": "2016-05-05T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_aa29fb8c63b8a9a9",
+          "source_type": "industry_media",
+          "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+          "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Студыя Weappy была заснавана ў Мінску ў 2015 годзе і з’яўляецца рэзідэнтам беларускага Парка высокіх тэхналогій.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e609f0ff5f991e02",
+          "source_type": "industry_media",
+          "title": "Мінская студыя анансавала новую відэагульню",
+          "url": "https://nashaniva.com/329916"
+        }
+      ],
+      "id": "claim_ddcbc975e2f80d69",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Weappy имеет подтверждённую историческую связь с Беларусью через основание и работу в Минске.",
+      "status": "pending",
+      "subject_id": "company_4fa06bf6f4b83592",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames has 200+ launched games, 8 billion downloads, and 140M+ monthly players.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_346ddf83335ba37f",
+          "source_type": "official_website",
+          "title": "About SayGames",
+          "url": "https://say.games/about"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "SayGames and Doors Studio have partnered to launch midcore title BagMaster Isekai globally on iOS and Android.",
+          "is_primary": false,
+          "published_at": "2026-04-20T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_2e023eb490ff774b",
+          "source_type": "industry_media",
+          "title": "SayGames expands into Vietnam with BagMaster Isekai",
+          "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+        }
+      ],
+      "id": "claim_e51430df560bf7fe",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "SayGames разрабатывает и выпускает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_9d0d1e25328a5c8b",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We are independent mobile game developers, the creators of Cradle of Empires and 30 more successful games in various genres.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_fc761fc0159c3c59",
+          "source_type": "official_website",
+          "title": "Awem Games",
+          "url": "https://awem.com/en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Cradle of Empires: 3 in a Row is a puzzle app developed by Awem Games Limited.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_97071c18bdc0e39c",
+          "source_type": "industry_database",
+          "title": "Cradle of Empires: 3 in a Row",
+          "url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+        }
+      ],
+      "id": "claim_e572f61b02f3a20d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Awem Games разрабатывает мобильные игры.",
+      "status": "pending",
+      "subject_id": "company_50eb4f2039ff7055",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "We are creating mobile games that provide challenge and fun for players all over the world.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_8564aef9305618e4",
+          "source_type": "official_store",
+          "title": "Android Apps by Melsoft Games on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=5280080061020002660"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Last updated on 2026-07-15. The latest version is 2026.7.1.0; the last app update was July 10, 2026.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e53b8ba4919c2b79",
+          "source_type": "industry_database",
+          "title": "My Cafe — Restaurant Game",
+          "url": "https://www.appbrain.com/app/my-cafe-restaurant-game/com.melesta.coffeeshop"
+        }
+      ],
+      "id": "claim_eaa101b6bf301cad",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Melsoft Games продолжает оперировать и обновлять игры под своим брендом на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_5e76350248f56108",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Developer: Sad Cat Studios. Release date: 14.4.2026.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_341688682f2dd6e6",
+          "source_type": "official_website",
+          "title": "REPLACED | Thunderful Games",
+          "url": "https://thunderfulgames.com/games/replaced"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Title: REPLACED. Released: April 14, 2026. Developer: Sad Cat Studios.",
+          "is_primary": false,
+          "published_at": "2026-05-18T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_b55b57dcdc897210",
+          "source_type": "industry_media",
+          "title": "The time to replace your current Xbox / PC game with REPLACED is now",
+          "url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+        }
+      ],
+      "id": "claim_f47dcb5c9d195246",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "Sad Cat Studios продолжает активную деятельность по состоянию на 2026-07-15.",
+      "status": "pending",
+      "subject_id": "company_627a47e43984b906",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "C"
+      },
+      "claim_type": "by_connection",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Когда всё заканчивалось, минский офис студии решил двигаться дальше.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_9eca523d6513e9db",
+          "source_type": "industry_media",
+          "title": "Казуалки по-белорусски. История взлёта",
+          "url": "https://devby.io/be/news/kazualki-po-belorusski-istoriya-vzlyota"
+        }
+      ],
+      "id": "claim_f4ef60945f24ff4d",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "belarus_connection",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "У Game Insight исторически существовал минский офис разработки.",
+      "status": "pending",
+      "subject_id": "company_9e4bba37fb44244e",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-origin",
+        "raw_confidence": "A"
+      },
+      "claim_type": "industry_relevance",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "A game development studio from Belarus founded by programmers in 2015.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_4b7bc6207710a0af",
+          "source_type": "official_website",
+          "title": "OpenMyGame - We make games",
+          "url": "https://www.openmygame.com/?lang=en"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "Belarusian game developer OpenMyGame are using the cross-platform and source available Defold game engine to create web games on Yandex.Games.",
+          "is_primary": false,
+          "published_at": "2021-03-15T00:00:00Z",
+          "reliability": "reliable_secondary",
+          "source_id": "source_f5ba636e83d1f8d9",
+          "source_type": "other_public",
+          "title": "Developer case study - Open My Game",
+          "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+        }
+      ],
+      "id": "claim_f98b3ffe14ea4915",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "game_development_relevance",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "OpenMyGame разрабатывает видеоигры для мобильных и веб-платформ.",
+      "status": "pending",
+      "subject_id": "company_679dfa8f6d7bf095",
+      "subject_type": "company"
+    },
+    {
+      "asserted_value": {
+        "connection_category": "BY-connected",
+        "raw_confidence": "A"
+      },
+      "claim_type": "status",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "People play games. We make them. © 2026, Vizor Apps Ltd. All Rights Reserved.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6bfaf1a17ad4d409",
+          "source_type": "official_website",
+          "title": "VIZOR",
+          "url": "https://vizor-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-15T00:00:00Z",
+          "excerpt": "6 tracked apps 4.6 average rating 43.4K ratings Updated May 20, 2026",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5e53067b86668fe2",
+          "source_type": "industry_database",
+          "title": "VIZOR APPS LTD iOS Footprint & ASO Explore",
+          "url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+        }
+      ],
+      "id": "claim_ff2e0724bd47d4f9",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "current_status",
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "statement": "VIZOR продолжает операционную деятельность в 2026 году.",
+      "status": "pending",
+      "subject_id": "company_2260e4a1bf2e9c99",
+      "subject_type": "company"
+    }
+  ],
+  "companies": [
+    {
+      "aliases": [
+        "Vizor Games",
+        "Vizor Interactive"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_b034a852e1bb5cfe",
+        "claim_cb5f31e081c6365b",
+        "claim_ff2e0724bd47d4f9"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_2260e4a1bf2e9c99",
+      "name": "VIZOR",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://vizor-games.com/"
+    },
+    {
+      "aliases": [
+        "FreePlay LLC",
+        "Freeplay"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_3f61013956debe44"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_38b9851d151946ca",
+      "name": "FreePlay",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://freeplay.io/"
+    },
+    {
+      "aliases": [
+        "Weappy Studio",
+        "Weappy Limited"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_ddcbc975e2f80d69",
+        "claim_7c54834566d3bec9",
+        "claim_b541dfbae761482f"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_4fa06bf6f4b83592",
+      "name": "Weappy",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://weappy-studio.com/"
+    },
+    {
+      "aliases": [
+        "Awem Studio"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_d37b48666f43b624",
+        "claim_e572f61b02f3a20d",
+        "claim_d8b874d736ffd1d7"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_50eb4f2039ff7055",
+      "name": "Awem Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://awem.com/en"
+    },
+    {
+      "aliases": [
+        "Melsoft",
+        "Melsoft Games Ltd"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_2c876223278d0428",
+        "claim_393c42242708c03c",
+        "claim_eaa101b6bf301cad"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_5e76350248f56108",
+      "name": "Melsoft Games",
+      "status": "acquired",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://melsoft-games.com/"
+    },
+    {
+      "aliases": [
+        "Sad Cat Studio"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_0cb0c628f342e695",
+        "claim_084e9877f2180d0e",
+        "claim_f47dcb5c9d195246"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_627a47e43984b906",
+      "name": "Sad Cat Studios",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.sadcat.studio/"
+    },
+    {
+      "aliases": [
+        "Open My Game"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_554236e389695efd",
+        "claim_f98b3ffe14ea4915",
+        "claim_4f6482c3bce143a8"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_679dfa8f6d7bf095",
+      "name": "OpenMyGame",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.openmygame.com/?lang=en"
+    },
+    {
+      "aliases": [
+        "Mamboo Games",
+        "Mamboo Entertainment ME FZ LLC"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_cd8607ae0611d8eb",
+        "claim_a79d255586a97379",
+        "claim_204a5f981e8ab35a"
+      ],
+      "closed_at": null,
+      "company_type": "publisher",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_6faa8ce48dba930f",
+      "name": "Mamboo Entertainment",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://ent.mamboo.games/"
+    },
+    {
+      "aliases": [
+        "SayGames Ltd",
+        "SayGames LLC"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_34ef1c4bc58fc4e6",
+        "claim_e51430df560bf7fe",
+        "claim_b9931862c27ceb5d"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_9d0d1e25328a5c8b",
+      "name": "SayGames",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://say.games/"
+    },
+    {
+      "aliases": [
+        "Game Insight Belarus team",
+        "Game Insight Minsk office"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_f4ef60945f24ff4d",
+        "claim_5d6ba92664321924"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_9e4bba37fb44244e",
+      "name": "Game Insight Minsk",
+      "status": "unknown",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.game-insight.com/"
+    },
+    {
+      "aliases": [
+        "Gismart Limited"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_39af52ff723c200a",
+        "claim_10503e3f01e5d2cf",
+        "claim_aa886391362d1bba"
+      ],
+      "closed_at": null,
+      "company_type": "other",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_ab65a29871af7da7",
+      "name": "Gismart",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://gismart.com/"
+    },
+    {
+      "aliases": [
+        "Belka Technologies"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_715670afc28da946",
+        "claim_b82454204f666d14",
+        "claim_46cf29ac29dd00ba"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_b98bdd00ef176eea",
+      "name": "Belka Games",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.belka-games.com/"
+    },
+    {
+      "aliases": [
+        "Playgendary Games",
+        "Playgendary Development"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_a0518e1e6f9ff6b2",
+        "claim_3446c11c1d9d9110",
+        "claim_27169bf9955dc83b"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_c734009d4f0a4692",
+      "name": "Playgendary",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://www.linkedin.com/company/queengames"
+    },
+    {
+      "aliases": [
+        "Wargaming.net"
+      ],
+      "by_connection": "BY-origin",
+      "claim_ids": [
+        "claim_9075e840280acafa",
+        "claim_577a9c4921b11fd1",
+        "claim_0a34fc97a1ba8376"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_d0a154b039b4a5f9",
+      "name": "Wargaming",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://wargaming.com/"
+    },
+    {
+      "aliases": [
+        "Easybrain Ltd",
+        "Easybrain LLC"
+      ],
+      "by_connection": "BY-connected",
+      "claim_ids": [
+        "claim_2d90357f8814b7ff",
+        "claim_7e90ddef255c1ec1",
+        "claim_a3115b311fc213ff"
+      ],
+      "closed_at": null,
+      "company_type": "game_developer",
+      "confidence": "C",
+      "created_at": "2026-07-15T00:00:00Z",
+      "current_geographies": [],
+      "founded_at": null,
+      "historical_geographies": [],
+      "id": "company_e95793b7a8beeffc",
+      "name": "Easybrain",
+      "status": "active",
+      "updated_at": "2026-07-15T00:00:00Z",
+      "website": "https://easybrain.com/"
+    }
+  ],
+  "contacts": [],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_032cea56c664bc0c",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Easybrain surpasses 2,500,000,000 downloads",
+      "url": "https://easybrain.com/news/easybrain-surpasses-2-500-000-000-downloads"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_158e60c8c61c5fc0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-02-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Vizor Interactive Offices – Minsk",
+      "url": "https://officesnapshots.com/2021/02/02/vizor-interactive-offices-minsk"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_259d452f617e9bef",
+      "is_public": true,
+      "language": null,
+      "published_at": "2013-05-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "How jumping from PC to mobile triggered crucial changes at Belarusian developer Awem",
+      "url": "https://www.pocketgamer.biz/how-jumping-from-pc-to-mobile-triggered-crucial-changes-at-belarusian-developer-awem"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_29cb064952607bf3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "MyGames acquires hyper-casual studio Mamboo Games for over $2 million",
+      "url": "https://www.gamedeveloper.com/business/mygames-acquires-hyper-casual-studio-mamboo-games-for-over-2-million"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2bb6adcaf1970d83",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by BELKA GAMES on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en_US&id=BELKA+GAMES"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_2e023eb490ff774b",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "SayGames expands into Vietnam with BagMaster Isekai",
+      "url": "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_33070e31910434de",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Easybrain - Simple Mobile Experiences",
+      "url": "https://easybrain.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_33ff5ebcb375fcd0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-20T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "MY.GAMES acquires hyper casual Publisher, Mamboo Games",
+      "url": "https://about.my.games/news/144"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_341688682f2dd6e6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "REPLACED | Thunderful Games",
+      "url": "https://thunderfulgames.com/games/replaced"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_346ddf83335ba37f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About SayGames",
+      "url": "https://say.games/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3557b83a6d2a2d5f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2017-08-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Минские корпорации: офис разработчиков Gismart",
+      "url": "https://citydog.io/post/gismart"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3bc8215dab870360",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-09-21T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "How Wargaming survived 25 years — and dealt with the Ukraine War",
+      "url": "https://gamesbeat.com/how-wargaming-survived-25-years-and-dealt-with-the-ukraine-war-victor-kislyi-interview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_401a64aa7c13a4c6",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Music apps-focused Gismart studio profile",
+      "url": "https://www.pocketgamer.biz/music-apps-focused-gismart-studio-profile"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_462e4e93d854d0bd",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-09-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "AppLovin инвестировала в белорусскую геймдев-студию Belka Games",
+      "url": "https://devby.io/news/applovin-invest-in-belka-games"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4b7bc6207710a0af",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "OpenMyGame - We make games",
+      "url": "https://www.openmygame.com/?lang=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5a238ca78ad24178",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-04-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Five studios come together to form Nova Assembly",
+      "url": "https://www.pocketgamer.biz/five-studios-come-together-to-form-nova-assembly"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5ca2f75ec056af69",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "BELKA GAMES | Developer — AppAgg",
+      "url": "https://appagg.com/developer/belka-games?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5e53067b86668fe2",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "VIZOR APPS LTD iOS Footprint & ASO Explore",
+      "url": "https://www.appalize.com/publishers/ios/vizor-apps-ltd"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_68a139a375e28054",
+      "is_public": true,
+      "language": null,
+      "published_at": "2023-02-28T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как работает минская команда Playgendary",
+      "url": "https://devby.io/news/kak-rabotaet-komanda-playgendary"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_693fed91d9e36bdf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Playgendary Limited on Google Play",
+      "url": "https://play.google.com/store/apps/developer?hl=en_CA&id=Playgendary+Limited"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6bfaf1a17ad4d409",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "VIZOR",
+      "url": "https://vizor-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_71af04f9f374bd5a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-23T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Latham & Watkins Advises on Sale of Melsoft Games to Moon Active",
+      "url": "https://www.lw.com/en/news/latham-watkins-advises-sale-melsoft-games-moon-active"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7e9a51a1ba5fe5c9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-07-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "World of Tanks: HEAT Reveals Season 1 ‘Lost Eden’",
+      "url": "https://wargaming.com/en/news/wot-heat-reveals-season-one"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_82a52f45dd5e5c2d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Awem Games Limited - MobyGames",
+      "url": "https://www.mobygames.com/company/5429/awem-games-limited"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8564aef9305618e4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Melsoft Games on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=5280080061020002660"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8965dcbe781ce155",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-10-07T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Как белорусские мобильные игры завоёвывают мир",
+      "url": "https://devby.io/news/mobile-games-from-belarus"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_897c68915c286468",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-10T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Hypercasual game studio FreePlay amasses more than 400M downloads",
+      "url": "https://gamesbeat.com/hypercasual-game-studio-freeplay-amasses-280m-downloads-with-3-big-hits"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8b6e0ca6f610550e",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-07-14T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Oleg Grushevich: Sustainable growth increasingly depends on operational excellence",
+      "url": "https://www.cbn.com.cy/article/131655/oleg-grushevich-sustainable-growth-increasingly-depends-on-operational-excellence-continuous-product-improvement-and-long-term-player-engagement"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8df491ed5d63f395",
+      "is_public": true,
+      "language": null,
+      "published_at": "2025-08-25T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "REPLACED Gets New Spring Launch Window",
+      "url": "https://thunderfulgames.com/replaced-gets-new-spring-launch-window"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8f2918b4dcd6769a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-09-06T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "AppLovin、Belka Gamesへの戦略的投資を発表",
+      "url": "https://prtimes.jp/main/html/rd/p/000000011.000019867.html"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_93c20398c1ab00a3",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-05-19T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "World of Tanks: HEAT officially launches later this month",
+      "url": "https://www.techradar.com/gaming/world-of-tanks-heat-wargamings-new-standalone-and-free-to-play-tactical-vehicle-shooter-officially-launches-later-this-month"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_97071c18bdc0e39c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Cradle of Empires: 3 in a Row",
+      "url": "https://www.appbrain.com/app/cradle-of-empires-3-in-a-row/com.awem.cradleofempires.andr"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9983d3c902147062",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Hollywood Animal · SteamDB",
+      "url": "https://steamdb.info/app/2680550"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_99bc9b3169e81335",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "OpenMyGame - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/OpenMyGame"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9eca523d6513e9db",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Казуалки по-белорусски. История взлёта",
+      "url": "https://devby.io/be/news/kazualki-po-belorusski-istoriya-vzlyota"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_9f22529710448969",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Gismart - Android developer info on AppBrain",
+      "url": "https://www.appbrain.com/dev/Gismart"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a413942c7880108f",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-09-01T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "government_registry",
+      "title": "Johnny Trigger Privacy Policy and Terms of Use - SayGames",
+      "url": "https://saygames.by/privacy-policy-and-terms-of-use/johnnytrigger"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_a886cad865451b04",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wargaming: 20 Years Strong!",
+      "url": "https://worldoftanks.com/en/news/general-news/wargaming-20-years-strong"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_aa29fb8c63b8a9a9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2016-05-05T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The Newest Prestige Cop Drama Isn't on TV. It's a Videogame",
+      "url": "https://www.wired.com/2016/05/this-is-the-police-preview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_affaf7a3d27311d0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Gismart on Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=6462287121578018300"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b482e528220a2038",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-08-31T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Интервью с представителем Playgendary — Александром Даниловым",
+      "url": "https://render.ru/ru/articles/post/16321"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b55b57dcdc897210",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-05-18T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "The time to replace your current Xbox / PC game with REPLACED is now",
+      "url": "https://www.windowscentral.com/gaming/indies-idxbox/replaced-xbox-preview"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b89d6203dada9d3e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Mamboo Entertainment",
+      "url": "https://ent.mamboo.games/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_be34c0723eac9b04",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "About VIZOR",
+      "url": "https://vizor-games.com/about-us"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c21bfd65280fff62",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-09-27T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "founder_interview",
+      "title": "An interview with FreePlay about the success of Join Clash",
+      "url": "https://wnhub.io/news/other/item-19244"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c81beae4f715032d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "REPLACED с беларусскими корнями набрал 750K вишлистов",
+      "url": "https://devby.io/news/kiberpank-platformer-replaced-s-belarusskimi-kornyami-nabral-750k-vishlistov-k-relizu"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cca6eb2cb1834a8e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Game Insight",
+      "url": "https://www.game-insight.com/en/about"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d0ebd26393b66048",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-04-11T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Vizor Games больше нет в Беларуси. Компания решила работать под другим брендом",
+      "url": "https://devby.io/news/vizor-games-bolshe-net-v-belarusi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e3da298d13f99cd0",
+      "is_public": true,
+      "language": null,
+      "published_at": "2026-01-29T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Mamboo Entertainment surpasses $55m in lifetime revenue",
+      "url": "https://www.pocketgamer.biz/mamboo-entertainment-surpasses-55m-in-lifetime-revenue"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e4531a6eb702295f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Weappy - Games developed by Weappy",
+      "url": "https://weappy-studio.com/home"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e53b8ba4919c2b79",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "My Cafe — Restaurant Game",
+      "url": "https://www.appbrain.com/app/my-cafe-restaurant-game/com.melesta.coffeeshop"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e609f0ff5f991e02",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Мінская студыя анансавала новую відэагульню",
+      "url": "https://nashaniva.com/329916"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f262e27f7045bd11",
+      "is_public": true,
+      "language": null,
+      "published_at": "2024-12-02T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Кто из мобильных разработчиков остался?",
+      "url": "https://devby.io/news/kto-ostalsya-v-belarusi"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f5ba636e83d1f8d9",
+      "is_public": true,
+      "language": null,
+      "published_at": "2021-03-15T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "other_public",
+      "title": "Developer case study - Open My Game",
+      "url": "https://defold.com/2021/03/15/Developer-Case-Study-Open-My-Game"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f70fcfd901c0524b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Playgendary Limited | Developer — AppAgg",
+      "url": "https://appagg.com/developer/playgendary-limited?hl=en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fc761fc0159c3c59",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Awem Games",
+      "url": "https://awem.com/en"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fd717dbbfe35f62a",
+      "is_public": true,
+      "language": null,
+      "published_at": "2020-12-24T00:00:00Z",
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_media",
+      "title": "Moon Active snaps up mobile games dev Melsoft",
+      "url": "https://www.pocketgamer.biz/moon-active-snaps-up-mobile-games-dev-melsoft"
+    }
+  ]
+}

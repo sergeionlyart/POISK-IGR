@@ -1,0 +1,1494 @@
+{
+  "claims": [
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://aterdux.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Aterdux Entertainment — video games development studio.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f083f8823a1dae9d",
+          "source_type": "official_website",
+          "title": "Aterdux Entertainment",
+          "url": "https://aterdux.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Aterdux Entertainment — Developer — Contact — Homepage Aterdux.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7ccdd616b04e383c",
+          "source_type": "industry_database",
+          "title": "Aterdux Entertainment — ModDB",
+          "url": "https://www.moddb.com/company/aterdux-entertainment/downloads"
+        }
+      ],
+      "id": "contact-aterdux-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Aterdux Entertainment publishes a public professional website for company and product information.",
+      "status": "rejected",
+      "subject_id": "contact_ead9d00555b8dd33",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.belka-games.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Belka Games — We're nuts about games. Games, company, careers.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_ad22e9b0d17d625e",
+          "source_type": "official_website",
+          "title": "Belka Games public contact",
+          "url": "https://www.belka-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Train of Hope — BELKA GAMES — App support — Website: belka-games.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_50f41b499c6b9422",
+          "source_type": "industry_database",
+          "title": "Train of Hope — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos&hl=en_US"
+        }
+      ],
+      "id": "contact-belka-games-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Belka Games publishes a public professional website for company, product, and careers information.",
+      "status": "verified",
+      "subject_id": "contact_fac62ce70711f2b7",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://byril.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Мы BYRIL — независимая компания, которая занимается разработкой и публикацией мобильных игр. Контакты.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_c745383b424389fa",
+          "source_type": "official_website",
+          "title": "BYRIL",
+          "url": "https://byril.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sea Battle — Byril — App support — Website: byril.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_270312545b4a400f",
+          "source_type": "industry_database",
+          "title": "Sea Battle — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.byril.seabattle"
+        }
+      ],
+      "id": "contact-byril-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "BYRIL publishes a public professional website for company, product, careers, and contact information.",
+      "status": "verified",
+      "subject_id": "contact_5a3f749b22bfec07",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://easybrain.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Easybrain is a mobile game developer and publisher established in 2016.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_33070e31910434de",
+          "source_type": "official_website",
+          "title": "Easybrain - Simple Mobile Experiences",
+          "url": "https://easybrain.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Sudoku.com — Easybrain — App support — Website: easybrain.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_8e16df578fb8b1a7",
+          "source_type": "industry_database",
+          "title": "Sudoku.com — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android&hl=en_US"
+        }
+      ],
+      "id": "contact-easybrain-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Easybrain publishes a public professional website for company, product, and support information.",
+      "status": "verified",
+      "subject_id": "contact_c65e786297919079",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://freeplay.io/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "FreePlay is a gaming studio that turns ideas into global hits.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6d8db41ff3f6d1a4",
+          "source_type": "official_website",
+          "title": "Mobile Game Publisher - FreePlay",
+          "url": "https://freeplay.io/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Count Masters — Freeplay Inc — App support — Website: freeplay.io.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_682ec47daeb4cbf0",
+          "source_type": "industry_database",
+          "title": "Count Masters — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en-US&id=freeplay.crowdrun.com&listing=cpp_yellow"
+        }
+      ],
+      "id": "contact-freeplay-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "FreePlay publishes a public professional website for studio, publishing, careers, and support information.",
+      "status": "verified",
+      "subject_id": "contact_94337642ee42a548",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://gismart.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Gismart is a leading developer of wellness, music, and utility apps.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_e5880e410c85de2b",
+          "source_type": "official_website",
+          "title": "Gismart",
+          "url": "https://gismart.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Karaoke — Gismart — App support — Website: gismart.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_fa91753bf3f46c68",
+          "source_type": "industry_database",
+          "title": "Karaoke — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.gismart.karaoke"
+        }
+      ],
+      "id": "contact-gismart-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Gismart publishes a public professional website for company, product, partnership, and careers information.",
+      "status": "verified",
+      "subject_id": "contact_7a6bceb66cae3cf0",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.guli-games.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Guli Games is an independent studio creating next-generation mobile games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_86182b8e8f150a0c",
+          "source_type": "official_website",
+          "title": "Guli Games Studio",
+          "url": "https://www.guli-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Legendale — Guli Games Ltd — App support — Website: guli-games.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_ff2b3c3927e9c3fb",
+          "source_type": "industry_database",
+          "title": "Legendale — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.theguligames.landsofadventure"
+        }
+      ],
+      "id": "contact-guli-games-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Guli Games publishes a public professional website for studio, product, careers, and support information.",
+      "status": "verified",
+      "subject_id": "contact_ca7bf0a107f9a92f",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://halfbus.co/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Halfbus — Blog, Team, Contacts, Press Kit, Community.",
+          "is_primary": true,
+          "published_at": "2019-02-03T00:00:00Z",
+          "reliability": "primary",
+          "source_id": "source_7dca3b469efe7b32",
+          "source_type": "official_website",
+          "title": "Halfbus",
+          "url": "https://halfbus.co/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Halfbus — Developer and Publisher — Homepage: Halfbus.co.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_b02f8dfa1974b3c5",
+          "source_type": "industry_database",
+          "title": "Halfbus — IndieDB",
+          "url": "https://www.indiedb.com/company/halfbus"
+        }
+      ],
+      "id": "contact-halfbus-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Halfbus publishes a public professional website for studio, team, product, and contact information.",
+      "status": "verified",
+      "subject_id": "contact_119245078062382f",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://playgendary.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "C",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Playgendary develops and publishes mobile games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_f196f639eb303804",
+          "source_type": "official_website",
+          "title": "Playgendary",
+          "url": "https://playgendary.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Light the Stars — Playgendary Limited — App support — Website: playgendary.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_4276d7608f0238cf",
+          "source_type": "industry_database",
+          "title": "Light the Stars — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?id=com.playgendary.lightstars&hl=en"
+        }
+      ],
+      "id": "contact-playgendary-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Playgendary publishes a public professional website for company, product, careers, and support information.",
+      "status": "rejected",
+      "subject_id": "contact_80d8ecc168e3144a",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://playrix.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Playrix is an international mobile game developer.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_08d73fa0b8d03e67",
+          "source_type": "official_website",
+          "title": "Playrix",
+          "url": "https://playrix.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Gardenscapes — Playrix — App support — Website: playrix.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_7099bb43d2461ad0",
+          "source_type": "industry_database",
+          "title": "Gardenscapes — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.playrix.gardenscapes"
+        }
+      ],
+      "id": "contact-playrix-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Playrix publishes a public professional website for company, product, careers, and support information.",
+      "status": "verified",
+      "subject_id": "contact_784a2ed447288911",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://battleprime.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Battle Prime — mobile tactical shooter — support and product information.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_18e8ec53134843de",
+          "source_type": "official_website",
+          "title": "Battle Prime",
+          "url": "https://battleprime.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Battle Prime — Press Fire Games Limited — App support — Website: battleprime.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_65e9e9549b609097",
+          "source_type": "industry_database",
+          "title": "Battle Prime on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+        }
+      ],
+      "id": "contact-press-fire-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Press Fire Games publishes Battle Prime's public professional product and support website.",
+      "status": "verified",
+      "subject_id": "contact_23339952a15947f5",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://playreplaced.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "REPLACED — an upcoming science-fiction action platformer developed by Sad Cat Studios.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_b423afb7075cc703",
+          "source_type": "official_website",
+          "title": "REPLACED",
+          "url": "https://playreplaced.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "REPLACED — Developer: Sad Cat Studios — Visit the website: playreplaced.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_e8a58dd7dd720450",
+          "source_type": "industry_database",
+          "title": "REPLACED on Steam",
+          "url": "https://store.steampowered.com/app/1663850/REPLACED"
+        }
+      ],
+      "id": "contact-sad-cat-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Sad Cat Studios publishes REPLACED's public professional product website.",
+      "status": "verified",
+      "subject_id": "contact_bef76a9b27f58367",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://swagmasha.org/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Swag Masha — международный разработчик мобильных игр — вакансии, игры, команда, контакты.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_19e3bddd5f68ad76",
+          "source_type": "official_website",
+          "title": "SWAG MASHA",
+          "url": "https://swagmasha.org/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Love Sparks — SWAG MASHA — App support — Website: swagmasha.org.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_c99c08a94f513f61",
+          "source_type": "industry_database",
+          "title": "Love Sparks — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.swagmasha.lovespark"
+        }
+      ],
+      "id": "contact-swag-masha-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "SWAG MASHA publishes a public professional website for company, product, careers, and contact information.",
+      "status": "verified",
+      "subject_id": "contact_d57a91826f943ba8",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://vizor-games.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "VIZOR creates mobile and social-network games.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6bfaf1a17ad4d409",
+          "source_type": "official_website",
+          "title": "VIZOR",
+          "url": "https://vizor-games.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Klondike Adventures — VIZOR APPS LTD — App support — Website: vizor-games.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_d7bde752f5a41da3",
+          "source_type": "industry_database",
+          "title": "Klondike Adventures — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=com.vizorapps.klondike"
+        }
+      ],
+      "id": "contact-vizor-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "VIZOR publishes a public professional website for company, product, careers, and support information.",
+      "status": "verified",
+      "subject_id": "contact_3a41a1ddf1800e1a",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://wotblitz.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "World of Tanks Blitz — official product news, game, and support information.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_6f2d10ab03dcc708",
+          "source_type": "official_website",
+          "title": "World of Tanks Blitz",
+          "url": "https://wotblitz.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "World of Tanks Blitz — Wargaming Group — App support — Website: wotblitz.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_5a0f42fb92ff80e6",
+          "source_type": "industry_database",
+          "title": "World of Tanks Blitz — Apps on Google Play",
+          "url": "https://play.google.com/store/apps/details?hl=en&id=net.wargaming.wot.blitz"
+        }
+      ],
+      "id": "contact-wargaming-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Wargaming publishes World of Tanks Blitz's public professional product and support website.",
+      "status": "verified",
+      "subject_id": "contact_7ac51b7a22411153",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://www.wildspike.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike — small independent game company — bringing great games to all platforms.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_cf5d48faea59c2c3",
+          "source_type": "official_website",
+          "title": "Wild Spike — small independent game company",
+          "url": "https://www.wildspike.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "Wild Spike, LLC — independent game development company — Visit website: wildspike.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_cafcae2114bc1d2d",
+          "source_type": "industry_database",
+          "title": "Android Apps by Wild Spike, LLC on Google Play",
+          "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+        }
+      ],
+      "id": "contact-wild-spike-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "Wild Spike publishes a public professional website for company, product, and support information.",
+      "status": "verified",
+      "subject_id": "contact_34e2be4d744b98bc",
+      "subject_type": "contact"
+    },
+    {
+      "asserted_value": {
+        "channel_type": "professional_website",
+        "raw_confidence": "A",
+        "value": "https://zephyrmobile.com/"
+      },
+      "claim_type": "contact_publication",
+      "confidence": "A",
+      "created_at": "2026-07-16T00:00:00Z",
+      "evidence": [
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "ZephyrMobile is a mobile app developer and publisher.",
+          "is_primary": true,
+          "published_at": null,
+          "reliability": "primary",
+          "source_id": "source_3a1a7bd08dfe5eef",
+          "source_type": "official_website",
+          "title": "ZephyrMobile - Tap Your Way to De-stress",
+          "url": "https://zephyrmobile.com/"
+        },
+        {
+          "accessed_at": "2026-07-16T00:00:00Z",
+          "excerpt": "ZephyrMobile — high-quality games — Developer — Visit website: zephyrmobile.com.",
+          "is_primary": false,
+          "published_at": null,
+          "reliability": "reliable_secondary",
+          "source_id": "source_449f6b67e1ad481f",
+          "source_type": "industry_database",
+          "title": "ZephyrMobile — Google Play",
+          "url": "https://play.google.com/store/apps/dev?id=7406851841808495226"
+        }
+      ],
+      "id": "contact-zephyrmobile-professional-website-recovery-02-platform",
+      "independent_reviewed_at": null,
+      "independent_reviewed_by": null,
+      "predicate": "contact_publication",
+      "reviewed_at": "2026-07-16T03:38:05Z",
+      "reviewed_by": "codex-independent-reviewer-contacts-recovery-02-b",
+      "statement": "ZephyrMobile publishes a public professional website for company, product, and support information.",
+      "status": "verified",
+      "subject_id": "contact_817b9d632699fbe0",
+      "subject_type": "contact"
+    }
+  ],
+  "companies": [],
+  "contacts": [
+    {
+      "business_purpose": "Public studio, team, product, and contact information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-halfbus-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_26b9b5fae82f1e9f",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_119245078062382f",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_7dca3b469efe7b32",
+      "source_url": "https://halfbus.co/",
+      "value": "https://halfbus.co/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public product and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-press-fire-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_6cfe73874a0c6b5b",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_23339952a15947f5",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_18e8ec53134843de",
+      "source_url": "https://battleprime.com/",
+      "value": "https://battleprime.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-wild-spike-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_e92e283b40795801",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_34e2be4d744b98bc",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_cf5d48faea59c2c3",
+      "source_url": "https://www.wildspike.com/",
+      "value": "https://www.wildspike.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, careers, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-vizor-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_2260e4a1bf2e9c99",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_3a41a1ddf1800e1a",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6bfaf1a17ad4d409",
+      "source_url": "https://vizor-games.com/",
+      "value": "https://vizor-games.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, careers, and contact information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-byril-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_32dafb7189ef112f",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_5a3f749b22bfec07",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_c745383b424389fa",
+      "source_url": "https://byril.com/",
+      "value": "https://byril.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, careers, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-playrix-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_c063d1d684ec2705",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_784a2ed447288911",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_08d73fa0b8d03e67",
+      "source_url": "https://playrix.com/",
+      "value": "https://playrix.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, partnership, and careers information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-gismart-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_ab65a29871af7da7",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_7a6bceb66cae3cf0",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_e5880e410c85de2b",
+      "source_url": "https://gismart.com/",
+      "value": "https://gismart.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public product and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-wargaming-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_d0a154b039b4a5f9",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_7ac51b7a22411153",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6f2d10ab03dcc708",
+      "source_url": "https://wotblitz.com/",
+      "value": "https://wotblitz.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, careers, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-playgendary-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_c734009d4f0a4692",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_80d8ecc168e3144a",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_f196f639eb303804",
+      "source_url": "https://playgendary.com/",
+      "value": "https://playgendary.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-zephyrmobile-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_4fd59d2d111372c5",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_817b9d632699fbe0",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_3a1a7bd08dfe5eef",
+      "source_url": "https://zephyrmobile.com/",
+      "value": "https://zephyrmobile.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public studio, publishing, careers, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-freeplay-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_38b9851d151946ca",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_94337642ee42a548",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_6d8db41ff3f6d1a4",
+      "source_url": "https://freeplay.io/",
+      "value": "https://freeplay.io/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public product and studio information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-sad-cat-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_627a47e43984b906",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_bef76a9b27f58367",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_b423afb7075cc703",
+      "source_url": "https://playreplaced.com/",
+      "value": "https://playreplaced.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-easybrain-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_e95793b7a8beeffc",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_c65e786297919079",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_33070e31910434de",
+      "source_url": "https://easybrain.com/",
+      "value": "https://easybrain.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public studio, product, careers, and support information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-guli-games-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_6b4b3cb684ff51df",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_ca7bf0a107f9a92f",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_86182b8e8f150a0c",
+      "source_url": "https://www.guli-games.com/",
+      "value": "https://www.guli-games.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, careers, and contact information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-swag-masha-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_e313a591a726d08b",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_d57a91826f943ba8",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_19e3bddd5f68ad76",
+      "source_url": "https://swagmasha.org/",
+      "value": "https://swagmasha.org/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company and product information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-aterdux-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_5f0be9e756b0e885",
+      "confidence": "C",
+      "do_not_contact": false,
+      "id": "contact_ead9d00555b8dd33",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_f083f8823a1dae9d",
+      "source_url": "https://aterdux.com/",
+      "value": "https://aterdux.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    },
+    {
+      "business_purpose": "Public company, product, and careers information.",
+      "channel_type": "professional_website",
+      "claim_ids": [
+        "contact-belka-games-professional-website-recovery-02-platform"
+      ],
+      "company_id": "company_b98bdd00ef176eea",
+      "confidence": "A",
+      "do_not_contact": false,
+      "id": "contact_fac62ce70711f2b7",
+      "is_public": true,
+      "person_id": null,
+      "source_id": "source_ad22e9b0d17d625e",
+      "source_url": "https://www.belka-games.com/",
+      "value": "https://www.belka-games.com/",
+      "verified_at": "2026-07-16T00:00:00Z"
+    }
+  ],
+  "games": [],
+  "legal_entities": [],
+  "merge_log": [],
+  "people": [],
+  "relations": [],
+  "search_log": [],
+  "sources": [
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_08d73fa0b8d03e67",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Playrix",
+      "url": "https://playrix.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_18e8ec53134843de",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Battle Prime",
+      "url": "https://battleprime.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_19e3bddd5f68ad76",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "SWAG MASHA",
+      "url": "https://swagmasha.org/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_270312545b4a400f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Sea Battle — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.byril.seabattle"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_33070e31910434de",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Easybrain - Simple Mobile Experiences",
+      "url": "https://easybrain.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_3a1a7bd08dfe5eef",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "ZephyrMobile - Tap Your Way to De-stress",
+      "url": "https://zephyrmobile.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_4276d7608f0238cf",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Light the Stars — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.playgendary.lightstars&hl=en"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_449f6b67e1ad481f",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "ZephyrMobile — Google Play",
+      "url": "https://play.google.com/store/apps/dev?id=7406851841808495226"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_50f41b499c6b9422",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Train of Hope — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.samfinaco.tos&hl=en_US"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_5a0f42fb92ff80e6",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "World of Tanks Blitz — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=net.wargaming.wot.blitz"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_65e9e9549b609097",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Battle Prime on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_682ec47daeb4cbf0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Count Masters — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en-US&id=freeplay.crowdrun.com&listing=cpp_yellow"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6bfaf1a17ad4d409",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "VIZOR",
+      "url": "https://vizor-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T21:07:57Z",
+      "archived_url": null,
+      "id": "source_6d8db41ff3f6d1a4",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Mobile Game Publisher - FreePlay",
+      "url": "https://freeplay.io/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_6f2d10ab03dcc708",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "World of Tanks Blitz",
+      "url": "https://wotblitz.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7099bb43d2461ad0",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Gardenscapes — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.playrix.gardenscapes"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_7ccdd616b04e383c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Aterdux Entertainment — ModDB",
+      "url": "https://www.moddb.com/company/aterdux-entertainment/downloads"
+    },
+    {
+      "accessed_at": "2026-07-16T00:23:39Z",
+      "archived_url": null,
+      "id": "source_7dca3b469efe7b32",
+      "is_public": true,
+      "language": null,
+      "published_at": "2019-02-03T00:00:00Z",
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Halfbus",
+      "url": "https://halfbus.co/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_86182b8e8f150a0c",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Guli Games Studio",
+      "url": "https://www.guli-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_8e16df578fb8b1a7",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Sudoku.com — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.easybrain.sudoku.android&hl=en_US"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ad22e9b0d17d625e",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Belka Games public contact",
+      "url": "https://www.belka-games.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b02f8dfa1974b3c5",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Halfbus — IndieDB",
+      "url": "https://www.indiedb.com/company/halfbus"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_b423afb7075cc703",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "REPLACED",
+      "url": "https://playreplaced.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c745383b424389fa",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "BYRIL",
+      "url": "https://byril.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_c99c08a94f513f61",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Love Sparks — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.swagmasha.lovespark"
+    },
+    {
+      "accessed_at": "2026-07-16T00:23:39Z",
+      "archived_url": null,
+      "id": "source_cafcae2114bc1d2d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "Android Apps by Wild Spike, LLC on Google Play",
+      "url": "https://play.google.com/store/apps/dev?hl=en_US&id=7728949576242879945"
+    },
+    {
+      "accessed_at": "2026-07-15T00:00:00Z",
+      "archived_url": null,
+      "id": "source_cf5d48faea59c2c3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Wild Spike — small independent game company",
+      "url": "https://www.wildspike.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_d7bde752f5a41da3",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Klondike Adventures — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.vizorapps.klondike"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_e5880e410c85de2b",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Gismart",
+      "url": "https://gismart.com/"
+    },
+    {
+      "accessed_at": "2026-07-15T21:08:24Z",
+      "archived_url": null,
+      "id": "source_e8a58dd7dd720450",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_store",
+      "title": "REPLACED on Steam",
+      "url": "https://store.steampowered.com/app/1663850/REPLACED"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f083f8823a1dae9d",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Aterdux Entertainment",
+      "url": "https://aterdux.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_f196f639eb303804",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "primary",
+      "source_type": "official_website",
+      "title": "Playgendary",
+      "url": "https://playgendary.com/"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_fa91753bf3f46c68",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Karaoke — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.gismart.karaoke"
+    },
+    {
+      "accessed_at": "2026-07-16T00:00:00Z",
+      "archived_url": null,
+      "id": "source_ff2b3c3927e9c3fb",
+      "is_public": true,
+      "language": null,
+      "published_at": null,
+      "publisher": null,
+      "reliability": "reliable_secondary",
+      "source_type": "industry_database",
+      "title": "Legendale — Apps on Google Play",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.theguligames.landsofadventure"
+    }
+  ]
+}

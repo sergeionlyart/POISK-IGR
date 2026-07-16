@@ -1,0 +1,47 @@
+[
+  {
+    "canonical_name": "StoryMode",
+    "aliases": [
+      "Storymode",
+      "Storymode LLC",
+      "ООО «СториМод»",
+      "MINDATEQ sp. z o.o."
+    ],
+    "connection_category": "BY-origin",
+    "company_type": "co_development",
+    "status": "active",
+    "official_url": "https://www.storymode.pro/",
+    "geography_current": [],
+    "geography_historical": [],
+    "claims": [
+      {
+        "predicate": "game_development_relevance",
+        "statement": "StoryMode is a game-development studio.",
+        "confidence": "A",
+        "evidence": [
+          {
+            "exact_url": "https://www.storymode.pro/about",
+            "title": "About | Storymode",
+            "source_type": "official_company",
+            "reliability": "primary",
+            "publication_date": null,
+            "accessed_at": "2026-07-16T02:37:13Z",
+            "excerpt": "Storymode is a game development studio in Warsaw specializing in co-development for AA and AAA projects."
+          },
+          {
+            "exact_url": "https://devby.io/news/what-do-new-htp-residents-do",
+            "title": "What 96 new Belarus HTP residents develop",
+            "source_type": "independent_industry_media",
+            "reliability": "reliable_secondary",
+            "publication_date": "2018-09-26",
+            "accessed_at": "2026-07-16T02:37:13Z",
+            "excerpt": "StoryMode (ООО «СториМод»): разрабатывают игры и приложения в Unity 3D и Unreal Engine 4."
+          }
+        ]
+      }
+    ],
+    "games": [],
+    "people": [],
+    "contacts": []
+  }
+]

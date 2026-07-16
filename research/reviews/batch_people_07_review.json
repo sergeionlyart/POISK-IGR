@@ -1,0 +1,232 @@
+{
+  "id": "batch_people_07_review",
+  "source_sha256": "7a2b5a564296d3f50883cf54de80d6e5bc13e961e326958736396b6c38338759",
+  "reviewer": "independent-evidence-reviewer-people-07",
+  "reviewed_at": "2026-07-16T00:41:48Z",
+  "claims": [
+    {
+      "person": "Alexey Gerasimovich",
+      "claim_id": "alexey-gerasimovich-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://knari.by/en/about-me/",
+        "https://gameworldobserver.com/2022/11/17/eschatology-entertainment-new-studio-viktor-antonov-wargaming-aaa-narrative-shooter"
+      ],
+      "notes": "Личный профессиональный блог прямо называет Alexey Gerasimovich и должность CPO Eschatology; Game World Observer независимо называет того же человека CPO студии в публикации 2022 года. Формулировка историческая и не превращает недатированное currently в утверждение о текущей должности. Псевдоним Vladimir Knari раскрыт самим автором; контакты не извлекались."
+    },
+    {
+      "person": "Alexey Gerasimovich",
+      "claim_id": "alexey-gerasimovich-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/ru/news/alexey-gerasimovich-randd-director/",
+        "https://www.mobygames.com/game/46644/order-of-war/credits/windows/"
+      ],
+      "notes": "Интервью Wargaming от первого лица описывает начало работы в разработке ПО и игр в Минске и раннюю команду в Беларуси. MobyGames независимо помещает Alexey Gerasimovich в Programming Team внутри секции Wargaming.net Belarus Team титров Order of War. Имя и роль совпадают с его биографией; происхождение не выводится."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://www.mobygames.com/game/78201/legends-of-eisenwald/credits/windows/"
+      ],
+      "notes": "Авторский дневник Aterdux на Steam прямо называет Dmitry Goncharov art director; независимые титры MobyGames подтверждают Art Direction и Animation в Legends of Eisenwald. Оба источника относятся к одной исторической работе и не заявляют текущую должность."
+    },
+    {
+      "person": "Dmitry Goncharov",
+      "claim_id": "dmitry-goncharov-belarus-connection-07",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://store.steampowered.com/news/posts/?appids=246760&enddate=1402302519&feed=steam_community_announcements",
+        "https://steamcommunity.com/app/246760/discussions/0/1479857071267636981/?l=french",
+        "https://rpgcodex.net/content.php?id=8126"
+      ],
+      "notes": "Steam person-specific связывает Гончарова с Aterdux, а ответ аккаунта разработчика фиксирует базу студии в Minsk, Belarus. Однако составная часть о прежней должности lead animator в Wargaming присутствует лишь в ответе CEO Aterdux внутри интервью RPG Codex, а не в независимой проверке редакции. Публикация называет студию белорусской, но не даёт независимой person-specific локации Гончарова; для A нужен отдельный надёжный источник."
+    },
+    {
+      "person": "Andrey Ugolnik",
+      "claim_id": "andrey-ugolnik-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.ugolnik.info/Resume_EN.pdf",
+        "https://companies.devby.io/wild-spike"
+      ],
+      "notes": "Публичное CV Andrey A. Ugolnik прямо указывает Wild Spike — Game developer; каталог dev.by независимо отображает Andrey Ugolnik как Game developer и официального представителя Wild Spike. Варианты Andrey/Andrei/Andrew являются прозрачной транслитерацией. Тезис исторический, поэтому недатированное PRESENT не используется как доказательство текущей работы."
+    },
+    {
+      "person": "Andrey Ugolnik",
+      "claim_id": "andrey-ugolnik-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.ugolnik.info/Resume_EN.pdf",
+        "https://companies.devby.io/wild-spike"
+      ],
+      "notes": "CV person-specific указывает Minsk, BY и работу Game developer в Wild Spike, Belarus. dev.by независимо описывает Wild Spike в Минске, сотрудников в Беларуси и на той же странице называет Ugolnik Game developer. Опубликованные в CV телефон, email и индекс в пакет не извлечены; утверждается место профессиональной работы, не происхождение."
+    },
+    {
+      "person": "Vadim Kovtun",
+      "claim_id": "vadim-kovtun-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://vadimkovtun.artstation.com/resume",
+        "https://kg-portal.ru/games/basement/"
+      ],
+      "notes": "ArtStation-профиль Vadim Kovtun прямо перечисляет Basement и роли Co-founder, Creative Producer, Artist, Gamedesigner в Halfbus. Независимая карточка КГ-Портала называет Вадима Ковтуна дизайнером Basement и HalfBus разработчиком. Независимый источник подтверждает материальную роль в игре; расширенный перечень корректно атрибутирован самоописанию."
+    },
+    {
+      "person": "Vadim Kovtun",
+      "claim_id": "vadim-kovtun-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://vadimkovtun.artstation.com/resume",
+        "https://www.gamesradar.com/indie-game-week/",
+        "https://kg-portal.ru/games/basement/"
+      ],
+      "notes": "ArtStation person-specific датирует соосновательство Halfbus в Minsk, BY в 2014–2019 годах. GamesRadar независимо называет Halfbus Belarus-based и цитирует команду о происхождении из Беларуси, а КГ-Портал независимо связывает Ковтуна и HalfBus через Basement. Историческое место работы подтверждено напрямую профилем и перекрёстно двумя независимыми источниками; текущая польская локация не противоречит тезису."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-role-07",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q",
+        "https://www.gaming.net/yuriy-krasilnikov-vp-of-business-development-belka-games-interview-series/"
+      ],
+      "notes": "Официальная публикация Belka Games называет Yury Mazanik и Dzmitry Khusainau сооснователями, а Gaming.net на другом домене повторяет это в интервью с VP студии. Однако тот же LinkedIn URL уже нормализован в текущей БД как supplementary, поэтому hash-bound применение не распознаёт первичный источник и детерминированно блокирует A. Нужен отдельный primary URL либо отдельная проверяемая ремедиация метаданных источника; контакты не извлекались."
+    },
+    {
+      "person": "Dzmitry Khusainau",
+      "claim_id": "dzmitry-khusainau-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://ioi.te.lv/locations/ioi04/contest/results.pdf",
+        "https://nashaniva.com/en/297567",
+        "https://www.linkedin.com/posts/belka-technologies_belka-games-is-getting-greater-and-cooler-activity-6575701115738955776-XS5q"
+      ],
+      "notes": "Официальная таблица IOI 2004 помещает Dzmitry Khusainau в команду Belarus и фиксирует Silver. Nasha Niva в материале о белорусах независимо описывает Dmitry Khusainov как сооснователя Belka Games; корпоративный пост связывает написание Dzmitry Khusainau с той же ролью. Совпадение редкого имени, роли и вариантов Dzmitry/Dmitry, Khusainau/Khusainov достаточно для identity linkage без вывода гражданства."
+    },
+    {
+      "person": "Igor Khabibov",
+      "claim_id": "igor-khabibov-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://3d-bug.artstation.com/resume",
+        "https://www.mobygames.com/person/130330/igor-khabibov/"
+      ],
+      "notes": "Публичный ArtStation-профиль Igor Khabibov указывает контракт Wargaming и проект Massive Assault с моделированием и текстурированием. MobyGames независимо подтверждает кредит 3D Modeling & Texturing и связывает вариант Igor Kabibov. Исторический период 2003 года соблюдён; контактный email профиля не извлекался."
+    },
+    {
+      "person": "Igor Khabibov",
+      "claim_id": "igor-khabibov-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://3d-bug.artstation.com/resume",
+        "https://www.gamedeveloper.com/game-platforms/wargaming-net-licenses-bigworld-suite-for-upcoming-mmo",
+        "https://www.mobygames.com/person/130330/igor-khabibov/"
+      ],
+      "notes": "ArtStation person-specific указывает Wargaming, Minsk, Belarus, May–July 2003 и Massive Assault. MobyGames независимо подтверждает именно его кредит на Massive Assault, а Game Developer независимо подтверждает минский офис разработчика и серию Massive Assault. Связь основана на прямой локации в CV, а не только на местонахождении работодателя."
+    },
+    {
+      "person": "Sergey Burkatovskiy",
+      "claim_id": "sergey-burkatovskiy-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/archive/exclusive-interview-sergey-burkatovskiy-lead-game-designer/",
+        "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy/"
+      ],
+      "notes": "Официальная страница World of Tanks прямо называет Sergey Burkatovskiy lead game designer World of Tanks. Независимое интервью Gameranx идентифицирует того же человека как Wargaming VP of Game Design. Две исторические роли подтверждены разными доменами; варианты Burkatovskiy/Burkatovsky являются обычной транслитерацией."
+    },
+    {
+      "person": "Sergey Burkatovskiy",
+      "claim_id": "sergey-burkatovskiy-belarus-connection-07",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://patentimages.storage.googleapis.com/81/09/a7/85fb750dab2ea0/USD712786.pdf",
+        "https://gameranx.com/features/id/14277/article/war-is-research-an-interview-with-vp-of-game-design-at-wargaming-sergey-burkatovskiy/"
+      ],
+      "notes": "Патент США D712,786 от 2014 года является сильным официальным person-specific источником и прямо указывает Inventor: Sergey Burkatovskiy, Minsk (BY). Gameranx независимо подтверждает личность и должность в Wargaming, но не его нахождение или работу в Минске; упоминание белорусских архивов относится к источникам команды. Для уровня A нужна независимая person-specific проверка белорусской связи."
+    },
+    {
+      "person": "Slava Makarov",
+      "claim_id": "slava-makarov-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://worldoftanks.com/en/news/history/wargaming-veterans/",
+        "https://www.mobygames.com/game/84113/master-of-orion/credits/windows/"
+      ],
+      "notes": "Официальная публикация World of Tanks называет Slava Makarov lead producer, а независимые титры MobyGames — Vice President of Product Vision. Страница World of Tanks сейчас отдаёт JS-защиту, но точный текст проверен в свежем публичном индексе того же URL; MobyGames открыт напрямую. Роли исторические."
+    },
+    {
+      "person": "Slava Makarov",
+      "claim_id": "slava-makarov-belarus-connection-07",
+      "decision": "needs_more_evidence",
+      "final_confidence": "B",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/aleksandr-zezulin-wg-randd-operations-director/",
+        "https://thearmoredpatrol.com/2017/07/07/summer-transfer-at-wargaming/"
+      ],
+      "notes": "Wargaming-интервью помещает разговор с Makarov в историю переезда Zezulin в Минск и позднее называет команду минским producing center, но прямо не говорит, что сам Makarov там работал. The Armored Patrol прямо сообщает о назначении Vyacheslav (Slava) Makarov главой Minsk office of WoT, однако это фанатский сайт World of Tanks News & Leaks без указанного первичного основания. Для A нужен прямой официальный или надёжный редакционный person-specific источник."
+    },
+    {
+      "person": "Alexander Shilyaev",
+      "claim_id": "alexander-shilyaev-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://wargaming.com/en/news/wotb-exclusive-interview-alex-shilyaev/",
+        "https://devby.io/news/aleksandr-shilyaev-o-sdelke-wargaming-s-melesta-my-stupaem-na-novuyu-zemlyu"
+      ],
+      "notes": "Официальное интервью Wargaming с Alex Shilyaev описывает двухлетнюю разработку World of Tanks Blitz от первого лица. dev.by независимо интервьюирует Александра Шиляева, фиксирует работу над Tanks с 2009 года и его прежние обязанности директора по глобальному оперированию мобильных и мета-проектов. Тезис исторический и обе части подтверждены."
+    },
+    {
+      "person": "Alexander Shilyaev",
+      "claim_id": "alexander-shilyaev-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://www.e-xecutive.ru/users/13067-aleksandr-shilyaev",
+        "https://www.kv.by/content/gamedev-startup2011-kak-eto-bylo"
+      ],
+      "notes": "Публичный профессиональный профиль Александра Шиляева указывает работу директором по графике в разработке компьютерных игр и Беларусь. KV.by независимо и person-specific называет его замдиректора Game Stream и руководителем World of Tanks, затем прямо сообщает, что разработка выполнялась в Минске. Варианты Alex/Alexander/Aleksandr согласуются по работодателю и проекту."
+    },
+    {
+      "person": "Andrei Yarantsau",
+      "claim_id": "andrei-yarantsau-role-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym",
+        "https://cyprus-mail.com/2022/05/28/melsoft-games-the-successful-mobile-casual-games-developer/"
+      ],
+      "notes": "DTF в 2016 году интервьюирует Андрея Яранцева как руководителя разработчика мобильных игр Melsoft; Cyprus Mail в 2022 году называет Andrei Yarantsau CEO at Melsoft. Написания Yarantsau/Yarantsev/Яранцев согласуются по компании и карьерному контексту. Тезис корректно охватывает разные исторические даты."
+    },
+    {
+      "person": "Andrei Yarantsau",
+      "claim_id": "andrei-yarantsau-belarus-connection-07",
+      "decision": "approved",
+      "final_confidence": "A",
+      "checked_source_urls": [
+        "https://dtf.ru/gamedev/955-moya-kofeinya-za-tri-mesyaca-nabrala-okolo-semi-millionov-skachivanii-intervyu-s-rukovoditelem-melsoft-andreem-yarancevym",
+        "https://www.gamingnexus.com/Article/3497/A-very-brief-look-at-the-history-of-Wargamingnet"
+      ],
+      "notes": "В DTF Яранцев от первого лица описывает открытие минского офиса Nival, регистрацию ООО и найм команды. Gaming Nexus независимо помещает Andrei Yarantsau в минский центр разработки Wargaming в первый рабочий день как VP of Publishing. Это прямая person-specific профессиональная связь с Беларусью, а не вывод из адреса работодателя; происхождение не утверждается."
+    }
+  ]
+}

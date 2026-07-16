@@ -1,0 +1,161 @@
+{
+  "id": "review-company-enrichment-05",
+  "source_sha256": "cb3d170fbb703aa1a559c394418aa0460dcfb769b398293dda3574272f9c9ca4",
+  "reviewer": "independent-evidence-reviewer-05",
+  "reviewed_at": "2026-07-15T23:27:09Z",
+  "claims": [
+    {
+      "claim_id": "claim_cc042c1998762524",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://aliasworlds.com/about/privacy.php",
+        "https://www.appbrain.com/app/cooking-stars-restaurant-game/com.aliasworlds.cookingstars"
+      ],
+      "notes": "Политика прямо связывает DELTAMEDIA, бренд Aliasworlds и Cooking Stars; AppBrain независимо показывает DELTAMEDIA, версию 2026.2.6326 и обновление игры 23 апреля 2026 года."
+    },
+    {
+      "claim_id": "claim_4be8f7714cd7722a",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://rpgcodex.net/content.php?id=8126",
+        "https://www.gry-online.pl/firmy/aterdux-entertainment/zc172b"
+      ],
+      "notes": "Интервью с CEO прямо указывает Беларусь и основание студии в 2002 году; GRYOnline независимо называет Aterdux белорусской студией, основанной в 2002 году и базирующейся в Минске."
+    },
+    {
+      "claim_id": "claim_e20da72e59f44ee6",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://companies.devby.io/gametech",
+        "https://nashaniva.com/en/382616"
+      ],
+      "notes": "Профиль GameTech с официальным представителем подтверждает игровую деятельность, белорусскую команду и минский адрес; Nasha Niva независимо связывает минский офис Vizor Games с названием GameTek с апреля 2024 года."
+    },
+    {
+      "claim_id": "claim_4f910668e8cbaa92",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://swagmasha.org/index_en.html",
+        "https://appagg.com/developer/swag-masha/?hl=en"
+      ],
+      "notes": "Официальный сайт перечисляет актуальный каталог SWAG MASHA; AppAgg независимо показывает шесть игр и обновление Love Sparks от 19 декабря 2025 года."
+    },
+    {
+      "claim_id": "claim_8ac381daf4b8f278",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://say.games/about/",
+        "https://www.pocketgamer.biz/saygames-expands-into-vietnam-with-bagmaster-isekai/"
+      ],
+      "notes": "SayGames прямо описывает работу с партнёрами-разработчиками и помощь с релизами; PocketGamer независимо подтверждает издательскую роль и совместный глобальный запуск мобильной игры."
+    },
+    {
+      "claim_id": "claim_033fe322136b99e1",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://byril.com/en/",
+        "https://www.appbrain.com/dev/Byril/"
+      ],
+      "notes": "Официальный сайт прямо заявляет, что BYRIL разрабатывает и издаёт мобильные игры; AppBrain независимо определяет Byril как Android-разработчика игр с 12 опубликованными играми."
+    },
+    {
+      "claim_id": "claim_6947c2b81d4e7942",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://byril.com/en/",
+        "https://www.appbrain.com/dev/Byril/"
+      ],
+      "notes": "Официальный сайт показывает действующий каталог и copyright до 2026 года; AppBrain фиксирует обновления Archers Online и Sea Battle 2 в июле 2026 года."
+    },
+    {
+      "claim_id": "claim_2cb4b38b38c7ee1d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://zephyrmobile.com/",
+        "https://www.pocketgamer.biz/tripledot-studios-acquires-get-color-developer-zephyr-mobile/"
+      ],
+      "notes": "Официальный сайт описывает полный цикл разработки casual-игр; PocketGamer независимо называет ZephyrMobile разработчиком casual mobile-игр, включая Get Color."
+    },
+    {
+      "claim_id": "claim_7e90eb6e1ea6a634",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2145170/Tales_of_Meadows/?l=ukrainian",
+        "https://nashaniva.com/en/388755"
+      ],
+      "notes": "Страница игры в Steam прямо называет Qualestory небольшой белорусской командой; Nasha Niva независимо сообщает, что белорусские студенты создали эту инди-студию."
+    },
+    {
+      "claim_id": "claim_8cde3e9aab4b7b63",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://store.steampowered.com/app/2145170/Tales_of_Meadows/?l=ukrainian",
+        "https://nashaniva.com/en/388755"
+      ],
+      "notes": "Steam указывает Qualestory разработчиком и издателем Tales of Meadows; Nasha Niva независимо подтверждает, что студия разрабатывает эту игру."
+    },
+    {
+      "claim_id": "claim_6fe72a691cb0af7e",
+      "decision": "needs_more_evidence",
+      "checked_source_urls": [
+        "https://store.steampowered.com/developer/qualestory/",
+        "https://nashaniva.com/en/388755"
+      ],
+      "notes": "Nasha Niva подтверждает релиз демо 20 февраля 2026 года. Точная Steam-страница показывает профиль студии, но не доступные для проверки карточку демо и дату; её заявленный excerpt независимо не воспроизводится."
+    },
+    {
+      "claim_id": "claim_7307be137daac3a0",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.prnewswire.co.uk/news-releases/playrix-to-end-operations-in-russia-and-belarus-301645588.html",
+        "https://www.gamedeveloper.com/game-platforms/mobile-studio-playrix-shutting-down-operations-in-russia-and-belarus"
+      ],
+      "notes": "Официальное сообщение Playrix прямо говорит о закрытии всех офисов и студийных операций в Беларуси в 2022 году; Game Developer независимо подтверждает эти исторические операции и закрытие."
+    },
+    {
+      "claim_id": "claim_b7cc06e74b54da77",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/dev?id=6598096594674427568",
+        "https://www.appbrain.com/dev/Playrix/"
+      ],
+      "notes": "Официальная страница Playrix в Google Play связывает компанию с Gardenscapes, Homescapes, Township и Fishdom; AppBrain независимо подтверждает разработчика и текущий мобильный портфель."
+    },
+    {
+      "claim_id": "claim_1bb1ffd72671de7d",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.playrix.homescapes",
+        "https://www.appbrain.com/dev/Playrix/"
+      ],
+      "notes": "Google Play указывает обновление Homescapes 10 июля 2026 года; AppBrain независимо фиксирует июльские обновления Homescapes, Gardenscapes и Aqua Match."
+    },
+    {
+      "claim_id": "claim_06fa8b4481eab672",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://devby.io/news/wargaming-vs-blitzteam-july2020",
+        "https://www.mmobomb.com/news/u-s-court-dismisses-wargamings-claims-former-world-tanks-blitz-developers"
+      ],
+      "notes": "Бывший директор BlitzTeam прямо сообщает о переименовании студии в Press Fire Games; MMOBomb независимо подтверждает смену названия и приводит вывод суда о базировании обеих компаний в Беларуси."
+    },
+    {
+      "claim_id": "claim_90a4ac9e85703a76",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://www.pressfire.com/",
+        "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149"
+      ],
+      "notes": "Официальный сайт называет Battle Prime первым проектом Press Fire Games и мобильным шутером; AppBrain независимо указывает Press Fire Games Limited разработчиком multiplayer shooter Battle Prime."
+    },
+    {
+      "claim_id": "claim_723f622a79667b5c",
+      "decision": "approved",
+      "checked_source_urls": [
+        "https://play.google.com/store/apps/details?hl=en&id=com.blitzteam.battleprime",
+        "https://www.appbrain.com/appstore/battle-prime-shooting-games/ios-1411304149"
+      ],
+      "notes": "Google Play указывает обновление Battle Prime 3 июля 2026 года; AppBrain независимо показывает версию 14.1.6 от Press Fire Games и обновление приложения 8 июля 2026 года."
+    }
+  ]
+}

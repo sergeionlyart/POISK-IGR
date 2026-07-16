@@ -1,0 +1,40 @@
+{
+  "imported": {
+    "claims": 877,
+    "companies": 58,
+    "contacts": 52,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 600
+  },
+  "ingest": {
+    "claims": 23,
+    "contacts": 23,
+    "reviewable_level_a_claims": 23,
+    "source_mix_blocked_claims": 0,
+    "sources": 46,
+    "unknown_companies": 0,
+    "warnings": []
+  },
+  "integrity_ok": true,
+  "persisted": {
+    "claims": 877,
+    "companies": 58,
+    "contacts": 52,
+    "games": 156,
+    "legal_entities": 0,
+    "merge_log": 0,
+    "people": 90,
+    "relations": 297,
+    "search_log": 0,
+    "sources": 600
+  },
+  "promoted_claims": 7,
+  "review_id": "batch_contacts_01_review",
+  "reviewer": "codex-independent-reviewer-contacts-01-people11",
+  "total_level_a_contacts": 7
+}
