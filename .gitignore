@@ -8,11 +8,13 @@
 __pycache__/
 *.py[cod]
 node_modules/
+.playwright-mcp/
 .vercel/
 site/.vercel/
 tmp/
 *.sqlite
 !artifacts/by-gamedev-registry.sqlite
+!site/downloads/by-gamedev-registry.sqlite
 coverage.xml
 htmlcov/
 dist/
